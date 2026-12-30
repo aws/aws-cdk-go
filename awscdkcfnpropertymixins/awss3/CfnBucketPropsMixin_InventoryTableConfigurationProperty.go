@@ -6,16 +6,17 @@ package awss3
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_s3 as s3 } from '@aws-cdk/cfn-property-mixins';
-//   const inventoryTableConfigurationProperty: s3.CfnBucketPropsMixin.InventoryTableConfigurationProperty = {
-//     configurationState: 'configurationState',
-//     encryptionConfiguration: {
-//       kmsKeyArn: 'kmsKeyArn',
-//       sseAlgorithm: 'sseAlgorithm',
-//     },
-//     tableArn: 'tableArn',
-//     tableName: 'tableName',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   inventoryTableConfigurationProperty := &InventoryTableConfigurationProperty{
+//   	ConfigurationState: jsii.String("configurationState"),
+//   	EncryptionConfiguration: &MetadataTableEncryptionConfigurationProperty{
+//   		KmsKeyArn: jsii.String("kmsKeyArn"),
+//   		SseAlgorithm: jsii.String("sseAlgorithm"),
+//   	},
+//   	TableArn: jsii.String("tableArn"),
+//   	TableName: jsii.String("tableName"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-s3-bucket-inventorytableconfiguration.html
 //

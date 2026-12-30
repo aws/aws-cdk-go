@@ -6,11 +6,14 @@ package awswellarchitected
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_wellarchitected as wellarchitected } from '@aws-cdk/cfn-property-mixins';
-//   const profileQuestionUpdateProperty: wellarchitected.CfnProfilePropsMixin.ProfileQuestionUpdateProperty = {
-//     questionId: 'questionId',
-//     selectedChoiceIds: ['selectedChoiceIds'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   profileQuestionUpdateProperty := &ProfileQuestionUpdateProperty{
+//   	QuestionId: jsii.String("questionId"),
+//   	SelectedChoiceIds: &[]*string{
+//   		jsii.String("selectedChoiceIds"),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-wellarchitected-profile-profilequestionupdate.html
 //

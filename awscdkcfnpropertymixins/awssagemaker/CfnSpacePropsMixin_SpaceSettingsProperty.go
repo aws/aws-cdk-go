@@ -6,84 +6,95 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
-//   const spaceSettingsProperty: sagemaker.CfnSpacePropsMixin.SpaceSettingsProperty = {
-//     appType: 'appType',
-//     codeEditorAppSettings: {
-//       appLifecycleManagement: {
-//         idleSettings: {
-//           idleTimeoutInMinutes: 123,
-//         },
-//       },
-//       defaultResourceSpec: {
-//         instanceType: 'instanceType',
-//         lifecycleConfigArn: 'lifecycleConfigArn',
-//         sageMakerImageArn: 'sageMakerImageArn',
-//         sageMakerImageVersionArn: 'sageMakerImageVersionArn',
-//         trainingPlanArn: 'trainingPlanArn',
-//       },
-//     },
-//     customFileSystems: [{
-//       efsFileSystem: {
-//         fileSystemId: 'fileSystemId',
-//       },
-//       fSxLustreFileSystem: {
-//         fileSystemId: 'fileSystemId',
-//       },
-//       s3FileSystem: {
-//         s3Uri: 's3Uri',
-//       },
-//     }],
-//     jupyterLabAppSettings: {
-//       appLifecycleManagement: {
-//         idleSettings: {
-//           idleTimeoutInMinutes: 123,
-//         },
-//       },
-//       codeRepositories: [{
-//         repositoryUrl: 'repositoryUrl',
-//       }],
-//       defaultResourceSpec: {
-//         instanceType: 'instanceType',
-//         lifecycleConfigArn: 'lifecycleConfigArn',
-//         sageMakerImageArn: 'sageMakerImageArn',
-//         sageMakerImageVersionArn: 'sageMakerImageVersionArn',
-//         trainingPlanArn: 'trainingPlanArn',
-//       },
-//     },
-//     jupyterServerAppSettings: {
-//       defaultResourceSpec: {
-//         instanceType: 'instanceType',
-//         lifecycleConfigArn: 'lifecycleConfigArn',
-//         sageMakerImageArn: 'sageMakerImageArn',
-//         sageMakerImageVersionArn: 'sageMakerImageVersionArn',
-//         trainingPlanArn: 'trainingPlanArn',
-//       },
-//       lifecycleConfigArns: ['lifecycleConfigArns'],
-//     },
-//     kernelGatewayAppSettings: {
-//       customImages: [{
-//         appImageConfigName: 'appImageConfigName',
-//         imageName: 'imageName',
-//         imageVersionNumber: 123,
-//       }],
-//       defaultResourceSpec: {
-//         instanceType: 'instanceType',
-//         lifecycleConfigArn: 'lifecycleConfigArn',
-//         sageMakerImageArn: 'sageMakerImageArn',
-//         sageMakerImageVersionArn: 'sageMakerImageVersionArn',
-//         trainingPlanArn: 'trainingPlanArn',
-//       },
-//       lifecycleConfigArns: ['lifecycleConfigArns'],
-//     },
-//     remoteAccess: 'remoteAccess',
-//     spaceManagedResources: 'spaceManagedResources',
-//     spaceStorageSettings: {
-//       ebsStorageSettings: {
-//         ebsVolumeSizeInGb: 123,
-//       },
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   spaceSettingsProperty := &SpaceSettingsProperty{
+//   	AppType: jsii.String("appType"),
+//   	CodeEditorAppSettings: &SpaceCodeEditorAppSettingsProperty{
+//   		AppLifecycleManagement: &SpaceAppLifecycleManagementProperty{
+//   			IdleSettings: &SpaceIdleSettingsProperty{
+//   				IdleTimeoutInMinutes: jsii.Number(123),
+//   			},
+//   		},
+//   		DefaultResourceSpec: &ResourceSpecProperty{
+//   			InstanceType: jsii.String("instanceType"),
+//   			LifecycleConfigArn: jsii.String("lifecycleConfigArn"),
+//   			SageMakerImageArn: jsii.String("sageMakerImageArn"),
+//   			SageMakerImageVersionArn: jsii.String("sageMakerImageVersionArn"),
+//   			TrainingPlanArn: jsii.String("trainingPlanArn"),
+//   		},
+//   	},
+//   	CustomFileSystems: &[]interface{}{
+//   		&CustomFileSystemProperty{
+//   			EfsFileSystem: &EFSFileSystemProperty{
+//   				FileSystemId: jsii.String("fileSystemId"),
+//   			},
+//   			FSxLustreFileSystem: &FSxLustreFileSystemProperty{
+//   				FileSystemId: jsii.String("fileSystemId"),
+//   			},
+//   			S3FileSystem: &S3FileSystemProperty{
+//   				S3Uri: jsii.String("s3Uri"),
+//   			},
+//   		},
+//   	},
+//   	JupyterLabAppSettings: &SpaceJupyterLabAppSettingsProperty{
+//   		AppLifecycleManagement: &SpaceAppLifecycleManagementProperty{
+//   			IdleSettings: &SpaceIdleSettingsProperty{
+//   				IdleTimeoutInMinutes: jsii.Number(123),
+//   			},
+//   		},
+//   		CodeRepositories: &[]interface{}{
+//   			&CodeRepositoryProperty{
+//   				RepositoryUrl: jsii.String("repositoryUrl"),
+//   			},
+//   		},
+//   		DefaultResourceSpec: &ResourceSpecProperty{
+//   			InstanceType: jsii.String("instanceType"),
+//   			LifecycleConfigArn: jsii.String("lifecycleConfigArn"),
+//   			SageMakerImageArn: jsii.String("sageMakerImageArn"),
+//   			SageMakerImageVersionArn: jsii.String("sageMakerImageVersionArn"),
+//   			TrainingPlanArn: jsii.String("trainingPlanArn"),
+//   		},
+//   	},
+//   	JupyterServerAppSettings: &JupyterServerAppSettingsProperty{
+//   		DefaultResourceSpec: &ResourceSpecProperty{
+//   			InstanceType: jsii.String("instanceType"),
+//   			LifecycleConfigArn: jsii.String("lifecycleConfigArn"),
+//   			SageMakerImageArn: jsii.String("sageMakerImageArn"),
+//   			SageMakerImageVersionArn: jsii.String("sageMakerImageVersionArn"),
+//   			TrainingPlanArn: jsii.String("trainingPlanArn"),
+//   		},
+//   		LifecycleConfigArns: &[]*string{
+//   			jsii.String("lifecycleConfigArns"),
+//   		},
+//   	},
+//   	KernelGatewayAppSettings: &KernelGatewayAppSettingsProperty{
+//   		CustomImages: &[]interface{}{
+//   			&CustomImageProperty{
+//   				AppImageConfigName: jsii.String("appImageConfigName"),
+//   				ImageName: jsii.String("imageName"),
+//   				ImageVersionNumber: jsii.Number(123),
+//   			},
+//   		},
+//   		DefaultResourceSpec: &ResourceSpecProperty{
+//   			InstanceType: jsii.String("instanceType"),
+//   			LifecycleConfigArn: jsii.String("lifecycleConfigArn"),
+//   			SageMakerImageArn: jsii.String("sageMakerImageArn"),
+//   			SageMakerImageVersionArn: jsii.String("sageMakerImageVersionArn"),
+//   			TrainingPlanArn: jsii.String("trainingPlanArn"),
+//   		},
+//   		LifecycleConfigArns: &[]*string{
+//   			jsii.String("lifecycleConfigArns"),
+//   		},
+//   	},
+//   	RemoteAccess: jsii.String("remoteAccess"),
+//   	SpaceManagedResources: jsii.String("spaceManagedResources"),
+//   	SpaceStorageSettings: &SpaceStorageSettingsProperty{
+//   		EbsStorageSettings: &EbsStorageSettingsProperty{
+//   			EbsVolumeSizeInGb: jsii.Number(123),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-space-spacesettings.html
 //

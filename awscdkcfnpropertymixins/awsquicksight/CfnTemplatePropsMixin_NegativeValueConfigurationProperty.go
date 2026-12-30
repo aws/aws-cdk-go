@@ -6,10 +6,11 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
-//   const negativeValueConfigurationProperty: quicksight.CfnTemplatePropsMixin.NegativeValueConfigurationProperty = {
-//     displayMode: 'displayMode',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   negativeValueConfigurationProperty := &NegativeValueConfigurationProperty{
+//   	DisplayMode: jsii.String("displayMode"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-template-negativevalueconfiguration.html
 //

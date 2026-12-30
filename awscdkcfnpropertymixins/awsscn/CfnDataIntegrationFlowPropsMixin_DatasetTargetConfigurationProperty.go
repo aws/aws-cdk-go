@@ -6,23 +6,26 @@ package awsscn
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_scn as scn } from '@aws-cdk/cfn-property-mixins';
-//   const datasetTargetConfigurationProperty: scn.CfnDataIntegrationFlowPropsMixin.DatasetTargetConfigurationProperty = {
-//     datasetIdentifier: 'datasetIdentifier',
-//     options: {
-//       dedupeRecords: false,
-//       dedupeStrategy: {
-//         fieldPriority: {
-//           fields: [{
-//             name: 'name',
-//             sortOrder: 'sortOrder',
-//           }],
-//         },
-//         type: 'type',
-//       },
-//       loadType: 'loadType',
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   datasetTargetConfigurationProperty := &DatasetTargetConfigurationProperty{
+//   	DatasetIdentifier: jsii.String("datasetIdentifier"),
+//   	Options: &DatasetOptionsProperty{
+//   		DedupeRecords: jsii.Boolean(false),
+//   		DedupeStrategy: &DedupeStrategyProperty{
+//   			FieldPriority: &FieldPriorityDedupeStrategyConfigurationProperty{
+//   				Fields: &[]interface{}{
+//   					&FieldPriorityDedupeFieldProperty{
+//   						Name: jsii.String("name"),
+//   						SortOrder: jsii.String("sortOrder"),
+//   					},
+//   				},
+//   			},
+//   			Type: jsii.String("type"),
+//   		},
+//   		LoadType: jsii.String("loadType"),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-scn-dataintegrationflow-datasettargetconfiguration.html
 //

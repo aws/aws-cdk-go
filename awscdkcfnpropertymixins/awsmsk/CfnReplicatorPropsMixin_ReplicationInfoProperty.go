@@ -6,34 +6,43 @@ package awsmsk
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_msk as msk } from '@aws-cdk/cfn-property-mixins';
-//   const replicationInfoProperty: msk.CfnReplicatorPropsMixin.ReplicationInfoProperty = {
-//     consumerGroupReplication: {
-//       consumerGroupOffsetSyncMode: 'consumerGroupOffsetSyncMode',
-//       consumerGroupsToExclude: ['consumerGroupsToExclude'],
-//       consumerGroupsToReplicate: ['consumerGroupsToReplicate'],
-//       detectAndCopyNewConsumerGroups: false,
-//       synchroniseConsumerGroupOffsets: false,
-//     },
-//     sourceKafkaClusterArn: 'sourceKafkaClusterArn',
-//     sourceKafkaClusterId: 'sourceKafkaClusterId',
-//     targetCompressionType: 'targetCompressionType',
-//     targetKafkaClusterArn: 'targetKafkaClusterArn',
-//     targetKafkaClusterId: 'targetKafkaClusterId',
-//     topicReplication: {
-//       copyAccessControlListsForTopics: false,
-//       copyTopicConfigurations: false,
-//       detectAndCopyNewTopics: false,
-//       startingPosition: {
-//         type: 'type',
-//       },
-//       topicNameConfiguration: {
-//         type: 'type',
-//       },
-//       topicsToExclude: ['topicsToExclude'],
-//       topicsToReplicate: ['topicsToReplicate'],
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   replicationInfoProperty := &ReplicationInfoProperty{
+//   	ConsumerGroupReplication: &ConsumerGroupReplicationProperty{
+//   		ConsumerGroupOffsetSyncMode: jsii.String("consumerGroupOffsetSyncMode"),
+//   		ConsumerGroupsToExclude: &[]*string{
+//   			jsii.String("consumerGroupsToExclude"),
+//   		},
+//   		ConsumerGroupsToReplicate: &[]*string{
+//   			jsii.String("consumerGroupsToReplicate"),
+//   		},
+//   		DetectAndCopyNewConsumerGroups: jsii.Boolean(false),
+//   		SynchroniseConsumerGroupOffsets: jsii.Boolean(false),
+//   	},
+//   	SourceKafkaClusterArn: jsii.String("sourceKafkaClusterArn"),
+//   	SourceKafkaClusterId: jsii.String("sourceKafkaClusterId"),
+//   	TargetCompressionType: jsii.String("targetCompressionType"),
+//   	TargetKafkaClusterArn: jsii.String("targetKafkaClusterArn"),
+//   	TargetKafkaClusterId: jsii.String("targetKafkaClusterId"),
+//   	TopicReplication: &TopicReplicationProperty{
+//   		CopyAccessControlListsForTopics: jsii.Boolean(false),
+//   		CopyTopicConfigurations: jsii.Boolean(false),
+//   		DetectAndCopyNewTopics: jsii.Boolean(false),
+//   		StartingPosition: &ReplicationStartingPositionProperty{
+//   			Type: jsii.String("type"),
+//   		},
+//   		TopicNameConfiguration: &ReplicationTopicNameConfigurationProperty{
+//   			Type: jsii.String("type"),
+//   		},
+//   		TopicsToExclude: &[]*string{
+//   			jsii.String("topicsToExclude"),
+//   		},
+//   		TopicsToReplicate: &[]*string{
+//   			jsii.String("topicsToReplicate"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-msk-replicator-replicationinfo.html
 //

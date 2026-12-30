@@ -6,33 +6,62 @@ package previewawsguarddutyevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as guardduty_events } from '@aws-cdk/mixins-preview/aws-guardduty';
-//   const awsApiCallAction: guardduty_events.GuardDutyFinding.AwsApiCallAction = {
-//     affectedResources: ['affectedResources'],
-//     api: ['api'],
-//     callerType: ['callerType'],
-//     errorCode: ['errorCode'],
-//     remoteIpDetails: {
-//       city: {
-//         cityName: ['cityName'],
-//       },
-//       country: {
-//         countryName: ['countryName'],
-//       },
-//       geoLocation: {
-//         lat: ['lat'],
-//         lon: ['lon'],
-//       },
-//       ipAddressV4: ['ipAddressV4'],
-//       organization: {
-//         asn: ['asn'],
-//         asnOrg: ['asnOrg'],
-//         isp: ['isp'],
-//         org: ['org'],
-//       },
-//     },
-//     serviceName: ['serviceName'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   awsApiCallAction := &AwsApiCallAction{
+//   	AffectedResources: &[]*string{
+//   		jsii.String("affectedResources"),
+//   	},
+//   	Api: &[]*string{
+//   		jsii.String("api"),
+//   	},
+//   	CallerType: &[]*string{
+//   		jsii.String("callerType"),
+//   	},
+//   	ErrorCode: &[]*string{
+//   		jsii.String("errorCode"),
+//   	},
+//   	RemoteIpDetails: &RemoteIpDetails{
+//   		City: &City{
+//   			CityName: &[]*string{
+//   				jsii.String("cityName"),
+//   			},
+//   		},
+//   		Country: &Country{
+//   			CountryName: &[]*string{
+//   				jsii.String("countryName"),
+//   			},
+//   		},
+//   		GeoLocation: &GeoLocation{
+//   			Lat: &[]*string{
+//   				jsii.String("lat"),
+//   			},
+//   			Lon: &[]*string{
+//   				jsii.String("lon"),
+//   			},
+//   		},
+//   		IpAddressV4: &[]*string{
+//   			jsii.String("ipAddressV4"),
+//   		},
+//   		Organization: &Organization{
+//   			Asn: &[]*string{
+//   				jsii.String("asn"),
+//   			},
+//   			AsnOrg: &[]*string{
+//   				jsii.String("asnOrg"),
+//   			},
+//   			Isp: &[]*string{
+//   				jsii.String("isp"),
+//   			},
+//   			Org: &[]*string{
+//   				jsii.String("org"),
+//   			},
+//   		},
+//   	},
+//   	ServiceName: &[]*string{
+//   		jsii.String("serviceName"),
+//   	},
+//   }
 //
 // Experimental.
 type GuardDutyFinding_AwsApiCallAction struct {

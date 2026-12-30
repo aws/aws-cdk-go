@@ -12,8 +12,9 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as codepipeline_events } from '@aws-cdk/mixins-preview/aws-codepipeline';
-//   const codePipelineActionExecutionStateChange = new codepipeline_events.CodePipelineActionExecutionStateChange();
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   codePipelineActionExecutionStateChange := awscdkmixinspreview.Events.NewCodePipelineActionExecutionStateChange()
 //
 // Experimental.
 type CodePipelineActionExecutionStateChange interface {

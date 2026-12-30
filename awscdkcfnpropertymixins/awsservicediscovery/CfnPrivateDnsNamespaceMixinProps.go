@@ -9,23 +9,26 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_servicediscovery as servicediscovery } from '@aws-cdk/cfn-property-mixins';
-//   const cfnPrivateDnsNamespaceMixinProps: servicediscovery.CfnPrivateDnsNamespaceMixinProps = {
-//     description: 'description',
-//     name: 'name',
-//     properties: {
-//       dnsProperties: {
-//         soa: {
-//           ttl: 123,
-//         },
-//       },
-//     },
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//     vpc: 'vpc',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnPrivateDnsNamespaceMixinProps := &CfnPrivateDnsNamespaceMixinProps{
+//   	Description: jsii.String("description"),
+//   	Name: jsii.String("name"),
+//   	Properties: &PropertiesProperty{
+//   		DnsProperties: &PrivateDnsPropertiesMutableProperty{
+//   			Soa: &SOAProperty{
+//   				Ttl: jsii.Number(123),
+//   			},
+//   		},
+//   	},
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	Vpc: jsii.String("vpc"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-servicediscovery-privatednsnamespace.html
 //

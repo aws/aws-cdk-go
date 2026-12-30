@@ -9,26 +9,55 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as sagemaker_events } from '@aws-cdk/mixins-preview/aws-sagemaker';
-//   const sageMakerNotebookInstanceStateChangeProps: sagemaker_events.SageMakerNotebookInstanceStateChange.SageMakerNotebookInstanceStateChangeProps = {
-//     creationTime: ['creationTime'],
-//     eventMetadata: {
-//       region: ['region'],
-//       resources: ['resources'],
-//       version: ['version'],
-//     },
-//     instanceType: ['instanceType'],
-//     lastModifiedTime: ['lastModifiedTime'],
-//     notebookInstanceArn: ['notebookInstanceArn'],
-//     notebookInstanceLifecycleConfigName: ['notebookInstanceLifecycleConfigName'],
-//     notebookInstanceName: ['notebookInstanceName'],
-//     notebookInstanceStatus: ['notebookInstanceStatus'],
-//     roleArn: ['roleArn'],
-//     tags: [{
-//       key: ['key'],
-//       value: ['value'],
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   sageMakerNotebookInstanceStateChangeProps := &SageMakerNotebookInstanceStateChangeProps{
+//   	CreationTime: &[]*string{
+//   		jsii.String("creationTime"),
+//   	},
+//   	EventMetadata: &AWSEventMetadataProps{
+//   		Region: &[]*string{
+//   			jsii.String("region"),
+//   		},
+//   		Resources: &[]*string{
+//   			jsii.String("resources"),
+//   		},
+//   		Version: &[]*string{
+//   			jsii.String("version"),
+//   		},
+//   	},
+//   	InstanceType: &[]*string{
+//   		jsii.String("instanceType"),
+//   	},
+//   	LastModifiedTime: &[]*string{
+//   		jsii.String("lastModifiedTime"),
+//   	},
+//   	NotebookInstanceArn: &[]*string{
+//   		jsii.String("notebookInstanceArn"),
+//   	},
+//   	NotebookInstanceLifecycleConfigName: &[]*string{
+//   		jsii.String("notebookInstanceLifecycleConfigName"),
+//   	},
+//   	NotebookInstanceName: &[]*string{
+//   		jsii.String("notebookInstanceName"),
+//   	},
+//   	NotebookInstanceStatus: &[]*string{
+//   		jsii.String("notebookInstanceStatus"),
+//   	},
+//   	RoleArn: &[]*string{
+//   		jsii.String("roleArn"),
+//   	},
+//   	Tags: &[]Tags{
+//   		&Tags{
+//   			Key: &[]*string{
+//   				jsii.String("key"),
+//   			},
+//   			Value: &[]*string{
+//   				jsii.String("value"),
+//   			},
+//   		},
+//   	},
+//   }
 //
 // Experimental.
 type SageMakerNotebookInstanceStateChange_SageMakerNotebookInstanceStateChangeProps struct {

@@ -6,12 +6,13 @@ package awssso
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sso as sso } from '@aws-cdk/cfn-property-mixins';
-//   const cfnApplicationAssignmentMixinProps: sso.CfnApplicationAssignmentMixinProps = {
-//     applicationArn: 'applicationArn',
-//     principalId: 'principalId',
-//     principalType: 'principalType',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnApplicationAssignmentMixinProps := &CfnApplicationAssignmentMixinProps{
+//   	ApplicationArn: jsii.String("applicationArn"),
+//   	PrincipalId: jsii.String("principalId"),
+//   	PrincipalType: jsii.String("principalType"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-sso-applicationassignment.html
 //

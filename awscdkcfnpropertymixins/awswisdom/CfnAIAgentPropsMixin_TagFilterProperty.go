@@ -6,27 +6,34 @@ package awswisdom
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_wisdom as wisdom } from '@aws-cdk/cfn-property-mixins';
-//   const tagFilterProperty: wisdom.CfnAIAgentPropsMixin.TagFilterProperty = {
-//     andConditions: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//     orConditions: [{
-//       andConditions: [{
-//         key: 'key',
-//         value: 'value',
-//       }],
-//       tagCondition: {
-//         key: 'key',
-//         value: 'value',
-//       },
-//     }],
-//     tagCondition: {
-//       key: 'key',
-//       value: 'value',
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   tagFilterProperty := &TagFilterProperty{
+//   	AndConditions: &[]interface{}{
+//   		&TagConditionProperty{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	OrConditions: &[]interface{}{
+//   		&OrConditionProperty{
+//   			AndConditions: &[]interface{}{
+//   				&TagConditionProperty{
+//   					Key: jsii.String("key"),
+//   					Value: jsii.String("value"),
+//   				},
+//   			},
+//   			TagCondition: &TagConditionProperty{
+//   				Key: jsii.String("key"),
+//   				Value: jsii.String("value"),
+//   			},
+//   		},
+//   	},
+//   	TagCondition: &TagConditionProperty{
+//   		Key: jsii.String("key"),
+//   		Value: jsii.String("value"),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-wisdom-aiagent-tagfilter.html
 //

@@ -9,19 +9,24 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_wellarchitected as wellarchitected } from '@aws-cdk/cfn-property-mixins';
-//   const cfnAgentOrganizationalProfileMixinProps: wellarchitected.CfnAgentOrganizationalProfileMixinProps = {
-//     businessOverview: 'businessOverview',
-//     deletionProtection: false,
-//     description: 'description',
-//     displayName: 'displayName',
-//     name: 'name',
-//     pillars: ['pillars'],
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnAgentOrganizationalProfileMixinProps := &CfnAgentOrganizationalProfileMixinProps{
+//   	BusinessOverview: jsii.String("businessOverview"),
+//   	DeletionProtection: jsii.Boolean(false),
+//   	Description: jsii.String("description"),
+//   	DisplayName: jsii.String("displayName"),
+//   	Name: jsii.String("name"),
+//   	Pillars: &[]*string{
+//   		jsii.String("pillars"),
+//   	},
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-wellarchitected-agentorganizationalprofile.html
 //

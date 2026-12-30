@@ -6,30 +6,33 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
-//   const assetOptionsProperty: quicksight.CfnDashboardPropsMixin.AssetOptionsProperty = {
-//     customActionDefaults: {
-//       highlightOperation: {
-//         trigger: 'trigger',
-//       },
-//     },
-//     excludedDataSetArns: ['excludedDataSetArns'],
-//     qBusinessInsightsStatus: 'qBusinessInsightsStatus',
-//     timezone: 'timezone',
-//     visualMessages: {
-//       noDataMessage: {
-//         description: 'description',
-//         descriptionVisibility: 'descriptionVisibility',
-//         enabled: false,
-//         linkText: 'linkText',
-//         linkUrl: 'linkUrl',
-//         linkVisibility: 'linkVisibility',
-//         title: 'title',
-//         titleVisibility: 'titleVisibility',
-//       },
-//     },
-//     weekStart: 'weekStart',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   assetOptionsProperty := &AssetOptionsProperty{
+//   	CustomActionDefaults: &VisualCustomActionDefaultsProperty{
+//   		HighlightOperation: &VisualHighlightOperationProperty{
+//   			Trigger: jsii.String("trigger"),
+//   		},
+//   	},
+//   	ExcludedDataSetArns: &[]*string{
+//   		jsii.String("excludedDataSetArns"),
+//   	},
+//   	QBusinessInsightsStatus: jsii.String("qBusinessInsightsStatus"),
+//   	Timezone: jsii.String("timezone"),
+//   	VisualMessages: &VisualMessagesProperty{
+//   		NoDataMessage: &VisualMessageConfigurationProperty{
+//   			Description: jsii.String("description"),
+//   			DescriptionVisibility: jsii.String("descriptionVisibility"),
+//   			Enabled: jsii.Boolean(false),
+//   			LinkText: jsii.String("linkText"),
+//   			LinkUrl: jsii.String("linkUrl"),
+//   			LinkVisibility: jsii.String("linkVisibility"),
+//   			Title: jsii.String("title"),
+//   			TitleVisibility: jsii.String("titleVisibility"),
+//   		},
+//   	},
+//   	WeekStart: jsii.String("weekStart"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-dashboard-assetoptions.html
 //

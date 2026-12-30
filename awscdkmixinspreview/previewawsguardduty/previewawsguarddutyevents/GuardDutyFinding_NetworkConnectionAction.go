@@ -6,42 +6,77 @@ package previewawsguarddutyevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as guardduty_events } from '@aws-cdk/mixins-preview/aws-guardduty';
-//   const networkConnectionAction: guardduty_events.GuardDutyFinding.NetworkConnectionAction = {
-//     blocked: ['blocked'],
-//     connectionDirection: ['connectionDirection'],
-//     localIpDetails: {
-//       ipAddressV4: ['ipAddressV4'],
-//     },
-//     localPortDetails: {
-//       port: ['port'],
-//       portName: ['portName'],
-//     },
-//     protocol: ['protocol'],
-//     remoteIpDetails: {
-//       city: {
-//         cityName: ['cityName'],
-//       },
-//       country: {
-//         countryName: ['countryName'],
-//       },
-//       geoLocation: {
-//         lat: ['lat'],
-//         lon: ['lon'],
-//       },
-//       ipAddressV4: ['ipAddressV4'],
-//       organization: {
-//         asn: ['asn'],
-//         asnOrg: ['asnOrg'],
-//         isp: ['isp'],
-//         org: ['org'],
-//       },
-//     },
-//     remotePortDetails: {
-//       port: ['port'],
-//       portName: ['portName'],
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   networkConnectionAction := &NetworkConnectionAction{
+//   	Blocked: &[]*string{
+//   		jsii.String("blocked"),
+//   	},
+//   	ConnectionDirection: &[]*string{
+//   		jsii.String("connectionDirection"),
+//   	},
+//   	LocalIpDetails: &LocalIpDetails{
+//   		IpAddressV4: &[]*string{
+//   			jsii.String("ipAddressV4"),
+//   		},
+//   	},
+//   	LocalPortDetails: &LocalPortDetails{
+//   		Port: &[]*string{
+//   			jsii.String("port"),
+//   		},
+//   		PortName: &[]*string{
+//   			jsii.String("portName"),
+//   		},
+//   	},
+//   	Protocol: &[]*string{
+//   		jsii.String("protocol"),
+//   	},
+//   	RemoteIpDetails: &RemoteIpDetails3{
+//   		City: &City3{
+//   			CityName: &[]*string{
+//   				jsii.String("cityName"),
+//   			},
+//   		},
+//   		Country: &Country3{
+//   			CountryName: &[]*string{
+//   				jsii.String("countryName"),
+//   			},
+//   		},
+//   		GeoLocation: &GeoLocation{
+//   			Lat: &[]*string{
+//   				jsii.String("lat"),
+//   			},
+//   			Lon: &[]*string{
+//   				jsii.String("lon"),
+//   			},
+//   		},
+//   		IpAddressV4: &[]*string{
+//   			jsii.String("ipAddressV4"),
+//   		},
+//   		Organization: &Organization3{
+//   			Asn: &[]*string{
+//   				jsii.String("asn"),
+//   			},
+//   			AsnOrg: &[]*string{
+//   				jsii.String("asnOrg"),
+//   			},
+//   			Isp: &[]*string{
+//   				jsii.String("isp"),
+//   			},
+//   			Org: &[]*string{
+//   				jsii.String("org"),
+//   			},
+//   		},
+//   	},
+//   	RemotePortDetails: &RemotePortDetails{
+//   		Port: &[]*string{
+//   			jsii.String("port"),
+//   		},
+//   		PortName: &[]*string{
+//   			jsii.String("portName"),
+//   		},
+//   	},
+//   }
 //
 // Experimental.
 type GuardDutyFinding_NetworkConnectionAction struct {

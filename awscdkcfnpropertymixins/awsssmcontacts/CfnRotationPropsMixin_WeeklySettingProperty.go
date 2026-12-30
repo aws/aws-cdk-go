@@ -6,11 +6,12 @@ package awsssmcontacts
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_ssmcontacts as ssmcontacts } from '@aws-cdk/cfn-property-mixins';
-//   const weeklySettingProperty: ssmcontacts.CfnRotationPropsMixin.WeeklySettingProperty = {
-//     dayOfWeek: 'dayOfWeek',
-//     handOffTime: 'handOffTime',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   weeklySettingProperty := &WeeklySettingProperty{
+//   	DayOfWeek: jsii.String("dayOfWeek"),
+//   	HandOffTime: jsii.String("handOffTime"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ssmcontacts-rotation-weeklysetting.html
 //

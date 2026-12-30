@@ -9,19 +9,36 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as omics_events } from '@aws-cdk/mixins-preview/aws-omics';
-//   const annotationStoreStatusChangeProps: omics_events.AnnotationStoreStatusChange.AnnotationStoreStatusChangeProps = {
-//     arn: ['arn'],
-//     eventMetadata: {
-//       region: ['region'],
-//       resources: ['resources'],
-//       version: ['version'],
-//     },
-//     omicsVersion: ['omicsVersion'],
-//     status: ['status'],
-//     storeId: ['storeId'],
-//     storeName: ['storeName'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   annotationStoreStatusChangeProps := &AnnotationStoreStatusChangeProps{
+//   	Arn: &[]*string{
+//   		jsii.String("arn"),
+//   	},
+//   	EventMetadata: &AWSEventMetadataProps{
+//   		Region: &[]*string{
+//   			jsii.String("region"),
+//   		},
+//   		Resources: &[]*string{
+//   			jsii.String("resources"),
+//   		},
+//   		Version: &[]*string{
+//   			jsii.String("version"),
+//   		},
+//   	},
+//   	OmicsVersion: &[]*string{
+//   		jsii.String("omicsVersion"),
+//   	},
+//   	Status: &[]*string{
+//   		jsii.String("status"),
+//   	},
+//   	StoreId: &[]*string{
+//   		jsii.String("storeId"),
+//   	},
+//   	StoreName: &[]*string{
+//   		jsii.String("storeName"),
+//   	},
+//   }
 //
 // Experimental.
 type AnnotationStoreStatusChange_AnnotationStoreStatusChangeProps struct {

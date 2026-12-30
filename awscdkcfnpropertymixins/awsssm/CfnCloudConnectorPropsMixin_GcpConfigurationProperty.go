@@ -6,18 +6,21 @@ package awsssm
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_ssm as ssm } from '@aws-cdk/cfn-property-mixins';
-//   const gcpConfigurationProperty: ssm.CfnCloudConnectorPropsMixin.GcpConfigurationProperty = {
-//     organizationId: 'organizationId',
-//     serviceAccountEmail: 'serviceAccountEmail',
-//     targets: {
-//       projects: [{
-//         projectDisplayName: 'projectDisplayName',
-//         projectId: 'projectId',
-//       }],
-//     },
-//     workloadIdentityPoolProvider: 'workloadIdentityPoolProvider',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   gcpConfigurationProperty := &GcpConfigurationProperty{
+//   	OrganizationId: jsii.String("organizationId"),
+//   	ServiceAccountEmail: jsii.String("serviceAccountEmail"),
+//   	Targets: &GcpConfigurationTargetsProperty{
+//   		Projects: &[]interface{}{
+//   			&GcpProjectProperty{
+//   				ProjectDisplayName: jsii.String("projectDisplayName"),
+//   				ProjectId: jsii.String("projectId"),
+//   			},
+//   		},
+//   	},
+//   	WorkloadIdentityPoolProvider: jsii.String("workloadIdentityPoolProvider"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ssm-cloudconnector-gcpconfiguration.html
 //

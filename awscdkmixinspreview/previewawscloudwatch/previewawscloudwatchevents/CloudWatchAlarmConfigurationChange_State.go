@@ -6,15 +6,28 @@ package previewawscloudwatchevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as cloudwatch_events } from '@aws-cdk/mixins-preview/aws-cloudwatch';
-//   const state: cloudwatch_events.CloudWatchAlarmConfigurationChange.State = {
-//     actionsSuppressedBy: ['actionsSuppressedBy'],
-//     evaluationState: ['evaluationState'],
-//     reason: ['reason'],
-//     reasonData: ['reasonData'],
-//     timestamp: ['timestamp'],
-//     value: ['value'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   state := &State{
+//   	ActionsSuppressedBy: &[]*string{
+//   		jsii.String("actionsSuppressedBy"),
+//   	},
+//   	EvaluationState: &[]*string{
+//   		jsii.String("evaluationState"),
+//   	},
+//   	Reason: &[]*string{
+//   		jsii.String("reason"),
+//   	},
+//   	ReasonData: &[]*string{
+//   		jsii.String("reasonData"),
+//   	},
+//   	Timestamp: &[]*string{
+//   		jsii.String("timestamp"),
+//   	},
+//   	Value: &[]*string{
+//   		jsii.String("value"),
+//   	},
+//   }
 //
 // Experimental.
 type CloudWatchAlarmConfigurationChange_State struct {

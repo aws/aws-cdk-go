@@ -9,28 +9,39 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_rolesanywhere as rolesanywhere } from '@aws-cdk/cfn-property-mixins';
-//   const cfnProfileMixinProps: rolesanywhere.CfnProfileMixinProps = {
-//     acceptRoleSessionName: false,
-//     aliasName: 'aliasName',
-//     attributeMappings: [{
-//       certificateField: 'certificateField',
-//       mappingRules: [{
-//         specifier: 'specifier',
-//       }],
-//     }],
-//     durationSeconds: 123,
-//     enabled: false,
-//     managedPolicyArns: ['managedPolicyArns'],
-//     name: 'name',
-//     requireInstanceProperties: false,
-//     roleArns: ['roleArns'],
-//     sessionPolicy: 'sessionPolicy',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnProfileMixinProps := &CfnProfileMixinProps{
+//   	AcceptRoleSessionName: jsii.Boolean(false),
+//   	AliasName: jsii.String("aliasName"),
+//   	AttributeMappings: &[]interface{}{
+//   		&AttributeMappingProperty{
+//   			CertificateField: jsii.String("certificateField"),
+//   			MappingRules: &[]interface{}{
+//   				&MappingRuleProperty{
+//   					Specifier: jsii.String("specifier"),
+//   				},
+//   			},
+//   		},
+//   	},
+//   	DurationSeconds: jsii.Number(123),
+//   	Enabled: jsii.Boolean(false),
+//   	ManagedPolicyArns: &[]*string{
+//   		jsii.String("managedPolicyArns"),
+//   	},
+//   	Name: jsii.String("name"),
+//   	RequireInstanceProperties: jsii.Boolean(false),
+//   	RoleArns: &[]interface{}{
+//   		jsii.String("roleArns"),
+//   	},
+//   	SessionPolicy: jsii.String("sessionPolicy"),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-rolesanywhere-profile.html
 //

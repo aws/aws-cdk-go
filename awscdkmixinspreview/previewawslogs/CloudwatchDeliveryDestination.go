@@ -17,16 +17,17 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_logs as logs } from '@aws-cdk/mixins-preview';
-//   import { aws_logs as interfaces_logs } from 'aws-cdk-lib/interfaces';
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//   import "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const logGroupRef: interfaces_logs.ILogGroupRef;
-//   const cloudwatchDeliveryDestination = new logs.CloudwatchDeliveryDestination(this, 'MyCloudwatchDeliveryDestination', {
-//     logGroup: logGroupRef,
+//   var logGroupRef ILogGroupRef
 //
-//     // the properties below are optional
-//     outputFormat: 'outputFormat',
-//   });
+//   cloudwatchDeliveryDestination := awscdkmixinspreview.Aws_logs.NewCloudwatchDeliveryDestination(this, jsii.String("MyCloudwatchDeliveryDestination"), &CloudwatchDeliveryDestinationProps{
+//   	LogGroup: logGroupRef,
+//
+//   	// the properties below are optional
+//   	OutputFormat: jsii.String("outputFormat"),
+//   })
 //
 // Experimental.
 type CloudwatchDeliveryDestination interface {

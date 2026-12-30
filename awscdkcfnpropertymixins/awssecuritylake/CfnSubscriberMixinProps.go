@@ -9,31 +9,38 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_securitylake as securitylake } from '@aws-cdk/cfn-property-mixins';
-//   const cfnSubscriberMixinProps: securitylake.CfnSubscriberMixinProps = {
-//     accessTypes: ['accessTypes'],
-//     dataLakeArn: 'dataLakeArn',
-//     sources: [{
-//       awsLogSource: {
-//         sourceName: 'sourceName',
-//         sourceVersion: 'sourceVersion',
-//       },
-//       customLogSource: {
-//         sourceName: 'sourceName',
-//         sourceVersion: 'sourceVersion',
-//       },
-//     }],
-//     subscriberDescription: 'subscriberDescription',
-//     subscriberIdentity: {
-//       externalId: 'externalId',
-//       principal: 'principal',
-//     },
-//     subscriberName: 'subscriberName',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnSubscriberMixinProps := &CfnSubscriberMixinProps{
+//   	AccessTypes: &[]*string{
+//   		jsii.String("accessTypes"),
+//   	},
+//   	DataLakeArn: jsii.String("dataLakeArn"),
+//   	Sources: &[]interface{}{
+//   		&SourceProperty{
+//   			AwsLogSource: &AwsLogSourceProperty{
+//   				SourceName: jsii.String("sourceName"),
+//   				SourceVersion: jsii.String("sourceVersion"),
+//   			},
+//   			CustomLogSource: &CustomLogSourceProperty{
+//   				SourceName: jsii.String("sourceName"),
+//   				SourceVersion: jsii.String("sourceVersion"),
+//   			},
+//   		},
+//   	},
+//   	SubscriberDescription: jsii.String("subscriberDescription"),
+//   	SubscriberIdentity: &SubscriberIdentityProperty{
+//   		ExternalId: jsii.String("externalId"),
+//   		Principal: jsii.String("principal"),
+//   	},
+//   	SubscriberName: jsii.String("subscriberName"),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-securitylake-subscriber.html
 //

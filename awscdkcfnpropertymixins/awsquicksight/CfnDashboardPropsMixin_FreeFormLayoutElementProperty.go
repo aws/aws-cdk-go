@@ -6,41 +6,44 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
-//   const freeFormLayoutElementProperty: quicksight.CfnDashboardPropsMixin.FreeFormLayoutElementProperty = {
-//     backgroundStyle: {
-//       color: 'color',
-//       visibility: 'visibility',
-//     },
-//     borderRadius: 'borderRadius',
-//     borderStyle: {
-//       color: 'color',
-//       visibility: 'visibility',
-//       width: 'width',
-//     },
-//     elementId: 'elementId',
-//     elementType: 'elementType',
-//     height: 'height',
-//     loadingAnimation: {
-//       visibility: 'visibility',
-//     },
-//     padding: 'padding',
-//     renderingRules: [{
-//       configurationOverrides: {
-//         visibility: 'visibility',
-//       },
-//       expression: 'expression',
-//     }],
-//     selectedBorderStyle: {
-//       color: 'color',
-//       visibility: 'visibility',
-//       width: 'width',
-//     },
-//     visibility: 'visibility',
-//     width: 'width',
-//     xAxisLocation: 'xAxisLocation',
-//     yAxisLocation: 'yAxisLocation',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   freeFormLayoutElementProperty := &FreeFormLayoutElementProperty{
+//   	BackgroundStyle: &FreeFormLayoutElementBackgroundStyleProperty{
+//   		Color: jsii.String("color"),
+//   		Visibility: jsii.String("visibility"),
+//   	},
+//   	BorderRadius: jsii.String("borderRadius"),
+//   	BorderStyle: &FreeFormLayoutElementBorderStyleProperty{
+//   		Color: jsii.String("color"),
+//   		Visibility: jsii.String("visibility"),
+//   		Width: jsii.String("width"),
+//   	},
+//   	ElementId: jsii.String("elementId"),
+//   	ElementType: jsii.String("elementType"),
+//   	Height: jsii.String("height"),
+//   	LoadingAnimation: &LoadingAnimationProperty{
+//   		Visibility: jsii.String("visibility"),
+//   	},
+//   	Padding: jsii.String("padding"),
+//   	RenderingRules: &[]interface{}{
+//   		&SheetElementRenderingRuleProperty{
+//   			ConfigurationOverrides: &SheetElementConfigurationOverridesProperty{
+//   				Visibility: jsii.String("visibility"),
+//   			},
+//   			Expression: jsii.String("expression"),
+//   		},
+//   	},
+//   	SelectedBorderStyle: &FreeFormLayoutElementBorderStyleProperty{
+//   		Color: jsii.String("color"),
+//   		Visibility: jsii.String("visibility"),
+//   		Width: jsii.String("width"),
+//   	},
+//   	Visibility: jsii.String("visibility"),
+//   	Width: jsii.String("width"),
+//   	XAxisLocation: jsii.String("xAxisLocation"),
+//   	YAxisLocation: jsii.String("yAxisLocation"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-dashboard-freeformlayoutelement.html
 //

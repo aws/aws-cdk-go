@@ -6,15 +6,26 @@ package previewawssagemakerevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as sagemaker_events } from '@aws-cdk/mixins-preview/aws-sagemaker';
-//   const algorithmSpecification: sagemaker_events.SageMakerHyperParameterTuningJobStateChange.AlgorithmSpecification = {
-//     metricDefinitions: [{
-//       name: ['name'],
-//       regex: ['regex'],
-//     }],
-//     trainingImage: ['trainingImage'],
-//     trainingInputMode: ['trainingInputMode'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   algorithmSpecification := &AlgorithmSpecification{
+//   	MetricDefinitions: &[]AlgorithmSpecificationItem{
+//   		&AlgorithmSpecificationItem{
+//   			Name: &[]*string{
+//   				jsii.String("name"),
+//   			},
+//   			Regex: &[]*string{
+//   				jsii.String("regex"),
+//   			},
+//   		},
+//   	},
+//   	TrainingImage: &[]*string{
+//   		jsii.String("trainingImage"),
+//   	},
+//   	TrainingInputMode: &[]*string{
+//   		jsii.String("trainingInputMode"),
+//   	},
+//   }
 //
 // Experimental.
 type SageMakerHyperParameterTuningJobStateChange_AlgorithmSpecification struct {

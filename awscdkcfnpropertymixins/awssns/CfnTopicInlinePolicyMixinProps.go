@@ -6,13 +6,14 @@ package awssns
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sns as sns } from '@aws-cdk/cfn-property-mixins';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
-//   declare const policyDocument: any;
-//   const cfnTopicInlinePolicyMixinProps: sns.CfnTopicInlinePolicyMixinProps = {
-//     policyDocument: policyDocument,
-//     topicArn: 'topicArn',
-//   };
+//   var policyDocument interface{}
+//
+//   cfnTopicInlinePolicyMixinProps := &CfnTopicInlinePolicyMixinProps{
+//   	PolicyDocument: policyDocument,
+//   	TopicArn: jsii.String("topicArn"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-sns-topicinlinepolicy.html
 //

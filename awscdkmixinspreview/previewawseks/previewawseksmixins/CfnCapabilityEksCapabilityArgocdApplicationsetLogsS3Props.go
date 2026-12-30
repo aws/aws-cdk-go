@@ -7,15 +7,18 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { mixins as eks_mixins } from '@aws-cdk/mixins-preview/aws-eks';
-//   import { aws_kms as interfaces_kms } from 'aws-cdk-lib/interfaces';
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//   import "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const keyRef: interfaces_kms.IKeyRef;
-//   const cfnCapabilityEksCapabilityArgocdApplicationsetLogsS3Props: eks_mixins.CfnCapabilityEksCapabilityArgocdApplicationsetLogsS3Props = {
-//     encryptionKey: keyRef,
-//     outputFormat: eks_mixins.CfnCapabilityEksCapabilityArgocdApplicationsetLogsOutputFormat.S3.PLAIN,
-//     recordFields: [eks_mixins.CfnCapabilityEksCapabilityArgocdApplicationsetLogsRecordFields.TIMESTAMP],
-//   };
+//   var keyRef IKeyRef
+//
+//   cfnCapabilityEksCapabilityArgocdApplicationsetLogsS3Props := &CfnCapabilityEksCapabilityArgocdApplicationsetLogsS3Props{
+//   	EncryptionKey: keyRef,
+//   	OutputFormat: awscdkmixinspreview.Mixins.CfnCapabilityEksCapabilityArgocdApplicationsetLogsOutputFormat.S3_PLAIN,
+//   	RecordFields: &[]CfnCapabilityEksCapabilityArgocdApplicationsetLogsRecordFields{
+//   		awscdkmixinspreview.*Mixins.CfnCapabilityEksCapabilityArgocdApplicationsetLogsRecordFields_TIMESTAMP,
+//   	},
+//   }
 //
 // Experimental.
 type CfnCapabilityEksCapabilityArgocdApplicationsetLogsS3Props struct {

@@ -6,13 +6,22 @@ package previewawsguarddutyevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as guardduty_events } from '@aws-cdk/mixins-preview/aws-guardduty';
-//   const threatDetectedByNameItemItem: guardduty_events.GuardDutyFinding.ThreatDetectedByNameItemItem = {
-//     fileName: ['fileName'],
-//     filePath: ['filePath'],
-//     hash: ['hash'],
-//     volumeArn: ['volumeArn'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   threatDetectedByNameItemItem := &ThreatDetectedByNameItemItem{
+//   	FileName: &[]*string{
+//   		jsii.String("fileName"),
+//   	},
+//   	FilePath: &[]*string{
+//   		jsii.String("filePath"),
+//   	},
+//   	Hash: &[]*string{
+//   		jsii.String("hash"),
+//   	},
+//   	VolumeArn: &[]*string{
+//   		jsii.String("volumeArn"),
+//   	},
+//   }
 //
 // Experimental.
 type GuardDutyFinding_ThreatDetectedByNameItemItem struct {

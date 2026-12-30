@@ -6,12 +6,19 @@ package previewawsdlmevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as dlm_events } from '@aws-cdk/mixins-preview/aws-dlm';
-//   const createRule: dlm_events.AWSAPICallViaCloudTrail.CreateRule = {
-//     interval: ['interval'],
-//     intervalUnit: ['intervalUnit'],
-//     times: ['times'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   createRule := &CreateRule{
+//   	Interval: &[]*string{
+//   		jsii.String("interval"),
+//   	},
+//   	IntervalUnit: &[]*string{
+//   		jsii.String("intervalUnit"),
+//   	},
+//   	Times: &[]*string{
+//   		jsii.String("times"),
+//   	},
+//   }
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_CreateRule struct {

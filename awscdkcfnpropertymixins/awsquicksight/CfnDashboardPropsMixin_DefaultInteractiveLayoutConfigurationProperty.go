@@ -6,24 +6,25 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
-//   const defaultInteractiveLayoutConfigurationProperty: quicksight.CfnDashboardPropsMixin.DefaultInteractiveLayoutConfigurationProperty = {
-//     freeForm: {
-//       canvasSizeOptions: {
-//         screenCanvasSizeOptions: {
-//           optimizedViewPortWidth: 'optimizedViewPortWidth',
-//         },
-//       },
-//     },
-//     grid: {
-//       canvasSizeOptions: {
-//         screenCanvasSizeOptions: {
-//           optimizedViewPortWidth: 'optimizedViewPortWidth',
-//           resizeOption: 'resizeOption',
-//         },
-//       },
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   defaultInteractiveLayoutConfigurationProperty := &DefaultInteractiveLayoutConfigurationProperty{
+//   	FreeForm: &DefaultFreeFormLayoutConfigurationProperty{
+//   		CanvasSizeOptions: &FreeFormLayoutCanvasSizeOptionsProperty{
+//   			ScreenCanvasSizeOptions: &FreeFormLayoutScreenCanvasSizeOptionsProperty{
+//   				OptimizedViewPortWidth: jsii.String("optimizedViewPortWidth"),
+//   			},
+//   		},
+//   	},
+//   	Grid: &DefaultGridLayoutConfigurationProperty{
+//   		CanvasSizeOptions: &GridLayoutCanvasSizeOptionsProperty{
+//   			ScreenCanvasSizeOptions: &GridLayoutScreenCanvasSizeOptionsProperty{
+//   				OptimizedViewPortWidth: jsii.String("optimizedViewPortWidth"),
+//   				ResizeOption: jsii.String("resizeOption"),
+//   			},
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-dashboard-defaultinteractivelayoutconfiguration.html
 //

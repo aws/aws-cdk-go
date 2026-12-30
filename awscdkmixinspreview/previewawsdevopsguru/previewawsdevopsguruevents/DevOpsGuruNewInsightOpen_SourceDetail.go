@@ -6,41 +6,84 @@ package previewawsdevopsguruevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as devopsguru_events } from '@aws-cdk/mixins-preview/aws-devopsguru';
-//   const sourceDetail: devopsguru_events.DevOpsGuruNewInsightOpen.SourceDetail = {
-//     dataIdentifiers: {
-//       alarmCondition: {
-//         detectionBand: ['detectionBand'],
-//         referenceValue: {
-//           comparisonOperator: ['comparisonOperator'],
-//           datapointsToAlarm: ['datapointsToAlarm'],
-//           evaluationPeriod: ['evaluationPeriod'],
-//           threshold: ['threshold'],
-//         },
-//       },
-//       dimensions: [{
-//         name: ['name'],
-//         value: ['value'],
-//       }],
-//       metricDisplayName: ['metricDisplayName'],
-//       metricQuery: {
-//         groupBy: {
-//           dimensions: ['dimensions'],
-//           group: ['group'],
-//         },
-//         metric: ['metric'],
-//       },
-//       name: ['name'],
-//       namespace: ['namespace'],
-//       period: ['period'],
-//       resourceId: ['resourceId'],
-//       resourceType: ['resourceType'],
-//       stat: ['stat'],
-//       unit: ['unit'],
-//     },
-//     dataSource: ['dataSource'],
-//     dataSourceDetail: ['dataSourceDetail'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   sourceDetail := &SourceDetail{
+//   	DataIdentifiers: &DataIdentifiers{
+//   		AlarmCondition: &AlarmCondition{
+//   			DetectionBand: &[]*string{
+//   				jsii.String("detectionBand"),
+//   			},
+//   			ReferenceValue: &ReferenceValue{
+//   				ComparisonOperator: &[]*string{
+//   					jsii.String("comparisonOperator"),
+//   				},
+//   				DatapointsToAlarm: &[]*string{
+//   					jsii.String("datapointsToAlarm"),
+//   				},
+//   				EvaluationPeriod: &[]*string{
+//   					jsii.String("evaluationPeriod"),
+//   				},
+//   				Threshold: &[]*string{
+//   					jsii.String("threshold"),
+//   				},
+//   			},
+//   		},
+//   		Dimensions: &[]CloudWatchDimension{
+//   			&CloudWatchDimension{
+//   				Name: &[]*string{
+//   					jsii.String("name"),
+//   				},
+//   				Value: &[]*string{
+//   					jsii.String("value"),
+//   				},
+//   			},
+//   		},
+//   		MetricDisplayName: &[]*string{
+//   			jsii.String("metricDisplayName"),
+//   		},
+//   		MetricQuery: &MetricQuery{
+//   			GroupBy: &GroupBy{
+//   				Dimensions: &[]*string{
+//   					jsii.String("dimensions"),
+//   				},
+//   				Group: &[]*string{
+//   					jsii.String("group"),
+//   				},
+//   			},
+//   			Metric: &[]*string{
+//   				jsii.String("metric"),
+//   			},
+//   		},
+//   		Name: &[]*string{
+//   			jsii.String("name"),
+//   		},
+//   		Namespace: &[]*string{
+//   			jsii.String("namespace"),
+//   		},
+//   		Period: &[]*string{
+//   			jsii.String("period"),
+//   		},
+//   		ResourceId: &[]*string{
+//   			jsii.String("resourceId"),
+//   		},
+//   		ResourceType: &[]*string{
+//   			jsii.String("resourceType"),
+//   		},
+//   		Stat: &[]*string{
+//   			jsii.String("stat"),
+//   		},
+//   		Unit: &[]*string{
+//   			jsii.String("unit"),
+//   		},
+//   	},
+//   	DataSource: &[]*string{
+//   		jsii.String("dataSource"),
+//   	},
+//   	DataSourceDetail: &[]*string{
+//   		jsii.String("dataSourceDetail"),
+//   	},
+//   }
 //
 // Experimental.
 type DevOpsGuruNewInsightOpen_SourceDetail struct {

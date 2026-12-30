@@ -6,33 +6,34 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
-//   const dataFieldSeriesItemProperty: quicksight.CfnDashboardPropsMixin.DataFieldSeriesItemProperty = {
-//     axisBinding: 'axisBinding',
-//     fieldId: 'fieldId',
-//     fieldValue: 'fieldValue',
-//     settings: {
-//       decalSettings: {
-//         decalColor: 'decalColor',
-//         decalPatternType: 'decalPatternType',
-//         decalStyleType: 'decalStyleType',
-//         decalVisibility: 'decalVisibility',
-//         elementValue: 'elementValue',
-//       },
-//       lineStyleSettings: {
-//         lineInterpolation: 'lineInterpolation',
-//         lineStyle: 'lineStyle',
-//         lineVisibility: 'lineVisibility',
-//         lineWidth: 'lineWidth',
-//       },
-//       markerStyleSettings: {
-//         markerColor: 'markerColor',
-//         markerShape: 'markerShape',
-//         markerSize: 'markerSize',
-//         markerVisibility: 'markerVisibility',
-//       },
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   dataFieldSeriesItemProperty := &DataFieldSeriesItemProperty{
+//   	AxisBinding: jsii.String("axisBinding"),
+//   	FieldId: jsii.String("fieldId"),
+//   	FieldValue: jsii.String("fieldValue"),
+//   	Settings: &LineChartSeriesSettingsProperty{
+//   		DecalSettings: &DecalSettingsProperty{
+//   			DecalColor: jsii.String("decalColor"),
+//   			DecalPatternType: jsii.String("decalPatternType"),
+//   			DecalStyleType: jsii.String("decalStyleType"),
+//   			DecalVisibility: jsii.String("decalVisibility"),
+//   			ElementValue: jsii.String("elementValue"),
+//   		},
+//   		LineStyleSettings: &LineChartLineStyleSettingsProperty{
+//   			LineInterpolation: jsii.String("lineInterpolation"),
+//   			LineStyle: jsii.String("lineStyle"),
+//   			LineVisibility: jsii.String("lineVisibility"),
+//   			LineWidth: jsii.String("lineWidth"),
+//   		},
+//   		MarkerStyleSettings: &LineChartMarkerStyleSettingsProperty{
+//   			MarkerColor: jsii.String("markerColor"),
+//   			MarkerShape: jsii.String("markerShape"),
+//   			MarkerSize: jsii.String("markerSize"),
+//   			MarkerVisibility: jsii.String("markerVisibility"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-dashboard-datafieldseriesitem.html
 //

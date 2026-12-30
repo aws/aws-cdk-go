@@ -9,22 +9,41 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as securityhub_events } from '@aws-cdk/mixins-preview/aws-securityhub';
-//   const securityHubInsightResultsProps: securityhub_events.SecurityHubInsightResults.SecurityHubInsightResultsProps = {
-//     actionDescription: ['actionDescription'],
-//     actionName: ['actionName'],
-//     eventMetadata: {
-//       region: ['region'],
-//       resources: ['resources'],
-//       version: ['version'],
-//     },
-//     insightArn: ['insightArn'],
-//     insightName: ['insightName'],
-//     insightResults: [{
-//       insightResultsKey: 'insightResults',
-//     }],
-//     resultType: ['resultType'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   securityHubInsightResultsProps := &SecurityHubInsightResultsProps{
+//   	ActionDescription: &[]*string{
+//   		jsii.String("actionDescription"),
+//   	},
+//   	ActionName: &[]*string{
+//   		jsii.String("actionName"),
+//   	},
+//   	EventMetadata: &AWSEventMetadataProps{
+//   		Region: &[]*string{
+//   			jsii.String("region"),
+//   		},
+//   		Resources: &[]*string{
+//   			jsii.String("resources"),
+//   		},
+//   		Version: &[]*string{
+//   			jsii.String("version"),
+//   		},
+//   	},
+//   	InsightArn: &[]*string{
+//   		jsii.String("insightArn"),
+//   	},
+//   	InsightName: &[]*string{
+//   		jsii.String("insightName"),
+//   	},
+//   	InsightResults: &[]map[string]*string{
+//   		map[string]*string{
+//   			"insightResultsKey": jsii.String("insightResults"),
+//   		},
+//   	},
+//   	ResultType: &[]*string{
+//   		jsii.String("resultType"),
+//   	},
+//   }
 //
 // Experimental.
 type SecurityHubInsightResults_SecurityHubInsightResultsProps struct {

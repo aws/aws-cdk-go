@@ -6,18 +6,19 @@ package awssecurityhub
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_securityhub as securityhub } from '@aws-cdk/cfn-property-mixins';
-//   const automationRulesActionV2Property: securityhub.CfnAutomationRuleV2PropsMixin.AutomationRulesActionV2Property = {
-//     externalIntegrationConfiguration: {
-//       connectorArn: 'connectorArn',
-//     },
-//     findingFieldsUpdate: {
-//       comment: 'comment',
-//       severityId: 123,
-//       statusId: 123,
-//     },
-//     type: 'type',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   automationRulesActionV2Property := &AutomationRulesActionV2Property{
+//   	ExternalIntegrationConfiguration: &ExternalIntegrationConfigurationProperty{
+//   		ConnectorArn: jsii.String("connectorArn"),
+//   	},
+//   	FindingFieldsUpdate: &AutomationRulesFindingFieldsUpdateV2Property{
+//   		Comment: jsii.String("comment"),
+//   		SeverityId: jsii.Number(123),
+//   		StatusId: jsii.Number(123),
+//   	},
+//   	Type: jsii.String("type"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-securityhub-automationrulev2-automationrulesactionv2.html
 //

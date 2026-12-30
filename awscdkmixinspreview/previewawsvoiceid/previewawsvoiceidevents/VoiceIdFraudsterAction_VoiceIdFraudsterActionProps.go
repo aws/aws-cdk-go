@@ -9,30 +9,61 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as voiceid_events } from '@aws-cdk/mixins-preview/aws-voiceid';
-//   const voiceIdFraudsterActionProps: voiceid_events.VoiceIdFraudsterAction.VoiceIdFraudsterActionProps = {
-//     action: ['action'],
-//     data: {
-//       registrationSource: ['registrationSource'],
-//       registrationSourceId: ['registrationSourceId'],
-//       registrationStatus: ['registrationStatus'],
-//     },
-//     domainId: ['domainId'],
-//     errorInfo: {
-//       errorCode: ['errorCode'],
-//       errorMessage: ['errorMessage'],
-//       errorType: ['errorType'],
-//     },
-//     eventMetadata: {
-//       region: ['region'],
-//       resources: ['resources'],
-//       version: ['version'],
-//     },
-//     generatedFraudsterId: ['generatedFraudsterId'],
-//     sourceId: ['sourceId'],
-//     status: ['status'],
-//     watchlistIds: ['watchlistIds'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   voiceIdFraudsterActionProps := &VoiceIdFraudsterActionProps{
+//   	Action: &[]*string{
+//   		jsii.String("action"),
+//   	},
+//   	Data: &Data{
+//   		RegistrationSource: &[]*string{
+//   			jsii.String("registrationSource"),
+//   		},
+//   		RegistrationSourceId: &[]*string{
+//   			jsii.String("registrationSourceId"),
+//   		},
+//   		RegistrationStatus: &[]*string{
+//   			jsii.String("registrationStatus"),
+//   		},
+//   	},
+//   	DomainId: &[]*string{
+//   		jsii.String("domainId"),
+//   	},
+//   	ErrorInfo: &ErrorInfo{
+//   		ErrorCode: &[]*string{
+//   			jsii.String("errorCode"),
+//   		},
+//   		ErrorMessage: &[]*string{
+//   			jsii.String("errorMessage"),
+//   		},
+//   		ErrorType: &[]*string{
+//   			jsii.String("errorType"),
+//   		},
+//   	},
+//   	EventMetadata: &AWSEventMetadataProps{
+//   		Region: &[]*string{
+//   			jsii.String("region"),
+//   		},
+//   		Resources: &[]*string{
+//   			jsii.String("resources"),
+//   		},
+//   		Version: &[]*string{
+//   			jsii.String("version"),
+//   		},
+//   	},
+//   	GeneratedFraudsterId: &[]*string{
+//   		jsii.String("generatedFraudsterId"),
+//   	},
+//   	SourceId: &[]*string{
+//   		jsii.String("sourceId"),
+//   	},
+//   	Status: &[]*string{
+//   		jsii.String("status"),
+//   	},
+//   	WatchlistIds: &[]*string{
+//   		jsii.String("watchlistIds"),
+//   	},
+//   }
 //
 // Experimental.
 type VoiceIdFraudsterAction_VoiceIdFraudsterActionProps struct {

@@ -10,24 +10,25 @@ package awsverifiedpermissions
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_verifiedpermissions as verifiedpermissions } from '@aws-cdk/cfn-property-mixins';
-//   const policyDefinitionProperty: verifiedpermissions.CfnPolicyPropsMixin.PolicyDefinitionProperty = {
-//     static: {
-//       description: 'description',
-//       statement: 'statement',
-//     },
-//     templateLinked: {
-//       policyTemplateId: 'policyTemplateId',
-//       principal: {
-//         entityId: 'entityId',
-//         entityType: 'entityType',
-//       },
-//       resource: {
-//         entityId: 'entityId',
-//         entityType: 'entityType',
-//       },
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   policyDefinitionProperty := &PolicyDefinitionProperty{
+//   	Static: &StaticPolicyDefinitionProperty{
+//   		Description: jsii.String("description"),
+//   		Statement: jsii.String("statement"),
+//   	},
+//   	TemplateLinked: &TemplateLinkedPolicyDefinitionProperty{
+//   		PolicyTemplateId: jsii.String("policyTemplateId"),
+//   		Principal: &EntityIdentifierProperty{
+//   			EntityId: jsii.String("entityId"),
+//   			EntityType: jsii.String("entityType"),
+//   		},
+//   		Resource: &EntityIdentifierProperty{
+//   			EntityId: jsii.String("entityId"),
+//   			EntityType: jsii.String("entityType"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-verifiedpermissions-policy-policydefinition.html
 //

@@ -10,25 +10,30 @@ package awswafv2
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_wafv2 as wafv2 } from '@aws-cdk/cfn-property-mixins';
-//   const requestInspectionACFPProperty: wafv2.CfnWebACLPropsMixin.RequestInspectionACFPProperty = {
-//     addressFields: [{
-//       identifier: 'identifier',
-//     }],
-//     emailField: {
-//       identifier: 'identifier',
-//     },
-//     passwordField: {
-//       identifier: 'identifier',
-//     },
-//     payloadType: 'payloadType',
-//     phoneNumberFields: [{
-//       identifier: 'identifier',
-//     }],
-//     usernameField: {
-//       identifier: 'identifier',
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   requestInspectionACFPProperty := &RequestInspectionACFPProperty{
+//   	AddressFields: &[]interface{}{
+//   		&FieldIdentifierProperty{
+//   			Identifier: jsii.String("identifier"),
+//   		},
+//   	},
+//   	EmailField: &FieldIdentifierProperty{
+//   		Identifier: jsii.String("identifier"),
+//   	},
+//   	PasswordField: &FieldIdentifierProperty{
+//   		Identifier: jsii.String("identifier"),
+//   	},
+//   	PayloadType: jsii.String("payloadType"),
+//   	PhoneNumberFields: &[]interface{}{
+//   		&FieldIdentifierProperty{
+//   			Identifier: jsii.String("identifier"),
+//   		},
+//   	},
+//   	UsernameField: &FieldIdentifierProperty{
+//   		Identifier: jsii.String("identifier"),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-wafv2-webacl-requestinspectionacfp.html
 //

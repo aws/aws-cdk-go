@@ -6,13 +6,16 @@ package awsredshift
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_redshift as redshift } from '@aws-cdk/cfn-property-mixins';
-//   const cfnEndpointAuthorizationMixinProps: redshift.CfnEndpointAuthorizationMixinProps = {
-//     account: 'account',
-//     clusterIdentifier: 'clusterIdentifier',
-//     force: false,
-//     vpcIds: ['vpcIds'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnEndpointAuthorizationMixinProps := &CfnEndpointAuthorizationMixinProps{
+//   	Account: jsii.String("account"),
+//   	ClusterIdentifier: jsii.String("clusterIdentifier"),
+//   	Force: jsii.Boolean(false),
+//   	VpcIds: &[]interface{}{
+//   		jsii.String("vpcIds"),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-redshift-endpointauthorization.html
 //

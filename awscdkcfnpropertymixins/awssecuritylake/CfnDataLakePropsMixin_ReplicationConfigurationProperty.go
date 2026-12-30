@@ -6,11 +6,14 @@ package awssecuritylake
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_securitylake as securitylake } from '@aws-cdk/cfn-property-mixins';
-//   const replicationConfigurationProperty: securitylake.CfnDataLakePropsMixin.ReplicationConfigurationProperty = {
-//     regions: ['regions'],
-//     roleArn: 'roleArn',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   replicationConfigurationProperty := &ReplicationConfigurationProperty{
+//   	Regions: &[]*string{
+//   		jsii.String("regions"),
+//   	},
+//   	RoleArn: jsii.String("roleArn"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-securitylake-datalake-replicationconfiguration.html
 //

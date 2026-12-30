@@ -9,30 +9,65 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as transfer_events } from '@aws-cdk/mixins-preview/aws-transfer';
-//   const sFTPConnectorDirectoryListingCompletedProps: transfer_events.SFTPConnectorDirectoryListingCompleted.SFTPConnectorDirectoryListingCompletedProps = {
-//     connectorId: ['connectorId'],
-//     endTimestamp: ['endTimestamp'],
-//     eventMetadata: {
-//       region: ['region'],
-//       resources: ['resources'],
-//       version: ['version'],
-//     },
-//     itemCount: ['itemCount'],
-//     listingId: ['listingId'],
-//     maxItems: ['maxItems'],
-//     outputDirectoryPath: ['outputDirectoryPath'],
-//     outputFileLocation: {
-//       bucket: ['bucket'],
-//       domain: ['domain'],
-//       key: ['key'],
-//     },
-//     remoteDirectoryPath: ['remoteDirectoryPath'],
-//     startTimestamp: ['startTimestamp'],
-//     statusCode: ['statusCode'],
-//     truncated: ['truncated'],
-//     url: ['url'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   sFTPConnectorDirectoryListingCompletedProps := &SFTPConnectorDirectoryListingCompletedProps{
+//   	ConnectorId: &[]*string{
+//   		jsii.String("connectorId"),
+//   	},
+//   	EndTimestamp: &[]*string{
+//   		jsii.String("endTimestamp"),
+//   	},
+//   	EventMetadata: &AWSEventMetadataProps{
+//   		Region: &[]*string{
+//   			jsii.String("region"),
+//   		},
+//   		Resources: &[]*string{
+//   			jsii.String("resources"),
+//   		},
+//   		Version: &[]*string{
+//   			jsii.String("version"),
+//   		},
+//   	},
+//   	ItemCount: &[]*string{
+//   		jsii.String("itemCount"),
+//   	},
+//   	ListingId: &[]*string{
+//   		jsii.String("listingId"),
+//   	},
+//   	MaxItems: &[]*string{
+//   		jsii.String("maxItems"),
+//   	},
+//   	OutputDirectoryPath: &[]*string{
+//   		jsii.String("outputDirectoryPath"),
+//   	},
+//   	OutputFileLocation: &OutputFileLocation{
+//   		Bucket: &[]*string{
+//   			jsii.String("bucket"),
+//   		},
+//   		Domain: &[]*string{
+//   			jsii.String("domain"),
+//   		},
+//   		Key: &[]*string{
+//   			jsii.String("key"),
+//   		},
+//   	},
+//   	RemoteDirectoryPath: &[]*string{
+//   		jsii.String("remoteDirectoryPath"),
+//   	},
+//   	StartTimestamp: &[]*string{
+//   		jsii.String("startTimestamp"),
+//   	},
+//   	StatusCode: &[]*string{
+//   		jsii.String("statusCode"),
+//   	},
+//   	Truncated: &[]*string{
+//   		jsii.String("truncated"),
+//   	},
+//   	Url: &[]*string{
+//   		jsii.String("url"),
+//   	},
+//   }
 //
 // Experimental.
 type SFTPConnectorDirectoryListingCompleted_SFTPConnectorDirectoryListingCompletedProps struct {

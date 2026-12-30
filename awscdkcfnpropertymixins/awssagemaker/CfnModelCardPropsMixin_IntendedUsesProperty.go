@@ -6,14 +6,15 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
-//   const intendedUsesProperty: sagemaker.CfnModelCardPropsMixin.IntendedUsesProperty = {
-//     explanationsForRiskRating: 'explanationsForRiskRating',
-//     factorsAffectingModelEfficiency: 'factorsAffectingModelEfficiency',
-//     intendedUses: 'intendedUses',
-//     purposeOfModel: 'purposeOfModel',
-//     riskRating: 'riskRating',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   intendedUsesProperty := &IntendedUsesProperty{
+//   	ExplanationsForRiskRating: jsii.String("explanationsForRiskRating"),
+//   	FactorsAffectingModelEfficiency: jsii.String("factorsAffectingModelEfficiency"),
+//   	IntendedUses: jsii.String("intendedUses"),
+//   	PurposeOfModel: jsii.String("purposeOfModel"),
+//   	RiskRating: jsii.String("riskRating"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-modelcard-intendeduses.html
 //

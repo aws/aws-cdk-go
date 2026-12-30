@@ -9,17 +9,30 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as imagebuilder_events } from '@aws-cdk/mixins-preview/aws-imagebuilder';
-//   const eC2ImageBuilderWorkflowStepWaitingProps: imagebuilder_events.EC2ImageBuilderWorkflowStepWaiting.EC2ImageBuilderWorkflowStepWaitingProps = {
-//     eventMetadata: {
-//       region: ['region'],
-//       resources: ['resources'],
-//       version: ['version'],
-//     },
-//     workflowExecutionId: ['workflowExecutionId'],
-//     workflowStepExecutionId: ['workflowStepExecutionId'],
-//     workflowStepName: ['workflowStepName'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   eC2ImageBuilderWorkflowStepWaitingProps := &EC2ImageBuilderWorkflowStepWaitingProps{
+//   	EventMetadata: &AWSEventMetadataProps{
+//   		Region: &[]*string{
+//   			jsii.String("region"),
+//   		},
+//   		Resources: &[]*string{
+//   			jsii.String("resources"),
+//   		},
+//   		Version: &[]*string{
+//   			jsii.String("version"),
+//   		},
+//   	},
+//   	WorkflowExecutionId: &[]*string{
+//   		jsii.String("workflowExecutionId"),
+//   	},
+//   	WorkflowStepExecutionId: &[]*string{
+//   		jsii.String("workflowStepExecutionId"),
+//   	},
+//   	WorkflowStepName: &[]*string{
+//   		jsii.String("workflowStepName"),
+//   	},
+//   }
 //
 // Experimental.
 type EC2ImageBuilderWorkflowStepWaiting_EC2ImageBuilderWorkflowStepWaitingProps struct {

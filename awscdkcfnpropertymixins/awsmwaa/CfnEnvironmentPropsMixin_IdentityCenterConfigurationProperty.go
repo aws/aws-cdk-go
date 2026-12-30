@@ -6,11 +6,12 @@ package awsmwaa
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_mwaa as mwaa } from '@aws-cdk/cfn-property-mixins';
-//   const identityCenterConfigurationProperty: mwaa.CfnEnvironmentPropsMixin.IdentityCenterConfigurationProperty = {
-//     identityStoreId: 'identityStoreId',
-//     startUrl: 'startUrl',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   identityCenterConfigurationProperty := &IdentityCenterConfigurationProperty{
+//   	IdentityStoreId: jsii.String("identityStoreId"),
+//   	StartUrl: jsii.String("startUrl"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-mwaa-environment-identitycenterconfiguration.html
 //

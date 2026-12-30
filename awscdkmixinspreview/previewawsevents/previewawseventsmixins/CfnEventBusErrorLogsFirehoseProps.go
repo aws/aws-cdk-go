@@ -4,11 +4,14 @@ package previewawseventsmixins
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { mixins as events_mixins } from '@aws-cdk/mixins-preview/aws-events';
-//   const cfnEventBusErrorLogsFirehoseProps: events_mixins.CfnEventBusErrorLogsFirehoseProps = {
-//     outputFormat: events_mixins.CfnEventBusErrorLogsOutputFormat.Firehose.PLAIN,
-//     recordFields: [events_mixins.CfnEventBusErrorLogsRecordFields.TIMESTAMP],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   cfnEventBusErrorLogsFirehoseProps := &CfnEventBusErrorLogsFirehoseProps{
+//   	OutputFormat: awscdkmixinspreview.Mixins.CfnEventBusErrorLogsOutputFormat.Firehose_PLAIN,
+//   	RecordFields: &[]CfnEventBusErrorLogsRecordFields{
+//   		awscdkmixinspreview.*Mixins.CfnEventBusErrorLogsRecordFields_TIMESTAMP,
+//   	},
+//   }
 //
 // Experimental.
 type CfnEventBusErrorLogsFirehoseProps struct {

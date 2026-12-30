@@ -6,15 +6,16 @@ package awssecurityhub
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_securityhub as securityhub } from '@aws-cdk/cfn-property-mixins';
-//   const dateFilterProperty: securityhub.CfnInsightPropsMixin.DateFilterProperty = {
-//     dateRange: {
-//       unit: 'unit',
-//       value: 123,
-//     },
-//     end: 'end',
-//     start: 'start',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   dateFilterProperty := &DateFilterProperty{
+//   	DateRange: &DateRangeProperty{
+//   		Unit: jsii.String("unit"),
+//   		Value: jsii.Number(123),
+//   	},
+//   	End: jsii.String("end"),
+//   	Start: jsii.String("start"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-securityhub-insight-datefilter.html
 //

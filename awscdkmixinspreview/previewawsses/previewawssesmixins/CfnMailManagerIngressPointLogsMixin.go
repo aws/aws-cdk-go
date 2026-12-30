@@ -17,11 +17,12 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_logs as logs } from '@aws-cdk/mixins-preview';
-//   import { mixins as ses_mixins } from '@aws-cdk/mixins-preview/aws-ses';
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
-//   declare const logsDelivery: logs.ILogsDelivery;
-//   const cfnMailManagerIngressPointLogsMixin = new ses_mixins.CfnMailManagerIngressPointLogsMixin('logType', logsDelivery);
+//   var logsDelivery ILogsDelivery
+//
+//   cfnMailManagerIngressPointLogsMixin := awscdkmixinspreview.Mixins.NewCfnMailManagerIngressPointLogsMixin(jsii.String("logType"), logsDelivery)
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ses-mailmanageringresspoint.html
 //

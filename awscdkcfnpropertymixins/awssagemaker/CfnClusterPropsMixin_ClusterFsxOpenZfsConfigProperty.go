@@ -6,11 +6,12 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
-//   const clusterFsxOpenZfsConfigProperty: sagemaker.CfnClusterPropsMixin.ClusterFsxOpenZfsConfigProperty = {
-//     dnsName: 'dnsName',
-//     mountPath: 'mountPath',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   clusterFsxOpenZfsConfigProperty := &ClusterFsxOpenZfsConfigProperty{
+//   	DnsName: jsii.String("dnsName"),
+//   	MountPath: jsii.String("mountPath"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-cluster-clusterfsxopenzfsconfig.html
 //

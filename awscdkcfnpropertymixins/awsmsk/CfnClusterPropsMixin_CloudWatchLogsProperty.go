@@ -6,11 +6,12 @@ package awsmsk
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_msk as msk } from '@aws-cdk/cfn-property-mixins';
-//   const cloudWatchLogsProperty: msk.CfnClusterPropsMixin.CloudWatchLogsProperty = {
-//     enabled: false,
-//     logGroup: 'logGroup',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cloudWatchLogsProperty := &CloudWatchLogsProperty{
+//   	Enabled: jsii.Boolean(false),
+//   	LogGroup: jsii.String("logGroup"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-msk-cluster-cloudwatchlogs.html
 //

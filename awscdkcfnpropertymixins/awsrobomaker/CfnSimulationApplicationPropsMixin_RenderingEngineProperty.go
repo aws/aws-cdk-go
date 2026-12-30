@@ -6,11 +6,12 @@ package awsrobomaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_robomaker as robomaker } from '@aws-cdk/cfn-property-mixins';
-//   const renderingEngineProperty: robomaker.CfnSimulationApplicationPropsMixin.RenderingEngineProperty = {
-//     name: 'name',
-//     version: 'version',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   renderingEngineProperty := &RenderingEngineProperty{
+//   	Name: jsii.String("name"),
+//   	Version: jsii.String("version"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-robomaker-simulationapplication-renderingengine.html
 //

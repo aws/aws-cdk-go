@@ -12,8 +12,9 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as iotanalytics_events } from '@aws-cdk/mixins-preview/aws-iotanalytics';
-//   const ioTAnalyticsDataSetLifeCycleNotification = new iotanalytics_events.IoTAnalyticsDataSetLifeCycleNotification();
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   ioTAnalyticsDataSetLifeCycleNotification := awscdkmixinspreview.Events.NewIoTAnalyticsDataSetLifeCycleNotification()
 //
 // Experimental.
 type IoTAnalyticsDataSetLifeCycleNotification interface {

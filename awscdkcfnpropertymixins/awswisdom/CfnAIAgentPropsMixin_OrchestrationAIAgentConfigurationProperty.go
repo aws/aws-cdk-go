@@ -4,78 +4,97 @@ package awswisdom
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_wisdom as wisdom } from '@aws-cdk/cfn-property-mixins';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
-//   declare const annotations: any;
-//   declare const inputSchema: any;
-//   declare const inputSchemas: any;
-//   declare const outputSchema: any;
-//   declare const outputSchemas: any;
-//   const orchestrationAIAgentConfigurationProperty: wisdom.CfnAIAgentPropsMixin.OrchestrationAIAgentConfigurationProperty = {
-//     connectInstanceArn: 'connectInstanceArn',
-//     inputSchemas: [inputSchemas],
-//     locale: 'locale',
-//     multiAgentConfigurations: [{
-//       delegateAgentConfiguration: {
-//         agentTarget: {
-//           aiAgentId: 'aiAgentId',
-//           applicationId: 'applicationId',
-//         },
-//         instruction: {
-//           examples: ['examples'],
-//           instruction: 'instruction',
-//         },
-//       },
-//       handoffAgentConfiguration: {
-//         agentTarget: {
-//           aiAgentId: 'aiAgentId',
-//           applicationId: 'applicationId',
-//         },
-//         audioStreamingEnabled: false,
-//         immediateHandoff: false,
-//         instruction: {
-//           examples: ['examples'],
-//           instruction: 'instruction',
-//         },
-//       },
-//     }],
-//     orchestrationAiGuardrailId: 'orchestrationAiGuardrailId',
-//     orchestrationAiPromptId: 'orchestrationAiPromptId',
-//     outputSchemas: [outputSchemas],
-//     toolConfigurations: [{
-//       annotations: annotations,
-//       description: 'description',
-//       inputSchema: inputSchema,
-//       instruction: {
-//         examples: ['examples'],
-//         instruction: 'instruction',
-//       },
-//       outputFilters: [{
-//         jsonPath: 'jsonPath',
-//         outputConfiguration: {
-//           outputVariableNameOverride: 'outputVariableNameOverride',
-//           sessionDataNamespace: 'sessionDataNamespace',
-//         },
-//       }],
-//       outputSchema: outputSchema,
-//       overrideInputValues: [{
-//         jsonPath: 'jsonPath',
-//         value: {
-//           constant: {
-//             type: 'type',
-//             value: 'value',
-//           },
-//         },
-//       }],
-//       title: 'title',
-//       toolId: 'toolId',
-//       toolName: 'toolName',
-//       toolType: 'toolType',
-//       userInteractionConfiguration: {
-//         isUserConfirmationRequired: false,
-//       },
-//     }],
-//   };
+//   var annotations interface{}
+//   var inputSchema interface{}
+//   var inputSchemas interface{}
+//   var outputSchema interface{}
+//   var outputSchemas interface{}
+//
+//   orchestrationAIAgentConfigurationProperty := &OrchestrationAIAgentConfigurationProperty{
+//   	ConnectInstanceArn: jsii.String("connectInstanceArn"),
+//   	InputSchemas: &[]interface{}{
+//   		inputSchemas,
+//   	},
+//   	Locale: jsii.String("locale"),
+//   	MultiAgentConfigurations: &[]interface{}{
+//   		&MultiAgentConfigurationProperty{
+//   			DelegateAgentConfiguration: &DelegateAgentConfigurationProperty{
+//   				AgentTarget: &AgentTargetProperty{
+//   					AiAgentId: jsii.String("aiAgentId"),
+//   					ApplicationId: jsii.String("applicationId"),
+//   				},
+//   				Instruction: &MultiAgentInstructionProperty{
+//   					Examples: &[]*string{
+//   						jsii.String("examples"),
+//   					},
+//   					Instruction: jsii.String("instruction"),
+//   				},
+//   			},
+//   			HandoffAgentConfiguration: &HandoffAgentConfigurationProperty{
+//   				AgentTarget: &AgentTargetProperty{
+//   					AiAgentId: jsii.String("aiAgentId"),
+//   					ApplicationId: jsii.String("applicationId"),
+//   				},
+//   				AudioStreamingEnabled: jsii.Boolean(false),
+//   				ImmediateHandoff: jsii.Boolean(false),
+//   				Instruction: &MultiAgentInstructionProperty{
+//   					Examples: &[]*string{
+//   						jsii.String("examples"),
+//   					},
+//   					Instruction: jsii.String("instruction"),
+//   				},
+//   			},
+//   		},
+//   	},
+//   	OrchestrationAiGuardrailId: jsii.String("orchestrationAiGuardrailId"),
+//   	OrchestrationAiPromptId: jsii.String("orchestrationAiPromptId"),
+//   	OutputSchemas: &[]interface{}{
+//   		outputSchemas,
+//   	},
+//   	ToolConfigurations: &[]interface{}{
+//   		&ToolConfigurationProperty{
+//   			Annotations: annotations,
+//   			Description: jsii.String("description"),
+//   			InputSchema: inputSchema,
+//   			Instruction: &ToolInstructionProperty{
+//   				Examples: &[]*string{
+//   					jsii.String("examples"),
+//   				},
+//   				Instruction: jsii.String("instruction"),
+//   			},
+//   			OutputFilters: &[]interface{}{
+//   				&ToolOutputFilterProperty{
+//   					JsonPath: jsii.String("jsonPath"),
+//   					OutputConfiguration: &ToolOutputConfigurationProperty{
+//   						OutputVariableNameOverride: jsii.String("outputVariableNameOverride"),
+//   						SessionDataNamespace: jsii.String("sessionDataNamespace"),
+//   					},
+//   				},
+//   			},
+//   			OutputSchema: outputSchema,
+//   			OverrideInputValues: &[]interface{}{
+//   				&ToolOverrideInputValueProperty{
+//   					JsonPath: jsii.String("jsonPath"),
+//   					Value: &ToolOverrideInputValueConfigurationProperty{
+//   						Constant: &ToolOverrideConstantInputValueProperty{
+//   							Type: jsii.String("type"),
+//   							Value: jsii.String("value"),
+//   						},
+//   					},
+//   				},
+//   			},
+//   			Title: jsii.String("title"),
+//   			ToolId: jsii.String("toolId"),
+//   			ToolName: jsii.String("toolName"),
+//   			ToolType: jsii.String("toolType"),
+//   			UserInteractionConfiguration: &UserInteractionConfigurationProperty{
+//   				IsUserConfirmationRequired: jsii.Boolean(false),
+//   			},
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-wisdom-aiagent-orchestrationaiagentconfiguration.html
 //

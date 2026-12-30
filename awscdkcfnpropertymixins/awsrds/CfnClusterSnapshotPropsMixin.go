@@ -15,20 +15,23 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_rds as rds } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnClusterSnapshotPropsMixin = new rds.CfnClusterSnapshotPropsMixin({
-//     dbClusterIdentifier: 'dbClusterIdentifier',
-//     dbClusterSnapshotIdentifier: 'dbClusterSnapshotIdentifier',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnClusterSnapshotPropsMixin := awscdkcfnpropertymixins.Aws_rds.NewCfnClusterSnapshotPropsMixin(&CfnClusterSnapshotMixinProps{
+//   	DbClusterIdentifier: jsii.String("dbClusterIdentifier"),
+//   	DbClusterSnapshotIdentifier: jsii.String("dbClusterSnapshotIdentifier"),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-rds-clustersnapshot.html
 //

@@ -6,38 +6,39 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
-//   const filterTextFieldControlProperty: quicksight.CfnTemplatePropsMixin.FilterTextFieldControlProperty = {
-//     displayOptions: {
-//       infoIconLabelOptions: {
-//         infoIconText: 'infoIconText',
-//         visibility: 'visibility',
-//       },
-//       placeholderOptions: {
-//         visibility: 'visibility',
-//       },
-//       titleOptions: {
-//         customLabel: 'customLabel',
-//         fontConfiguration: {
-//           fontColor: 'fontColor',
-//           fontDecoration: 'fontDecoration',
-//           fontFamily: 'fontFamily',
-//           fontSize: {
-//             absolute: 'absolute',
-//             relative: 'relative',
-//           },
-//           fontStyle: 'fontStyle',
-//           fontWeight: {
-//             name: 'name',
-//           },
-//         },
-//         visibility: 'visibility',
-//       },
-//     },
-//     filterControlId: 'filterControlId',
-//     sourceFilterId: 'sourceFilterId',
-//     title: 'title',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   filterTextFieldControlProperty := &FilterTextFieldControlProperty{
+//   	DisplayOptions: &TextFieldControlDisplayOptionsProperty{
+//   		InfoIconLabelOptions: &SheetControlInfoIconLabelOptionsProperty{
+//   			InfoIconText: jsii.String("infoIconText"),
+//   			Visibility: jsii.String("visibility"),
+//   		},
+//   		PlaceholderOptions: &TextControlPlaceholderOptionsProperty{
+//   			Visibility: jsii.String("visibility"),
+//   		},
+//   		TitleOptions: &LabelOptionsProperty{
+//   			CustomLabel: jsii.String("customLabel"),
+//   			FontConfiguration: &FontConfigurationProperty{
+//   				FontColor: jsii.String("fontColor"),
+//   				FontDecoration: jsii.String("fontDecoration"),
+//   				FontFamily: jsii.String("fontFamily"),
+//   				FontSize: &FontSizeProperty{
+//   					Absolute: jsii.String("absolute"),
+//   					Relative: jsii.String("relative"),
+//   				},
+//   				FontStyle: jsii.String("fontStyle"),
+//   				FontWeight: &FontWeightProperty{
+//   					Name: jsii.String("name"),
+//   				},
+//   			},
+//   			Visibility: jsii.String("visibility"),
+//   		},
+//   	},
+//   	FilterControlId: jsii.String("filterControlId"),
+//   	SourceFilterId: jsii.String("sourceFilterId"),
+//   	Title: jsii.String("title"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-template-filtertextfieldcontrol.html
 //

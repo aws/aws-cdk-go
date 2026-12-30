@@ -19,29 +19,38 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sso as sso } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnInstanceAccessControlAttributeConfigurationPropsMixin = new sso.CfnInstanceAccessControlAttributeConfigurationPropsMixin({
-//     accessControlAttributes: [{
-//       key: 'key',
-//       value: {
-//         source: ['source'],
-//       },
-//     }],
-//     instanceAccessControlAttributeConfiguration: {
-//       accessControlAttributes: [{
-//         key: 'key',
-//         value: {
-//           source: ['source'],
-//         },
-//       }],
-//     },
-//     instanceArn: 'instanceArn',
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnInstanceAccessControlAttributeConfigurationPropsMixin := awscdkcfnpropertymixins.Aws_sso.NewCfnInstanceAccessControlAttributeConfigurationPropsMixin(&CfnInstanceAccessControlAttributeConfigurationMixinProps{
+//   	AccessControlAttributes: &[]interface{}{
+//   		&AccessControlAttributeProperty{
+//   			Key: jsii.String("key"),
+//   			Value: &AccessControlAttributeValueProperty{
+//   				Source: &[]*string{
+//   					jsii.String("source"),
+//   				},
+//   			},
+//   		},
+//   	},
+//   	InstanceAccessControlAttributeConfiguration: &InstanceAccessControlAttributeConfigurationProperty{
+//   		AccessControlAttributes: &[]interface{}{
+//   			&AccessControlAttributeProperty{
+//   				Key: jsii.String("key"),
+//   				Value: &AccessControlAttributeValueProperty{
+//   					Source: &[]*string{
+//   						jsii.String("source"),
+//   					},
+//   				},
+//   			},
+//   		},
+//   	},
+//   	InstanceArn: jsii.String("instanceArn"),
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-sso-instanceaccesscontrolattributeconfiguration.html
 //

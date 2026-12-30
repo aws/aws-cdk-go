@@ -9,33 +9,70 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as b2bi_events } from '@aws-cdk/mixins-preview/aws-b2bi';
-//   const acknowledgementCompletedProps: b2bi_events.AcknowledgementCompleted.AcknowledgementCompletedProps = {
-//     ackErrorCodeDetected: ['ackErrorCodeDetected'],
-//     ackFileS3Attributes: {
-//       bucket: ['bucket'],
-//       objectKey: ['objectKey'],
-//       objectSizeBytes: ['objectSizeBytes'],
-//     },
-//     ackX12Type: ['ackX12Type'],
-//     ackX12Version: ['ackX12Version'],
-//     endTimestamp: ['endTimestamp'],
-//     eventMetadata: {
-//       region: ['region'],
-//       resources: ['resources'],
-//       version: ['version'],
-//     },
-//     inputFileS3Attributes: {
-//       bucket: ['bucket'],
-//       objectKey: ['objectKey'],
-//       objectSizeBytes: ['objectSizeBytes'],
-//     },
-//     inputX12TransactionSet: ['inputX12TransactionSet'],
-//     inputX12Version: ['inputX12Version'],
-//     startTimestamp: ['startTimestamp'],
-//     tradingPartnerId: ['tradingPartnerId'],
-//     transformerJobId: ['transformerJobId'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   acknowledgementCompletedProps := &AcknowledgementCompletedProps{
+//   	AckErrorCodeDetected: &[]*string{
+//   		jsii.String("ackErrorCodeDetected"),
+//   	},
+//   	AckFileS3Attributes: &AckFileS3Attributes{
+//   		Bucket: &[]*string{
+//   			jsii.String("bucket"),
+//   		},
+//   		ObjectKey: &[]*string{
+//   			jsii.String("objectKey"),
+//   		},
+//   		ObjectSizeBytes: &[]*string{
+//   			jsii.String("objectSizeBytes"),
+//   		},
+//   	},
+//   	AckX12Type: &[]*string{
+//   		jsii.String("ackX12Type"),
+//   	},
+//   	AckX12Version: &[]*string{
+//   		jsii.String("ackX12Version"),
+//   	},
+//   	EndTimestamp: &[]*string{
+//   		jsii.String("endTimestamp"),
+//   	},
+//   	EventMetadata: &AWSEventMetadataProps{
+//   		Region: &[]*string{
+//   			jsii.String("region"),
+//   		},
+//   		Resources: &[]*string{
+//   			jsii.String("resources"),
+//   		},
+//   		Version: &[]*string{
+//   			jsii.String("version"),
+//   		},
+//   	},
+//   	InputFileS3Attributes: &InputFileS3Attributes{
+//   		Bucket: &[]*string{
+//   			jsii.String("bucket"),
+//   		},
+//   		ObjectKey: &[]*string{
+//   			jsii.String("objectKey"),
+//   		},
+//   		ObjectSizeBytes: &[]*string{
+//   			jsii.String("objectSizeBytes"),
+//   		},
+//   	},
+//   	InputX12TransactionSet: &[]*string{
+//   		jsii.String("inputX12TransactionSet"),
+//   	},
+//   	InputX12Version: &[]*string{
+//   		jsii.String("inputX12Version"),
+//   	},
+//   	StartTimestamp: &[]*string{
+//   		jsii.String("startTimestamp"),
+//   	},
+//   	TradingPartnerId: &[]*string{
+//   		jsii.String("tradingPartnerId"),
+//   	},
+//   	TransformerJobId: &[]*string{
+//   		jsii.String("transformerJobId"),
+//   	},
+//   }
 //
 // Experimental.
 type AcknowledgementCompleted_AcknowledgementCompletedProps struct {

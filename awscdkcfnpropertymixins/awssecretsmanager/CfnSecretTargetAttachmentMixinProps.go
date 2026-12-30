@@ -6,12 +6,13 @@ package awssecretsmanager
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_secretsmanager as secretsmanager } from '@aws-cdk/cfn-property-mixins';
-//   const cfnSecretTargetAttachmentMixinProps: secretsmanager.CfnSecretTargetAttachmentMixinProps = {
-//     secretId: 'secretId',
-//     targetId: 'targetId',
-//     targetType: 'targetType',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnSecretTargetAttachmentMixinProps := &CfnSecretTargetAttachmentMixinProps{
+//   	SecretId: jsii.String("secretId"),
+//   	TargetId: jsii.String("targetId"),
+//   	TargetType: jsii.String("targetType"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-secretsmanager-secrettargetattachment.html
 //

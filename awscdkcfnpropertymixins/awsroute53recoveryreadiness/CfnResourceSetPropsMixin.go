@@ -23,40 +23,47 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_route53recoveryreadiness as route53recoveryreadiness } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnResourceSetPropsMixin = new route53recoveryreadiness.CfnResourceSetPropsMixin({
-//     resources: [{
-//       componentId: 'componentId',
-//       dnsTargetResource: {
-//         domainName: 'domainName',
-//         hostedZoneArn: 'hostedZoneArn',
-//         recordSetId: 'recordSetId',
-//         recordType: 'recordType',
-//         targetResource: {
-//           nlbResource: {
-//             arn: 'arn',
-//           },
-//           r53Resource: {
-//             domainName: 'domainName',
-//             recordSetId: 'recordSetId',
-//           },
-//         },
-//       },
-//       readinessScopes: ['readinessScopes'],
-//       resourceArn: 'resourceArn',
-//     }],
-//     resourceSetName: 'resourceSetName',
-//     resourceSetType: 'resourceSetType',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnResourceSetPropsMixin := awscdkcfnpropertymixins.Aws_route53recoveryreadiness.NewCfnResourceSetPropsMixin(&CfnResourceSetMixinProps{
+//   	Resources: &[]interface{}{
+//   		&ResourceProperty{
+//   			ComponentId: jsii.String("componentId"),
+//   			DnsTargetResource: &DNSTargetResourceProperty{
+//   				DomainName: jsii.String("domainName"),
+//   				HostedZoneArn: jsii.String("hostedZoneArn"),
+//   				RecordSetId: jsii.String("recordSetId"),
+//   				RecordType: jsii.String("recordType"),
+//   				TargetResource: &TargetResourceProperty{
+//   					NlbResource: &NLBResourceProperty{
+//   						Arn: jsii.String("arn"),
+//   					},
+//   					R53Resource: &R53ResourceRecordProperty{
+//   						DomainName: jsii.String("domainName"),
+//   						RecordSetId: jsii.String("recordSetId"),
+//   					},
+//   				},
+//   			},
+//   			ReadinessScopes: &[]*string{
+//   				jsii.String("readinessScopes"),
+//   			},
+//   			ResourceArn: jsii.String("resourceArn"),
+//   		},
+//   	},
+//   	ResourceSetName: jsii.String("resourceSetName"),
+//   	ResourceSetType: jsii.String("resourceSetType"),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-route53recoveryreadiness-resourceset.html
 //

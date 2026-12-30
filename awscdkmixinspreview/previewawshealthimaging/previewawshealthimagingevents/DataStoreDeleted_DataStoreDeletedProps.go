@@ -9,18 +9,33 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as healthimaging_events } from '@aws-cdk/mixins-preview/aws-healthimaging';
-//   const dataStoreDeletedProps: healthimaging_events.DataStoreDeleted.DataStoreDeletedProps = {
-//     datastoreId: ['datastoreId'],
-//     datastoreName: ['datastoreName'],
-//     datastoreStatus: ['datastoreStatus'],
-//     eventMetadata: {
-//       region: ['region'],
-//       resources: ['resources'],
-//       version: ['version'],
-//     },
-//     imagingVersion: ['imagingVersion'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   dataStoreDeletedProps := &DataStoreDeletedProps{
+//   	DatastoreId: &[]*string{
+//   		jsii.String("datastoreId"),
+//   	},
+//   	DatastoreName: &[]*string{
+//   		jsii.String("datastoreName"),
+//   	},
+//   	DatastoreStatus: &[]*string{
+//   		jsii.String("datastoreStatus"),
+//   	},
+//   	EventMetadata: &AWSEventMetadataProps{
+//   		Region: &[]*string{
+//   			jsii.String("region"),
+//   		},
+//   		Resources: &[]*string{
+//   			jsii.String("resources"),
+//   		},
+//   		Version: &[]*string{
+//   			jsii.String("version"),
+//   		},
+//   	},
+//   	ImagingVersion: &[]*string{
+//   		jsii.String("imagingVersion"),
+//   	},
+//   }
 //
 // Experimental.
 type DataStoreDeleted_DataStoreDeletedProps struct {

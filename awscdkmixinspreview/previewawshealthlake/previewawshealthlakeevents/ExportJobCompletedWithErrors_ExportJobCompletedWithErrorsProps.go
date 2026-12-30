@@ -9,20 +9,35 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as healthlake_events } from '@aws-cdk/mixins-preview/aws-healthlake';
-//   const exportJobCompletedWithErrorsProps: healthlake_events.ExportJobCompletedWithErrors.ExportJobCompletedWithErrorsProps = {
-//     datastoreId: ['datastoreId'],
-//     eventMetadata: {
-//       region: ['region'],
-//       resources: ['resources'],
-//       version: ['version'],
-//     },
-//     jobId: ['jobId'],
-//     outputDataConfig: {
-//       s3Uri: ['s3Uri'],
-//     },
-//     submitTime: ['submitTime'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   exportJobCompletedWithErrorsProps := &ExportJobCompletedWithErrorsProps{
+//   	DatastoreId: &[]*string{
+//   		jsii.String("datastoreId"),
+//   	},
+//   	EventMetadata: &AWSEventMetadataProps{
+//   		Region: &[]*string{
+//   			jsii.String("region"),
+//   		},
+//   		Resources: &[]*string{
+//   			jsii.String("resources"),
+//   		},
+//   		Version: &[]*string{
+//   			jsii.String("version"),
+//   		},
+//   	},
+//   	JobId: &[]*string{
+//   		jsii.String("jobId"),
+//   	},
+//   	OutputDataConfig: &OutputDataConfig{
+//   		S3Uri: &[]*string{
+//   			jsii.String("s3Uri"),
+//   		},
+//   	},
+//   	SubmitTime: &[]*string{
+//   		jsii.String("submitTime"),
+//   	},
+//   }
 //
 // Experimental.
 type ExportJobCompletedWithErrors_ExportJobCompletedWithErrorsProps struct {

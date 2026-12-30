@@ -26,23 +26,26 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_msk as msk } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnConfigurationPropsMixin = new msk.CfnConfigurationPropsMixin({
-//     description: 'description',
-//     kafkaVersionsList: ['kafkaVersionsList'],
-//     latestRevision: {
-//       creationTime: 'creationTime',
-//       description: 'description',
-//       revision: 123,
-//     },
-//     name: 'name',
-//     serverProperties: 'serverProperties',
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnConfigurationPropsMixin := awscdkcfnpropertymixins.Aws_msk.NewCfnConfigurationPropsMixin(&CfnConfigurationMixinProps{
+//   	Description: jsii.String("description"),
+//   	KafkaVersionsList: &[]*string{
+//   		jsii.String("kafkaVersionsList"),
+//   	},
+//   	LatestRevision: &LatestRevisionProperty{
+//   		CreationTime: jsii.String("creationTime"),
+//   		Description: jsii.String("description"),
+//   		Revision: jsii.Number(123),
+//   	},
+//   	Name: jsii.String("name"),
+//   	ServerProperties: jsii.String("serverProperties"),
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-msk-configuration.html
 //

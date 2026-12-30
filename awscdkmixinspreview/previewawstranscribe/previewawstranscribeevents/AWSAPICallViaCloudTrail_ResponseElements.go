@@ -6,27 +6,52 @@ package previewawstranscribeevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as transcribe_events } from '@aws-cdk/mixins-preview/aws-transcribe';
-//   const responseElements: transcribe_events.AWSAPICallViaCloudTrail.ResponseElements = {
-//     languageCode: ['languageCode'],
-//     transcriptionJob: {
-//       creationTime: ['creationTime'],
-//       languageCode: ['languageCode'],
-//       media: {
-//         mediaFileUri: ['mediaFileUri'],
-//       },
-//       mediaFormat: ['mediaFormat'],
-//       mediaSampleRateHertz: ['mediaSampleRateHertz'],
-//       settings: {
-//         channelIdentification: ['channelIdentification'],
-//         vocabularyName: ['vocabularyName'],
-//       },
-//       transcriptionJobName: ['transcriptionJobName'],
-//       transcriptionJobStatus: ['transcriptionJobStatus'],
-//     },
-//     vocabularyName: ['vocabularyName'],
-//     vocabularyState: ['vocabularyState'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   responseElements := &ResponseElements{
+//   	LanguageCode: &[]*string{
+//   		jsii.String("languageCode"),
+//   	},
+//   	TranscriptionJob: &TranscriptionJob{
+//   		CreationTime: &[]*string{
+//   			jsii.String("creationTime"),
+//   		},
+//   		LanguageCode: &[]*string{
+//   			jsii.String("languageCode"),
+//   		},
+//   		Media: &Media1{
+//   			MediaFileUri: &[]*string{
+//   				jsii.String("mediaFileUri"),
+//   			},
+//   		},
+//   		MediaFormat: &[]*string{
+//   			jsii.String("mediaFormat"),
+//   		},
+//   		MediaSampleRateHertz: &[]*string{
+//   			jsii.String("mediaSampleRateHertz"),
+//   		},
+//   		Settings: &Settings1{
+//   			ChannelIdentification: &[]*string{
+//   				jsii.String("channelIdentification"),
+//   			},
+//   			VocabularyName: &[]*string{
+//   				jsii.String("vocabularyName"),
+//   			},
+//   		},
+//   		TranscriptionJobName: &[]*string{
+//   			jsii.String("transcriptionJobName"),
+//   		},
+//   		TranscriptionJobStatus: &[]*string{
+//   			jsii.String("transcriptionJobStatus"),
+//   		},
+//   	},
+//   	VocabularyName: &[]*string{
+//   		jsii.String("vocabularyName"),
+//   	},
+//   	VocabularyState: &[]*string{
+//   		jsii.String("vocabularyState"),
+//   	},
+//   }
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_ResponseElements struct {

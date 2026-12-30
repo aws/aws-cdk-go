@@ -14,8 +14,9 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { mixins as mediatailor_mixins } from '@aws-cdk/mixins-preview/aws-mediatailor';
-//   const cfnPlaybackConfigurationAdDecisionServerLogs = new mediatailor_mixins.CfnPlaybackConfigurationAdDecisionServerLogs();
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   cfnPlaybackConfigurationAdDecisionServerLogs := awscdkmixinspreview.Mixins.NewCfnPlaybackConfigurationAdDecisionServerLogs()
 //
 type CfnPlaybackConfigurationAdDecisionServerLogs interface {
 	// Delivers logs to a pre-created delivery destination.

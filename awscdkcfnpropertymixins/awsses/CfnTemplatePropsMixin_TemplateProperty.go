@@ -8,13 +8,14 @@ package awsses
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_ses as ses } from '@aws-cdk/cfn-property-mixins';
-//   const templateProperty: ses.CfnTemplatePropsMixin.TemplateProperty = {
-//     htmlPart: 'htmlPart',
-//     subjectPart: 'subjectPart',
-//     templateName: 'templateName',
-//     textPart: 'textPart',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   templateProperty := &TemplateProperty{
+//   	HtmlPart: jsii.String("htmlPart"),
+//   	SubjectPart: jsii.String("subjectPart"),
+//   	TemplateName: jsii.String("templateName"),
+//   	TextPart: jsii.String("textPart"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ses-template-template.html
 //

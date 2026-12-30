@@ -19,34 +19,41 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnWorkteamPropsMixin = new sagemaker.CfnWorkteamPropsMixin({
-//     description: 'description',
-//     memberDefinitions: [{
-//       cognitoMemberDefinition: {
-//         cognitoClientId: 'cognitoClientId',
-//         cognitoUserGroup: 'cognitoUserGroup',
-//         cognitoUserPool: 'cognitoUserPool',
-//       },
-//       oidcMemberDefinition: {
-//         oidcGroups: ['oidcGroups'],
-//       },
-//     }],
-//     notificationConfiguration: {
-//       notificationTopicArn: 'notificationTopicArn',
-//     },
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//     workforceName: 'workforceName',
-//     workteamName: 'workteamName',
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnWorkteamPropsMixin := awscdkcfnpropertymixins.Aws_sagemaker.NewCfnWorkteamPropsMixin(&CfnWorkteamMixinProps{
+//   	Description: jsii.String("description"),
+//   	MemberDefinitions: &[]interface{}{
+//   		&MemberDefinitionProperty{
+//   			CognitoMemberDefinition: &CognitoMemberDefinitionProperty{
+//   				CognitoClientId: jsii.String("cognitoClientId"),
+//   				CognitoUserGroup: jsii.String("cognitoUserGroup"),
+//   				CognitoUserPool: jsii.String("cognitoUserPool"),
+//   			},
+//   			OidcMemberDefinition: &OidcMemberDefinitionProperty{
+//   				OidcGroups: &[]*string{
+//   					jsii.String("oidcGroups"),
+//   				},
+//   			},
+//   		},
+//   	},
+//   	NotificationConfiguration: &NotificationConfigurationProperty{
+//   		NotificationTopicArn: jsii.String("notificationTopicArn"),
+//   	},
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	WorkforceName: jsii.String("workforceName"),
+//   	WorkteamName: jsii.String("workteamName"),
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-sagemaker-workteam.html
 //

@@ -17,11 +17,12 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_logs as logs } from '@aws-cdk/mixins-preview';
-//   import { mixins as pcs_mixins } from '@aws-cdk/mixins-preview/aws-pcs';
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
-//   declare const logsDelivery: logs.ILogsDelivery;
-//   const cfnClusterLogsMixin = new pcs_mixins.CfnClusterLogsMixin('logType', logsDelivery);
+//   var logsDelivery ILogsDelivery
+//
+//   cfnClusterLogsMixin := awscdkmixinspreview.Mixins.NewCfnClusterLogsMixin(jsii.String("logType"), logsDelivery)
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-pcs-cluster.html
 //

@@ -12,11 +12,16 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_logs as logs } from '@aws-cdk/mixins-preview';
-//   const xRayLogsDelivery = new logs.XRayLogsDelivery(/* all optional props */ {
-//     mandatoryFields: ['mandatoryFields'],
-//     providedFields: ['providedFields'],
-//   });
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   xRayLogsDelivery := awscdkmixinspreview.Aws_logs.NewXRayLogsDelivery(&RecordFieldDeliveryProps{
+//   	MandatoryFields: &[]*string{
+//   		jsii.String("mandatoryFields"),
+//   	},
+//   	ProvidedFields: &[]*string{
+//   		jsii.String("providedFields"),
+//   	},
+//   })
 //
 // Experimental.
 type XRayLogsDelivery interface {

@@ -4,20 +4,23 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
-//   const dataSetSemanticMetadataProperty: quicksight.CfnDataSetPropsMixin.DataSetSemanticMetadataProperty = {
-//     customInstructions: [{
-//       inlineCustomInstruction: {
-//         instructionText: 'instructionText',
-//         uploadedDocumentMetadata: {
-//           name: 'name',
-//         },
-//       },
-//     }],
-//     description: {
-//       text: 'text',
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   dataSetSemanticMetadataProperty := &DataSetSemanticMetadataProperty{
+//   	CustomInstructions: &[]interface{}{
+//   		&CustomInstructionProperty{
+//   			InlineCustomInstruction: &InlineCustomInstructionProperty{
+//   				InstructionText: jsii.String("instructionText"),
+//   				UploadedDocumentMetadata: &UploadedDocumentMetadataProperty{
+//   					Name: jsii.String("name"),
+//   				},
+//   			},
+//   		},
+//   	},
+//   	Description: &DataSetSemanticDescriptionProperty{
+//   		Text: jsii.String("text"),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-dataset-datasetsemanticmetadata.html
 //

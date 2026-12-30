@@ -17,135 +17,148 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnInferenceComponentPropsMixin = new sagemaker.CfnInferenceComponentPropsMixin({
-//     deploymentConfig: {
-//       autoRollbackConfiguration: {
-//         alarms: [{
-//           alarmName: 'alarmName',
-//         }],
-//       },
-//       rollingUpdatePolicy: {
-//         maximumBatchSize: {
-//           type: 'type',
-//           value: 123,
-//         },
-//         maximumExecutionTimeoutInSeconds: 123,
-//         rollbackMaximumBatchSize: {
-//           type: 'type',
-//           value: 123,
-//         },
-//         waitIntervalInSeconds: 123,
-//       },
-//     },
-//     endpointArn: 'endpointArn',
-//     endpointName: 'endpointName',
-//     inferenceComponentName: 'inferenceComponentName',
-//     runtimeConfig: {
-//       copyCount: 123,
-//       currentCopyCount: 123,
-//       desiredCopyCount: 123,
-//       placementStatus: [{
-//         currentCopyCount: 123,
-//         instanceType: 'instanceType',
-//       }],
-//     },
-//     specification: {
-//       baseInferenceComponentName: 'baseInferenceComponentName',
-//       computeResourceRequirements: {
-//         maxMemoryRequiredInMb: 123,
-//         minMemoryRequiredInMb: 123,
-//         numberOfAcceleratorDevicesRequired: 123,
-//         numberOfCpuCoresRequired: 123,
-//       },
-//       container: {
-//         artifactUrl: 'artifactUrl',
-//         containerMetricsConfig: {
-//           metricsEndpoints: [{
-//             metricPublishFrequencyInSeconds: 123,
-//             metricsEndpointPath: 'metricsEndpointPath',
-//           }],
-//         },
-//         deployedImage: {
-//           resolutionTime: 'resolutionTime',
-//           resolvedImage: 'resolvedImage',
-//           specifiedImage: 'specifiedImage',
-//         },
-//         environment: {
-//           environmentKey: 'environment',
-//         },
-//         image: 'image',
-//       },
-//       currentDataCacheConfig: {
-//         enableCaching: false,
-//       },
-//       dataCacheConfig: {
-//         enableCaching: false,
-//       },
-//       modelName: 'modelName',
-//       schedulingConfig: {
-//         availabilityZoneBalance: {
-//           enforcementMode: 'enforcementMode',
-//           maxImbalance: 123,
-//         },
-//         placementStrategy: 'placementStrategy',
-//       },
-//       startupParameters: {
-//         containerStartupHealthCheckTimeoutInSeconds: 123,
-//         modelDataDownloadTimeoutInSeconds: 123,
-//       },
-//     },
-//     specifications: [{
-//       computeResourceRequirements: {
-//         maxMemoryRequiredInMb: 123,
-//         minMemoryRequiredInMb: 123,
-//         numberOfAcceleratorDevicesRequired: 123,
-//         numberOfCpuCoresRequired: 123,
-//       },
-//       container: {
-//         artifactUrl: 'artifactUrl',
-//         containerMetricsConfig: {
-//           metricsEndpoints: [{
-//             metricPublishFrequencyInSeconds: 123,
-//             metricsEndpointPath: 'metricsEndpointPath',
-//           }],
-//         },
-//         environment: {
-//           environmentKey: 'environment',
-//         },
-//         image: 'image',
-//       },
-//       currentDataCacheConfig: {
-//         enableCaching: false,
-//       },
-//       dataCacheConfig: {
-//         enableCaching: false,
-//       },
-//       instanceType: 'instanceType',
-//       modelName: 'modelName',
-//       schedulingConfig: {
-//         availabilityZoneBalance: {
-//           enforcementMode: 'enforcementMode',
-//           maxImbalance: 123,
-//         },
-//         placementStrategy: 'placementStrategy',
-//       },
-//       startupParameters: {
-//         containerStartupHealthCheckTimeoutInSeconds: 123,
-//         modelDataDownloadTimeoutInSeconds: 123,
-//       },
-//     }],
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//     variantName: 'variantName',
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnInferenceComponentPropsMixin := awscdkcfnpropertymixins.Aws_sagemaker.NewCfnInferenceComponentPropsMixin(&CfnInferenceComponentMixinProps{
+//   	DeploymentConfig: &InferenceComponentDeploymentConfigProperty{
+//   		AutoRollbackConfiguration: &AutoRollbackConfigurationProperty{
+//   			Alarms: &[]interface{}{
+//   				&AlarmProperty{
+//   					AlarmName: jsii.String("alarmName"),
+//   				},
+//   			},
+//   		},
+//   		RollingUpdatePolicy: &InferenceComponentRollingUpdatePolicyProperty{
+//   			MaximumBatchSize: &InferenceComponentCapacitySizeProperty{
+//   				Type: jsii.String("type"),
+//   				Value: jsii.Number(123),
+//   			},
+//   			MaximumExecutionTimeoutInSeconds: jsii.Number(123),
+//   			RollbackMaximumBatchSize: &InferenceComponentCapacitySizeProperty{
+//   				Type: jsii.String("type"),
+//   				Value: jsii.Number(123),
+//   			},
+//   			WaitIntervalInSeconds: jsii.Number(123),
+//   		},
+//   	},
+//   	EndpointArn: jsii.String("endpointArn"),
+//   	EndpointName: jsii.String("endpointName"),
+//   	InferenceComponentName: jsii.String("inferenceComponentName"),
+//   	RuntimeConfig: &InferenceComponentRuntimeConfigProperty{
+//   		CopyCount: jsii.Number(123),
+//   		CurrentCopyCount: jsii.Number(123),
+//   		DesiredCopyCount: jsii.Number(123),
+//   		PlacementStatus: &[]interface{}{
+//   			&InferenceComponentPlacementStatusProperty{
+//   				CurrentCopyCount: jsii.Number(123),
+//   				InstanceType: jsii.String("instanceType"),
+//   			},
+//   		},
+//   	},
+//   	Specification: &InferenceComponentSpecificationProperty{
+//   		BaseInferenceComponentName: jsii.String("baseInferenceComponentName"),
+//   		ComputeResourceRequirements: &InferenceComponentComputeResourceRequirementsProperty{
+//   			MaxMemoryRequiredInMb: jsii.Number(123),
+//   			MinMemoryRequiredInMb: jsii.Number(123),
+//   			NumberOfAcceleratorDevicesRequired: jsii.Number(123),
+//   			NumberOfCpuCoresRequired: jsii.Number(123),
+//   		},
+//   		Container: &InferenceComponentContainerSpecificationProperty{
+//   			ArtifactUrl: jsii.String("artifactUrl"),
+//   			ContainerMetricsConfig: &ContainerMetricsConfigProperty{
+//   				MetricsEndpoints: &[]interface{}{
+//   					&MetricsEndpointProperty{
+//   						MetricPublishFrequencyInSeconds: jsii.Number(123),
+//   						MetricsEndpointPath: jsii.String("metricsEndpointPath"),
+//   					},
+//   				},
+//   			},
+//   			DeployedImage: &DeployedImageProperty{
+//   				ResolutionTime: jsii.String("resolutionTime"),
+//   				ResolvedImage: jsii.String("resolvedImage"),
+//   				SpecifiedImage: jsii.String("specifiedImage"),
+//   			},
+//   			Environment: map[string]*string{
+//   				"environmentKey": jsii.String("environment"),
+//   			},
+//   			Image: jsii.String("image"),
+//   		},
+//   		CurrentDataCacheConfig: &InferenceComponentDataCacheConfigProperty{
+//   			EnableCaching: jsii.Boolean(false),
+//   		},
+//   		DataCacheConfig: &InferenceComponentDataCacheConfigProperty{
+//   			EnableCaching: jsii.Boolean(false),
+//   		},
+//   		ModelName: jsii.String("modelName"),
+//   		SchedulingConfig: &InferenceComponentSchedulingConfigProperty{
+//   			AvailabilityZoneBalance: &InferenceComponentAvailabilityZoneBalanceProperty{
+//   				EnforcementMode: jsii.String("enforcementMode"),
+//   				MaxImbalance: jsii.Number(123),
+//   			},
+//   			PlacementStrategy: jsii.String("placementStrategy"),
+//   		},
+//   		StartupParameters: &InferenceComponentStartupParametersProperty{
+//   			ContainerStartupHealthCheckTimeoutInSeconds: jsii.Number(123),
+//   			ModelDataDownloadTimeoutInSeconds: jsii.Number(123),
+//   		},
+//   	},
+//   	Specifications: &[]interface{}{
+//   		&InferenceComponentSpecificationForInstanceTypeProperty{
+//   			ComputeResourceRequirements: &InferenceComponentComputeResourceRequirementsProperty{
+//   				MaxMemoryRequiredInMb: jsii.Number(123),
+//   				MinMemoryRequiredInMb: jsii.Number(123),
+//   				NumberOfAcceleratorDevicesRequired: jsii.Number(123),
+//   				NumberOfCpuCoresRequired: jsii.Number(123),
+//   			},
+//   			Container: &InferenceComponentContainerSpecificationForInstanceTypeProperty{
+//   				ArtifactUrl: jsii.String("artifactUrl"),
+//   				ContainerMetricsConfig: &ContainerMetricsConfigProperty{
+//   					MetricsEndpoints: &[]interface{}{
+//   						&MetricsEndpointProperty{
+//   							MetricPublishFrequencyInSeconds: jsii.Number(123),
+//   							MetricsEndpointPath: jsii.String("metricsEndpointPath"),
+//   						},
+//   					},
+//   				},
+//   				Environment: map[string]*string{
+//   					"environmentKey": jsii.String("environment"),
+//   				},
+//   				Image: jsii.String("image"),
+//   			},
+//   			CurrentDataCacheConfig: &InferenceComponentDataCacheConfigProperty{
+//   				EnableCaching: jsii.Boolean(false),
+//   			},
+//   			DataCacheConfig: &InferenceComponentDataCacheConfigProperty{
+//   				EnableCaching: jsii.Boolean(false),
+//   			},
+//   			InstanceType: jsii.String("instanceType"),
+//   			ModelName: jsii.String("modelName"),
+//   			SchedulingConfig: &InferenceComponentSchedulingConfigProperty{
+//   				AvailabilityZoneBalance: &InferenceComponentAvailabilityZoneBalanceProperty{
+//   					EnforcementMode: jsii.String("enforcementMode"),
+//   					MaxImbalance: jsii.Number(123),
+//   				},
+//   				PlacementStrategy: jsii.String("placementStrategy"),
+//   			},
+//   			StartupParameters: &InferenceComponentStartupParametersProperty{
+//   				ContainerStartupHealthCheckTimeoutInSeconds: jsii.Number(123),
+//   				ModelDataDownloadTimeoutInSeconds: jsii.Number(123),
+//   			},
+//   		},
+//   	},
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	VariantName: jsii.String("variantName"),
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-sagemaker-inferencecomponent.html
 //

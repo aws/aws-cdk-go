@@ -9,21 +9,42 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as athena_events } from '@aws-cdk/mixins-preview/aws-athena';
-//   const athenaQueryStateChangeProps: athena_events.AthenaQueryStateChange.AthenaQueryStateChangeProps = {
-//     currentState: ['currentState'],
-//     eventMetadata: {
-//       region: ['region'],
-//       resources: ['resources'],
-//       version: ['version'],
-//     },
-//     previousState: ['previousState'],
-//     queryExecutionId: ['queryExecutionId'],
-//     sequenceNumber: ['sequenceNumber'],
-//     statementType: ['statementType'],
-//     versionId: ['versionId'],
-//     workgroupName: ['workgroupName'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   athenaQueryStateChangeProps := &AthenaQueryStateChangeProps{
+//   	CurrentState: &[]*string{
+//   		jsii.String("currentState"),
+//   	},
+//   	EventMetadata: &AWSEventMetadataProps{
+//   		Region: &[]*string{
+//   			jsii.String("region"),
+//   		},
+//   		Resources: &[]*string{
+//   			jsii.String("resources"),
+//   		},
+//   		Version: &[]*string{
+//   			jsii.String("version"),
+//   		},
+//   	},
+//   	PreviousState: &[]*string{
+//   		jsii.String("previousState"),
+//   	},
+//   	QueryExecutionId: &[]*string{
+//   		jsii.String("queryExecutionId"),
+//   	},
+//   	SequenceNumber: &[]*string{
+//   		jsii.String("sequenceNumber"),
+//   	},
+//   	StatementType: &[]*string{
+//   		jsii.String("statementType"),
+//   	},
+//   	VersionId: &[]*string{
+//   		jsii.String("versionId"),
+//   	},
+//   	WorkgroupName: &[]*string{
+//   		jsii.String("workgroupName"),
+//   	},
+//   }
 //
 // Experimental.
 type AthenaQueryStateChange_AthenaQueryStateChangeProps struct {

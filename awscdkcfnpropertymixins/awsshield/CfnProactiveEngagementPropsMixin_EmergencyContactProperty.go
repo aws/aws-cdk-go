@@ -6,12 +6,13 @@ package awsshield
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_shield as shield } from '@aws-cdk/cfn-property-mixins';
-//   const emergencyContactProperty: shield.CfnProactiveEngagementPropsMixin.EmergencyContactProperty = {
-//     contactNotes: 'contactNotes',
-//     emailAddress: 'emailAddress',
-//     phoneNumber: 'phoneNumber',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   emergencyContactProperty := &EmergencyContactProperty{
+//   	ContactNotes: jsii.String("contactNotes"),
+//   	EmailAddress: jsii.String("emailAddress"),
+//   	PhoneNumber: jsii.String("phoneNumber"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-shield-proactiveengagement-emergencycontact.html
 //

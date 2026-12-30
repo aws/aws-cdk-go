@@ -6,11 +6,12 @@ package awsworkspaces
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_workspaces as workspaces } from '@aws-cdk/cfn-property-mixins';
-//   const globalAcceleratorForDirectoryProperty: workspaces.CfnDirectoryPropsMixin.GlobalAcceleratorForDirectoryProperty = {
-//     mode: 'mode',
-//     preferredProtocol: 'preferredProtocol',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   globalAcceleratorForDirectoryProperty := &GlobalAcceleratorForDirectoryProperty{
+//   	Mode: jsii.String("mode"),
+//   	PreferredProtocol: jsii.String("preferredProtocol"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-workspaces-directory-globalacceleratorfordirectory.html
 //

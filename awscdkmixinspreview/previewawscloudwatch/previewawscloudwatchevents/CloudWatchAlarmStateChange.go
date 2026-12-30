@@ -12,8 +12,9 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as cloudwatch_events } from '@aws-cdk/mixins-preview/aws-cloudwatch';
-//   const cloudWatchAlarmStateChange = new cloudwatch_events.CloudWatchAlarmStateChange();
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   cloudWatchAlarmStateChange := awscdkmixinspreview.Events.NewCloudWatchAlarmStateChange()
 //
 // Experimental.
 type CloudWatchAlarmStateChange interface {

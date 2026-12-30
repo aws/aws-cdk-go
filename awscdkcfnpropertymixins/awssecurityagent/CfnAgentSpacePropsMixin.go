@@ -15,41 +15,64 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_securityagent as securityagent } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnAgentSpacePropsMixin = new securityagent.CfnAgentSpacePropsMixin({
-//     awsResources: {
-//       iamRoles: ['iamRoles'],
-//       lambdaFunctionArns: ['lambdaFunctionArns'],
-//       logGroups: ['logGroups'],
-//       s3Buckets: ['s3Buckets'],
-//       secretArns: ['secretArns'],
-//       vpcs: [{
-//         securityGroupArns: ['securityGroupArns'],
-//         subnetArns: ['subnetArns'],
-//         vpcArn: 'vpcArn',
-//       }],
-//     },
-//     codeReviewSettings: {
-//       controlsScanning: false,
-//       generalPurposeScanning: false,
-//     },
-//     description: 'description',
-//     integratedResources: [{
-//       integration: 'integration',
-//     }],
-//     kmsKeyId: 'kmsKeyId',
-//     name: 'name',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//     targetDomainIds: ['targetDomainIds'],
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnAgentSpacePropsMixin := awscdkcfnpropertymixins.Aws_securityagent.NewCfnAgentSpacePropsMixin(&CfnAgentSpaceMixinProps{
+//   	AwsResources: &AWSResourcesProperty{
+//   		IamRoles: &[]*string{
+//   			jsii.String("iamRoles"),
+//   		},
+//   		LambdaFunctionArns: &[]*string{
+//   			jsii.String("lambdaFunctionArns"),
+//   		},
+//   		LogGroups: &[]*string{
+//   			jsii.String("logGroups"),
+//   		},
+//   		S3Buckets: &[]*string{
+//   			jsii.String("s3Buckets"),
+//   		},
+//   		SecretArns: &[]*string{
+//   			jsii.String("secretArns"),
+//   		},
+//   		Vpcs: &[]interface{}{
+//   			&VpcConfigProperty{
+//   				SecurityGroupArns: &[]*string{
+//   					jsii.String("securityGroupArns"),
+//   				},
+//   				SubnetArns: &[]*string{
+//   					jsii.String("subnetArns"),
+//   				},
+//   				VpcArn: jsii.String("vpcArn"),
+//   			},
+//   		},
+//   	},
+//   	CodeReviewSettings: &CodeReviewSettingsProperty{
+//   		ControlsScanning: jsii.Boolean(false),
+//   		GeneralPurposeScanning: jsii.Boolean(false),
+//   	},
+//   	Description: jsii.String("description"),
+//   	IntegratedResources: &[]interface{}{
+//   		&IntegratedResourceProperty{
+//   			Integration: jsii.String("integration"),
+//   		},
+//   	},
+//   	KmsKeyId: jsii.String("kmsKeyId"),
+//   	Name: jsii.String("name"),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	TargetDomainIds: &[]*string{
+//   		jsii.String("targetDomainIds"),
+//   	},
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-securityagent-agentspace.html
 //

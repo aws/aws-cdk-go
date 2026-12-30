@@ -6,50 +6,115 @@ package previewawsguarddutyevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as guardduty_events } from '@aws-cdk/mixins-preview/aws-guardduty';
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
-//   declare const ipv6Addresses: any;
-//   const instanceDetails: guardduty_events.GuardDutyFinding.InstanceDetails = {
-//     availabilityZone: ['availabilityZone'],
-//     iamInstanceProfile: {
-//       arn: ['arn'],
-//       id: ['id'],
-//     },
-//     imageDescription: ['imageDescription'],
-//     imageId: ['imageId'],
-//     instanceId: ['instanceId'],
-//     instanceState: ['instanceState'],
-//     instanceType: ['instanceType'],
-//     launchTime: ['launchTime'],
-//     networkInterfaces: [{
-//       ipv6Addresses: [ipv6Addresses],
-//       networkInterfaceId: ['networkInterfaceId'],
-//       privateDnsName: ['privateDnsName'],
-//       privateIpAddress: ['privateIpAddress'],
-//       privateIpAddresses: [{
-//         privateDnsName: ['privateDnsName'],
-//         privateIpAddress: ['privateIpAddress'],
-//       }],
-//       publicDnsName: ['publicDnsName'],
-//       publicIp: ['publicIp'],
-//       securityGroups: [{
-//         groupId: ['groupId'],
-//         groupName: ['groupName'],
-//       }],
-//       subnetId: ['subnetId'],
-//       vpcId: ['vpcId'],
-//     }],
-//     outpostArn: ['outpostArn'],
-//     platform: ['platform'],
-//     productCodes: [{
-//       productCodeId: ['productCodeId'],
-//       productCodeType: ['productCodeType'],
-//     }],
-//     tags: [{
-//       key: ['key'],
-//       value: ['value'],
-//     }],
-//   };
+//   var ipv6Addresses interface{}
+//
+//   instanceDetails := &InstanceDetails{
+//   	AvailabilityZone: &[]*string{
+//   		jsii.String("availabilityZone"),
+//   	},
+//   	IamInstanceProfile: &IamInstanceProfile{
+//   		Arn: &[]*string{
+//   			jsii.String("arn"),
+//   		},
+//   		Id: &[]*string{
+//   			jsii.String("id"),
+//   		},
+//   	},
+//   	ImageDescription: &[]*string{
+//   		jsii.String("imageDescription"),
+//   	},
+//   	ImageId: &[]*string{
+//   		jsii.String("imageId"),
+//   	},
+//   	InstanceId: &[]*string{
+//   		jsii.String("instanceId"),
+//   	},
+//   	InstanceState: &[]*string{
+//   		jsii.String("instanceState"),
+//   	},
+//   	InstanceType: &[]*string{
+//   		jsii.String("instanceType"),
+//   	},
+//   	LaunchTime: &[]*string{
+//   		jsii.String("launchTime"),
+//   	},
+//   	NetworkInterfaces: &[]InstanceDetailsItem{
+//   		&InstanceDetailsItem{
+//   			Ipv6Addresses: &[]interface{}{
+//   				ipv6Addresses,
+//   			},
+//   			NetworkInterfaceId: &[]*string{
+//   				jsii.String("networkInterfaceId"),
+//   			},
+//   			PrivateDnsName: &[]*string{
+//   				jsii.String("privateDnsName"),
+//   			},
+//   			PrivateIpAddress: &[]*string{
+//   				jsii.String("privateIpAddress"),
+//   			},
+//   			PrivateIpAddresses: &[]InstanceDetailsItemItem{
+//   				&InstanceDetailsItemItem{
+//   					PrivateDnsName: &[]*string{
+//   						jsii.String("privateDnsName"),
+//   					},
+//   					PrivateIpAddress: &[]*string{
+//   						jsii.String("privateIpAddress"),
+//   					},
+//   				},
+//   			},
+//   			PublicDnsName: &[]*string{
+//   				jsii.String("publicDnsName"),
+//   			},
+//   			PublicIp: &[]*string{
+//   				jsii.String("publicIp"),
+//   			},
+//   			SecurityGroups: &[]InstanceDetailsItemItem1{
+//   				&InstanceDetailsItemItem1{
+//   					GroupId: &[]*string{
+//   						jsii.String("groupId"),
+//   					},
+//   					GroupName: &[]*string{
+//   						jsii.String("groupName"),
+//   					},
+//   				},
+//   			},
+//   			SubnetId: &[]*string{
+//   				jsii.String("subnetId"),
+//   			},
+//   			VpcId: &[]*string{
+//   				jsii.String("vpcId"),
+//   			},
+//   		},
+//   	},
+//   	OutpostArn: &[]*string{
+//   		jsii.String("outpostArn"),
+//   	},
+//   	Platform: &[]*string{
+//   		jsii.String("platform"),
+//   	},
+//   	ProductCodes: &[]InstanceDetailsItem1{
+//   		&InstanceDetailsItem1{
+//   			ProductCodeId: &[]*string{
+//   				jsii.String("productCodeId"),
+//   			},
+//   			ProductCodeType: &[]*string{
+//   				jsii.String("productCodeType"),
+//   			},
+//   		},
+//   	},
+//   	Tags: &[]EcsClusterDetailsItem{
+//   		&EcsClusterDetailsItem{
+//   			Key: &[]*string{
+//   				jsii.String("key"),
+//   			},
+//   			Value: &[]*string{
+//   				jsii.String("value"),
+//   			},
+//   		},
+//   	},
+//   }
 //
 // Experimental.
 type GuardDutyFinding_InstanceDetails struct {

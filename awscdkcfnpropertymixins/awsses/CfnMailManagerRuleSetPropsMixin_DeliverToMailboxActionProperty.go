@@ -6,12 +6,13 @@ package awsses
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_ses as ses } from '@aws-cdk/cfn-property-mixins';
-//   const deliverToMailboxActionProperty: ses.CfnMailManagerRuleSetPropsMixin.DeliverToMailboxActionProperty = {
-//     actionFailurePolicy: 'actionFailurePolicy',
-//     mailboxArn: 'mailboxArn',
-//     roleArn: 'roleArn',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   deliverToMailboxActionProperty := &DeliverToMailboxActionProperty{
+//   	ActionFailurePolicy: jsii.String("actionFailurePolicy"),
+//   	MailboxArn: jsii.String("mailboxArn"),
+//   	RoleArn: jsii.String("roleArn"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ses-mailmanagerruleset-delivertomailboxaction.html
 //

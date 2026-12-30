@@ -7,15 +7,18 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { mixins as ses_mixins } from '@aws-cdk/mixins-preview/aws-ses';
-//   import { aws_kms as interfaces_kms } from 'aws-cdk-lib/interfaces';
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//   import "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const keyRef: interfaces_kms.IKeyRef;
-//   const cfnMailManagerIngressPointTrafficPolicyDebugLogsS3Props: ses_mixins.CfnMailManagerIngressPointTrafficPolicyDebugLogsS3Props = {
-//     encryptionKey: keyRef,
-//     outputFormat: ses_mixins.CfnMailManagerIngressPointTrafficPolicyDebugLogsOutputFormat.S3.PLAIN,
-//     recordFields: [ses_mixins.CfnMailManagerIngressPointTrafficPolicyDebugLogsRecordFields.TIMESTAMP],
-//   };
+//   var keyRef IKeyRef
+//
+//   cfnMailManagerIngressPointTrafficPolicyDebugLogsS3Props := &CfnMailManagerIngressPointTrafficPolicyDebugLogsS3Props{
+//   	EncryptionKey: keyRef,
+//   	OutputFormat: awscdkmixinspreview.Mixins.CfnMailManagerIngressPointTrafficPolicyDebugLogsOutputFormat.S3_PLAIN,
+//   	RecordFields: &[]CfnMailManagerIngressPointTrafficPolicyDebugLogsRecordFields{
+//   		awscdkmixinspreview.*Mixins.CfnMailManagerIngressPointTrafficPolicyDebugLogsRecordFields_TIMESTAMP,
+//   	},
+//   }
 //
 // Experimental.
 type CfnMailManagerIngressPointTrafficPolicyDebugLogsS3Props struct {

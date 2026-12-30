@@ -6,12 +6,13 @@ package awswaf
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_waf as waf } from '@aws-cdk/cfn-property-mixins';
-//   const predicateProperty: waf.CfnRulePropsMixin.PredicateProperty = {
-//     dataId: 'dataId',
-//     negated: false,
-//     type: 'type',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   predicateProperty := &PredicateProperty{
+//   	DataId: jsii.String("dataId"),
+//   	Negated: jsii.Boolean(false),
+//   	Type: jsii.String("type"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-waf-rule-predicate.html
 //

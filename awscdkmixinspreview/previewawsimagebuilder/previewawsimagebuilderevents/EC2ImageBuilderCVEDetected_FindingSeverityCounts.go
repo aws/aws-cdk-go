@@ -6,13 +6,22 @@ package previewawsimagebuilderevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as imagebuilder_events } from '@aws-cdk/mixins-preview/aws-imagebuilder';
-//   const findingSeverityCounts: imagebuilder_events.EC2ImageBuilderCVEDetected.FindingSeverityCounts = {
-//     all: ['all'],
-//     critical: ['critical'],
-//     high: ['high'],
-//     medium: ['medium'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   findingSeverityCounts := &FindingSeverityCounts{
+//   	All: &[]*string{
+//   		jsii.String("all"),
+//   	},
+//   	Critical: &[]*string{
+//   		jsii.String("critical"),
+//   	},
+//   	High: &[]*string{
+//   		jsii.String("high"),
+//   	},
+//   	Medium: &[]*string{
+//   		jsii.String("medium"),
+//   	},
+//   }
 //
 // Experimental.
 type EC2ImageBuilderCVEDetected_FindingSeverityCounts struct {

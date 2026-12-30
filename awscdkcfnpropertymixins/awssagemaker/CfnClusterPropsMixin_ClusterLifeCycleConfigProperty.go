@@ -6,12 +6,13 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
-//   const clusterLifeCycleConfigProperty: sagemaker.CfnClusterPropsMixin.ClusterLifeCycleConfigProperty = {
-//     onCreate: 'onCreate',
-//     onInitComplete: 'onInitComplete',
-//     sourceS3Uri: 'sourceS3Uri',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   clusterLifeCycleConfigProperty := &ClusterLifeCycleConfigProperty{
+//   	OnCreate: jsii.String("onCreate"),
+//   	OnInitComplete: jsii.String("onInitComplete"),
+//   	SourceS3Uri: jsii.String("sourceS3Uri"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-cluster-clusterlifecycleconfig.html
 //

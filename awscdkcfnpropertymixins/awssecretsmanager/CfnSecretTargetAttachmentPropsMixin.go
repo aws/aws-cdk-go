@@ -25,17 +25,18 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_secretsmanager as secretsmanager } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnSecretTargetAttachmentPropsMixin = new secretsmanager.CfnSecretTargetAttachmentPropsMixin({
-//     secretId: 'secretId',
-//     targetId: 'targetId',
-//     targetType: 'targetType',
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnSecretTargetAttachmentPropsMixin := awscdkcfnpropertymixins.Aws_secretsmanager.NewCfnSecretTargetAttachmentPropsMixin(&CfnSecretTargetAttachmentMixinProps{
+//   	SecretId: jsii.String("secretId"),
+//   	TargetId: jsii.String("targetId"),
+//   	TargetType: jsii.String("targetType"),
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-secretsmanager-secrettargetattachment.html
 //

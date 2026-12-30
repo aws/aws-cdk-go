@@ -6,11 +6,16 @@ package previewawsecsevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as ecs_events } from '@aws-cdk/mixins-preview/aws-ecs';
-//   const attributesDetails: ecs_events.ECSTaskStateChange.AttributesDetails = {
-//     name: ['name'],
-//     value: ['value'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   attributesDetails := &AttributesDetails{
+//   	Name: &[]*string{
+//   		jsii.String("name"),
+//   	},
+//   	Value: &[]*string{
+//   		jsii.String("value"),
+//   	},
+//   }
 //
 // Experimental.
 type ECSTaskStateChange_AttributesDetails struct {

@@ -6,11 +6,12 @@ package awssecurityhub
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_securityhub as securityhub } from '@aws-cdk/cfn-property-mixins';
-//   const healthIssueProperty: securityhub.CfnConnectorV2PropsMixin.HealthIssueProperty = {
-//     code: 'code',
-//     message: 'message',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   healthIssueProperty := &HealthIssueProperty{
+//   	Code: jsii.String("code"),
+//   	Message: jsii.String("message"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-securityhub-connectorv2-healthissue.html
 //

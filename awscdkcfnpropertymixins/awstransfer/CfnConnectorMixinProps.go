@@ -9,34 +9,41 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_transfer as transfer } from '@aws-cdk/cfn-property-mixins';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
-//   declare const as2Config: any;
-//   const cfnConnectorMixinProps: transfer.CfnConnectorMixinProps = {
-//     accessRole: 'accessRole',
-//     as2Config: as2Config,
-//     egressConfig: {
-//       vpcLattice: {
-//         portNumber: 123,
-//         resourceConfigurationArn: 'resourceConfigurationArn',
-//       },
-//     },
-//     egressType: 'egressType',
-//     ipAddressType: 'ipAddressType',
-//     loggingRole: 'loggingRole',
-//     securityPolicyName: 'securityPolicyName',
-//     sftpConfig: {
-//       maxConcurrentConnections: 123,
-//       orderedUserSecretVersionStages: ['orderedUserSecretVersionStages'],
-//       trustedHostKeys: ['trustedHostKeys'],
-//       userSecretId: 'userSecretId',
-//     },
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//     url: 'url',
-//   };
+//   var as2Config interface{}
+//
+//   cfnConnectorMixinProps := &CfnConnectorMixinProps{
+//   	AccessRole: jsii.String("accessRole"),
+//   	As2Config: as2Config,
+//   	EgressConfig: &ConnectorEgressConfigProperty{
+//   		VpcLattice: &ConnectorVpcLatticeEgressConfigProperty{
+//   			PortNumber: jsii.Number(123),
+//   			ResourceConfigurationArn: jsii.String("resourceConfigurationArn"),
+//   		},
+//   	},
+//   	EgressType: jsii.String("egressType"),
+//   	IpAddressType: jsii.String("ipAddressType"),
+//   	LoggingRole: jsii.String("loggingRole"),
+//   	SecurityPolicyName: jsii.String("securityPolicyName"),
+//   	SftpConfig: &SftpConfigProperty{
+//   		MaxConcurrentConnections: jsii.Number(123),
+//   		OrderedUserSecretVersionStages: &[]*string{
+//   			jsii.String("orderedUserSecretVersionStages"),
+//   		},
+//   		TrustedHostKeys: &[]*string{
+//   			jsii.String("trustedHostKeys"),
+//   		},
+//   		UserSecretId: jsii.String("userSecretId"),
+//   	},
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	Url: jsii.String("url"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-transfer-connector.html
 //

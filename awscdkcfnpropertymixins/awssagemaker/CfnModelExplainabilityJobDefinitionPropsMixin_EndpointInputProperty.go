@@ -6,16 +6,17 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
-//   const endpointInputProperty: sagemaker.CfnModelExplainabilityJobDefinitionPropsMixin.EndpointInputProperty = {
-//     endpointName: 'endpointName',
-//     featuresAttribute: 'featuresAttribute',
-//     inferenceAttribute: 'inferenceAttribute',
-//     localPath: 'localPath',
-//     probabilityAttribute: 'probabilityAttribute',
-//     s3DataDistributionType: 's3DataDistributionType',
-//     s3InputMode: 's3InputMode',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   endpointInputProperty := &EndpointInputProperty{
+//   	EndpointName: jsii.String("endpointName"),
+//   	FeaturesAttribute: jsii.String("featuresAttribute"),
+//   	InferenceAttribute: jsii.String("inferenceAttribute"),
+//   	LocalPath: jsii.String("localPath"),
+//   	ProbabilityAttribute: jsii.String("probabilityAttribute"),
+//   	S3DataDistributionType: jsii.String("s3DataDistributionType"),
+//   	S3InputMode: jsii.String("s3InputMode"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-modelexplainabilityjobdefinition-endpointinput.html
 //

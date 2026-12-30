@@ -6,24 +6,49 @@ package previewawsdataexchangeevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as dataexchange_events } from '@aws-cdk/mixins-preview/aws-dataexchange';
-//   const scope_: dataexchange_events.DataUpdatedInDataSet.Scope = {
-//     lakeFormationTagPolicies: [{
-//       database: ['database'],
-//       table: ['table'],
-//     }],
-//     redshiftDataShares: [{
-//       arn: ['arn'],
-//       database: ['database'],
-//       function: ['function'],
-//       schema: ['schema'],
-//       view: ['view'],
-//     }],
-//     s3DataAccesses: [{
-//       keyPrefixes: ['keyPrefixes'],
-//       keys: ['keys'],
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   scope_ := &Scope{
+//   	LakeFormationTagPolicies: &[]LakeFormationTagPolicyDetails{
+//   		&LakeFormationTagPolicyDetails{
+//   			Database: &[]*string{
+//   				jsii.String("database"),
+//   			},
+//   			Table: &[]*string{
+//   				jsii.String("table"),
+//   			},
+//   		},
+//   	},
+//   	RedshiftDataShares: &[]RedshiftDataShareDetails{
+//   		&RedshiftDataShareDetails{
+//   			Arn: &[]*string{
+//   				jsii.String("arn"),
+//   			},
+//   			Database: &[]*string{
+//   				jsii.String("database"),
+//   			},
+//   			Function: &[]*string{
+//   				jsii.String("function"),
+//   			},
+//   			Schema: &[]*string{
+//   				jsii.String("schema"),
+//   			},
+//   			View: &[]*string{
+//   				jsii.String("view"),
+//   			},
+//   		},
+//   	},
+//   	S3DataAccesses: &[]S3DataAccessDetails{
+//   		&S3DataAccessDetails{
+//   			KeyPrefixes: &[]*string{
+//   				jsii.String("keyPrefixes"),
+//   			},
+//   			Keys: &[]*string{
+//   				jsii.String("keys"),
+//   			},
+//   		},
+//   	},
+//   }
 //
 // Experimental.
 type DataUpdatedInDataSet_Scope struct {

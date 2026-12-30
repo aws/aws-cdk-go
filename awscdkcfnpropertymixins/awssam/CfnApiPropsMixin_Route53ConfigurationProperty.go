@@ -4,14 +4,15 @@ package awssam
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sam as sam } from '@aws-cdk/cfn-property-mixins';
-//   const route53ConfigurationProperty: sam.CfnApiPropsMixin.Route53ConfigurationProperty = {
-//     distributedDomainName: 'distributedDomainName',
-//     evaluateTargetHealth: false,
-//     hostedZoneId: 'hostedZoneId',
-//     hostedZoneName: 'hostedZoneName',
-//     ipV6: false,
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   route53ConfigurationProperty := &Route53ConfigurationProperty{
+//   	DistributedDomainName: jsii.String("distributedDomainName"),
+//   	EvaluateTargetHealth: jsii.Boolean(false),
+//   	HostedZoneId: jsii.String("hostedZoneId"),
+//   	HostedZoneName: jsii.String("hostedZoneName"),
+//   	IpV6: jsii.Boolean(false),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-serverless-api-route53configuration.html
 //

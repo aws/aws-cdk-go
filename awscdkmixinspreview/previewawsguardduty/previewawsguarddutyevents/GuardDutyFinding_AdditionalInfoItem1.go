@@ -6,12 +6,19 @@ package previewawsguarddutyevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as guardduty_events } from '@aws-cdk/mixins-preview/aws-guardduty';
-//   const additionalInfoItem1: guardduty_events.GuardDutyFinding.AdditionalInfoItem1 = {
-//     accessKeyId: ['accessKeyId'],
-//     ipAddressV4: ['ipAddressV4'],
-//     principalId: ['principalId'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   additionalInfoItem1 := &AdditionalInfoItem1{
+//   	AccessKeyId: &[]*string{
+//   		jsii.String("accessKeyId"),
+//   	},
+//   	IpAddressV4: &[]*string{
+//   		jsii.String("ipAddressV4"),
+//   	},
+//   	PrincipalId: &[]*string{
+//   		jsii.String("principalId"),
+//   	},
+//   }
 //
 // Experimental.
 type GuardDutyFinding_AdditionalInfoItem1 struct {

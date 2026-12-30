@@ -9,19 +9,36 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as storagegateway_events } from '@aws-cdk/mixins-preview/aws-storagegateway';
-//   const storageGatewayRefreshCacheEventProps: storagegateway_events.StorageGatewayRefreshCacheEvent.StorageGatewayRefreshCacheEventProps = {
-//     completed: ['completed'],
-//     eventMetadata: {
-//       region: ['region'],
-//       resources: ['resources'],
-//       version: ['version'],
-//     },
-//     eventType: ['eventType'],
-//     folderList: ['folderList'],
-//     notificationId: ['notificationId'],
-//     started: ['started'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   storageGatewayRefreshCacheEventProps := &StorageGatewayRefreshCacheEventProps{
+//   	Completed: &[]*string{
+//   		jsii.String("completed"),
+//   	},
+//   	EventMetadata: &AWSEventMetadataProps{
+//   		Region: &[]*string{
+//   			jsii.String("region"),
+//   		},
+//   		Resources: &[]*string{
+//   			jsii.String("resources"),
+//   		},
+//   		Version: &[]*string{
+//   			jsii.String("version"),
+//   		},
+//   	},
+//   	EventType: &[]*string{
+//   		jsii.String("eventType"),
+//   	},
+//   	FolderList: &[]*string{
+//   		jsii.String("folderList"),
+//   	},
+//   	NotificationId: &[]*string{
+//   		jsii.String("notificationId"),
+//   	},
+//   	Started: &[]*string{
+//   		jsii.String("started"),
+//   	},
+//   }
 //
 // Experimental.
 type StorageGatewayRefreshCacheEvent_StorageGatewayRefreshCacheEventProps struct {

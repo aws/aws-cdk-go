@@ -6,16 +6,31 @@ package previewawscloudformationevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as cloudformation_events } from '@aws-cdk/mixins-preview/aws-cloudformation';
-//   const hookDetail: cloudformation_events.CloudFormationHookInvocationProgress.HookDetail = {
-//     description: ['description'],
-//     documentationUrl: ['documentationUrl'],
-//     failureMode: ['failureMode'],
-//     hookTypeArn: ['hookTypeArn'],
-//     hookTypeName: ['hookTypeName'],
-//     hookVersion: ['hookVersion'],
-//     sourceUrl: ['sourceUrl'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   hookDetail := &HookDetail{
+//   	Description: &[]*string{
+//   		jsii.String("description"),
+//   	},
+//   	DocumentationUrl: &[]*string{
+//   		jsii.String("documentationUrl"),
+//   	},
+//   	FailureMode: &[]*string{
+//   		jsii.String("failureMode"),
+//   	},
+//   	HookTypeArn: &[]*string{
+//   		jsii.String("hookTypeArn"),
+//   	},
+//   	HookTypeName: &[]*string{
+//   		jsii.String("hookTypeName"),
+//   	},
+//   	HookVersion: &[]*string{
+//   		jsii.String("hookVersion"),
+//   	},
+//   	SourceUrl: &[]*string{
+//   		jsii.String("sourceUrl"),
+//   	},
+//   }
 //
 // Experimental.
 type CloudFormationHookInvocationProgress_HookDetail struct {

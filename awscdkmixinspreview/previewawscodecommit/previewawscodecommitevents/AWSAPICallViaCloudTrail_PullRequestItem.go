@@ -6,21 +6,42 @@ package previewawscodecommitevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as codecommit_events } from '@aws-cdk/mixins-preview/aws-codecommit';
-//   const pullRequestItem: codecommit_events.AWSAPICallViaCloudTrail.PullRequestItem = {
-//     destinationCommit: ['destinationCommit'],
-//     destinationReference: ['destinationReference'],
-//     mergeBase: ['mergeBase'],
-//     mergeMetadata: {
-//       isMerged: ['isMerged'],
-//       mergeCommitId: ['mergeCommitId'],
-//       mergedBy: ['mergedBy'],
-//       mergeOption: ['mergeOption'],
-//     },
-//     repositoryName: ['repositoryName'],
-//     sourceCommit: ['sourceCommit'],
-//     sourceReference: ['sourceReference'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   pullRequestItem := &PullRequestItem{
+//   	DestinationCommit: &[]*string{
+//   		jsii.String("destinationCommit"),
+//   	},
+//   	DestinationReference: &[]*string{
+//   		jsii.String("destinationReference"),
+//   	},
+//   	MergeBase: &[]*string{
+//   		jsii.String("mergeBase"),
+//   	},
+//   	MergeMetadata: &MergeMetadata{
+//   		IsMerged: &[]*string{
+//   			jsii.String("isMerged"),
+//   		},
+//   		MergeCommitId: &[]*string{
+//   			jsii.String("mergeCommitId"),
+//   		},
+//   		MergedBy: &[]*string{
+//   			jsii.String("mergedBy"),
+//   		},
+//   		MergeOption: &[]*string{
+//   			jsii.String("mergeOption"),
+//   		},
+//   	},
+//   	RepositoryName: &[]*string{
+//   		jsii.String("repositoryName"),
+//   	},
+//   	SourceCommit: &[]*string{
+//   		jsii.String("sourceCommit"),
+//   	},
+//   	SourceReference: &[]*string{
+//   		jsii.String("sourceReference"),
+//   	},
+//   }
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_PullRequestItem struct {

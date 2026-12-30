@@ -8,11 +8,16 @@ package awss3express
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_s3express as s3express } from '@aws-cdk/cfn-property-mixins';
-//   const scopeProperty: s3express.CfnAccessPointPropsMixin.ScopeProperty = {
-//     permissions: ['permissions'],
-//     prefixes: ['prefixes'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   scopeProperty := &ScopeProperty{
+//   	Permissions: &[]*string{
+//   		jsii.String("permissions"),
+//   	},
+//   	Prefixes: &[]*string{
+//   		jsii.String("prefixes"),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-s3express-accesspoint-scope.html
 //

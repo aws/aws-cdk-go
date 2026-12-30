@@ -6,27 +6,54 @@ package previewawscloudwatchevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as cloudwatch_events } from '@aws-cdk/mixins-preview/aws-cloudwatch';
-//   const configuration: cloudwatch_events.CloudWatchAlarmStateChange.Configuration = {
-//     actionsSuppressor: ['actionsSuppressor'],
-//     actionsSuppressorExtensionPeriod: ['actionsSuppressorExtensionPeriod'],
-//     actionsSuppressorWaitPeriod: ['actionsSuppressorWaitPeriod'],
-//     alarmRule: ['alarmRule'],
-//     description: ['description'],
-//     metrics: [{
-//       id: ['id'],
-//       metricStat: {
-//         metric: {
-//           dimensions: ['dimensions'],
-//           name: ['name'],
-//           namespace: ['namespace'],
-//         },
-//         period: ['period'],
-//         stat: ['stat'],
-//       },
-//       returnData: ['returnData'],
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   configuration := &Configuration{
+//   	ActionsSuppressor: &[]*string{
+//   		jsii.String("actionsSuppressor"),
+//   	},
+//   	ActionsSuppressorExtensionPeriod: &[]*string{
+//   		jsii.String("actionsSuppressorExtensionPeriod"),
+//   	},
+//   	ActionsSuppressorWaitPeriod: &[]*string{
+//   		jsii.String("actionsSuppressorWaitPeriod"),
+//   	},
+//   	AlarmRule: &[]*string{
+//   		jsii.String("alarmRule"),
+//   	},
+//   	Description: &[]*string{
+//   		jsii.String("description"),
+//   	},
+//   	Metrics: &[]ConfigurationItem{
+//   		&ConfigurationItem{
+//   			Id: &[]*string{
+//   				jsii.String("id"),
+//   			},
+//   			MetricStat: &MetricStat{
+//   				Metric: &Metric{
+//   					Dimensions: &[]*string{
+//   						jsii.String("dimensions"),
+//   					},
+//   					Name: &[]*string{
+//   						jsii.String("name"),
+//   					},
+//   					Namespace: &[]*string{
+//   						jsii.String("namespace"),
+//   					},
+//   				},
+//   				Period: &[]*string{
+//   					jsii.String("period"),
+//   				},
+//   				Stat: &[]*string{
+//   					jsii.String("stat"),
+//   				},
+//   			},
+//   			ReturnData: &[]*string{
+//   				jsii.String("returnData"),
+//   			},
+//   		},
+//   	},
+//   }
 //
 // Experimental.
 type CloudWatchAlarmStateChange_Configuration struct {

@@ -8,60 +8,71 @@ package awswafv2
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_wafv2 as wafv2 } from '@aws-cdk/cfn-property-mixins';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
-//   declare const asn: any;
-//   declare const forwardedIp: any;
-//   declare const httpMethod: any;
-//   declare const ip: any;
-//   const rateBasedStatementCustomKeyProperty: wafv2.CfnRuleGroupPropsMixin.RateBasedStatementCustomKeyProperty = {
-//     asn: asn,
-//     cookie: {
-//       name: 'name',
-//       textTransformations: [{
-//         priority: 123,
-//         type: 'type',
-//       }],
-//     },
-//     forwardedIp: forwardedIp,
-//     header: {
-//       name: 'name',
-//       textTransformations: [{
-//         priority: 123,
-//         type: 'type',
-//       }],
-//     },
-//     httpMethod: httpMethod,
-//     ip: ip,
-//     ja3Fingerprint: {
-//       fallbackBehavior: 'fallbackBehavior',
-//     },
-//     ja4Fingerprint: {
-//       fallbackBehavior: 'fallbackBehavior',
-//     },
-//     labelNamespace: {
-//       namespace: 'namespace',
-//     },
-//     queryArgument: {
-//       name: 'name',
-//       textTransformations: [{
-//         priority: 123,
-//         type: 'type',
-//       }],
-//     },
-//     queryString: {
-//       textTransformations: [{
-//         priority: 123,
-//         type: 'type',
-//       }],
-//     },
-//     uriPath: {
-//       textTransformations: [{
-//         priority: 123,
-//         type: 'type',
-//       }],
-//     },
-//   };
+//   var asn interface{}
+//   var forwardedIp interface{}
+//   var httpMethod interface{}
+//   var ip interface{}
+//
+//   rateBasedStatementCustomKeyProperty := &RateBasedStatementCustomKeyProperty{
+//   	Asn: asn,
+//   	Cookie: &RateLimitCookieProperty{
+//   		Name: jsii.String("name"),
+//   		TextTransformations: &[]interface{}{
+//   			&TextTransformationProperty{
+//   				Priority: jsii.Number(123),
+//   				Type: jsii.String("type"),
+//   			},
+//   		},
+//   	},
+//   	ForwardedIp: forwardedIp,
+//   	Header: &RateLimitHeaderProperty{
+//   		Name: jsii.String("name"),
+//   		TextTransformations: &[]interface{}{
+//   			&TextTransformationProperty{
+//   				Priority: jsii.Number(123),
+//   				Type: jsii.String("type"),
+//   			},
+//   		},
+//   	},
+//   	HttpMethod: httpMethod,
+//   	Ip: ip,
+//   	Ja3Fingerprint: &RateLimitJA3FingerprintProperty{
+//   		FallbackBehavior: jsii.String("fallbackBehavior"),
+//   	},
+//   	Ja4Fingerprint: &RateLimitJA4FingerprintProperty{
+//   		FallbackBehavior: jsii.String("fallbackBehavior"),
+//   	},
+//   	LabelNamespace: &RateLimitLabelNamespaceProperty{
+//   		Namespace: jsii.String("namespace"),
+//   	},
+//   	QueryArgument: &RateLimitQueryArgumentProperty{
+//   		Name: jsii.String("name"),
+//   		TextTransformations: &[]interface{}{
+//   			&TextTransformationProperty{
+//   				Priority: jsii.Number(123),
+//   				Type: jsii.String("type"),
+//   			},
+//   		},
+//   	},
+//   	QueryString: &RateLimitQueryStringProperty{
+//   		TextTransformations: &[]interface{}{
+//   			&TextTransformationProperty{
+//   				Priority: jsii.Number(123),
+//   				Type: jsii.String("type"),
+//   			},
+//   		},
+//   	},
+//   	UriPath: &RateLimitUriPathProperty{
+//   		TextTransformations: &[]interface{}{
+//   			&TextTransformationProperty{
+//   				Priority: jsii.Number(123),
+//   				Type: jsii.String("type"),
+//   			},
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-wafv2-rulegroup-ratebasedstatementcustomkey.html
 //

@@ -6,67 +6,74 @@ package awsssm
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_ssm as ssm } from '@aws-cdk/cfn-property-mixins';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
-//   declare const parameters: any;
-//   declare const taskParameters: any;
-//   const cfnMaintenanceWindowTaskMixinProps: ssm.CfnMaintenanceWindowTaskMixinProps = {
-//     cutoffBehavior: 'cutoffBehavior',
-//     description: 'description',
-//     loggingInfo: {
-//       region: 'region',
-//       s3Bucket: 's3Bucket',
-//       s3Prefix: 's3Prefix',
-//     },
-//     maxConcurrency: 'maxConcurrency',
-//     maxErrors: 'maxErrors',
-//     name: 'name',
-//     priority: 123,
-//     serviceRoleArn: 'serviceRoleArn',
-//     targets: [{
-//       key: 'key',
-//       values: ['values'],
-//     }],
-//     taskArn: 'taskArn',
-//     taskInvocationParameters: {
-//       maintenanceWindowAutomationParameters: {
-//         documentVersion: 'documentVersion',
-//         parameters: parameters,
-//       },
-//       maintenanceWindowLambdaParameters: {
-//         clientContext: 'clientContext',
-//         payload: 'payload',
-//         qualifier: 'qualifier',
-//       },
-//       maintenanceWindowRunCommandParameters: {
-//         cloudWatchOutputConfig: {
-//           cloudWatchLogGroupName: 'cloudWatchLogGroupName',
-//           cloudWatchOutputEnabled: false,
-//         },
-//         comment: 'comment',
-//         documentHash: 'documentHash',
-//         documentHashType: 'documentHashType',
-//         documentVersion: 'documentVersion',
-//         notificationConfig: {
-//           notificationArn: 'notificationArn',
-//           notificationEvents: ['notificationEvents'],
-//           notificationType: 'notificationType',
-//         },
-//         outputS3BucketName: 'outputS3BucketName',
-//         outputS3KeyPrefix: 'outputS3KeyPrefix',
-//         parameters: parameters,
-//         serviceRoleArn: 'serviceRoleArn',
-//         timeoutSeconds: 123,
-//       },
-//       maintenanceWindowStepFunctionsParameters: {
-//         input: 'input',
-//         name: 'name',
-//       },
-//     },
-//     taskParameters: taskParameters,
-//     taskType: 'taskType',
-//     windowId: 'windowId',
-//   };
+//   var parameters interface{}
+//   var taskParameters interface{}
+//
+//   cfnMaintenanceWindowTaskMixinProps := &CfnMaintenanceWindowTaskMixinProps{
+//   	CutoffBehavior: jsii.String("cutoffBehavior"),
+//   	Description: jsii.String("description"),
+//   	LoggingInfo: &LoggingInfoProperty{
+//   		Region: jsii.String("region"),
+//   		S3Bucket: jsii.String("s3Bucket"),
+//   		S3Prefix: jsii.String("s3Prefix"),
+//   	},
+//   	MaxConcurrency: jsii.String("maxConcurrency"),
+//   	MaxErrors: jsii.String("maxErrors"),
+//   	Name: jsii.String("name"),
+//   	Priority: jsii.Number(123),
+//   	ServiceRoleArn: jsii.String("serviceRoleArn"),
+//   	Targets: &[]interface{}{
+//   		&TargetProperty{
+//   			Key: jsii.String("key"),
+//   			Values: &[]*string{
+//   				jsii.String("values"),
+//   			},
+//   		},
+//   	},
+//   	TaskArn: jsii.String("taskArn"),
+//   	TaskInvocationParameters: &TaskInvocationParametersProperty{
+//   		MaintenanceWindowAutomationParameters: &MaintenanceWindowAutomationParametersProperty{
+//   			DocumentVersion: jsii.String("documentVersion"),
+//   			Parameters: parameters,
+//   		},
+//   		MaintenanceWindowLambdaParameters: &MaintenanceWindowLambdaParametersProperty{
+//   			ClientContext: jsii.String("clientContext"),
+//   			Payload: jsii.String("payload"),
+//   			Qualifier: jsii.String("qualifier"),
+//   		},
+//   		MaintenanceWindowRunCommandParameters: &MaintenanceWindowRunCommandParametersProperty{
+//   			CloudWatchOutputConfig: &CloudWatchOutputConfigProperty{
+//   				CloudWatchLogGroupName: jsii.String("cloudWatchLogGroupName"),
+//   				CloudWatchOutputEnabled: jsii.Boolean(false),
+//   			},
+//   			Comment: jsii.String("comment"),
+//   			DocumentHash: jsii.String("documentHash"),
+//   			DocumentHashType: jsii.String("documentHashType"),
+//   			DocumentVersion: jsii.String("documentVersion"),
+//   			NotificationConfig: &NotificationConfigProperty{
+//   				NotificationArn: jsii.String("notificationArn"),
+//   				NotificationEvents: &[]*string{
+//   					jsii.String("notificationEvents"),
+//   				},
+//   				NotificationType: jsii.String("notificationType"),
+//   			},
+//   			OutputS3BucketName: jsii.String("outputS3BucketName"),
+//   			OutputS3KeyPrefix: jsii.String("outputS3KeyPrefix"),
+//   			Parameters: parameters,
+//   			ServiceRoleArn: jsii.String("serviceRoleArn"),
+//   			TimeoutSeconds: jsii.Number(123),
+//   		},
+//   		MaintenanceWindowStepFunctionsParameters: &MaintenanceWindowStepFunctionsParametersProperty{
+//   			Input: jsii.String("input"),
+//   			Name: jsii.String("name"),
+//   		},
+//   	},
+//   	TaskParameters: taskParameters,
+//   	TaskType: jsii.String("taskType"),
+//   	WindowId: jsii.String("windowId"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ssm-maintenancewindowtask.html
 //

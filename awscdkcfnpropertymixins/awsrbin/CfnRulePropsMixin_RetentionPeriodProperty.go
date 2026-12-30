@@ -6,11 +6,12 @@ package awsrbin
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_rbin as rbin } from '@aws-cdk/cfn-property-mixins';
-//   const retentionPeriodProperty: rbin.CfnRulePropsMixin.RetentionPeriodProperty = {
-//     retentionPeriodUnit: 'retentionPeriodUnit',
-//     retentionPeriodValue: 123,
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   retentionPeriodProperty := &RetentionPeriodProperty{
+//   	RetentionPeriodUnit: jsii.String("retentionPeriodUnit"),
+//   	RetentionPeriodValue: jsii.Number(123),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-rbin-rule-retentionperiod.html
 //

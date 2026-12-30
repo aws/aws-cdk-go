@@ -9,17 +9,18 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_logs as logs } from '@aws-cdk/mixins-preview';
-//   import { aws_kinesisfirehose as interfaces_kinesisfirehose } from 'aws-cdk-lib/interfaces';
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//   import "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const deliveryStreamRef: interfaces_kinesisfirehose.IDeliveryStreamRef;
-//   const firehoseDeliveryDestinationProps: logs.FirehoseDeliveryDestinationProps = {
-//     deliveryStream: deliveryStreamRef,
+//   var deliveryStreamRef IDeliveryStreamRef
 //
-//     // the properties below are optional
-//     outputFormat: 'outputFormat',
-//     sourceAccountId: 'sourceAccountId',
-//   };
+//   firehoseDeliveryDestinationProps := &FirehoseDeliveryDestinationProps{
+//   	DeliveryStream: deliveryStreamRef,
+//
+//   	// the properties below are optional
+//   	OutputFormat: jsii.String("outputFormat"),
+//   	SourceAccountId: jsii.String("sourceAccountId"),
+//   }
 //
 // Experimental.
 type FirehoseDeliveryDestinationProps struct {

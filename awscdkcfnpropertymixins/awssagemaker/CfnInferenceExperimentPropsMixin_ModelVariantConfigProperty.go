@@ -6,18 +6,19 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
-//   const modelVariantConfigProperty: sagemaker.CfnInferenceExperimentPropsMixin.ModelVariantConfigProperty = {
-//     infrastructureConfig: {
-//       infrastructureType: 'infrastructureType',
-//       realTimeInferenceConfig: {
-//         instanceCount: 123,
-//         instanceType: 'instanceType',
-//       },
-//     },
-//     modelName: 'modelName',
-//     variantName: 'variantName',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   modelVariantConfigProperty := &ModelVariantConfigProperty{
+//   	InfrastructureConfig: &ModelInfrastructureConfigProperty{
+//   		InfrastructureType: jsii.String("infrastructureType"),
+//   		RealTimeInferenceConfig: &RealTimeInferenceConfigProperty{
+//   			InstanceCount: jsii.Number(123),
+//   			InstanceType: jsii.String("instanceType"),
+//   		},
+//   	},
+//   	ModelName: jsii.String("modelName"),
+//   	VariantName: jsii.String("variantName"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-inferenceexperiment-modelvariantconfig.html
 //

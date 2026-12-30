@@ -9,33 +9,36 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_resiliencehubv2 as resiliencehubv2 } from '@aws-cdk/cfn-property-mixins';
-//   const cfnPolicyMixinProps: resiliencehubv2.CfnPolicyMixinProps = {
-//     availabilitySlo: {
-//       target: 123,
-//     },
-//     dataRecovery: {
-//       timeBetweenBackupsInMinutes: 123,
-//     },
-//     description: 'description',
-//     kmsKeyId: 'kmsKeyId',
-//     multiAz: {
-//       disasterRecoveryApproach: 'disasterRecoveryApproach',
-//       rpoInMinutes: 123,
-//       rtoInMinutes: 123,
-//     },
-//     multiRegion: {
-//       disasterRecoveryApproach: 'disasterRecoveryApproach',
-//       rpoInMinutes: 123,
-//       rtoInMinutes: 123,
-//     },
-//     name: 'name',
-//     sharingEnabled: false,
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnPolicyMixinProps := &CfnPolicyMixinProps{
+//   	AvailabilitySlo: &AvailabilitySloProperty{
+//   		Target: jsii.Number(123),
+//   	},
+//   	DataRecovery: &DataRecoveryTargetsProperty{
+//   		TimeBetweenBackupsInMinutes: jsii.Number(123),
+//   	},
+//   	Description: jsii.String("description"),
+//   	KmsKeyId: jsii.String("kmsKeyId"),
+//   	MultiAz: &MultiAzTargetsProperty{
+//   		DisasterRecoveryApproach: jsii.String("disasterRecoveryApproach"),
+//   		RpoInMinutes: jsii.Number(123),
+//   		RtoInMinutes: jsii.Number(123),
+//   	},
+//   	MultiRegion: &MultiRegionTargetsProperty{
+//   		DisasterRecoveryApproach: jsii.String("disasterRecoveryApproach"),
+//   		RpoInMinutes: jsii.Number(123),
+//   		RtoInMinutes: jsii.Number(123),
+//   	},
+//   	Name: jsii.String("name"),
+//   	SharingEnabled: jsii.Boolean(false),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-resiliencehubv2-policy.html
 //

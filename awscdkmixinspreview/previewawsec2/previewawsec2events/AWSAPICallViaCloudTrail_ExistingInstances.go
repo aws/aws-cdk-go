@@ -6,15 +6,28 @@ package previewawsec2events
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as ec2_events } from '@aws-cdk/mixins-preview/aws-ec2';
-//   const existingInstances: ec2_events.AWSAPICallViaCloudTrail.ExistingInstances = {
-//     availabilityZone: ['availabilityZone'],
-//     count: ['count'],
-//     instanceType: ['instanceType'],
-//     marketOption: ['marketOption'],
-//     operatingSystem: ['operatingSystem'],
-//     tag: ['tag'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   existingInstances := &ExistingInstances{
+//   	AvailabilityZone: &[]*string{
+//   		jsii.String("availabilityZone"),
+//   	},
+//   	Count: &[]*string{
+//   		jsii.String("count"),
+//   	},
+//   	InstanceType: &[]*string{
+//   		jsii.String("instanceType"),
+//   	},
+//   	MarketOption: &[]*string{
+//   		jsii.String("marketOption"),
+//   	},
+//   	OperatingSystem: &[]*string{
+//   		jsii.String("operatingSystem"),
+//   	},
+//   	Tag: &[]*string{
+//   		jsii.String("tag"),
+//   	},
+//   }
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_ExistingInstances struct {

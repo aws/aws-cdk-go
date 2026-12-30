@@ -6,11 +6,12 @@ package awssecurityhub
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_securityhub as securityhub } from '@aws-cdk/cfn-property-mixins';
-//   const relatedFindingProperty: securityhub.CfnAutomationRulePropsMixin.RelatedFindingProperty = {
-//     id: 'id',
-//     productArn: 'productArn',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   relatedFindingProperty := &RelatedFindingProperty{
+//   	Id: jsii.String("id"),
+//   	ProductArn: jsii.String("productArn"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-securityhub-automationrule-relatedfinding.html
 //

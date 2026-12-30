@@ -6,12 +6,13 @@ package awsroute53recoverycontrol
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_route53recoverycontrol as route53recoverycontrol } from '@aws-cdk/cfn-property-mixins';
-//   const cfnRoutingControlMixinProps: route53recoverycontrol.CfnRoutingControlMixinProps = {
-//     clusterArn: 'clusterArn',
-//     controlPanelArn: 'controlPanelArn',
-//     name: 'name',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnRoutingControlMixinProps := &CfnRoutingControlMixinProps{
+//   	ClusterArn: jsii.String("clusterArn"),
+//   	ControlPanelArn: jsii.String("controlPanelArn"),
+//   	Name: jsii.String("name"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-route53recoverycontrol-routingcontrol.html
 //

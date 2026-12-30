@@ -6,18 +6,31 @@ package previewawsbatchevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as batch_events } from '@aws-cdk/mixins-preview/aws-batch';
-//   const requestParameters: batch_events.AWSAPICallViaCloudTrail.RequestParameters = {
-//     containerOverrides: {
-//       environment: [{
-//         name: ['name'],
-//         value: ['value'],
-//       }],
-//     },
-//     jobDefinition: ['jobDefinition'],
-//     jobName: ['jobName'],
-//     jobQueue: ['jobQueue'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   requestParameters := &RequestParameters{
+//   	ContainerOverrides: &ContainerOverrides{
+//   		Environment: &[]ContainerOverridesItem{
+//   			&ContainerOverridesItem{
+//   				Name: &[]*string{
+//   					jsii.String("name"),
+//   				},
+//   				Value: &[]*string{
+//   					jsii.String("value"),
+//   				},
+//   			},
+//   		},
+//   	},
+//   	JobDefinition: &[]*string{
+//   		jsii.String("jobDefinition"),
+//   	},
+//   	JobName: &[]*string{
+//   		jsii.String("jobName"),
+//   	},
+//   	JobQueue: &[]*string{
+//   		jsii.String("jobQueue"),
+//   	},
+//   }
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_RequestParameters struct {

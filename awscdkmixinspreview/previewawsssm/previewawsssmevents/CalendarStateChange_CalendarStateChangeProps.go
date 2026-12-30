@@ -9,17 +9,30 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as ssm_events } from '@aws-cdk/mixins-preview/aws-ssm';
-//   const calendarStateChangeProps: ssm_events.CalendarStateChange.CalendarStateChangeProps = {
-//     atTime: ['atTime'],
-//     eventMetadata: {
-//       region: ['region'],
-//       resources: ['resources'],
-//       version: ['version'],
-//     },
-//     nextTransitionTime: ['nextTransitionTime'],
-//     state: ['state'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   calendarStateChangeProps := &CalendarStateChangeProps{
+//   	AtTime: &[]*string{
+//   		jsii.String("atTime"),
+//   	},
+//   	EventMetadata: &AWSEventMetadataProps{
+//   		Region: &[]*string{
+//   			jsii.String("region"),
+//   		},
+//   		Resources: &[]*string{
+//   			jsii.String("resources"),
+//   		},
+//   		Version: &[]*string{
+//   			jsii.String("version"),
+//   		},
+//   	},
+//   	NextTransitionTime: &[]*string{
+//   		jsii.String("nextTransitionTime"),
+//   	},
+//   	State: &[]*string{
+//   		jsii.String("state"),
+//   	},
+//   }
 //
 // Experimental.
 type CalendarStateChange_CalendarStateChangeProps struct {

@@ -6,19 +6,40 @@ package previewawsiotanalyticsevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as iotanalytics_events } from '@aws-cdk/mixins-preview/aws-iotanalytics';
-//   const requestParametersItem: iotanalytics_events.AWSAPICallViaCloudTrail.RequestParametersItem = {
-//     address: ['address'],
-//     bigEndian: ['bigEndian'],
-//     capacity: ['capacity'],
-//     hb: [123],
-//     isReadOnly: ['isReadOnly'],
-//     limit: ['limit'],
-//     mark: ['mark'],
-//     nativeByteOrder: ['nativeByteOrder'],
-//     offset: ['offset'],
-//     position: ['position'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   requestParametersItem := &RequestParametersItem{
+//   	Address: &[]*string{
+//   		jsii.String("address"),
+//   	},
+//   	BigEndian: &[]*string{
+//   		jsii.String("bigEndian"),
+//   	},
+//   	Capacity: &[]*string{
+//   		jsii.String("capacity"),
+//   	},
+//   	Hb: &[]*f64{
+//   		jsii.Number(123),
+//   	},
+//   	IsReadOnly: &[]*string{
+//   		jsii.String("isReadOnly"),
+//   	},
+//   	Limit: &[]*string{
+//   		jsii.String("limit"),
+//   	},
+//   	Mark: &[]*string{
+//   		jsii.String("mark"),
+//   	},
+//   	NativeByteOrder: &[]*string{
+//   		jsii.String("nativeByteOrder"),
+//   	},
+//   	Offset: &[]*string{
+//   		jsii.String("offset"),
+//   	},
+//   	Position: &[]*string{
+//   		jsii.String("position"),
+//   	},
+//   }
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_RequestParametersItem struct {

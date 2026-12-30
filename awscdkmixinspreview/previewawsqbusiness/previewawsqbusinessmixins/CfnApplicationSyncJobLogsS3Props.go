@@ -7,15 +7,18 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { mixins as qbusiness_mixins } from '@aws-cdk/mixins-preview/aws-qbusiness';
-//   import { aws_kms as interfaces_kms } from 'aws-cdk-lib/interfaces';
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//   import "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const keyRef: interfaces_kms.IKeyRef;
-//   const cfnApplicationSyncJobLogsS3Props: qbusiness_mixins.CfnApplicationSyncJobLogsS3Props = {
-//     encryptionKey: keyRef,
-//     outputFormat: qbusiness_mixins.CfnApplicationSyncJobLogsOutputFormat.S3.PLAIN,
-//     recordFields: [qbusiness_mixins.CfnApplicationSyncJobLogsRecordFields.TIMESTAMP],
-//   };
+//   var keyRef IKeyRef
+//
+//   cfnApplicationSyncJobLogsS3Props := &CfnApplicationSyncJobLogsS3Props{
+//   	EncryptionKey: keyRef,
+//   	OutputFormat: awscdkmixinspreview.Mixins.CfnApplicationSyncJobLogsOutputFormat.S3_PLAIN,
+//   	RecordFields: &[]CfnApplicationSyncJobLogsRecordFields{
+//   		awscdkmixinspreview.*Mixins.CfnApplicationSyncJobLogsRecordFields_TIMESTAMP,
+//   	},
+//   }
 //
 // Experimental.
 type CfnApplicationSyncJobLogsS3Props struct {

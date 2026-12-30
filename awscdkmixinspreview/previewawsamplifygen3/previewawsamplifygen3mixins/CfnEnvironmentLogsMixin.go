@@ -17,11 +17,12 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_logs as logs } from '@aws-cdk/mixins-preview';
-//   import { mixins as amplifygen3_mixins } from '@aws-cdk/mixins-preview/aws-amplifygen3';
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
-//   declare const logsDelivery: logs.ILogsDelivery;
-//   const cfnEnvironmentLogsMixin = new amplifygen3_mixins.CfnEnvironmentLogsMixin('logType', logsDelivery);
+//   var logsDelivery ILogsDelivery
+//
+//   cfnEnvironmentLogsMixin := awscdkmixinspreview.Mixins.NewCfnEnvironmentLogsMixin(jsii.String("logType"), logsDelivery)
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-amplifygen3-environment.html
 //

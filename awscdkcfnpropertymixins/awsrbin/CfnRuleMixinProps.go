@@ -9,32 +9,39 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_rbin as rbin } from '@aws-cdk/cfn-property-mixins';
-//   const cfnRuleMixinProps: rbin.CfnRuleMixinProps = {
-//     description: 'description',
-//     excludeResourceTags: [{
-//       resourceTagKey: 'resourceTagKey',
-//       resourceTagValue: 'resourceTagValue',
-//     }],
-//     lockConfiguration: {
-//       unlockDelayUnit: 'unlockDelayUnit',
-//       unlockDelayValue: 123,
-//     },
-//     resourceTags: [{
-//       resourceTagKey: 'resourceTagKey',
-//       resourceTagValue: 'resourceTagValue',
-//     }],
-//     resourceType: 'resourceType',
-//     retentionPeriod: {
-//       retentionPeriodUnit: 'retentionPeriodUnit',
-//       retentionPeriodValue: 123,
-//     },
-//     status: 'status',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnRuleMixinProps := &CfnRuleMixinProps{
+//   	Description: jsii.String("description"),
+//   	ExcludeResourceTags: &[]interface{}{
+//   		&ResourceTagProperty{
+//   			ResourceTagKey: jsii.String("resourceTagKey"),
+//   			ResourceTagValue: jsii.String("resourceTagValue"),
+//   		},
+//   	},
+//   	LockConfiguration: &UnlockDelayProperty{
+//   		UnlockDelayUnit: jsii.String("unlockDelayUnit"),
+//   		UnlockDelayValue: jsii.Number(123),
+//   	},
+//   	ResourceTags: &[]interface{}{
+//   		&ResourceTagProperty{
+//   			ResourceTagKey: jsii.String("resourceTagKey"),
+//   			ResourceTagValue: jsii.String("resourceTagValue"),
+//   		},
+//   	},
+//   	ResourceType: jsii.String("resourceType"),
+//   	RetentionPeriod: &RetentionPeriodProperty{
+//   		RetentionPeriodUnit: jsii.String("retentionPeriodUnit"),
+//   		RetentionPeriodValue: jsii.Number(123),
+//   	},
+//   	Status: jsii.String("status"),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-rbin-rule.html
 //

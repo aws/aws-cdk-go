@@ -6,10 +6,11 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
-//   const ebsStorageSettingsProperty: sagemaker.CfnSpacePropsMixin.EbsStorageSettingsProperty = {
-//     ebsVolumeSizeInGb: 123,
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   ebsStorageSettingsProperty := &EbsStorageSettingsProperty{
+//   	EbsVolumeSizeInGb: jsii.Number(123),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-space-ebsstoragesettings.html
 //

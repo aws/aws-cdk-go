@@ -9,26 +9,49 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as s3_events } from '@aws-cdk/mixins-preview/aws-s3';
-//   const objectTagsDeletedProps: s3_events.ObjectTagsDeleted.ObjectTagsDeletedProps = {
-//     bucket: {
-//       name: ['name'],
-//     },
-//     eventMetadata: {
-//       region: ['region'],
-//       resources: ['resources'],
-//       version: ['version'],
-//     },
-//     object: {
-//       etag: ['etag'],
-//       key: ['key'],
-//       versionId: ['versionId'],
-//     },
-//     requester: ['requester'],
-//     requestId: ['requestId'],
-//     sourceIpAddress: ['sourceIpAddress'],
-//     version: ['version'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   objectTagsDeletedProps := &ObjectTagsDeletedProps{
+//   	Bucket: &Bucket{
+//   		Name: &[]*string{
+//   			jsii.String("name"),
+//   		},
+//   	},
+//   	EventMetadata: &AWSEventMetadataProps{
+//   		Region: &[]*string{
+//   			jsii.String("region"),
+//   		},
+//   		Resources: &[]*string{
+//   			jsii.String("resources"),
+//   		},
+//   		Version: &[]*string{
+//   			jsii.String("version"),
+//   		},
+//   	},
+//   	Object: &ObjectType{
+//   		Etag: &[]*string{
+//   			jsii.String("etag"),
+//   		},
+//   		Key: &[]*string{
+//   			jsii.String("key"),
+//   		},
+//   		VersionId: &[]*string{
+//   			jsii.String("versionId"),
+//   		},
+//   	},
+//   	Requester: &[]*string{
+//   		jsii.String("requester"),
+//   	},
+//   	RequestId: &[]*string{
+//   		jsii.String("requestId"),
+//   	},
+//   	SourceIpAddress: &[]*string{
+//   		jsii.String("sourceIpAddress"),
+//   	},
+//   	Version: &[]*string{
+//   		jsii.String("version"),
+//   	},
+//   }
 //
 // Experimental.
 type ObjectTagsDeleted_ObjectTagsDeletedProps struct {

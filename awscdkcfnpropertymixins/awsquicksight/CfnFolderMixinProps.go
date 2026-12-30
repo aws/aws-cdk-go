@@ -9,23 +9,30 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
-//   const cfnFolderMixinProps: quicksight.CfnFolderMixinProps = {
-//     awsAccountId: 'awsAccountId',
-//     folderId: 'folderId',
-//     folderType: 'folderType',
-//     name: 'name',
-//     parentFolderArn: 'parentFolderArn',
-//     permissions: [{
-//       actions: ['actions'],
-//       principal: 'principal',
-//     }],
-//     sharingModel: 'sharingModel',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnFolderMixinProps := &CfnFolderMixinProps{
+//   	AwsAccountId: jsii.String("awsAccountId"),
+//   	FolderId: jsii.String("folderId"),
+//   	FolderType: jsii.String("folderType"),
+//   	Name: jsii.String("name"),
+//   	ParentFolderArn: jsii.String("parentFolderArn"),
+//   	Permissions: &[]interface{}{
+//   		&ResourcePermissionProperty{
+//   			Actions: &[]*string{
+//   				jsii.String("actions"),
+//   			},
+//   			Principal: jsii.String("principal"),
+//   		},
+//   	},
+//   	SharingModel: jsii.String("sharingModel"),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-quicksight-folder.html
 //

@@ -6,10 +6,11 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
-//   const alarmDetailsProperty: sagemaker.CfnClusterPropsMixin.AlarmDetailsProperty = {
-//     alarmName: 'alarmName',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   alarmDetailsProperty := &AlarmDetailsProperty{
+//   	AlarmName: jsii.String("alarmName"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-cluster-alarmdetails.html
 //

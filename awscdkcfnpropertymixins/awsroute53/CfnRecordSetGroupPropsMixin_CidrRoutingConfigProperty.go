@@ -8,11 +8,12 @@ package awsroute53
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_route53 as route53 } from '@aws-cdk/cfn-property-mixins';
-//   const cidrRoutingConfigProperty: route53.CfnRecordSetGroupPropsMixin.CidrRoutingConfigProperty = {
-//     collectionId: 'collectionId',
-//     locationName: 'locationName',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cidrRoutingConfigProperty := &CidrRoutingConfigProperty{
+//   	CollectionId: jsii.String("collectionId"),
+//   	LocationName: jsii.String("locationName"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-route53-recordsetgroup-cidrroutingconfig.html
 //

@@ -6,11 +6,12 @@ package awsrds
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_rds as rds } from '@aws-cdk/cfn-property-mixins';
-//   const dBClusterRoleProperty: rds.CfnDBClusterPropsMixin.DBClusterRoleProperty = {
-//     featureName: 'featureName',
-//     roleArn: 'roleArn',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   dBClusterRoleProperty := &DBClusterRoleProperty{
+//   	FeatureName: jsii.String("featureName"),
+//   	RoleArn: jsii.String("roleArn"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-rds-dbcluster-dbclusterrole.html
 //

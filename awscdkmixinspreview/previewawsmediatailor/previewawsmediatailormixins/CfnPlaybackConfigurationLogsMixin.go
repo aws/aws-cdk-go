@@ -15,11 +15,12 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_logs as logs } from '@aws-cdk/mixins-preview';
-//   import { mixins as mediatailor_mixins } from '@aws-cdk/mixins-preview/aws-mediatailor';
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
-//   declare const logsDelivery: logs.ILogsDelivery;
-//   const cfnPlaybackConfigurationLogsMixin = new mediatailor_mixins.CfnPlaybackConfigurationLogsMixin('logType', logsDelivery);
+//   var logsDelivery ILogsDelivery
+//
+//   cfnPlaybackConfigurationLogsMixin := awscdkmixinspreview.Mixins.NewCfnPlaybackConfigurationLogsMixin(jsii.String("logType"), logsDelivery)
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-mediatailor-playbackconfiguration.html
 //

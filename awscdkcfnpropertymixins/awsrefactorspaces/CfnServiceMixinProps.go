@@ -9,26 +9,29 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_refactorspaces as refactorspaces } from '@aws-cdk/cfn-property-mixins';
-//   const cfnServiceMixinProps: refactorspaces.CfnServiceMixinProps = {
-//     applicationIdentifier: 'applicationIdentifier',
-//     description: 'description',
-//     endpointType: 'endpointType',
-//     environmentIdentifier: 'environmentIdentifier',
-//     lambdaEndpoint: {
-//       arn: 'arn',
-//     },
-//     name: 'name',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//     urlEndpoint: {
-//       healthUrl: 'healthUrl',
-//       url: 'url',
-//     },
-//     vpcId: 'vpcId',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnServiceMixinProps := &CfnServiceMixinProps{
+//   	ApplicationIdentifier: jsii.String("applicationIdentifier"),
+//   	Description: jsii.String("description"),
+//   	EndpointType: jsii.String("endpointType"),
+//   	EnvironmentIdentifier: jsii.String("environmentIdentifier"),
+//   	LambdaEndpoint: &LambdaEndpointInputProperty{
+//   		Arn: jsii.String("arn"),
+//   	},
+//   	Name: jsii.String("name"),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	UrlEndpoint: &UrlEndpointInputProperty{
+//   		HealthUrl: jsii.String("healthUrl"),
+//   		Url: jsii.String("url"),
+//   	},
+//   	VpcId: jsii.String("vpcId"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-refactorspaces-service.html
 //

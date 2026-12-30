@@ -6,13 +6,20 @@ package previewawsbatchevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as batch_events } from '@aws-cdk/mixins-preview/aws-batch';
-//   const containerOverrides: batch_events.AWSAPICallViaCloudTrail.ContainerOverrides = {
-//     environment: [{
-//       name: ['name'],
-//       value: ['value'],
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   containerOverrides := &ContainerOverrides{
+//   	Environment: &[]ContainerOverridesItem{
+//   		&ContainerOverridesItem{
+//   			Name: &[]*string{
+//   				jsii.String("name"),
+//   			},
+//   			Value: &[]*string{
+//   				jsii.String("value"),
+//   			},
+//   		},
+//   	},
+//   }
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_ContainerOverrides struct {

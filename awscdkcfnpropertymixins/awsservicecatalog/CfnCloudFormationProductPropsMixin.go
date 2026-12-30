@@ -15,47 +15,52 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_servicecatalog as servicecatalog } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const info: any;
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnCloudFormationProductPropsMixin = new servicecatalog.CfnCloudFormationProductPropsMixin({
-//     acceptLanguage: 'acceptLanguage',
-//     description: 'description',
-//     distributor: 'distributor',
-//     name: 'name',
-//     owner: 'owner',
-//     productType: 'productType',
-//     provisioningArtifactParameters: [{
-//       description: 'description',
-//       disableTemplateValidation: false,
-//       info: info,
-//       name: 'name',
-//       type: 'type',
-//     }],
-//     replaceProvisioningArtifacts: false,
-//     sourceConnection: {
-//       connectionParameters: {
-//         codeStar: {
-//           artifactPath: 'artifactPath',
-//           branch: 'branch',
-//           connectionArn: 'connectionArn',
-//           repository: 'repository',
-//         },
-//       },
-//       type: 'type',
-//     },
-//     supportDescription: 'supportDescription',
-//     supportEmail: 'supportEmail',
-//     supportUrl: 'supportUrl',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var info interface{}
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnCloudFormationProductPropsMixin := awscdkcfnpropertymixins.Aws_servicecatalog.NewCfnCloudFormationProductPropsMixin(&CfnCloudFormationProductMixinProps{
+//   	AcceptLanguage: jsii.String("acceptLanguage"),
+//   	Description: jsii.String("description"),
+//   	Distributor: jsii.String("distributor"),
+//   	Name: jsii.String("name"),
+//   	Owner: jsii.String("owner"),
+//   	ProductType: jsii.String("productType"),
+//   	ProvisioningArtifactParameters: &[]interface{}{
+//   		&ProvisioningArtifactPropertiesProperty{
+//   			Description: jsii.String("description"),
+//   			DisableTemplateValidation: jsii.Boolean(false),
+//   			Info: info,
+//   			Name: jsii.String("name"),
+//   			Type: jsii.String("type"),
+//   		},
+//   	},
+//   	ReplaceProvisioningArtifacts: jsii.Boolean(false),
+//   	SourceConnection: &SourceConnectionProperty{
+//   		ConnectionParameters: &ConnectionParametersProperty{
+//   			CodeStar: &CodeStarParametersProperty{
+//   				ArtifactPath: jsii.String("artifactPath"),
+//   				Branch: jsii.String("branch"),
+//   				ConnectionArn: jsii.String("connectionArn"),
+//   				Repository: jsii.String("repository"),
+//   			},
+//   		},
+//   		Type: jsii.String("type"),
+//   	},
+//   	SupportDescription: jsii.String("supportDescription"),
+//   	SupportEmail: jsii.String("supportEmail"),
+//   	SupportUrl: jsii.String("supportUrl"),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-servicecatalog-cloudformationproduct.html
 //

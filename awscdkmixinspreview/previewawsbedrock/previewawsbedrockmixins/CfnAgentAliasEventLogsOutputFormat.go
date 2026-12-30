@@ -10,8 +10,9 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { mixins as bedrock_mixins } from '@aws-cdk/mixins-preview/aws-bedrock';
-//   const cfnAgentAliasEventLogsOutputFormat = new bedrock_mixins.CfnAgentAliasEventLogsOutputFormat();
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   cfnAgentAliasEventLogsOutputFormat := awscdkmixinspreview.Mixins.NewCfnAgentAliasEventLogsOutputFormat()
 //
 // Experimental.
 type CfnAgentAliasEventLogsOutputFormat interface {

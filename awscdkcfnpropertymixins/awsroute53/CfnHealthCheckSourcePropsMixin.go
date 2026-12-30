@@ -19,26 +19,33 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_route53 as route53 } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnHealthCheckSourcePropsMixin = new route53.CfnHealthCheckSourcePropsMixin({
-//     healthCheckSourceConfig: {
-//       subnetConfigurationList: [{
-//         availabilityZoneId: 'availabilityZoneId',
-//         securityGroupIdList: ['securityGroupIdList'],
-//         subnetId: 'subnetId',
-//       }],
-//       vpcId: 'vpcId',
-//     },
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnHealthCheckSourcePropsMixin := awscdkcfnpropertymixins.Aws_route53.NewCfnHealthCheckSourcePropsMixin(&CfnHealthCheckSourceMixinProps{
+//   	HealthCheckSourceConfig: &HealthCheckSourceConfigProperty{
+//   		SubnetConfigurationList: &[]interface{}{
+//   			&SubnetConfigurationProperty{
+//   				AvailabilityZoneId: jsii.String("availabilityZoneId"),
+//   				SecurityGroupIdList: &[]*string{
+//   					jsii.String("securityGroupIdList"),
+//   				},
+//   				SubnetId: jsii.String("subnetId"),
+//   			},
+//   		},
+//   		VpcId: jsii.String("vpcId"),
+//   	},
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-route53-healthchecksource.html
 //

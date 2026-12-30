@@ -8,27 +8,28 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
-//   const dataLabelTypeProperty: quicksight.CfnDashboardPropsMixin.DataLabelTypeProperty = {
-//     dataPathLabelType: {
-//       fieldId: 'fieldId',
-//       fieldValue: 'fieldValue',
-//       visibility: 'visibility',
-//     },
-//     fieldLabelType: {
-//       fieldId: 'fieldId',
-//       visibility: 'visibility',
-//     },
-//     maximumLabelType: {
-//       visibility: 'visibility',
-//     },
-//     minimumLabelType: {
-//       visibility: 'visibility',
-//     },
-//     rangeEndsLabelType: {
-//       visibility: 'visibility',
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   dataLabelTypeProperty := &DataLabelTypeProperty{
+//   	DataPathLabelType: &DataPathLabelTypeProperty{
+//   		FieldId: jsii.String("fieldId"),
+//   		FieldValue: jsii.String("fieldValue"),
+//   		Visibility: jsii.String("visibility"),
+//   	},
+//   	FieldLabelType: &FieldLabelTypeProperty{
+//   		FieldId: jsii.String("fieldId"),
+//   		Visibility: jsii.String("visibility"),
+//   	},
+//   	MaximumLabelType: &MaximumLabelTypeProperty{
+//   		Visibility: jsii.String("visibility"),
+//   	},
+//   	MinimumLabelType: &MinimumLabelTypeProperty{
+//   		Visibility: jsii.String("visibility"),
+//   	},
+//   	RangeEndsLabelType: &RangeEndsLabelTypeProperty{
+//   		Visibility: jsii.String("visibility"),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-dashboard-datalabeltype.html
 //

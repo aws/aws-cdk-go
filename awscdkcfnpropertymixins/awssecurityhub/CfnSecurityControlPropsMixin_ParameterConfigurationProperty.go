@@ -6,20 +6,27 @@ package awssecurityhub
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_securityhub as securityhub } from '@aws-cdk/cfn-property-mixins';
-//   const parameterConfigurationProperty: securityhub.CfnSecurityControlPropsMixin.ParameterConfigurationProperty = {
-//     value: {
-//       boolean: false,
-//       double: 123,
-//       enum: 'enum',
-//       enumList: ['enumList'],
-//       integer: 123,
-//       integerList: [123],
-//       string: 'string',
-//       stringList: ['stringList'],
-//     },
-//     valueType: 'valueType',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   parameterConfigurationProperty := &ParameterConfigurationProperty{
+//   	Value: &ParameterValueProperty{
+//   		Boolean: jsii.Boolean(false),
+//   		Double: jsii.Number(123),
+//   		Enum: jsii.String("enum"),
+//   		EnumList: &[]*string{
+//   			jsii.String("enumList"),
+//   		},
+//   		Integer: jsii.Number(123),
+//   		IntegerList: &[]interface{}{
+//   			jsii.Number(123),
+//   		},
+//   		String: jsii.String("string"),
+//   		StringList: &[]*string{
+//   			jsii.String("stringList"),
+//   		},
+//   	},
+//   	ValueType: jsii.String("valueType"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-securityhub-securitycontrol-parameterconfiguration.html
 //

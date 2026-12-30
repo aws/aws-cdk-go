@@ -6,16 +6,17 @@ package awssecurityhub
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_securityhub as securityhub } from '@aws-cdk/cfn-property-mixins';
-//   const cfnHubV2MixinProps: securityhub.CfnHubV2MixinProps = {
-//     networkScanning: {
-//       status: 'status',
-//     },
-//     securityHubPlan: 'securityHubPlan',
-//     tags: {
-//       tagsKey: 'tags',
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnHubV2MixinProps := &CfnHubV2MixinProps{
+//   	NetworkScanning: &NetworkScanningProperty{
+//   		Status: jsii.String("status"),
+//   	},
+//   	SecurityHubPlan: jsii.String("securityHubPlan"),
+//   	Tags: map[string]*string{
+//   		"tagsKey": jsii.String("tags"),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-securityhub-hubv2.html
 //

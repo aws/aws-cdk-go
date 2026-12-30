@@ -8,11 +8,12 @@ package awssso
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sso as sso } from '@aws-cdk/cfn-property-mixins';
-//   const customerManagedPolicyReferenceProperty: sso.CfnPermissionSetPropsMixin.CustomerManagedPolicyReferenceProperty = {
-//     name: 'name',
-//     path: 'path',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   customerManagedPolicyReferenceProperty := &CustomerManagedPolicyReferenceProperty{
+//   	Name: jsii.String("name"),
+//   	Path: jsii.String("path"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sso-permissionset-customermanagedpolicyreference.html
 //

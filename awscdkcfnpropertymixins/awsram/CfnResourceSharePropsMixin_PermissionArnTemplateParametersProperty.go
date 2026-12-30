@@ -6,14 +6,19 @@ package awsram
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_ram as ram } from '@aws-cdk/cfn-property-mixins';
-//   const permissionArnTemplateParametersProperty: ram.CfnResourceSharePropsMixin.PermissionArnTemplateParametersProperty = {
-//     permissionArn: 'permissionArn',
-//     permissionTemplateParameters: [{
-//       name: 'name',
-//       values: ['values'],
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   permissionArnTemplateParametersProperty := &PermissionArnTemplateParametersProperty{
+//   	PermissionArn: jsii.String("permissionArn"),
+//   	PermissionTemplateParameters: &[]interface{}{
+//   		&PermissionTemplateParameterProperty{
+//   			Name: jsii.String("name"),
+//   			Values: &[]*string{
+//   				jsii.String("values"),
+//   			},
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ram-resourceshare-permissionarntemplateparameters.html
 //

@@ -9,18 +9,23 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_transcribe as transcribe } from '@aws-cdk/cfn-property-mixins';
-//   const cfnVocabularyFilterMixinProps: transcribe.CfnVocabularyFilterMixinProps = {
-//     dataAccessRoleArn: 'dataAccessRoleArn',
-//     languageCode: 'languageCode',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//     vocabularyFilterFileUri: 'vocabularyFilterFileUri',
-//     vocabularyFilterName: 'vocabularyFilterName',
-//     words: ['words'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnVocabularyFilterMixinProps := &CfnVocabularyFilterMixinProps{
+//   	DataAccessRoleArn: jsii.String("dataAccessRoleArn"),
+//   	LanguageCode: jsii.String("languageCode"),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	VocabularyFilterFileUri: jsii.String("vocabularyFilterFileUri"),
+//   	VocabularyFilterName: jsii.String("vocabularyFilterName"),
+//   	Words: &[]*string{
+//   		jsii.String("words"),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-transcribe-vocabularyfilter.html
 //

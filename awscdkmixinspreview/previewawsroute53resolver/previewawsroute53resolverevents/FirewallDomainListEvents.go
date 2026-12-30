@@ -13,11 +13,12 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as route53resolver_events } from '@aws-cdk/mixins-preview/aws-route53resolver';
-//   import { aws_route53resolver as interfaces_route53resolver } from 'aws-cdk-lib/interfaces';
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//   import "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const firewallDomainListRef: interfaces_route53resolver.IFirewallDomainListRef;
-//   const firewallDomainListEvents = route53resolver_events.FirewallDomainListEvents.fromFirewallDomainList(firewallDomainListRef);
+//   var firewallDomainListRef IFirewallDomainListRef
+//
+//   firewallDomainListEvents := awscdkmixinspreview.Events.FirewallDomainListEvents_FromFirewallDomainList(firewallDomainListRef)
 //
 // Experimental.
 type FirewallDomainListEvents interface {

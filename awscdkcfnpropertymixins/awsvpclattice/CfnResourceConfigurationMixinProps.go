@@ -9,35 +9,42 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_vpclattice as vpclattice } from '@aws-cdk/cfn-property-mixins';
-//   const cfnResourceConfigurationMixinProps: vpclattice.CfnResourceConfigurationMixinProps = {
-//     allowAssociationToSharableServiceNetwork: false,
-//     customDomainName: 'customDomainName',
-//     domainVerificationId: 'domainVerificationId',
-//     groupDomain: 'groupDomain',
-//     name: 'name',
-//     portRanges: ['portRanges'],
-//     protocolType: 'protocolType',
-//     resourceConfigurationAuthType: 'resourceConfigurationAuthType',
-//     resourceConfigurationDefinition: {
-//       arnResource: 'arnResource',
-//       cidrResource: {
-//         cidrRanges: ['cidrRanges'],
-//       },
-//       dnsResource: {
-//         domainName: 'domainName',
-//         ipAddressType: 'ipAddressType',
-//       },
-//       ipResource: 'ipResource',
-//     },
-//     resourceConfigurationGroupId: 'resourceConfigurationGroupId',
-//     resourceConfigurationType: 'resourceConfigurationType',
-//     resourceGatewayId: 'resourceGatewayId',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnResourceConfigurationMixinProps := &CfnResourceConfigurationMixinProps{
+//   	AllowAssociationToSharableServiceNetwork: jsii.Boolean(false),
+//   	CustomDomainName: jsii.String("customDomainName"),
+//   	DomainVerificationId: jsii.String("domainVerificationId"),
+//   	GroupDomain: jsii.String("groupDomain"),
+//   	Name: jsii.String("name"),
+//   	PortRanges: &[]*string{
+//   		jsii.String("portRanges"),
+//   	},
+//   	ProtocolType: jsii.String("protocolType"),
+//   	ResourceConfigurationAuthType: jsii.String("resourceConfigurationAuthType"),
+//   	ResourceConfigurationDefinition: &ResourceConfigurationDefinitionProperty{
+//   		ArnResource: jsii.String("arnResource"),
+//   		CidrResource: &CidrResourceProperty{
+//   			CidrRanges: &[]*string{
+//   				jsii.String("cidrRanges"),
+//   			},
+//   		},
+//   		DnsResource: &DnsResourceProperty{
+//   			DomainName: jsii.String("domainName"),
+//   			IpAddressType: jsii.String("ipAddressType"),
+//   		},
+//   		IpResource: jsii.String("ipResource"),
+//   	},
+//   	ResourceConfigurationGroupId: jsii.String("resourceConfigurationGroupId"),
+//   	ResourceConfigurationType: jsii.String("resourceConfigurationType"),
+//   	ResourceGatewayId: jsii.String("resourceGatewayId"),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-vpclattice-resourceconfiguration.html
 //

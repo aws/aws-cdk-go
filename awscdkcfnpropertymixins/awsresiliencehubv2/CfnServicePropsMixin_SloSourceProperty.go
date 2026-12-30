@@ -4,11 +4,12 @@ package awsresiliencehubv2
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_resiliencehubv2 as resiliencehubv2 } from '@aws-cdk/cfn-property-mixins';
-//   const sloSourceProperty: resiliencehubv2.CfnServicePropsMixin.SloSourceProperty = {
-//     policyName: 'policyName',
-//     value: 123,
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   sloSourceProperty := &SloSourceProperty{
+//   	PolicyName: jsii.String("policyName"),
+//   	Value: jsii.Number(123),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-resiliencehubv2-service-slosource.html
 //

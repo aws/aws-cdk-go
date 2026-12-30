@@ -8,11 +8,12 @@ package awssecuritylake
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_securitylake as securitylake } from '@aws-cdk/cfn-property-mixins';
-//   const transitionsProperty: securitylake.CfnDataLakePropsMixin.TransitionsProperty = {
-//     days: 123,
-//     storageClass: 'storageClass',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   transitionsProperty := &TransitionsProperty{
+//   	Days: jsii.Number(123),
+//   	StorageClass: jsii.String("storageClass"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-securitylake-datalake-transitions.html
 //

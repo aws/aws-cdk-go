@@ -8,13 +8,16 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
-//   const redshiftIAMParametersProperty: quicksight.CfnDataSourcePropsMixin.RedshiftIAMParametersProperty = {
-//     autoCreateDatabaseUser: false,
-//     databaseGroups: ['databaseGroups'],
-//     databaseUser: 'databaseUser',
-//     roleArn: 'roleArn',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   redshiftIAMParametersProperty := &RedshiftIAMParametersProperty{
+//   	AutoCreateDatabaseUser: jsii.Boolean(false),
+//   	DatabaseGroups: &[]*string{
+//   		jsii.String("databaseGroups"),
+//   	},
+//   	DatabaseUser: jsii.String("databaseUser"),
+//   	RoleArn: jsii.String("roleArn"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-datasource-redshiftiamparameters.html
 //

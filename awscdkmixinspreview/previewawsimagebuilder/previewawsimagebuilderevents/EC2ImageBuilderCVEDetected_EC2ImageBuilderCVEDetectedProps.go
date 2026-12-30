@@ -9,21 +9,38 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as imagebuilder_events } from '@aws-cdk/mixins-preview/aws-imagebuilder';
-//   const eC2ImageBuilderCVEDetectedProps: imagebuilder_events.EC2ImageBuilderCVEDetected.EC2ImageBuilderCVEDetectedProps = {
-//     eventMetadata: {
-//       region: ['region'],
-//       resources: ['resources'],
-//       version: ['version'],
-//     },
-//     findingSeverityCounts: {
-//       all: ['all'],
-//       critical: ['critical'],
-//       high: ['high'],
-//       medium: ['medium'],
-//     },
-//     resourceId: ['resourceId'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   eC2ImageBuilderCVEDetectedProps := &EC2ImageBuilderCVEDetectedProps{
+//   	EventMetadata: &AWSEventMetadataProps{
+//   		Region: &[]*string{
+//   			jsii.String("region"),
+//   		},
+//   		Resources: &[]*string{
+//   			jsii.String("resources"),
+//   		},
+//   		Version: &[]*string{
+//   			jsii.String("version"),
+//   		},
+//   	},
+//   	FindingSeverityCounts: &FindingSeverityCounts{
+//   		All: &[]*string{
+//   			jsii.String("all"),
+//   		},
+//   		Critical: &[]*string{
+//   			jsii.String("critical"),
+//   		},
+//   		High: &[]*string{
+//   			jsii.String("high"),
+//   		},
+//   		Medium: &[]*string{
+//   			jsii.String("medium"),
+//   		},
+//   	},
+//   	ResourceId: &[]*string{
+//   		jsii.String("resourceId"),
+//   	},
+//   }
 //
 // Experimental.
 type EC2ImageBuilderCVEDetected_EC2ImageBuilderCVEDetectedProps struct {

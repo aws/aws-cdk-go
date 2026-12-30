@@ -6,175 +6,392 @@ package previewawsguarddutyevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as guardduty_events } from '@aws-cdk/mixins-preview/aws-guardduty';
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
-//   declare const ipv6Addresses: any;
-//   const resource: guardduty_events.GuardDutyFinding.Resource = {
-//     accessKeyDetails: {
-//       accessKeyId: ['accessKeyId'],
-//       principalId: ['principalId'],
-//       userName: ['userName'],
-//       userType: ['userType'],
-//     },
-//     containerDetails: {
-//       id: ['id'],
-//       image: ['image'],
-//       name: ['name'],
-//     },
-//     ebsVolumeDetails: {
-//       scannedVolumeDetails: [{
-//         deviceName: ['deviceName'],
-//         encryptionType: ['encryptionType'],
-//         kmsKeyArn: ['kmsKeyArn'],
-//         snapshotArn: ['snapshotArn'],
-//         volumeArn: ['volumeArn'],
-//         volumeSizeInGb: ['volumeSizeInGb'],
-//         volumeType: ['volumeType'],
-//       }],
-//       skippedVolumeDetails: ['skippedVolumeDetails'],
-//     },
-//     ecsClusterDetails: {
-//       arn: ['arn'],
-//       name: ['name'],
-//       status: ['status'],
-//       tags: [{
-//         key: ['key'],
-//         value: ['value'],
-//       }],
-//       taskDetails: {
-//         arn: ['arn'],
-//         containers: [{
-//           image: ['image'],
-//           name: ['name'],
-//         }],
-//         createdAt: ['createdAt'],
-//         definitionArn: ['definitionArn'],
-//         startedAt: ['startedAt'],
-//         startedBy: ['startedBy'],
-//         version: ['version'],
-//       },
-//     },
-//     eksClusterDetails: {
-//       arn: ['arn'],
-//       createdAt: ['createdAt'],
-//       name: ['name'],
-//       status: ['status'],
-//       tags: [{
-//         key: ['key'],
-//         value: ['value'],
-//       }],
-//       vpcId: ['vpcId'],
-//     },
-//     instanceDetails: {
-//       availabilityZone: ['availabilityZone'],
-//       iamInstanceProfile: {
-//         arn: ['arn'],
-//         id: ['id'],
-//       },
-//       imageDescription: ['imageDescription'],
-//       imageId: ['imageId'],
-//       instanceId: ['instanceId'],
-//       instanceState: ['instanceState'],
-//       instanceType: ['instanceType'],
-//       launchTime: ['launchTime'],
-//       networkInterfaces: [{
-//         ipv6Addresses: [ipv6Addresses],
-//         networkInterfaceId: ['networkInterfaceId'],
-//         privateDnsName: ['privateDnsName'],
-//         privateIpAddress: ['privateIpAddress'],
-//         privateIpAddresses: [{
-//           privateDnsName: ['privateDnsName'],
-//           privateIpAddress: ['privateIpAddress'],
-//         }],
-//         publicDnsName: ['publicDnsName'],
-//         publicIp: ['publicIp'],
-//         securityGroups: [{
-//           groupId: ['groupId'],
-//           groupName: ['groupName'],
-//         }],
-//         subnetId: ['subnetId'],
-//         vpcId: ['vpcId'],
-//       }],
-//       outpostArn: ['outpostArn'],
-//       platform: ['platform'],
-//       productCodes: [{
-//         productCodeId: ['productCodeId'],
-//         productCodeType: ['productCodeType'],
-//       }],
-//       tags: [{
-//         key: ['key'],
-//         value: ['value'],
-//       }],
-//     },
-//     kubernetesDetails: {
-//       kubernetesUserDetails: {
-//         groups: ['groups'],
-//         uid: ['uid'],
-//         username: ['username'],
-//       },
-//       kubernetesWorkloadDetails: {
-//         containers: [{
-//           image: ['image'],
-//           imagePrefix: ['imagePrefix'],
-//           name: ['name'],
-//           securityContext: {
-//             privileged: ['privileged'],
-//           },
-//         }],
-//         name: ['name'],
-//         namespace: ['namespace'],
-//         type: ['type'],
-//         uid: ['uid'],
-//       },
-//     },
-//     resourceType: ['resourceType'],
-//     s3BucketDetails: [{
-//       arn: ['arn'],
-//       createdAt: ['createdAt'],
-//       defaultServerSideEncryption: {
-//         encryptionType: ['encryptionType'],
-//         kmsMasterKeyArn: ['kmsMasterKeyArn'],
-//       },
-//       name: ['name'],
-//       owner: {
-//         id: ['id'],
-//       },
-//       publicAccess: {
-//         effectivePermission: ['effectivePermission'],
-//         permissionConfiguration: {
-//           accountLevelPermissions: {
-//             blockPublicAccess: {
-//               blockPublicAcls: ['blockPublicAcls'],
-//               blockPublicPolicy: ['blockPublicPolicy'],
-//               ignorePublicAcls: ['ignorePublicAcls'],
-//               restrictPublicBuckets: ['restrictPublicBuckets'],
-//             },
-//           },
-//           bucketLevelPermissions: {
-//             accessControlList: {
-//               allowsPublicReadAccess: ['allowsPublicReadAccess'],
-//               allowsPublicWriteAccess: ['allowsPublicWriteAccess'],
-//             },
-//             blockPublicAccess: {
-//               blockPublicAcls: ['blockPublicAcls'],
-//               blockPublicPolicy: ['blockPublicPolicy'],
-//               ignorePublicAcls: ['ignorePublicAcls'],
-//               restrictPublicBuckets: ['restrictPublicBuckets'],
-//             },
-//             bucketPolicy: {
-//               allowsPublicReadAccess: ['allowsPublicReadAccess'],
-//               allowsPublicWriteAccess: ['allowsPublicWriteAccess'],
-//             },
-//           },
-//         },
-//       },
-//       tags: [{
-//         key: ['key'],
-//         value: ['value'],
-//       }],
-//       type: ['type'],
-//     }],
-//   };
+//   var ipv6Addresses interface{}
+//
+//   resource := &Resource{
+//   	AccessKeyDetails: &AccessKeyDetails{
+//   		AccessKeyId: &[]*string{
+//   			jsii.String("accessKeyId"),
+//   		},
+//   		PrincipalId: &[]*string{
+//   			jsii.String("principalId"),
+//   		},
+//   		UserName: &[]*string{
+//   			jsii.String("userName"),
+//   		},
+//   		UserType: &[]*string{
+//   			jsii.String("userType"),
+//   		},
+//   	},
+//   	ContainerDetails: &ContainerDetails{
+//   		Id: &[]*string{
+//   			jsii.String("id"),
+//   		},
+//   		Image: &[]*string{
+//   			jsii.String("image"),
+//   		},
+//   		Name: &[]*string{
+//   			jsii.String("name"),
+//   		},
+//   	},
+//   	EbsVolumeDetails: &EbsVolumeDetails{
+//   		ScannedVolumeDetails: &[]EbsVolumeDetailsItem{
+//   			&EbsVolumeDetailsItem{
+//   				DeviceName: &[]*string{
+//   					jsii.String("deviceName"),
+//   				},
+//   				EncryptionType: &[]*string{
+//   					jsii.String("encryptionType"),
+//   				},
+//   				KmsKeyArn: &[]*string{
+//   					jsii.String("kmsKeyArn"),
+//   				},
+//   				SnapshotArn: &[]*string{
+//   					jsii.String("snapshotArn"),
+//   				},
+//   				VolumeArn: &[]*string{
+//   					jsii.String("volumeArn"),
+//   				},
+//   				VolumeSizeInGb: &[]*string{
+//   					jsii.String("volumeSizeInGb"),
+//   				},
+//   				VolumeType: &[]*string{
+//   					jsii.String("volumeType"),
+//   				},
+//   			},
+//   		},
+//   		SkippedVolumeDetails: &[]*string{
+//   			jsii.String("skippedVolumeDetails"),
+//   		},
+//   	},
+//   	EcsClusterDetails: &EcsClusterDetails{
+//   		Arn: &[]*string{
+//   			jsii.String("arn"),
+//   		},
+//   		Name: &[]*string{
+//   			jsii.String("name"),
+//   		},
+//   		Status: &[]*string{
+//   			jsii.String("status"),
+//   		},
+//   		Tags: &[]EcsClusterDetailsItem{
+//   			&EcsClusterDetailsItem{
+//   				Key: &[]*string{
+//   					jsii.String("key"),
+//   				},
+//   				Value: &[]*string{
+//   					jsii.String("value"),
+//   				},
+//   			},
+//   		},
+//   		TaskDetails: &TaskDetails{
+//   			Arn: &[]*string{
+//   				jsii.String("arn"),
+//   			},
+//   			Containers: &[]TaskDetailsItem{
+//   				&TaskDetailsItem{
+//   					Image: &[]*string{
+//   						jsii.String("image"),
+//   					},
+//   					Name: &[]*string{
+//   						jsii.String("name"),
+//   					},
+//   				},
+//   			},
+//   			CreatedAt: &[]*string{
+//   				jsii.String("createdAt"),
+//   			},
+//   			DefinitionArn: &[]*string{
+//   				jsii.String("definitionArn"),
+//   			},
+//   			StartedAt: &[]*string{
+//   				jsii.String("startedAt"),
+//   			},
+//   			StartedBy: &[]*string{
+//   				jsii.String("startedBy"),
+//   			},
+//   			Version: &[]*string{
+//   				jsii.String("version"),
+//   			},
+//   		},
+//   	},
+//   	EksClusterDetails: &EksClusterDetails{
+//   		Arn: &[]*string{
+//   			jsii.String("arn"),
+//   		},
+//   		CreatedAt: &[]*string{
+//   			jsii.String("createdAt"),
+//   		},
+//   		Name: &[]*string{
+//   			jsii.String("name"),
+//   		},
+//   		Status: &[]*string{
+//   			jsii.String("status"),
+//   		},
+//   		Tags: &[]EcsClusterDetailsItem{
+//   			&EcsClusterDetailsItem{
+//   				Key: &[]*string{
+//   					jsii.String("key"),
+//   				},
+//   				Value: &[]*string{
+//   					jsii.String("value"),
+//   				},
+//   			},
+//   		},
+//   		VpcId: &[]*string{
+//   			jsii.String("vpcId"),
+//   		},
+//   	},
+//   	InstanceDetails: &InstanceDetails{
+//   		AvailabilityZone: &[]*string{
+//   			jsii.String("availabilityZone"),
+//   		},
+//   		IamInstanceProfile: &IamInstanceProfile{
+//   			Arn: &[]*string{
+//   				jsii.String("arn"),
+//   			},
+//   			Id: &[]*string{
+//   				jsii.String("id"),
+//   			},
+//   		},
+//   		ImageDescription: &[]*string{
+//   			jsii.String("imageDescription"),
+//   		},
+//   		ImageId: &[]*string{
+//   			jsii.String("imageId"),
+//   		},
+//   		InstanceId: &[]*string{
+//   			jsii.String("instanceId"),
+//   		},
+//   		InstanceState: &[]*string{
+//   			jsii.String("instanceState"),
+//   		},
+//   		InstanceType: &[]*string{
+//   			jsii.String("instanceType"),
+//   		},
+//   		LaunchTime: &[]*string{
+//   			jsii.String("launchTime"),
+//   		},
+//   		NetworkInterfaces: &[]InstanceDetailsItem{
+//   			&InstanceDetailsItem{
+//   				Ipv6Addresses: &[]interface{}{
+//   					ipv6Addresses,
+//   				},
+//   				NetworkInterfaceId: &[]*string{
+//   					jsii.String("networkInterfaceId"),
+//   				},
+//   				PrivateDnsName: &[]*string{
+//   					jsii.String("privateDnsName"),
+//   				},
+//   				PrivateIpAddress: &[]*string{
+//   					jsii.String("privateIpAddress"),
+//   				},
+//   				PrivateIpAddresses: &[]InstanceDetailsItemItem{
+//   					&InstanceDetailsItemItem{
+//   						PrivateDnsName: &[]*string{
+//   							jsii.String("privateDnsName"),
+//   						},
+//   						PrivateIpAddress: &[]*string{
+//   							jsii.String("privateIpAddress"),
+//   						},
+//   					},
+//   				},
+//   				PublicDnsName: &[]*string{
+//   					jsii.String("publicDnsName"),
+//   				},
+//   				PublicIp: &[]*string{
+//   					jsii.String("publicIp"),
+//   				},
+//   				SecurityGroups: &[]InstanceDetailsItemItem1{
+//   					&InstanceDetailsItemItem1{
+//   						GroupId: &[]*string{
+//   							jsii.String("groupId"),
+//   						},
+//   						GroupName: &[]*string{
+//   							jsii.String("groupName"),
+//   						},
+//   					},
+//   				},
+//   				SubnetId: &[]*string{
+//   					jsii.String("subnetId"),
+//   				},
+//   				VpcId: &[]*string{
+//   					jsii.String("vpcId"),
+//   				},
+//   			},
+//   		},
+//   		OutpostArn: &[]*string{
+//   			jsii.String("outpostArn"),
+//   		},
+//   		Platform: &[]*string{
+//   			jsii.String("platform"),
+//   		},
+//   		ProductCodes: &[]InstanceDetailsItem1{
+//   			&InstanceDetailsItem1{
+//   				ProductCodeId: &[]*string{
+//   					jsii.String("productCodeId"),
+//   				},
+//   				ProductCodeType: &[]*string{
+//   					jsii.String("productCodeType"),
+//   				},
+//   			},
+//   		},
+//   		Tags: &[]EcsClusterDetailsItem{
+//   			&EcsClusterDetailsItem{
+//   				Key: &[]*string{
+//   					jsii.String("key"),
+//   				},
+//   				Value: &[]*string{
+//   					jsii.String("value"),
+//   				},
+//   			},
+//   		},
+//   	},
+//   	KubernetesDetails: &KubernetesDetails{
+//   		KubernetesUserDetails: &KubernetesUserDetails{
+//   			Groups: &[]*string{
+//   				jsii.String("groups"),
+//   			},
+//   			Uid: &[]*string{
+//   				jsii.String("uid"),
+//   			},
+//   			Username: &[]*string{
+//   				jsii.String("username"),
+//   			},
+//   		},
+//   		KubernetesWorkloadDetails: &KubernetesWorkloadDetails{
+//   			Containers: &[]KubernetesWorkloadDetailsItem{
+//   				&KubernetesWorkloadDetailsItem{
+//   					Image: &[]*string{
+//   						jsii.String("image"),
+//   					},
+//   					ImagePrefix: &[]*string{
+//   						jsii.String("imagePrefix"),
+//   					},
+//   					Name: &[]*string{
+//   						jsii.String("name"),
+//   					},
+//   					SecurityContext: &SecurityContext{
+//   						Privileged: &[]*string{
+//   							jsii.String("privileged"),
+//   						},
+//   					},
+//   				},
+//   			},
+//   			Name: &[]*string{
+//   				jsii.String("name"),
+//   			},
+//   			Namespace: &[]*string{
+//   				jsii.String("namespace"),
+//   			},
+//   			Type: &[]*string{
+//   				jsii.String("type"),
+//   			},
+//   			Uid: &[]*string{
+//   				jsii.String("uid"),
+//   			},
+//   		},
+//   	},
+//   	ResourceType: &[]*string{
+//   		jsii.String("resourceType"),
+//   	},
+//   	S3BucketDetails: &[]ResourceItem{
+//   		&ResourceItem{
+//   			Arn: &[]*string{
+//   				jsii.String("arn"),
+//   			},
+//   			CreatedAt: &[]*string{
+//   				jsii.String("createdAt"),
+//   			},
+//   			DefaultServerSideEncryption: &DefaultServerSideEncryption{
+//   				EncryptionType: &[]*string{
+//   					jsii.String("encryptionType"),
+//   				},
+//   				KmsMasterKeyArn: &[]*string{
+//   					jsii.String("kmsMasterKeyArn"),
+//   				},
+//   			},
+//   			Name: &[]*string{
+//   				jsii.String("name"),
+//   			},
+//   			Owner: &Owner{
+//   				Id: &[]*string{
+//   					jsii.String("id"),
+//   				},
+//   			},
+//   			PublicAccess: &PublicAccess{
+//   				EffectivePermission: &[]*string{
+//   					jsii.String("effectivePermission"),
+//   				},
+//   				PermissionConfiguration: &PermissionConfiguration{
+//   					AccountLevelPermissions: &AccountLevelPermissions{
+//   						BlockPublicAccess: &BlockPublicAccess{
+//   							BlockPublicAcls: &[]*string{
+//   								jsii.String("blockPublicAcls"),
+//   							},
+//   							BlockPublicPolicy: &[]*string{
+//   								jsii.String("blockPublicPolicy"),
+//   							},
+//   							IgnorePublicAcls: &[]*string{
+//   								jsii.String("ignorePublicAcls"),
+//   							},
+//   							RestrictPublicBuckets: &[]*string{
+//   								jsii.String("restrictPublicBuckets"),
+//   							},
+//   						},
+//   					},
+//   					BucketLevelPermissions: &BucketLevelPermissions{
+//   						AccessControlList: &AccessControlList{
+//   							AllowsPublicReadAccess: &[]*string{
+//   								jsii.String("allowsPublicReadAccess"),
+//   							},
+//   							AllowsPublicWriteAccess: &[]*string{
+//   								jsii.String("allowsPublicWriteAccess"),
+//   							},
+//   						},
+//   						BlockPublicAccess: &BlockPublicAccess{
+//   							BlockPublicAcls: &[]*string{
+//   								jsii.String("blockPublicAcls"),
+//   							},
+//   							BlockPublicPolicy: &[]*string{
+//   								jsii.String("blockPublicPolicy"),
+//   							},
+//   							IgnorePublicAcls: &[]*string{
+//   								jsii.String("ignorePublicAcls"),
+//   							},
+//   							RestrictPublicBuckets: &[]*string{
+//   								jsii.String("restrictPublicBuckets"),
+//   							},
+//   						},
+//   						BucketPolicy: &AccessControlList{
+//   							AllowsPublicReadAccess: &[]*string{
+//   								jsii.String("allowsPublicReadAccess"),
+//   							},
+//   							AllowsPublicWriteAccess: &[]*string{
+//   								jsii.String("allowsPublicWriteAccess"),
+//   							},
+//   						},
+//   					},
+//   				},
+//   			},
+//   			Tags: &[]EcsClusterDetailsItem{
+//   				&EcsClusterDetailsItem{
+//   					Key: &[]*string{
+//   						jsii.String("key"),
+//   					},
+//   					Value: &[]*string{
+//   						jsii.String("value"),
+//   					},
+//   				},
+//   			},
+//   			Type: &[]*string{
+//   				jsii.String("type"),
+//   			},
+//   		},
+//   	},
+//   }
 //
 // Experimental.
 type GuardDutyFinding_Resource struct {

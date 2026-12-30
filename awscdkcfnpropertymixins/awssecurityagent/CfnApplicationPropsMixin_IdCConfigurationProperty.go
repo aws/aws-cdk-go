@@ -4,11 +4,12 @@ package awssecurityagent
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_securityagent as securityagent } from '@aws-cdk/cfn-property-mixins';
-//   const idCConfigurationProperty: securityagent.CfnApplicationPropsMixin.IdCConfigurationProperty = {
-//     idCApplicationArn: 'idCApplicationArn',
-//     idCInstanceArn: 'idCInstanceArn',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   idCConfigurationProperty := &IdCConfigurationProperty{
+//   	IdCApplicationArn: jsii.String("idCApplicationArn"),
+//   	IdCInstanceArn: jsii.String("idCInstanceArn"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-securityagent-application-idcconfiguration.html
 //

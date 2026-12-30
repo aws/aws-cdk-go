@@ -6,52 +6,57 @@ package awsmsk
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_msk as msk } from '@aws-cdk/cfn-property-mixins';
-//   const kafkaClusterProperty: msk.CfnReplicatorPropsMixin.KafkaClusterProperty = {
-//     amazonMskCluster: {
-//       mskClusterArn: 'mskClusterArn',
-//     },
-//     apacheKafkaCluster: {
-//       apacheKafkaClusterId: 'apacheKafkaClusterId',
-//       bootstrapBrokerString: 'bootstrapBrokerString',
-//     },
-//     clientAuthentication: {
-//       mtls: {
-//         secretArn: 'secretArn',
-//       },
-//       saslOAuthBearer: {
-//         clientCredentials: {
-//           tokenRequestSecretArn: 'tokenRequestSecretArn',
-//         },
-//         clientCredentialsAssertion: {
-//           audience: 'audience',
-//           signingAlgorithm: 'signingAlgorithm',
-//           tokenRequestSecretArn: 'tokenRequestSecretArn',
-//         },
-//         iamJwtBearer: {
-//           audience: 'audience',
-//           signingAlgorithm: 'signingAlgorithm',
-//           tokenRequestSecretArn: 'tokenRequestSecretArn',
-//         },
-//         scope: 'scope',
-//         tokenEndpointAuthenticationMethod: 'tokenEndpointAuthenticationMethod',
-//         tokenEndpointTlsCertificateArn: 'tokenEndpointTlsCertificateArn',
-//         tokenEndpointUrl: 'tokenEndpointUrl',
-//       },
-//       saslScram: {
-//         mechanism: 'mechanism',
-//         secretArn: 'secretArn',
-//       },
-//     },
-//     encryptionInTransit: {
-//       encryptionType: 'encryptionType',
-//       rootCaCertificate: 'rootCaCertificate',
-//     },
-//     vpcConfig: {
-//       securityGroupIds: ['securityGroupIds'],
-//       subnetIds: ['subnetIds'],
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   kafkaClusterProperty := &KafkaClusterProperty{
+//   	AmazonMskCluster: &AmazonMskClusterProperty{
+//   		MskClusterArn: jsii.String("mskClusterArn"),
+//   	},
+//   	ApacheKafkaCluster: &ApacheKafkaClusterProperty{
+//   		ApacheKafkaClusterId: jsii.String("apacheKafkaClusterId"),
+//   		BootstrapBrokerString: jsii.String("bootstrapBrokerString"),
+//   	},
+//   	ClientAuthentication: &KafkaClusterClientAuthenticationProperty{
+//   		Mtls: &KafkaClusterMtlsAuthenticationProperty{
+//   			SecretArn: jsii.String("secretArn"),
+//   		},
+//   		SaslOAuthBearer: &KafkaClusterSaslOAuthBearerAuthenticationProperty{
+//   			ClientCredentials: &KafkaClusterOAuthClientCredentialsProperty{
+//   				TokenRequestSecretArn: jsii.String("tokenRequestSecretArn"),
+//   			},
+//   			ClientCredentialsAssertion: &KafkaClusterOAuthClientCredentialsAssertionProperty{
+//   				Audience: jsii.String("audience"),
+//   				SigningAlgorithm: jsii.String("signingAlgorithm"),
+//   				TokenRequestSecretArn: jsii.String("tokenRequestSecretArn"),
+//   			},
+//   			IamJwtBearer: &KafkaClusterOAuthIamJwtBearerProperty{
+//   				Audience: jsii.String("audience"),
+//   				SigningAlgorithm: jsii.String("signingAlgorithm"),
+//   				TokenRequestSecretArn: jsii.String("tokenRequestSecretArn"),
+//   			},
+//   			Scope: jsii.String("scope"),
+//   			TokenEndpointAuthenticationMethod: jsii.String("tokenEndpointAuthenticationMethod"),
+//   			TokenEndpointTlsCertificateArn: jsii.String("tokenEndpointTlsCertificateArn"),
+//   			TokenEndpointUrl: jsii.String("tokenEndpointUrl"),
+//   		},
+//   		SaslScram: &KafkaClusterSaslScramAuthenticationProperty{
+//   			Mechanism: jsii.String("mechanism"),
+//   			SecretArn: jsii.String("secretArn"),
+//   		},
+//   	},
+//   	EncryptionInTransit: &KafkaClusterEncryptionInTransitProperty{
+//   		EncryptionType: jsii.String("encryptionType"),
+//   		RootCaCertificate: jsii.String("rootCaCertificate"),
+//   	},
+//   	VpcConfig: &KafkaClusterClientVpcConfigProperty{
+//   		SecurityGroupIds: &[]*string{
+//   			jsii.String("securityGroupIds"),
+//   		},
+//   		SubnetIds: &[]*string{
+//   			jsii.String("subnetIds"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-msk-replicator-kafkacluster.html
 //

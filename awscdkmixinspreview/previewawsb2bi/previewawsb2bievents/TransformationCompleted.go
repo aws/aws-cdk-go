@@ -12,8 +12,9 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as b2bi_events } from '@aws-cdk/mixins-preview/aws-b2bi';
-//   const transformationCompleted = new b2bi_events.TransformationCompleted();
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   transformationCompleted := awscdkmixinspreview.Events.NewTransformationCompleted()
 //
 // Experimental.
 type TransformationCompleted interface {

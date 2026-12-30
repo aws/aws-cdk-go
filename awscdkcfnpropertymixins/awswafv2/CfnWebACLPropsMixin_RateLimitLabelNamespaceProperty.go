@@ -12,10 +12,11 @@ package awswafv2
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_wafv2 as wafv2 } from '@aws-cdk/cfn-property-mixins';
-//   const rateLimitLabelNamespaceProperty: wafv2.CfnWebACLPropsMixin.RateLimitLabelNamespaceProperty = {
-//     namespace: 'namespace',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   rateLimitLabelNamespaceProperty := &RateLimitLabelNamespaceProperty{
+//   	Namespace: jsii.String("namespace"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-wafv2-webacl-ratelimitlabelnamespace.html
 //

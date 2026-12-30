@@ -6,15 +6,16 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
-//   const s3ModelDataSourceProperty: sagemaker.CfnModelPackagePropsMixin.S3ModelDataSourceProperty = {
-//     compressionType: 'compressionType',
-//     modelAccessConfig: {
-//       acceptEula: false,
-//     },
-//     s3DataType: 's3DataType',
-//     s3Uri: 's3Uri',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   s3ModelDataSourceProperty := &S3ModelDataSourceProperty{
+//   	CompressionType: jsii.String("compressionType"),
+//   	ModelAccessConfig: &ModelAccessConfigProperty{
+//   		AcceptEula: jsii.Boolean(false),
+//   	},
+//   	S3DataType: jsii.String("s3DataType"),
+//   	S3Uri: jsii.String("s3Uri"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-modelpackage-s3modeldatasource.html
 //

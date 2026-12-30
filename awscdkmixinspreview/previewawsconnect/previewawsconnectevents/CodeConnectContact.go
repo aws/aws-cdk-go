@@ -12,8 +12,9 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as connect_events } from '@aws-cdk/mixins-preview/aws-connect';
-//   const codeConnectContact = new connect_events.CodeConnectContact();
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   codeConnectContact := awscdkmixinspreview.Events.NewCodeConnectContact()
 //
 // Experimental.
 type CodeConnectContact interface {

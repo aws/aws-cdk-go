@@ -4,11 +4,14 @@ package previewawssesmixins
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { mixins as ses_mixins } from '@aws-cdk/mixins-preview/aws-ses';
-//   const cfnMailManagerRuleSetApplicationLogsFirehoseProps: ses_mixins.CfnMailManagerRuleSetApplicationLogsFirehoseProps = {
-//     outputFormat: ses_mixins.CfnMailManagerRuleSetApplicationLogsOutputFormat.Firehose.PLAIN,
-//     recordFields: [ses_mixins.CfnMailManagerRuleSetApplicationLogsRecordFields.TIMESTAMP],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   cfnMailManagerRuleSetApplicationLogsFirehoseProps := &CfnMailManagerRuleSetApplicationLogsFirehoseProps{
+//   	OutputFormat: awscdkmixinspreview.Mixins.CfnMailManagerRuleSetApplicationLogsOutputFormat.Firehose_PLAIN,
+//   	RecordFields: &[]CfnMailManagerRuleSetApplicationLogsRecordFields{
+//   		awscdkmixinspreview.*Mixins.CfnMailManagerRuleSetApplicationLogsRecordFields_TIMESTAMP,
+//   	},
+//   }
 //
 // Experimental.
 type CfnMailManagerRuleSetApplicationLogsFirehoseProps struct {

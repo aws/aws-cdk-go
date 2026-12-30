@@ -9,105 +9,124 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_msk as msk } from '@aws-cdk/cfn-property-mixins';
-//   const cfnReplicatorMixinProps: msk.CfnReplicatorMixinProps = {
-//     description: 'description',
-//     kafkaClusters: [{
-//       amazonMskCluster: {
-//         mskClusterArn: 'mskClusterArn',
-//       },
-//       apacheKafkaCluster: {
-//         apacheKafkaClusterId: 'apacheKafkaClusterId',
-//         bootstrapBrokerString: 'bootstrapBrokerString',
-//       },
-//       clientAuthentication: {
-//         mtls: {
-//           secretArn: 'secretArn',
-//         },
-//         saslOAuthBearer: {
-//           clientCredentials: {
-//             tokenRequestSecretArn: 'tokenRequestSecretArn',
-//           },
-//           clientCredentialsAssertion: {
-//             audience: 'audience',
-//             signingAlgorithm: 'signingAlgorithm',
-//             tokenRequestSecretArn: 'tokenRequestSecretArn',
-//           },
-//           iamJwtBearer: {
-//             audience: 'audience',
-//             signingAlgorithm: 'signingAlgorithm',
-//             tokenRequestSecretArn: 'tokenRequestSecretArn',
-//           },
-//           scope: 'scope',
-//           tokenEndpointAuthenticationMethod: 'tokenEndpointAuthenticationMethod',
-//           tokenEndpointTlsCertificateArn: 'tokenEndpointTlsCertificateArn',
-//           tokenEndpointUrl: 'tokenEndpointUrl',
-//         },
-//         saslScram: {
-//           mechanism: 'mechanism',
-//           secretArn: 'secretArn',
-//         },
-//       },
-//       encryptionInTransit: {
-//         encryptionType: 'encryptionType',
-//         rootCaCertificate: 'rootCaCertificate',
-//       },
-//       vpcConfig: {
-//         securityGroupIds: ['securityGroupIds'],
-//         subnetIds: ['subnetIds'],
-//       },
-//     }],
-//     logDelivery: {
-//       replicatorLogDelivery: {
-//         cloudWatchLogs: {
-//           enabled: false,
-//           logGroup: 'logGroup',
-//         },
-//         firehose: {
-//           deliveryStream: 'deliveryStream',
-//           enabled: false,
-//         },
-//         s3: {
-//           bucket: 'bucket',
-//           enabled: false,
-//           prefix: 'prefix',
-//         },
-//       },
-//     },
-//     replicationInfoList: [{
-//       consumerGroupReplication: {
-//         consumerGroupOffsetSyncMode: 'consumerGroupOffsetSyncMode',
-//         consumerGroupsToExclude: ['consumerGroupsToExclude'],
-//         consumerGroupsToReplicate: ['consumerGroupsToReplicate'],
-//         detectAndCopyNewConsumerGroups: false,
-//         synchroniseConsumerGroupOffsets: false,
-//       },
-//       sourceKafkaClusterArn: 'sourceKafkaClusterArn',
-//       sourceKafkaClusterId: 'sourceKafkaClusterId',
-//       targetCompressionType: 'targetCompressionType',
-//       targetKafkaClusterArn: 'targetKafkaClusterArn',
-//       targetKafkaClusterId: 'targetKafkaClusterId',
-//       topicReplication: {
-//         copyAccessControlListsForTopics: false,
-//         copyTopicConfigurations: false,
-//         detectAndCopyNewTopics: false,
-//         startingPosition: {
-//           type: 'type',
-//         },
-//         topicNameConfiguration: {
-//           type: 'type',
-//         },
-//         topicsToExclude: ['topicsToExclude'],
-//         topicsToReplicate: ['topicsToReplicate'],
-//       },
-//     }],
-//     replicatorName: 'replicatorName',
-//     serviceExecutionRoleArn: 'serviceExecutionRoleArn',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnReplicatorMixinProps := &CfnReplicatorMixinProps{
+//   	Description: jsii.String("description"),
+//   	KafkaClusters: &[]interface{}{
+//   		&KafkaClusterProperty{
+//   			AmazonMskCluster: &AmazonMskClusterProperty{
+//   				MskClusterArn: jsii.String("mskClusterArn"),
+//   			},
+//   			ApacheKafkaCluster: &ApacheKafkaClusterProperty{
+//   				ApacheKafkaClusterId: jsii.String("apacheKafkaClusterId"),
+//   				BootstrapBrokerString: jsii.String("bootstrapBrokerString"),
+//   			},
+//   			ClientAuthentication: &KafkaClusterClientAuthenticationProperty{
+//   				Mtls: &KafkaClusterMtlsAuthenticationProperty{
+//   					SecretArn: jsii.String("secretArn"),
+//   				},
+//   				SaslOAuthBearer: &KafkaClusterSaslOAuthBearerAuthenticationProperty{
+//   					ClientCredentials: &KafkaClusterOAuthClientCredentialsProperty{
+//   						TokenRequestSecretArn: jsii.String("tokenRequestSecretArn"),
+//   					},
+//   					ClientCredentialsAssertion: &KafkaClusterOAuthClientCredentialsAssertionProperty{
+//   						Audience: jsii.String("audience"),
+//   						SigningAlgorithm: jsii.String("signingAlgorithm"),
+//   						TokenRequestSecretArn: jsii.String("tokenRequestSecretArn"),
+//   					},
+//   					IamJwtBearer: &KafkaClusterOAuthIamJwtBearerProperty{
+//   						Audience: jsii.String("audience"),
+//   						SigningAlgorithm: jsii.String("signingAlgorithm"),
+//   						TokenRequestSecretArn: jsii.String("tokenRequestSecretArn"),
+//   					},
+//   					Scope: jsii.String("scope"),
+//   					TokenEndpointAuthenticationMethod: jsii.String("tokenEndpointAuthenticationMethod"),
+//   					TokenEndpointTlsCertificateArn: jsii.String("tokenEndpointTlsCertificateArn"),
+//   					TokenEndpointUrl: jsii.String("tokenEndpointUrl"),
+//   				},
+//   				SaslScram: &KafkaClusterSaslScramAuthenticationProperty{
+//   					Mechanism: jsii.String("mechanism"),
+//   					SecretArn: jsii.String("secretArn"),
+//   				},
+//   			},
+//   			EncryptionInTransit: &KafkaClusterEncryptionInTransitProperty{
+//   				EncryptionType: jsii.String("encryptionType"),
+//   				RootCaCertificate: jsii.String("rootCaCertificate"),
+//   			},
+//   			VpcConfig: &KafkaClusterClientVpcConfigProperty{
+//   				SecurityGroupIds: &[]*string{
+//   					jsii.String("securityGroupIds"),
+//   				},
+//   				SubnetIds: &[]*string{
+//   					jsii.String("subnetIds"),
+//   				},
+//   			},
+//   		},
+//   	},
+//   	LogDelivery: &LogDeliveryProperty{
+//   		ReplicatorLogDelivery: &ReplicatorLogDeliveryProperty{
+//   			CloudWatchLogs: &CloudWatchLogsProperty{
+//   				Enabled: jsii.Boolean(false),
+//   				LogGroup: jsii.String("logGroup"),
+//   			},
+//   			Firehose: &FirehoseProperty{
+//   				DeliveryStream: jsii.String("deliveryStream"),
+//   				Enabled: jsii.Boolean(false),
+//   			},
+//   			S3: &S3Property{
+//   				Bucket: jsii.String("bucket"),
+//   				Enabled: jsii.Boolean(false),
+//   				Prefix: jsii.String("prefix"),
+//   			},
+//   		},
+//   	},
+//   	ReplicationInfoList: &[]interface{}{
+//   		&ReplicationInfoProperty{
+//   			ConsumerGroupReplication: &ConsumerGroupReplicationProperty{
+//   				ConsumerGroupOffsetSyncMode: jsii.String("consumerGroupOffsetSyncMode"),
+//   				ConsumerGroupsToExclude: &[]*string{
+//   					jsii.String("consumerGroupsToExclude"),
+//   				},
+//   				ConsumerGroupsToReplicate: &[]*string{
+//   					jsii.String("consumerGroupsToReplicate"),
+//   				},
+//   				DetectAndCopyNewConsumerGroups: jsii.Boolean(false),
+//   				SynchroniseConsumerGroupOffsets: jsii.Boolean(false),
+//   			},
+//   			SourceKafkaClusterArn: jsii.String("sourceKafkaClusterArn"),
+//   			SourceKafkaClusterId: jsii.String("sourceKafkaClusterId"),
+//   			TargetCompressionType: jsii.String("targetCompressionType"),
+//   			TargetKafkaClusterArn: jsii.String("targetKafkaClusterArn"),
+//   			TargetKafkaClusterId: jsii.String("targetKafkaClusterId"),
+//   			TopicReplication: &TopicReplicationProperty{
+//   				CopyAccessControlListsForTopics: jsii.Boolean(false),
+//   				CopyTopicConfigurations: jsii.Boolean(false),
+//   				DetectAndCopyNewTopics: jsii.Boolean(false),
+//   				StartingPosition: &ReplicationStartingPositionProperty{
+//   					Type: jsii.String("type"),
+//   				},
+//   				TopicNameConfiguration: &ReplicationTopicNameConfigurationProperty{
+//   					Type: jsii.String("type"),
+//   				},
+//   				TopicsToExclude: &[]*string{
+//   					jsii.String("topicsToExclude"),
+//   				},
+//   				TopicsToReplicate: &[]*string{
+//   					jsii.String("topicsToReplicate"),
+//   				},
+//   			},
+//   		},
+//   	},
+//   	ReplicatorName: jsii.String("replicatorName"),
+//   	ServiceExecutionRoleArn: jsii.String("serviceExecutionRoleArn"),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-msk-replicator.html
 //

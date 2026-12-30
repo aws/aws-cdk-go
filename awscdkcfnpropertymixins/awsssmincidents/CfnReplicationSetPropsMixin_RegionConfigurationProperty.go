@@ -6,10 +6,11 @@ package awsssmincidents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_ssmincidents as ssmincidents } from '@aws-cdk/cfn-property-mixins';
-//   const regionConfigurationProperty: ssmincidents.CfnReplicationSetPropsMixin.RegionConfigurationProperty = {
-//     sseKmsKeyId: 'sseKmsKeyId',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   regionConfigurationProperty := &RegionConfigurationProperty{
+//   	SseKmsKeyId: jsii.String("sseKmsKeyId"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ssmincidents-replicationset-regionconfiguration.html
 //

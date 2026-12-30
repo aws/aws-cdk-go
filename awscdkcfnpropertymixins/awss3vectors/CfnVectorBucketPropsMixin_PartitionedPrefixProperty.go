@@ -6,10 +6,11 @@ package awss3vectors
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_s3vectors as s3vectors } from '@aws-cdk/cfn-property-mixins';
-//   const partitionedPrefixProperty: s3vectors.CfnVectorBucketPropsMixin.PartitionedPrefixProperty = {
-//     partitionDateSource: 'partitionDateSource',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   partitionedPrefixProperty := &PartitionedPrefixProperty{
+//   	PartitionDateSource: jsii.String("partitionDateSource"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-s3vectors-vectorbucket-partitionedprefix.html
 //

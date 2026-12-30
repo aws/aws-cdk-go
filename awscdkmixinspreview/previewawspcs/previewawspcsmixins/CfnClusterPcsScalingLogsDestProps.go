@@ -4,10 +4,13 @@ package previewawspcsmixins
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { mixins as pcs_mixins } from '@aws-cdk/mixins-preview/aws-pcs';
-//   const cfnClusterPcsScalingLogsDestProps: pcs_mixins.CfnClusterPcsScalingLogsDestProps = {
-//     recordFields: [pcs_mixins.CfnClusterPcsScalingLogsRecordFields.TIMESTAMP],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   cfnClusterPcsScalingLogsDestProps := &CfnClusterPcsScalingLogsDestProps{
+//   	RecordFields: &[]CfnClusterPcsScalingLogsRecordFields{
+//   		awscdkmixinspreview.Mixins.CfnClusterPcsScalingLogsRecordFields_TIMESTAMP,
+//   	},
+//   }
 //
 // Experimental.
 type CfnClusterPcsScalingLogsDestProps struct {

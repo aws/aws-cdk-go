@@ -6,14 +6,15 @@ package awssecurityhub
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_securityhub as securityhub } from '@aws-cdk/cfn-property-mixins';
-//   const ocsfStringFilterProperty: securityhub.CfnAutomationRuleV2PropsMixin.OcsfStringFilterProperty = {
-//     fieldName: 'fieldName',
-//     filter: {
-//       comparison: 'comparison',
-//       value: 'value',
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   ocsfStringFilterProperty := &OcsfStringFilterProperty{
+//   	FieldName: jsii.String("fieldName"),
+//   	Filter: &StringFilterProperty{
+//   		Comparison: jsii.String("comparison"),
+//   		Value: jsii.String("value"),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-securityhub-automationrulev2-ocsfstringfilter.html
 //

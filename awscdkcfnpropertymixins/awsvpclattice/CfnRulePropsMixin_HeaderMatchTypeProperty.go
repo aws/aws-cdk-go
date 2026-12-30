@@ -6,12 +6,13 @@ package awsvpclattice
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_vpclattice as vpclattice } from '@aws-cdk/cfn-property-mixins';
-//   const headerMatchTypeProperty: vpclattice.CfnRulePropsMixin.HeaderMatchTypeProperty = {
-//     contains: 'contains',
-//     exact: 'exact',
-//     prefix: 'prefix',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   headerMatchTypeProperty := &HeaderMatchTypeProperty{
+//   	Contains: jsii.String("contains"),
+//   	Exact: jsii.String("exact"),
+//   	Prefix: jsii.String("prefix"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-vpclattice-rule-headermatchtype.html
 //

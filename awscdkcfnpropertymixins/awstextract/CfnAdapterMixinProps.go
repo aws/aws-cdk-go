@@ -9,17 +9,22 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_textract as textract } from '@aws-cdk/cfn-property-mixins';
-//   const cfnAdapterMixinProps: textract.CfnAdapterMixinProps = {
-//     adapterName: 'adapterName',
-//     autoUpdate: 'autoUpdate',
-//     description: 'description',
-//     featureTypes: ['featureTypes'],
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnAdapterMixinProps := &CfnAdapterMixinProps{
+//   	AdapterName: jsii.String("adapterName"),
+//   	AutoUpdate: jsii.String("autoUpdate"),
+//   	Description: jsii.String("description"),
+//   	FeatureTypes: &[]*string{
+//   		jsii.String("featureTypes"),
+//   	},
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-textract-adapter.html
 //

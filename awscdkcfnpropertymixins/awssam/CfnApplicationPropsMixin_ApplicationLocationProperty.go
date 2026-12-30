@@ -4,11 +4,12 @@ package awssam
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sam as sam } from '@aws-cdk/cfn-property-mixins';
-//   const applicationLocationProperty: sam.CfnApplicationPropsMixin.ApplicationLocationProperty = {
-//     applicationId: 'applicationId',
-//     semanticVersion: 'semanticVersion',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   applicationLocationProperty := &ApplicationLocationProperty{
+//   	ApplicationId: jsii.String("applicationId"),
+//   	SemanticVersion: jsii.String("semanticVersion"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-serverless-application-applicationlocation.html
 //

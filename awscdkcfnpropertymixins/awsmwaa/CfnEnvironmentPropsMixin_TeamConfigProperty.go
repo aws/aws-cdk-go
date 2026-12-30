@@ -6,11 +6,12 @@ package awsmwaa
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_mwaa as mwaa } from '@aws-cdk/cfn-property-mixins';
-//   const teamConfigProperty: mwaa.CfnEnvironmentPropsMixin.TeamConfigProperty = {
-//     dagS3Path: 'dagS3Path',
-//     sourceBucketArn: 'sourceBucketArn',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   teamConfigProperty := &TeamConfigProperty{
+//   	DagS3Path: jsii.String("dagS3Path"),
+//   	SourceBucketArn: jsii.String("sourceBucketArn"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-mwaa-environment-teamconfig.html
 //

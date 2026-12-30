@@ -10,18 +10,19 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
-//   const onlineStoreConfigProperty: sagemaker.CfnFeatureGroupPropsMixin.OnlineStoreConfigProperty = {
-//     enableOnlineStore: false,
-//     securityConfig: {
-//       kmsKeyId: 'kmsKeyId',
-//     },
-//     storageType: 'storageType',
-//     ttlDuration: {
-//       unit: 'unit',
-//       value: 123,
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   onlineStoreConfigProperty := &OnlineStoreConfigProperty{
+//   	EnableOnlineStore: jsii.Boolean(false),
+//   	SecurityConfig: &OnlineStoreSecurityConfigProperty{
+//   		KmsKeyId: jsii.String("kmsKeyId"),
+//   	},
+//   	StorageType: jsii.String("storageType"),
+//   	TtlDuration: &TtlDurationProperty{
+//   		Unit: jsii.String("unit"),
+//   		Value: jsii.Number(123),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-featuregroup-onlinestoreconfig.html
 //

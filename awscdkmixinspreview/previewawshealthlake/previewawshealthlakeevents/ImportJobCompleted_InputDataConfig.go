@@ -6,10 +6,13 @@ package previewawshealthlakeevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as healthlake_events } from '@aws-cdk/mixins-preview/aws-healthlake';
-//   const inputDataConfig: healthlake_events.ImportJobCompleted.InputDataConfig = {
-//     s3Uri: ['s3Uri'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   inputDataConfig := &InputDataConfig{
+//   	S3Uri: &[]*string{
+//   		jsii.String("s3Uri"),
+//   	},
+//   }
 //
 // Experimental.
 type ImportJobCompleted_InputDataConfig struct {

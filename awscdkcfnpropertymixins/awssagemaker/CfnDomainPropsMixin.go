@@ -36,276 +36,333 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnDomainPropsMixin = new sagemaker.CfnDomainPropsMixin({
-//     appNetworkAccessType: 'appNetworkAccessType',
-//     appSecurityGroupManagement: 'appSecurityGroupManagement',
-//     authMode: 'authMode',
-//     defaultSpaceSettings: {
-//       customFileSystemConfigs: [{
-//         efsFileSystemConfig: {
-//           fileSystemId: 'fileSystemId',
-//           fileSystemPath: 'fileSystemPath',
-//         },
-//         fSxLustreFileSystemConfig: {
-//           fileSystemId: 'fileSystemId',
-//           fileSystemPath: 'fileSystemPath',
-//         },
-//         s3FileSystemConfig: {
-//           mountPath: 'mountPath',
-//           s3Uri: 's3Uri',
-//         },
-//       }],
-//       customPosixUserConfig: {
-//         gid: 123,
-//         uid: 123,
-//       },
-//       executionRole: 'executionRole',
-//       jupyterLabAppSettings: {
-//         appLifecycleManagement: {
-//           idleSettings: {
-//             idleTimeoutInMinutes: 123,
-//             lifecycleManagement: 'lifecycleManagement',
-//             maxIdleTimeoutInMinutes: 123,
-//             minIdleTimeoutInMinutes: 123,
-//           },
-//         },
-//         builtInLifecycleConfigArn: 'builtInLifecycleConfigArn',
-//         codeRepositories: [{
-//           repositoryUrl: 'repositoryUrl',
-//         }],
-//         customImages: [{
-//           appImageConfigName: 'appImageConfigName',
-//           imageName: 'imageName',
-//           imageVersionNumber: 123,
-//         }],
-//         defaultResourceSpec: {
-//           instanceType: 'instanceType',
-//           lifecycleConfigArn: 'lifecycleConfigArn',
-//           sageMakerImageArn: 'sageMakerImageArn',
-//           sageMakerImageVersionArn: 'sageMakerImageVersionArn',
-//           trainingPlanArn: 'trainingPlanArn',
-//         },
-//         lifecycleConfigArns: ['lifecycleConfigArns'],
-//       },
-//       jupyterServerAppSettings: {
-//         defaultResourceSpec: {
-//           instanceType: 'instanceType',
-//           lifecycleConfigArn: 'lifecycleConfigArn',
-//           sageMakerImageArn: 'sageMakerImageArn',
-//           sageMakerImageVersionArn: 'sageMakerImageVersionArn',
-//           trainingPlanArn: 'trainingPlanArn',
-//         },
-//         lifecycleConfigArns: ['lifecycleConfigArns'],
-//       },
-//       kernelGatewayAppSettings: {
-//         customImages: [{
-//           appImageConfigName: 'appImageConfigName',
-//           imageName: 'imageName',
-//           imageVersionNumber: 123,
-//         }],
-//         defaultResourceSpec: {
-//           instanceType: 'instanceType',
-//           lifecycleConfigArn: 'lifecycleConfigArn',
-//           sageMakerImageArn: 'sageMakerImageArn',
-//           sageMakerImageVersionArn: 'sageMakerImageVersionArn',
-//           trainingPlanArn: 'trainingPlanArn',
-//         },
-//         lifecycleConfigArns: ['lifecycleConfigArns'],
-//       },
-//       securityGroups: ['securityGroups'],
-//       spaceStorageSettings: {
-//         defaultEbsStorageSettings: {
-//           defaultEbsVolumeSizeInGb: 123,
-//           maximumEbsVolumeSizeInGb: 123,
-//         },
-//       },
-//     },
-//     defaultUserSettings: {
-//       autoMountHomeEfs: 'autoMountHomeEfs',
-//       codeEditorAppSettings: {
-//         appLifecycleManagement: {
-//           idleSettings: {
-//             idleTimeoutInMinutes: 123,
-//             lifecycleManagement: 'lifecycleManagement',
-//             maxIdleTimeoutInMinutes: 123,
-//             minIdleTimeoutInMinutes: 123,
-//           },
-//         },
-//         builtInLifecycleConfigArn: 'builtInLifecycleConfigArn',
-//         customImages: [{
-//           appImageConfigName: 'appImageConfigName',
-//           imageName: 'imageName',
-//           imageVersionNumber: 123,
-//         }],
-//         defaultResourceSpec: {
-//           instanceType: 'instanceType',
-//           lifecycleConfigArn: 'lifecycleConfigArn',
-//           sageMakerImageArn: 'sageMakerImageArn',
-//           sageMakerImageVersionArn: 'sageMakerImageVersionArn',
-//           trainingPlanArn: 'trainingPlanArn',
-//         },
-//         lifecycleConfigArns: ['lifecycleConfigArns'],
-//       },
-//       customFileSystemConfigs: [{
-//         efsFileSystemConfig: {
-//           fileSystemId: 'fileSystemId',
-//           fileSystemPath: 'fileSystemPath',
-//         },
-//         fSxLustreFileSystemConfig: {
-//           fileSystemId: 'fileSystemId',
-//           fileSystemPath: 'fileSystemPath',
-//         },
-//         s3FileSystemConfig: {
-//           mountPath: 'mountPath',
-//           s3Uri: 's3Uri',
-//         },
-//       }],
-//       customPosixUserConfig: {
-//         gid: 123,
-//         uid: 123,
-//       },
-//       defaultLandingUri: 'defaultLandingUri',
-//       executionRole: 'executionRole',
-//       jupyterLabAppSettings: {
-//         appLifecycleManagement: {
-//           idleSettings: {
-//             idleTimeoutInMinutes: 123,
-//             lifecycleManagement: 'lifecycleManagement',
-//             maxIdleTimeoutInMinutes: 123,
-//             minIdleTimeoutInMinutes: 123,
-//           },
-//         },
-//         builtInLifecycleConfigArn: 'builtInLifecycleConfigArn',
-//         codeRepositories: [{
-//           repositoryUrl: 'repositoryUrl',
-//         }],
-//         customImages: [{
-//           appImageConfigName: 'appImageConfigName',
-//           imageName: 'imageName',
-//           imageVersionNumber: 123,
-//         }],
-//         defaultResourceSpec: {
-//           instanceType: 'instanceType',
-//           lifecycleConfigArn: 'lifecycleConfigArn',
-//           sageMakerImageArn: 'sageMakerImageArn',
-//           sageMakerImageVersionArn: 'sageMakerImageVersionArn',
-//           trainingPlanArn: 'trainingPlanArn',
-//         },
-//         lifecycleConfigArns: ['lifecycleConfigArns'],
-//       },
-//       jupyterServerAppSettings: {
-//         defaultResourceSpec: {
-//           instanceType: 'instanceType',
-//           lifecycleConfigArn: 'lifecycleConfigArn',
-//           sageMakerImageArn: 'sageMakerImageArn',
-//           sageMakerImageVersionArn: 'sageMakerImageVersionArn',
-//           trainingPlanArn: 'trainingPlanArn',
-//         },
-//         lifecycleConfigArns: ['lifecycleConfigArns'],
-//       },
-//       kernelGatewayAppSettings: {
-//         customImages: [{
-//           appImageConfigName: 'appImageConfigName',
-//           imageName: 'imageName',
-//           imageVersionNumber: 123,
-//         }],
-//         defaultResourceSpec: {
-//           instanceType: 'instanceType',
-//           lifecycleConfigArn: 'lifecycleConfigArn',
-//           sageMakerImageArn: 'sageMakerImageArn',
-//           sageMakerImageVersionArn: 'sageMakerImageVersionArn',
-//           trainingPlanArn: 'trainingPlanArn',
-//         },
-//         lifecycleConfigArns: ['lifecycleConfigArns'],
-//       },
-//       rSessionAppSettings: {
-//         customImages: [{
-//           appImageConfigName: 'appImageConfigName',
-//           imageName: 'imageName',
-//           imageVersionNumber: 123,
-//         }],
-//         defaultResourceSpec: {
-//           instanceType: 'instanceType',
-//           lifecycleConfigArn: 'lifecycleConfigArn',
-//           sageMakerImageArn: 'sageMakerImageArn',
-//           sageMakerImageVersionArn: 'sageMakerImageVersionArn',
-//           trainingPlanArn: 'trainingPlanArn',
-//         },
-//       },
-//       rStudioServerProAppSettings: {
-//         accessStatus: 'accessStatus',
-//         userGroup: 'userGroup',
-//       },
-//       securityGroups: ['securityGroups'],
-//       sharingSettings: {
-//         notebookOutputOption: 'notebookOutputOption',
-//         s3KmsKeyId: 's3KmsKeyId',
-//         s3OutputPath: 's3OutputPath',
-//       },
-//       spaceStorageSettings: {
-//         defaultEbsStorageSettings: {
-//           defaultEbsVolumeSizeInGb: 123,
-//           maximumEbsVolumeSizeInGb: 123,
-//         },
-//       },
-//       studioWebPortal: 'studioWebPortal',
-//       studioWebPortalSettings: {
-//         hiddenAppTypes: ['hiddenAppTypes'],
-//         hiddenInstanceTypes: ['hiddenInstanceTypes'],
-//         hiddenMlTools: ['hiddenMlTools'],
-//         hiddenSageMakerImageVersionAliases: [{
-//           sageMakerImageName: 'sageMakerImageName',
-//           versionAliases: ['versionAliases'],
-//         }],
-//       },
-//     },
-//     domainName: 'domainName',
-//     domainSettings: {
-//       dockerSettings: {
-//         enableDockerAccess: 'enableDockerAccess',
-//         vpcOnlyTrustedAccounts: ['vpcOnlyTrustedAccounts'],
-//       },
-//       executionRoleIdentityConfig: 'executionRoleIdentityConfig',
-//       ipAddressType: 'ipAddressType',
-//       rStudioServerProDomainSettings: {
-//         defaultResourceSpec: {
-//           instanceType: 'instanceType',
-//           lifecycleConfigArn: 'lifecycleConfigArn',
-//           sageMakerImageArn: 'sageMakerImageArn',
-//           sageMakerImageVersionArn: 'sageMakerImageVersionArn',
-//           trainingPlanArn: 'trainingPlanArn',
-//         },
-//         domainExecutionRoleArn: 'domainExecutionRoleArn',
-//         rStudioConnectUrl: 'rStudioConnectUrl',
-//         rStudioPackageManagerUrl: 'rStudioPackageManagerUrl',
-//       },
-//       securityGroupIds: ['securityGroupIds'],
-//       unifiedStudioSettings: {
-//         domainAccountId: 'domainAccountId',
-//         domainId: 'domainId',
-//         domainRegion: 'domainRegion',
-//         environmentId: 'environmentId',
-//         projectId: 'projectId',
-//         projectS3Path: 'projectS3Path',
-//         studioWebPortalAccess: 'studioWebPortalAccess',
-//       },
-//     },
-//     homeEfsFileSystemCreation: 'homeEfsFileSystemCreation',
-//     kmsKeyId: 'kmsKeyId',
-//     subnetIds: ['subnetIds'],
-//     tagPropagation: 'tagPropagation',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//     vpcId: 'vpcId',
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnDomainPropsMixin := awscdkcfnpropertymixins.Aws_sagemaker.NewCfnDomainPropsMixin(&CfnDomainMixinProps{
+//   	AppNetworkAccessType: jsii.String("appNetworkAccessType"),
+//   	AppSecurityGroupManagement: jsii.String("appSecurityGroupManagement"),
+//   	AuthMode: jsii.String("authMode"),
+//   	DefaultSpaceSettings: &DefaultSpaceSettingsProperty{
+//   		CustomFileSystemConfigs: &[]interface{}{
+//   			&CustomFileSystemConfigProperty{
+//   				EfsFileSystemConfig: &EFSFileSystemConfigProperty{
+//   					FileSystemId: jsii.String("fileSystemId"),
+//   					FileSystemPath: jsii.String("fileSystemPath"),
+//   				},
+//   				FSxLustreFileSystemConfig: &FSxLustreFileSystemConfigProperty{
+//   					FileSystemId: jsii.String("fileSystemId"),
+//   					FileSystemPath: jsii.String("fileSystemPath"),
+//   				},
+//   				S3FileSystemConfig: &S3FileSystemConfigProperty{
+//   					MountPath: jsii.String("mountPath"),
+//   					S3Uri: jsii.String("s3Uri"),
+//   				},
+//   			},
+//   		},
+//   		CustomPosixUserConfig: &CustomPosixUserConfigProperty{
+//   			Gid: jsii.Number(123),
+//   			Uid: jsii.Number(123),
+//   		},
+//   		ExecutionRole: jsii.String("executionRole"),
+//   		JupyterLabAppSettings: &JupyterLabAppSettingsProperty{
+//   			AppLifecycleManagement: &AppLifecycleManagementProperty{
+//   				IdleSettings: &IdleSettingsProperty{
+//   					IdleTimeoutInMinutes: jsii.Number(123),
+//   					LifecycleManagement: jsii.String("lifecycleManagement"),
+//   					MaxIdleTimeoutInMinutes: jsii.Number(123),
+//   					MinIdleTimeoutInMinutes: jsii.Number(123),
+//   				},
+//   			},
+//   			BuiltInLifecycleConfigArn: jsii.String("builtInLifecycleConfigArn"),
+//   			CodeRepositories: &[]interface{}{
+//   				&CodeRepositoryProperty{
+//   					RepositoryUrl: jsii.String("repositoryUrl"),
+//   				},
+//   			},
+//   			CustomImages: &[]interface{}{
+//   				&CustomImageProperty{
+//   					AppImageConfigName: jsii.String("appImageConfigName"),
+//   					ImageName: jsii.String("imageName"),
+//   					ImageVersionNumber: jsii.Number(123),
+//   				},
+//   			},
+//   			DefaultResourceSpec: &ResourceSpecProperty{
+//   				InstanceType: jsii.String("instanceType"),
+//   				LifecycleConfigArn: jsii.String("lifecycleConfigArn"),
+//   				SageMakerImageArn: jsii.String("sageMakerImageArn"),
+//   				SageMakerImageVersionArn: jsii.String("sageMakerImageVersionArn"),
+//   				TrainingPlanArn: jsii.String("trainingPlanArn"),
+//   			},
+//   			LifecycleConfigArns: &[]*string{
+//   				jsii.String("lifecycleConfigArns"),
+//   			},
+//   		},
+//   		JupyterServerAppSettings: &JupyterServerAppSettingsProperty{
+//   			DefaultResourceSpec: &ResourceSpecProperty{
+//   				InstanceType: jsii.String("instanceType"),
+//   				LifecycleConfigArn: jsii.String("lifecycleConfigArn"),
+//   				SageMakerImageArn: jsii.String("sageMakerImageArn"),
+//   				SageMakerImageVersionArn: jsii.String("sageMakerImageVersionArn"),
+//   				TrainingPlanArn: jsii.String("trainingPlanArn"),
+//   			},
+//   			LifecycleConfigArns: &[]*string{
+//   				jsii.String("lifecycleConfigArns"),
+//   			},
+//   		},
+//   		KernelGatewayAppSettings: &KernelGatewayAppSettingsProperty{
+//   			CustomImages: &[]interface{}{
+//   				&CustomImageProperty{
+//   					AppImageConfigName: jsii.String("appImageConfigName"),
+//   					ImageName: jsii.String("imageName"),
+//   					ImageVersionNumber: jsii.Number(123),
+//   				},
+//   			},
+//   			DefaultResourceSpec: &ResourceSpecProperty{
+//   				InstanceType: jsii.String("instanceType"),
+//   				LifecycleConfigArn: jsii.String("lifecycleConfigArn"),
+//   				SageMakerImageArn: jsii.String("sageMakerImageArn"),
+//   				SageMakerImageVersionArn: jsii.String("sageMakerImageVersionArn"),
+//   				TrainingPlanArn: jsii.String("trainingPlanArn"),
+//   			},
+//   			LifecycleConfigArns: &[]*string{
+//   				jsii.String("lifecycleConfigArns"),
+//   			},
+//   		},
+//   		SecurityGroups: &[]*string{
+//   			jsii.String("securityGroups"),
+//   		},
+//   		SpaceStorageSettings: &DefaultSpaceStorageSettingsProperty{
+//   			DefaultEbsStorageSettings: &DefaultEbsStorageSettingsProperty{
+//   				DefaultEbsVolumeSizeInGb: jsii.Number(123),
+//   				MaximumEbsVolumeSizeInGb: jsii.Number(123),
+//   			},
+//   		},
+//   	},
+//   	DefaultUserSettings: &UserSettingsProperty{
+//   		AutoMountHomeEfs: jsii.String("autoMountHomeEfs"),
+//   		CodeEditorAppSettings: &CodeEditorAppSettingsProperty{
+//   			AppLifecycleManagement: &AppLifecycleManagementProperty{
+//   				IdleSettings: &IdleSettingsProperty{
+//   					IdleTimeoutInMinutes: jsii.Number(123),
+//   					LifecycleManagement: jsii.String("lifecycleManagement"),
+//   					MaxIdleTimeoutInMinutes: jsii.Number(123),
+//   					MinIdleTimeoutInMinutes: jsii.Number(123),
+//   				},
+//   			},
+//   			BuiltInLifecycleConfigArn: jsii.String("builtInLifecycleConfigArn"),
+//   			CustomImages: &[]interface{}{
+//   				&CustomImageProperty{
+//   					AppImageConfigName: jsii.String("appImageConfigName"),
+//   					ImageName: jsii.String("imageName"),
+//   					ImageVersionNumber: jsii.Number(123),
+//   				},
+//   			},
+//   			DefaultResourceSpec: &ResourceSpecProperty{
+//   				InstanceType: jsii.String("instanceType"),
+//   				LifecycleConfigArn: jsii.String("lifecycleConfigArn"),
+//   				SageMakerImageArn: jsii.String("sageMakerImageArn"),
+//   				SageMakerImageVersionArn: jsii.String("sageMakerImageVersionArn"),
+//   				TrainingPlanArn: jsii.String("trainingPlanArn"),
+//   			},
+//   			LifecycleConfigArns: &[]*string{
+//   				jsii.String("lifecycleConfigArns"),
+//   			},
+//   		},
+//   		CustomFileSystemConfigs: &[]interface{}{
+//   			&CustomFileSystemConfigProperty{
+//   				EfsFileSystemConfig: &EFSFileSystemConfigProperty{
+//   					FileSystemId: jsii.String("fileSystemId"),
+//   					FileSystemPath: jsii.String("fileSystemPath"),
+//   				},
+//   				FSxLustreFileSystemConfig: &FSxLustreFileSystemConfigProperty{
+//   					FileSystemId: jsii.String("fileSystemId"),
+//   					FileSystemPath: jsii.String("fileSystemPath"),
+//   				},
+//   				S3FileSystemConfig: &S3FileSystemConfigProperty{
+//   					MountPath: jsii.String("mountPath"),
+//   					S3Uri: jsii.String("s3Uri"),
+//   				},
+//   			},
+//   		},
+//   		CustomPosixUserConfig: &CustomPosixUserConfigProperty{
+//   			Gid: jsii.Number(123),
+//   			Uid: jsii.Number(123),
+//   		},
+//   		DefaultLandingUri: jsii.String("defaultLandingUri"),
+//   		ExecutionRole: jsii.String("executionRole"),
+//   		JupyterLabAppSettings: &JupyterLabAppSettingsProperty{
+//   			AppLifecycleManagement: &AppLifecycleManagementProperty{
+//   				IdleSettings: &IdleSettingsProperty{
+//   					IdleTimeoutInMinutes: jsii.Number(123),
+//   					LifecycleManagement: jsii.String("lifecycleManagement"),
+//   					MaxIdleTimeoutInMinutes: jsii.Number(123),
+//   					MinIdleTimeoutInMinutes: jsii.Number(123),
+//   				},
+//   			},
+//   			BuiltInLifecycleConfigArn: jsii.String("builtInLifecycleConfigArn"),
+//   			CodeRepositories: &[]interface{}{
+//   				&CodeRepositoryProperty{
+//   					RepositoryUrl: jsii.String("repositoryUrl"),
+//   				},
+//   			},
+//   			CustomImages: &[]interface{}{
+//   				&CustomImageProperty{
+//   					AppImageConfigName: jsii.String("appImageConfigName"),
+//   					ImageName: jsii.String("imageName"),
+//   					ImageVersionNumber: jsii.Number(123),
+//   				},
+//   			},
+//   			DefaultResourceSpec: &ResourceSpecProperty{
+//   				InstanceType: jsii.String("instanceType"),
+//   				LifecycleConfigArn: jsii.String("lifecycleConfigArn"),
+//   				SageMakerImageArn: jsii.String("sageMakerImageArn"),
+//   				SageMakerImageVersionArn: jsii.String("sageMakerImageVersionArn"),
+//   				TrainingPlanArn: jsii.String("trainingPlanArn"),
+//   			},
+//   			LifecycleConfigArns: &[]*string{
+//   				jsii.String("lifecycleConfigArns"),
+//   			},
+//   		},
+//   		JupyterServerAppSettings: &JupyterServerAppSettingsProperty{
+//   			DefaultResourceSpec: &ResourceSpecProperty{
+//   				InstanceType: jsii.String("instanceType"),
+//   				LifecycleConfigArn: jsii.String("lifecycleConfigArn"),
+//   				SageMakerImageArn: jsii.String("sageMakerImageArn"),
+//   				SageMakerImageVersionArn: jsii.String("sageMakerImageVersionArn"),
+//   				TrainingPlanArn: jsii.String("trainingPlanArn"),
+//   			},
+//   			LifecycleConfigArns: &[]*string{
+//   				jsii.String("lifecycleConfigArns"),
+//   			},
+//   		},
+//   		KernelGatewayAppSettings: &KernelGatewayAppSettingsProperty{
+//   			CustomImages: &[]interface{}{
+//   				&CustomImageProperty{
+//   					AppImageConfigName: jsii.String("appImageConfigName"),
+//   					ImageName: jsii.String("imageName"),
+//   					ImageVersionNumber: jsii.Number(123),
+//   				},
+//   			},
+//   			DefaultResourceSpec: &ResourceSpecProperty{
+//   				InstanceType: jsii.String("instanceType"),
+//   				LifecycleConfigArn: jsii.String("lifecycleConfigArn"),
+//   				SageMakerImageArn: jsii.String("sageMakerImageArn"),
+//   				SageMakerImageVersionArn: jsii.String("sageMakerImageVersionArn"),
+//   				TrainingPlanArn: jsii.String("trainingPlanArn"),
+//   			},
+//   			LifecycleConfigArns: &[]*string{
+//   				jsii.String("lifecycleConfigArns"),
+//   			},
+//   		},
+//   		RSessionAppSettings: &RSessionAppSettingsProperty{
+//   			CustomImages: &[]interface{}{
+//   				&CustomImageProperty{
+//   					AppImageConfigName: jsii.String("appImageConfigName"),
+//   					ImageName: jsii.String("imageName"),
+//   					ImageVersionNumber: jsii.Number(123),
+//   				},
+//   			},
+//   			DefaultResourceSpec: &ResourceSpecProperty{
+//   				InstanceType: jsii.String("instanceType"),
+//   				LifecycleConfigArn: jsii.String("lifecycleConfigArn"),
+//   				SageMakerImageArn: jsii.String("sageMakerImageArn"),
+//   				SageMakerImageVersionArn: jsii.String("sageMakerImageVersionArn"),
+//   				TrainingPlanArn: jsii.String("trainingPlanArn"),
+//   			},
+//   		},
+//   		RStudioServerProAppSettings: &RStudioServerProAppSettingsProperty{
+//   			AccessStatus: jsii.String("accessStatus"),
+//   			UserGroup: jsii.String("userGroup"),
+//   		},
+//   		SecurityGroups: &[]interface{}{
+//   			jsii.String("securityGroups"),
+//   		},
+//   		SharingSettings: &SharingSettingsProperty{
+//   			NotebookOutputOption: jsii.String("notebookOutputOption"),
+//   			S3KmsKeyId: jsii.String("s3KmsKeyId"),
+//   			S3OutputPath: jsii.String("s3OutputPath"),
+//   		},
+//   		SpaceStorageSettings: &DefaultSpaceStorageSettingsProperty{
+//   			DefaultEbsStorageSettings: &DefaultEbsStorageSettingsProperty{
+//   				DefaultEbsVolumeSizeInGb: jsii.Number(123),
+//   				MaximumEbsVolumeSizeInGb: jsii.Number(123),
+//   			},
+//   		},
+//   		StudioWebPortal: jsii.String("studioWebPortal"),
+//   		StudioWebPortalSettings: &StudioWebPortalSettingsProperty{
+//   			HiddenAppTypes: &[]*string{
+//   				jsii.String("hiddenAppTypes"),
+//   			},
+//   			HiddenInstanceTypes: &[]*string{
+//   				jsii.String("hiddenInstanceTypes"),
+//   			},
+//   			HiddenMlTools: &[]*string{
+//   				jsii.String("hiddenMlTools"),
+//   			},
+//   			HiddenSageMakerImageVersionAliases: &[]interface{}{
+//   				&HiddenSageMakerImageProperty{
+//   					SageMakerImageName: jsii.String("sageMakerImageName"),
+//   					VersionAliases: &[]*string{
+//   						jsii.String("versionAliases"),
+//   					},
+//   				},
+//   			},
+//   		},
+//   	},
+//   	DomainName: jsii.String("domainName"),
+//   	DomainSettings: &DomainSettingsProperty{
+//   		DockerSettings: &DockerSettingsProperty{
+//   			EnableDockerAccess: jsii.String("enableDockerAccess"),
+//   			VpcOnlyTrustedAccounts: &[]*string{
+//   				jsii.String("vpcOnlyTrustedAccounts"),
+//   			},
+//   		},
+//   		ExecutionRoleIdentityConfig: jsii.String("executionRoleIdentityConfig"),
+//   		IpAddressType: jsii.String("ipAddressType"),
+//   		RStudioServerProDomainSettings: &RStudioServerProDomainSettingsProperty{
+//   			DefaultResourceSpec: &ResourceSpecProperty{
+//   				InstanceType: jsii.String("instanceType"),
+//   				LifecycleConfigArn: jsii.String("lifecycleConfigArn"),
+//   				SageMakerImageArn: jsii.String("sageMakerImageArn"),
+//   				SageMakerImageVersionArn: jsii.String("sageMakerImageVersionArn"),
+//   				TrainingPlanArn: jsii.String("trainingPlanArn"),
+//   			},
+//   			DomainExecutionRoleArn: jsii.String("domainExecutionRoleArn"),
+//   			RStudioConnectUrl: jsii.String("rStudioConnectUrl"),
+//   			RStudioPackageManagerUrl: jsii.String("rStudioPackageManagerUrl"),
+//   		},
+//   		SecurityGroupIds: &[]*string{
+//   			jsii.String("securityGroupIds"),
+//   		},
+//   		UnifiedStudioSettings: &UnifiedStudioSettingsProperty{
+//   			DomainAccountId: jsii.String("domainAccountId"),
+//   			DomainId: jsii.String("domainId"),
+//   			DomainRegion: jsii.String("domainRegion"),
+//   			EnvironmentId: jsii.String("environmentId"),
+//   			ProjectId: jsii.String("projectId"),
+//   			ProjectS3Path: jsii.String("projectS3Path"),
+//   			StudioWebPortalAccess: jsii.String("studioWebPortalAccess"),
+//   		},
+//   	},
+//   	HomeEfsFileSystemCreation: jsii.String("homeEfsFileSystemCreation"),
+//   	KmsKeyId: jsii.String("kmsKeyId"),
+//   	SubnetIds: &[]interface{}{
+//   		jsii.String("subnetIds"),
+//   	},
+//   	TagPropagation: jsii.String("tagPropagation"),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	VpcId: jsii.String("vpcId"),
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-sagemaker-domain.html
 //

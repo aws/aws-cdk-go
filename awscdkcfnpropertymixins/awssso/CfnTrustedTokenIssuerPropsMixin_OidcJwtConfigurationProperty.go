@@ -6,13 +6,14 @@ package awssso
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sso as sso } from '@aws-cdk/cfn-property-mixins';
-//   const oidcJwtConfigurationProperty: sso.CfnTrustedTokenIssuerPropsMixin.OidcJwtConfigurationProperty = {
-//     claimAttributePath: 'claimAttributePath',
-//     identityStoreAttributePath: 'identityStoreAttributePath',
-//     issuerUrl: 'issuerUrl',
-//     jwksRetrievalOption: 'jwksRetrievalOption',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   oidcJwtConfigurationProperty := &OidcJwtConfigurationProperty{
+//   	ClaimAttributePath: jsii.String("claimAttributePath"),
+//   	IdentityStoreAttributePath: jsii.String("identityStoreAttributePath"),
+//   	IssuerUrl: jsii.String("issuerUrl"),
+//   	JwksRetrievalOption: jsii.String("jwksRetrievalOption"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sso-trustedtokenissuer-oidcjwtconfiguration.html
 //

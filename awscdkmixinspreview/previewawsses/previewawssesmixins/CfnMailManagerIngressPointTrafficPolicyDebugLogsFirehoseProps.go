@@ -4,11 +4,14 @@ package previewawssesmixins
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { mixins as ses_mixins } from '@aws-cdk/mixins-preview/aws-ses';
-//   const cfnMailManagerIngressPointTrafficPolicyDebugLogsFirehoseProps: ses_mixins.CfnMailManagerIngressPointTrafficPolicyDebugLogsFirehoseProps = {
-//     outputFormat: ses_mixins.CfnMailManagerIngressPointTrafficPolicyDebugLogsOutputFormat.Firehose.PLAIN,
-//     recordFields: [ses_mixins.CfnMailManagerIngressPointTrafficPolicyDebugLogsRecordFields.TIMESTAMP],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   cfnMailManagerIngressPointTrafficPolicyDebugLogsFirehoseProps := &CfnMailManagerIngressPointTrafficPolicyDebugLogsFirehoseProps{
+//   	OutputFormat: awscdkmixinspreview.Mixins.CfnMailManagerIngressPointTrafficPolicyDebugLogsOutputFormat.Firehose_PLAIN,
+//   	RecordFields: &[]CfnMailManagerIngressPointTrafficPolicyDebugLogsRecordFields{
+//   		awscdkmixinspreview.*Mixins.CfnMailManagerIngressPointTrafficPolicyDebugLogsRecordFields_TIMESTAMP,
+//   	},
+//   }
 //
 // Experimental.
 type CfnMailManagerIngressPointTrafficPolicyDebugLogsFirehoseProps struct {

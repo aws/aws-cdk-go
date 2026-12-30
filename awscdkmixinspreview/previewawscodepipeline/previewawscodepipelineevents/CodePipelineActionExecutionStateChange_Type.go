@@ -6,13 +6,22 @@ package previewawscodepipelineevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as codepipeline_events } from '@aws-cdk/mixins-preview/aws-codepipeline';
-//   const type: codepipeline_events.CodePipelineActionExecutionStateChange.Type = {
-//     category: ['category'],
-//     owner: ['owner'],
-//     provider: ['provider'],
-//     version: ['version'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   type := &Type{
+//   	Category: &[]*string{
+//   		jsii.String("category"),
+//   	},
+//   	Owner: &[]*string{
+//   		jsii.String("owner"),
+//   	},
+//   	Provider: &[]*string{
+//   		jsii.String("provider"),
+//   	},
+//   	Version: &[]*string{
+//   		jsii.String("version"),
+//   	},
+//   }
 //
 // Experimental.
 type CodePipelineActionExecutionStateChange_Type struct {

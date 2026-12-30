@@ -6,11 +6,12 @@ package awssimspaceweaver
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_simspaceweaver as simspaceweaver } from '@aws-cdk/cfn-property-mixins';
-//   const s3LocationProperty: simspaceweaver.CfnSimulationPropsMixin.S3LocationProperty = {
-//     bucketName: 'bucketName',
-//     objectKey: 'objectKey',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   s3LocationProperty := &S3LocationProperty{
+//   	BucketName: jsii.String("bucketName"),
+//   	ObjectKey: jsii.String("objectKey"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-simspaceweaver-simulation-s3location.html
 //

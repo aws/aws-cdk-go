@@ -6,19 +6,22 @@ package awsroute53
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_route53 as route53 } from '@aws-cdk/cfn-property-mixins';
-//   const hostedZoneFeaturesProperty: route53.CfnHostedZonePropsMixin.HostedZoneFeaturesProperty = {
-//     changeGuardrails: [{
-//       name: 'name',
-//       status: 'status',
-//     }],
-//     changeHistory: {
-//       retentionStartsAt: 'retentionStartsAt',
-//       status: 'status',
-//     },
-//     enableAcceleratedRecovery: false,
-//     enablePublicDnsFallback: false,
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   hostedZoneFeaturesProperty := &HostedZoneFeaturesProperty{
+//   	ChangeGuardrails: &[]interface{}{
+//   		&ChangeGuardrailProperty{
+//   			Name: jsii.String("name"),
+//   			Status: jsii.String("status"),
+//   		},
+//   	},
+//   	ChangeHistory: &ChangeHistoryProperty{
+//   		RetentionStartsAt: jsii.String("retentionStartsAt"),
+//   		Status: jsii.String("status"),
+//   	},
+//   	EnableAcceleratedRecovery: jsii.Boolean(false),
+//   	EnablePublicDnsFallback: jsii.Boolean(false),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-route53-hostedzone-hostedzonefeatures.html
 //

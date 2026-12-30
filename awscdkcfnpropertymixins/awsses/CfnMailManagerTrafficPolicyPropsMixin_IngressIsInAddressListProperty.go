@@ -6,11 +6,14 @@ package awsses
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_ses as ses } from '@aws-cdk/cfn-property-mixins';
-//   const ingressIsInAddressListProperty: ses.CfnMailManagerTrafficPolicyPropsMixin.IngressIsInAddressListProperty = {
-//     addressLists: ['addressLists'],
-//     attribute: 'attribute',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   ingressIsInAddressListProperty := &IngressIsInAddressListProperty{
+//   	AddressLists: &[]*string{
+//   		jsii.String("addressLists"),
+//   	},
+//   	Attribute: jsii.String("attribute"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ses-mailmanagertrafficpolicy-ingressisinaddresslist.html
 //

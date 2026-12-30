@@ -6,29 +6,40 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
-//   declare const value: any;
-//   const evaluationDetailProperty: sagemaker.CfnModelCardPropsMixin.EvaluationDetailProperty = {
-//     datasets: ['datasets'],
-//     evaluationJobArn: 'evaluationJobArn',
-//     evaluationObservation: 'evaluationObservation',
-//     metadata: {
-//       metadataKey: 'metadata',
-//     },
-//     metricGroups: [{
-//       metricData: [{
-//         name: 'name',
-//         notes: 'notes',
-//         type: 'type',
-//         value: value,
-//         xAxisName: ['xAxisName'],
-//         yAxisName: ['yAxisName'],
-//       }],
-//       name: 'name',
-//     }],
-//     name: 'name',
-//   };
+//   var value interface{}
+//
+//   evaluationDetailProperty := &EvaluationDetailProperty{
+//   	Datasets: &[]*string{
+//   		jsii.String("datasets"),
+//   	},
+//   	EvaluationJobArn: jsii.String("evaluationJobArn"),
+//   	EvaluationObservation: jsii.String("evaluationObservation"),
+//   	Metadata: map[string]*string{
+//   		"metadataKey": jsii.String("metadata"),
+//   	},
+//   	MetricGroups: &[]interface{}{
+//   		&MetricGroupProperty{
+//   			MetricData: &[]interface{}{
+//   				&MetricDataItemsProperty{
+//   					Name: jsii.String("name"),
+//   					Notes: jsii.String("notes"),
+//   					Type: jsii.String("type"),
+//   					Value: value,
+//   					XAxisName: &[]*string{
+//   						jsii.String("xAxisName"),
+//   					},
+//   					YAxisName: &[]*string{
+//   						jsii.String("yAxisName"),
+//   					},
+//   				},
+//   			},
+//   			Name: jsii.String("name"),
+//   		},
+//   	},
+//   	Name: jsii.String("name"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-modelcard-evaluationdetail.html
 //

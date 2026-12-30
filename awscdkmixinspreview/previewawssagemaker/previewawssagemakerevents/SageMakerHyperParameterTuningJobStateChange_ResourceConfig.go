@@ -6,13 +6,22 @@ package previewawssagemakerevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as sagemaker_events } from '@aws-cdk/mixins-preview/aws-sagemaker';
-//   const resourceConfig: sagemaker_events.SageMakerHyperParameterTuningJobStateChange.ResourceConfig = {
-//     instanceCount: ['instanceCount'],
-//     instanceType: ['instanceType'],
-//     volumeKmsKeyId: ['volumeKmsKeyId'],
-//     volumeSizeInGb: ['volumeSizeInGb'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   resourceConfig := &ResourceConfig{
+//   	InstanceCount: &[]*string{
+//   		jsii.String("instanceCount"),
+//   	},
+//   	InstanceType: &[]*string{
+//   		jsii.String("instanceType"),
+//   	},
+//   	VolumeKmsKeyId: &[]*string{
+//   		jsii.String("volumeKmsKeyId"),
+//   	},
+//   	VolumeSizeInGb: &[]*string{
+//   		jsii.String("volumeSizeInGb"),
+//   	},
+//   }
 //
 // Experimental.
 type SageMakerHyperParameterTuningJobStateChange_ResourceConfig struct {

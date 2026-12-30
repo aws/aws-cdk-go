@@ -9,22 +9,45 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as ecr_events } from '@aws-cdk/mixins-preview/aws-ecr';
-//   const eCRPullThroughCacheActionProps: ecr_events.ECRPullThroughCacheAction.ECRPullThroughCacheActionProps = {
-//     ecrRepositoryPrefix: ['ecrRepositoryPrefix'],
-//     eventMetadata: {
-//       region: ['region'],
-//       resources: ['resources'],
-//       version: ['version'],
-//     },
-//     failureCode: ['failureCode'],
-//     failureReason: ['failureReason'],
-//     imageDigest: ['imageDigest'],
-//     imageTag: ['imageTag'],
-//     repositoryName: ['repositoryName'],
-//     syncStatus: ['syncStatus'],
-//     upstreamRegistryUrl: ['upstreamRegistryUrl'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   eCRPullThroughCacheActionProps := &ECRPullThroughCacheActionProps{
+//   	EcrRepositoryPrefix: &[]*string{
+//   		jsii.String("ecrRepositoryPrefix"),
+//   	},
+//   	EventMetadata: &AWSEventMetadataProps{
+//   		Region: &[]*string{
+//   			jsii.String("region"),
+//   		},
+//   		Resources: &[]*string{
+//   			jsii.String("resources"),
+//   		},
+//   		Version: &[]*string{
+//   			jsii.String("version"),
+//   		},
+//   	},
+//   	FailureCode: &[]*string{
+//   		jsii.String("failureCode"),
+//   	},
+//   	FailureReason: &[]*string{
+//   		jsii.String("failureReason"),
+//   	},
+//   	ImageDigest: &[]*string{
+//   		jsii.String("imageDigest"),
+//   	},
+//   	ImageTag: &[]*string{
+//   		jsii.String("imageTag"),
+//   	},
+//   	RepositoryName: &[]*string{
+//   		jsii.String("repositoryName"),
+//   	},
+//   	SyncStatus: &[]*string{
+//   		jsii.String("syncStatus"),
+//   	},
+//   	UpstreamRegistryUrl: &[]*string{
+//   		jsii.String("upstreamRegistryUrl"),
+//   	},
+//   }
 //
 // Experimental.
 type ECRPullThroughCacheAction_ECRPullThroughCacheActionProps struct {

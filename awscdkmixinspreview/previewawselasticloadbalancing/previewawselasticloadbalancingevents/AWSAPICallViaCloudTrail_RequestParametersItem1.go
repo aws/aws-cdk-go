@@ -6,10 +6,13 @@ package previewawselasticloadbalancingevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as elasticloadbalancing_events } from '@aws-cdk/mixins-preview/aws-elasticloadbalancing';
-//   const requestParametersItem1: elasticloadbalancing_events.AWSAPICallViaCloudTrail.RequestParametersItem1 = {
-//     id: ['id'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   requestParametersItem1 := &RequestParametersItem1{
+//   	Id: &[]*string{
+//   		jsii.String("id"),
+//   	},
+//   }
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_RequestParametersItem1 struct {

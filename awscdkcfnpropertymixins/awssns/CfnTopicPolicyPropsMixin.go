@@ -17,17 +17,20 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sns as sns } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   declare const policyDocument: any;
-//   const cfnTopicPolicyPropsMixin = new sns.CfnTopicPolicyPropsMixin({
-//     policyDocument: policyDocument,
-//     topics: ['topics'],
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//   var policyDocument interface{}
+//
+//   cfnTopicPolicyPropsMixin := awscdkcfnpropertymixins.Aws_sns.NewCfnTopicPolicyPropsMixin(&CfnTopicPolicyMixinProps{
+//   	PolicyDocument: policyDocument,
+//   	Topics: &[]*string{
+//   		jsii.String("topics"),
+//   	},
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-sns-topicpolicy.html
 //

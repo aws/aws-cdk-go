@@ -6,14 +6,15 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
-//   const modelBiasAppSpecificationProperty: sagemaker.CfnModelBiasJobDefinitionPropsMixin.ModelBiasAppSpecificationProperty = {
-//     configUri: 'configUri',
-//     environment: {
-//       environmentKey: 'environment',
-//     },
-//     imageUri: 'imageUri',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   modelBiasAppSpecificationProperty := &ModelBiasAppSpecificationProperty{
+//   	ConfigUri: jsii.String("configUri"),
+//   	Environment: map[string]*string{
+//   		"environmentKey": jsii.String("environment"),
+//   	},
+//   	ImageUri: jsii.String("imageUri"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-modelbiasjobdefinition-modelbiasappspecification.html
 //

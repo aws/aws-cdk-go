@@ -6,22 +6,37 @@ package previewawsvoiceidevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as voiceid_events } from '@aws-cdk/mixins-preview/aws-voiceid';
-//   const data: voiceid_events.VoiceIdBatchFraudsterRegistrationAction.Data = {
-//     dataAccessRoleArn: ['dataAccessRoleArn'],
-//     inputDataConfig: {
-//       s3Uri: ['s3Uri'],
-//     },
-//     outputDataConfig: {
-//       kmsKeyId: ['kmsKeyId'],
-//       s3Uri: ['s3Uri'],
-//     },
-//     registrationConfig: {
-//       duplicateRegistrationAction: ['duplicateRegistrationAction'],
-//       fraudsterSimilarityThreshold: ['fraudsterSimilarityThreshold'],
-//       watchlistIds: ['watchlistIds'],
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   data := &Data{
+//   	DataAccessRoleArn: &[]*string{
+//   		jsii.String("dataAccessRoleArn"),
+//   	},
+//   	InputDataConfig: &InputDataConfig{
+//   		S3Uri: &[]*string{
+//   			jsii.String("s3Uri"),
+//   		},
+//   	},
+//   	OutputDataConfig: &OutputDataConfig{
+//   		KmsKeyId: &[]*string{
+//   			jsii.String("kmsKeyId"),
+//   		},
+//   		S3Uri: &[]*string{
+//   			jsii.String("s3Uri"),
+//   		},
+//   	},
+//   	RegistrationConfig: &RegistrationConfig{
+//   		DuplicateRegistrationAction: &[]*string{
+//   			jsii.String("duplicateRegistrationAction"),
+//   		},
+//   		FraudsterSimilarityThreshold: &[]*string{
+//   			jsii.String("fraudsterSimilarityThreshold"),
+//   		},
+//   		WatchlistIds: &[]*string{
+//   			jsii.String("watchlistIds"),
+//   		},
+//   	},
+//   }
 //
 // Experimental.
 type VoiceIdBatchFraudsterRegistrationAction_Data struct {

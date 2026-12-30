@@ -10,49 +10,56 @@ package awss3
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_s3 as s3 } from '@aws-cdk/cfn-property-mixins';
-//   const ruleProperty: s3.CfnBucketPropsMixin.RuleProperty = {
-//     abortIncompleteMultipartUpload: {
-//       daysAfterInitiation: 123,
-//     },
-//     expirationDate: new Date(),
-//     expirationInDays: 123,
-//     expiredObjectDeleteMarker: false,
-//     id: 'id',
-//     noncurrentVersionExpiration: {
-//       newerNoncurrentVersions: 123,
-//       noncurrentDays: 123,
-//     },
-//     noncurrentVersionExpirationInDays: 123,
-//     noncurrentVersionTransition: {
-//       newerNoncurrentVersions: 123,
-//       storageClass: 'storageClass',
-//       transitionInDays: 123,
-//     },
-//     noncurrentVersionTransitions: [{
-//       newerNoncurrentVersions: 123,
-//       storageClass: 'storageClass',
-//       transitionInDays: 123,
-//     }],
-//     objectSizeGreaterThan: 123,
-//     objectSizeLessThan: 123,
-//     prefix: 'prefix',
-//     status: 'status',
-//     tagFilters: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//     transition: {
-//       storageClass: 'storageClass',
-//       transitionDate: new Date(),
-//       transitionInDays: 123,
-//     },
-//     transitions: [{
-//       storageClass: 'storageClass',
-//       transitionDate: new Date(),
-//       transitionInDays: 123,
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   ruleProperty := &RuleProperty{
+//   	AbortIncompleteMultipartUpload: &AbortIncompleteMultipartUploadProperty{
+//   		DaysAfterInitiation: jsii.Number(123),
+//   	},
+//   	ExpirationDate: NewDate(),
+//   	ExpirationInDays: jsii.Number(123),
+//   	ExpiredObjectDeleteMarker: jsii.Boolean(false),
+//   	Id: jsii.String("id"),
+//   	NoncurrentVersionExpiration: &NoncurrentVersionExpirationProperty{
+//   		NewerNoncurrentVersions: jsii.Number(123),
+//   		NoncurrentDays: jsii.Number(123),
+//   	},
+//   	NoncurrentVersionExpirationInDays: jsii.Number(123),
+//   	NoncurrentVersionTransition: &NoncurrentVersionTransitionProperty{
+//   		NewerNoncurrentVersions: jsii.Number(123),
+//   		StorageClass: jsii.String("storageClass"),
+//   		TransitionInDays: jsii.Number(123),
+//   	},
+//   	NoncurrentVersionTransitions: &[]interface{}{
+//   		&NoncurrentVersionTransitionProperty{
+//   			NewerNoncurrentVersions: jsii.Number(123),
+//   			StorageClass: jsii.String("storageClass"),
+//   			TransitionInDays: jsii.Number(123),
+//   		},
+//   	},
+//   	ObjectSizeGreaterThan: jsii.Number(123),
+//   	ObjectSizeLessThan: jsii.Number(123),
+//   	Prefix: jsii.String("prefix"),
+//   	Status: jsii.String("status"),
+//   	TagFilters: &[]interface{}{
+//   		&TagFilterProperty{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	Transition: &TransitionProperty{
+//   		StorageClass: jsii.String("storageClass"),
+//   		TransitionDate: NewDate(),
+//   		TransitionInDays: jsii.Number(123),
+//   	},
+//   	Transitions: &[]interface{}{
+//   		&TransitionProperty{
+//   			StorageClass: jsii.String("storageClass"),
+//   			TransitionDate: NewDate(),
+//   			TransitionInDays: jsii.Number(123),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-s3-bucket-rule.html
 //

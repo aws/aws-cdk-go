@@ -8,11 +8,12 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
-//   const sheetProperty: quicksight.CfnDashboardPropsMixin.SheetProperty = {
-//     name: 'name',
-//     sheetId: 'sheetId',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   sheetProperty := &SheetProperty{
+//   	Name: jsii.String("name"),
+//   	SheetId: jsii.String("sheetId"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-dashboard-sheet.html
 //

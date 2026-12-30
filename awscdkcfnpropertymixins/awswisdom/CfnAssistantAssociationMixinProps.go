@@ -9,22 +9,25 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_wisdom as wisdom } from '@aws-cdk/cfn-property-mixins';
-//   const cfnAssistantAssociationMixinProps: wisdom.CfnAssistantAssociationMixinProps = {
-//     assistantId: 'assistantId',
-//     association: {
-//       externalBedrockKnowledgeBaseConfig: {
-//         accessRoleArn: 'accessRoleArn',
-//         bedrockKnowledgeBaseArn: 'bedrockKnowledgeBaseArn',
-//       },
-//       knowledgeBaseId: 'knowledgeBaseId',
-//     },
-//     associationType: 'associationType',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnAssistantAssociationMixinProps := &CfnAssistantAssociationMixinProps{
+//   	AssistantId: jsii.String("assistantId"),
+//   	Association: &AssociationDataProperty{
+//   		ExternalBedrockKnowledgeBaseConfig: &ExternalBedrockKnowledgeBaseConfigProperty{
+//   			AccessRoleArn: jsii.String("accessRoleArn"),
+//   			BedrockKnowledgeBaseArn: jsii.String("bedrockKnowledgeBaseArn"),
+//   		},
+//   		KnowledgeBaseId: jsii.String("knowledgeBaseId"),
+//   	},
+//   	AssociationType: jsii.String("associationType"),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-wisdom-assistantassociation.html
 //

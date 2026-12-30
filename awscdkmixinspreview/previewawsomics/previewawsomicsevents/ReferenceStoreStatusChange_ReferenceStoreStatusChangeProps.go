@@ -9,18 +9,33 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as omics_events } from '@aws-cdk/mixins-preview/aws-omics';
-//   const referenceStoreStatusChangeProps: omics_events.ReferenceStoreStatusChange.ReferenceStoreStatusChangeProps = {
-//     arn: ['arn'],
-//     eventMetadata: {
-//       region: ['region'],
-//       resources: ['resources'],
-//       version: ['version'],
-//     },
-//     id: ['id'],
-//     omicsVersion: ['omicsVersion'],
-//     status: ['status'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   referenceStoreStatusChangeProps := &ReferenceStoreStatusChangeProps{
+//   	Arn: &[]*string{
+//   		jsii.String("arn"),
+//   	},
+//   	EventMetadata: &AWSEventMetadataProps{
+//   		Region: &[]*string{
+//   			jsii.String("region"),
+//   		},
+//   		Resources: &[]*string{
+//   			jsii.String("resources"),
+//   		},
+//   		Version: &[]*string{
+//   			jsii.String("version"),
+//   		},
+//   	},
+//   	Id: &[]*string{
+//   		jsii.String("id"),
+//   	},
+//   	OmicsVersion: &[]*string{
+//   		jsii.String("omicsVersion"),
+//   	},
+//   	Status: &[]*string{
+//   		jsii.String("status"),
+//   	},
+//   }
 //
 // Experimental.
 type ReferenceStoreStatusChange_ReferenceStoreStatusChangeProps struct {

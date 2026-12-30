@@ -9,23 +9,48 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as transfer_events } from '@aws-cdk/mixins-preview/aws-transfer';
-//   const fTPSServerDirectoryDeleteCompletedProps: transfer_events.FTPSServerDirectoryDeleteCompleted.FTPSServerDirectoryDeleteCompletedProps = {
-//     clientIp: ['clientIp'],
-//     directoryPath: ['directoryPath'],
-//     endTimestamp: ['endTimestamp'],
-//     eventMetadata: {
-//       region: ['region'],
-//       resources: ['resources'],
-//       version: ['version'],
-//     },
-//     protocol: ['protocol'],
-//     serverId: ['serverId'],
-//     sessionId: ['sessionId'],
-//     startTimestamp: ['startTimestamp'],
-//     statusCode: ['statusCode'],
-//     username: ['username'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   fTPSServerDirectoryDeleteCompletedProps := &FTPSServerDirectoryDeleteCompletedProps{
+//   	ClientIp: &[]*string{
+//   		jsii.String("clientIp"),
+//   	},
+//   	DirectoryPath: &[]*string{
+//   		jsii.String("directoryPath"),
+//   	},
+//   	EndTimestamp: &[]*string{
+//   		jsii.String("endTimestamp"),
+//   	},
+//   	EventMetadata: &AWSEventMetadataProps{
+//   		Region: &[]*string{
+//   			jsii.String("region"),
+//   		},
+//   		Resources: &[]*string{
+//   			jsii.String("resources"),
+//   		},
+//   		Version: &[]*string{
+//   			jsii.String("version"),
+//   		},
+//   	},
+//   	Protocol: &[]*string{
+//   		jsii.String("protocol"),
+//   	},
+//   	ServerId: &[]*string{
+//   		jsii.String("serverId"),
+//   	},
+//   	SessionId: &[]*string{
+//   		jsii.String("sessionId"),
+//   	},
+//   	StartTimestamp: &[]*string{
+//   		jsii.String("startTimestamp"),
+//   	},
+//   	StatusCode: &[]*string{
+//   		jsii.String("statusCode"),
+//   	},
+//   	Username: &[]*string{
+//   		jsii.String("username"),
+//   	},
+//   }
 //
 // Experimental.
 type FTPSServerDirectoryDeleteCompleted_FTPSServerDirectoryDeleteCompletedProps struct {

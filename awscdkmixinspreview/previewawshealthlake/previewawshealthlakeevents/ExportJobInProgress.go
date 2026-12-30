@@ -12,8 +12,9 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as healthlake_events } from '@aws-cdk/mixins-preview/aws-healthlake';
-//   const exportJobInProgress = new healthlake_events.ExportJobInProgress();
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   exportJobInProgress := awscdkmixinspreview.Events.NewExportJobInProgress()
 //
 // Experimental.
 type ExportJobInProgress interface {

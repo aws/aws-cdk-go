@@ -6,15 +6,20 @@ package awswisdom
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_wisdom as wisdom } from '@aws-cdk/cfn-property-mixins';
-//   const aIGuardrailTopicPolicyConfigProperty: wisdom.CfnAIGuardrailPropsMixin.AIGuardrailTopicPolicyConfigProperty = {
-//     topicsConfig: [{
-//       definition: 'definition',
-//       examples: ['examples'],
-//       name: 'name',
-//       type: 'type',
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   aIGuardrailTopicPolicyConfigProperty := &AIGuardrailTopicPolicyConfigProperty{
+//   	TopicsConfig: &[]interface{}{
+//   		&GuardrailTopicConfigProperty{
+//   			Definition: jsii.String("definition"),
+//   			Examples: &[]*string{
+//   				jsii.String("examples"),
+//   			},
+//   			Name: jsii.String("name"),
+//   			Type: jsii.String("type"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-wisdom-aiguardrail-aiguardrailtopicpolicyconfig.html
 //

@@ -6,12 +6,19 @@ package previewawsvoiceidevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as voiceid_events } from '@aws-cdk/mixins-preview/aws-voiceid';
-//   const enrollmentAudioProgress: voiceid_events.VoiceIdStartSessionAction.EnrollmentAudioProgress = {
-//     audioAggregationEndedAt: ['audioAggregationEndedAt'],
-//     audioAggregationStartedAt: ['audioAggregationStartedAt'],
-//     audioAggregationStatus: ['audioAggregationStatus'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   enrollmentAudioProgress := &EnrollmentAudioProgress{
+//   	AudioAggregationEndedAt: &[]*string{
+//   		jsii.String("audioAggregationEndedAt"),
+//   	},
+//   	AudioAggregationStartedAt: &[]*string{
+//   		jsii.String("audioAggregationStartedAt"),
+//   	},
+//   	AudioAggregationStatus: &[]*string{
+//   		jsii.String("audioAggregationStatus"),
+//   	},
+//   }
 //
 // Experimental.
 type VoiceIdStartSessionAction_EnrollmentAudioProgress struct {

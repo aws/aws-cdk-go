@@ -8,11 +8,12 @@ package awsservicecatalog
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_servicecatalog as servicecatalog } from '@aws-cdk/cfn-property-mixins';
-//   const definitionParameterProperty: servicecatalog.CfnServiceActionPropsMixin.DefinitionParameterProperty = {
-//     key: 'key',
-//     value: 'value',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   definitionParameterProperty := &DefinitionParameterProperty{
+//   	Key: jsii.String("key"),
+//   	Value: jsii.String("value"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-servicecatalog-serviceaction-definitionparameter.html
 //

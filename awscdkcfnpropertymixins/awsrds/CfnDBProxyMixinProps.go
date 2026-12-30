@@ -6,31 +6,40 @@ package awsrds
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_rds as rds } from '@aws-cdk/cfn-property-mixins';
-//   const cfnDBProxyMixinProps: rds.CfnDBProxyMixinProps = {
-//     auth: [{
-//       authScheme: 'authScheme',
-//       clientPasswordAuthType: 'clientPasswordAuthType',
-//       description: 'description',
-//       iamAuth: 'iamAuth',
-//       secretArn: 'secretArn',
-//     }],
-//     dbProxyName: 'dbProxyName',
-//     debugLogging: false,
-//     defaultAuthScheme: 'defaultAuthScheme',
-//     endpointNetworkType: 'endpointNetworkType',
-//     engineFamily: 'engineFamily',
-//     idleClientTimeout: 123,
-//     requireTls: false,
-//     roleArn: 'roleArn',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//     targetConnectionNetworkType: 'targetConnectionNetworkType',
-//     vpcSecurityGroupIds: ['vpcSecurityGroupIds'],
-//     vpcSubnetIds: ['vpcSubnetIds'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnDBProxyMixinProps := &CfnDBProxyMixinProps{
+//   	Auth: &[]interface{}{
+//   		&AuthFormatProperty{
+//   			AuthScheme: jsii.String("authScheme"),
+//   			ClientPasswordAuthType: jsii.String("clientPasswordAuthType"),
+//   			Description: jsii.String("description"),
+//   			IamAuth: jsii.String("iamAuth"),
+//   			SecretArn: jsii.String("secretArn"),
+//   		},
+//   	},
+//   	DbProxyName: jsii.String("dbProxyName"),
+//   	DebugLogging: jsii.Boolean(false),
+//   	DefaultAuthScheme: jsii.String("defaultAuthScheme"),
+//   	EndpointNetworkType: jsii.String("endpointNetworkType"),
+//   	EngineFamily: jsii.String("engineFamily"),
+//   	IdleClientTimeout: jsii.Number(123),
+//   	RequireTls: jsii.Boolean(false),
+//   	RoleArn: jsii.String("roleArn"),
+//   	Tags: &[]TagFormatProperty{
+//   		&TagFormatProperty{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	TargetConnectionNetworkType: jsii.String("targetConnectionNetworkType"),
+//   	VpcSecurityGroupIds: &[]interface{}{
+//   		jsii.String("vpcSecurityGroupIds"),
+//   	},
+//   	VpcSubnetIds: &[]interface{}{
+//   		jsii.String("vpcSubnetIds"),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-rds-dbproxy.html
 //

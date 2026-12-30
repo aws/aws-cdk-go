@@ -6,12 +6,13 @@ package awsservicediscovery
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_servicediscovery as servicediscovery } from '@aws-cdk/cfn-property-mixins';
-//   const privateDnsPropertiesMutableProperty: servicediscovery.CfnPrivateDnsNamespacePropsMixin.PrivateDnsPropertiesMutableProperty = {
-//     soa: {
-//       ttl: 123,
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   privateDnsPropertiesMutableProperty := &PrivateDnsPropertiesMutableProperty{
+//   	Soa: &SOAProperty{
+//   		Ttl: jsii.Number(123),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-servicediscovery-privatednsnamespace-privatednspropertiesmutable.html
 //

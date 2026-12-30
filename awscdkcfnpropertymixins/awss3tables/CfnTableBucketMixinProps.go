@@ -9,49 +9,56 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_s3tables as s3tables } from '@aws-cdk/cfn-property-mixins';
-//   const cfnTableBucketMixinProps: s3tables.CfnTableBucketMixinProps = {
-//     encryptionConfiguration: {
-//       kmsKeyArn: 'kmsKeyArn',
-//       sseAlgorithm: 'sseAlgorithm',
-//     },
-//     loggingConfiguration: {
-//       targetBucket: 'targetBucket',
-//       targetObjectKeyFormat: {
-//         partitionedPrefix: {
-//           partitionDateSource: 'partitionDateSource',
-//         },
-//       },
-//       targetPrefix: 'targetPrefix',
-//     },
-//     metricsConfiguration: {
-//       status: 'status',
-//     },
-//     replicationConfiguration: {
-//       role: 'role',
-//       rules: [{
-//         destinations: [{
-//           destinationTableBucketArn: 'destinationTableBucketArn',
-//           metrics: {
-//             status: 'status',
-//           },
-//         }],
-//       }],
-//     },
-//     storageClassConfiguration: {
-//       storageClass: 'storageClass',
-//     },
-//     tableBucketName: 'tableBucketName',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//     unreferencedFileRemoval: {
-//       noncurrentDays: 123,
-//       status: 'status',
-//       unreferencedDays: 123,
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnTableBucketMixinProps := &CfnTableBucketMixinProps{
+//   	EncryptionConfiguration: &EncryptionConfigurationProperty{
+//   		KmsKeyArn: jsii.String("kmsKeyArn"),
+//   		SseAlgorithm: jsii.String("sseAlgorithm"),
+//   	},
+//   	LoggingConfiguration: &LoggingConfigurationProperty{
+//   		TargetBucket: jsii.String("targetBucket"),
+//   		TargetObjectKeyFormat: &TargetObjectKeyFormatProperty{
+//   			PartitionedPrefix: &PartitionedPrefixProperty{
+//   				PartitionDateSource: jsii.String("partitionDateSource"),
+//   			},
+//   		},
+//   		TargetPrefix: jsii.String("targetPrefix"),
+//   	},
+//   	MetricsConfiguration: &MetricsConfigurationProperty{
+//   		Status: jsii.String("status"),
+//   	},
+//   	ReplicationConfiguration: &ReplicationConfigurationProperty{
+//   		Role: jsii.String("role"),
+//   		Rules: &[]interface{}{
+//   			&ReplicationRuleProperty{
+//   				Destinations: &[]interface{}{
+//   					&ReplicationDestinationProperty{
+//   						DestinationTableBucketArn: jsii.String("destinationTableBucketArn"),
+//   						Metrics: &ReplicationMetricsProperty{
+//   							Status: jsii.String("status"),
+//   						},
+//   					},
+//   				},
+//   			},
+//   		},
+//   	},
+//   	StorageClassConfiguration: &StorageClassConfigurationProperty{
+//   		StorageClass: jsii.String("storageClass"),
+//   	},
+//   	TableBucketName: jsii.String("tableBucketName"),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	UnreferencedFileRemoval: &UnreferencedFileRemovalProperty{
+//   		NoncurrentDays: jsii.Number(123),
+//   		Status: jsii.String("status"),
+//   		UnreferencedDays: jsii.Number(123),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-s3tables-tablebucket.html
 //

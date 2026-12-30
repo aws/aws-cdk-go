@@ -6,27 +6,30 @@ package awsroute53recoveryreadiness
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_route53recoveryreadiness as route53recoveryreadiness } from '@aws-cdk/cfn-property-mixins';
-//   const resourceProperty: route53recoveryreadiness.CfnResourceSetPropsMixin.ResourceProperty = {
-//     componentId: 'componentId',
-//     dnsTargetResource: {
-//       domainName: 'domainName',
-//       hostedZoneArn: 'hostedZoneArn',
-//       recordSetId: 'recordSetId',
-//       recordType: 'recordType',
-//       targetResource: {
-//         nlbResource: {
-//           arn: 'arn',
-//         },
-//         r53Resource: {
-//           domainName: 'domainName',
-//           recordSetId: 'recordSetId',
-//         },
-//       },
-//     },
-//     readinessScopes: ['readinessScopes'],
-//     resourceArn: 'resourceArn',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   resourceProperty := &ResourceProperty{
+//   	ComponentId: jsii.String("componentId"),
+//   	DnsTargetResource: &DNSTargetResourceProperty{
+//   		DomainName: jsii.String("domainName"),
+//   		HostedZoneArn: jsii.String("hostedZoneArn"),
+//   		RecordSetId: jsii.String("recordSetId"),
+//   		RecordType: jsii.String("recordType"),
+//   		TargetResource: &TargetResourceProperty{
+//   			NlbResource: &NLBResourceProperty{
+//   				Arn: jsii.String("arn"),
+//   			},
+//   			R53Resource: &R53ResourceRecordProperty{
+//   				DomainName: jsii.String("domainName"),
+//   				RecordSetId: jsii.String("recordSetId"),
+//   			},
+//   		},
+//   	},
+//   	ReadinessScopes: &[]*string{
+//   		jsii.String("readinessScopes"),
+//   	},
+//   	ResourceArn: jsii.String("resourceArn"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-route53recoveryreadiness-resourceset-resource.html
 //

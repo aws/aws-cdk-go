@@ -8,19 +8,24 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
-//   declare const allSheets: any;
-//   const filterScopeConfigurationProperty: quicksight.CfnTemplatePropsMixin.FilterScopeConfigurationProperty = {
-//     allSheets: allSheets,
-//     selectedSheets: {
-//       sheetVisualScopingConfigurations: [{
-//         scope: 'scope',
-//         sheetId: 'sheetId',
-//         visualIds: ['visualIds'],
-//       }],
-//     },
-//   };
+//   var allSheets interface{}
+//
+//   filterScopeConfigurationProperty := &FilterScopeConfigurationProperty{
+//   	AllSheets: allSheets,
+//   	SelectedSheets: &SelectedSheetsFilterScopeConfigurationProperty{
+//   		SheetVisualScopingConfigurations: &[]interface{}{
+//   			&SheetVisualScopingConfigurationProperty{
+//   				Scope: jsii.String("scope"),
+//   				SheetId: jsii.String("sheetId"),
+//   				VisualIds: &[]*string{
+//   					jsii.String("visualIds"),
+//   				},
+//   			},
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-template-filterscopeconfiguration.html
 //

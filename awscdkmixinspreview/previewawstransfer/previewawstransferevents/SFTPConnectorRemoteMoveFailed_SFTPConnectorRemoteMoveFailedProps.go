@@ -9,25 +9,54 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as transfer_events } from '@aws-cdk/mixins-preview/aws-transfer';
-//   const sFTPConnectorRemoteMoveFailedProps: transfer_events.SFTPConnectorRemoteMoveFailed.SFTPConnectorRemoteMoveFailedProps = {
-//     connectorId: ['connectorId'],
-//     endTimestamp: ['endTimestamp'],
-//     eventMetadata: {
-//       region: ['region'],
-//       resources: ['resources'],
-//       version: ['version'],
-//     },
-//     failureCode: ['failureCode'],
-//     failureMessage: ['failureMessage'],
-//     moveId: ['moveId'],
-//     moveSourcePath: ['moveSourcePath'],
-//     moveTargetPath: ['moveTargetPath'],
-//     operation: ['operation'],
-//     startTimestamp: ['startTimestamp'],
-//     statusCode: ['statusCode'],
-//     url: ['url'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   sFTPConnectorRemoteMoveFailedProps := &SFTPConnectorRemoteMoveFailedProps{
+//   	ConnectorId: &[]*string{
+//   		jsii.String("connectorId"),
+//   	},
+//   	EndTimestamp: &[]*string{
+//   		jsii.String("endTimestamp"),
+//   	},
+//   	EventMetadata: &AWSEventMetadataProps{
+//   		Region: &[]*string{
+//   			jsii.String("region"),
+//   		},
+//   		Resources: &[]*string{
+//   			jsii.String("resources"),
+//   		},
+//   		Version: &[]*string{
+//   			jsii.String("version"),
+//   		},
+//   	},
+//   	FailureCode: &[]*string{
+//   		jsii.String("failureCode"),
+//   	},
+//   	FailureMessage: &[]*string{
+//   		jsii.String("failureMessage"),
+//   	},
+//   	MoveId: &[]*string{
+//   		jsii.String("moveId"),
+//   	},
+//   	MoveSourcePath: &[]*string{
+//   		jsii.String("moveSourcePath"),
+//   	},
+//   	MoveTargetPath: &[]*string{
+//   		jsii.String("moveTargetPath"),
+//   	},
+//   	Operation: &[]*string{
+//   		jsii.String("operation"),
+//   	},
+//   	StartTimestamp: &[]*string{
+//   		jsii.String("startTimestamp"),
+//   	},
+//   	StatusCode: &[]*string{
+//   		jsii.String("statusCode"),
+//   	},
+//   	Url: &[]*string{
+//   		jsii.String("url"),
+//   	},
+//   }
 //
 // Experimental.
 type SFTPConnectorRemoteMoveFailed_SFTPConnectorRemoteMoveFailedProps struct {

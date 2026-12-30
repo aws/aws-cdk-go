@@ -13,11 +13,12 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as transfer_events } from '@aws-cdk/mixins-preview/aws-transfer';
-//   import { aws_transfer as interfaces_transfer } from 'aws-cdk-lib/interfaces';
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//   import "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const connectorRef: interfaces_transfer.IConnectorRef;
-//   const connectorEvents = transfer_events.ConnectorEvents.fromConnector(connectorRef);
+//   var connectorRef IConnectorRef
+//
+//   connectorEvents := awscdkmixinspreview.Events.ConnectorEvents_FromConnector(connectorRef)
 //
 // Experimental.
 type ConnectorEvents interface {

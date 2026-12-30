@@ -6,37 +6,48 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
-//   const pivotTableFieldOptionsProperty: quicksight.CfnAnalysisPropsMixin.PivotTableFieldOptionsProperty = {
-//     collapseStateOptions: [{
-//       state: 'state',
-//       target: {
-//         fieldDataPathValues: [{
-//           dataPathType: {
-//             pivotTableDataPathType: 'pivotTableDataPathType',
-//           },
-//           fieldId: 'fieldId',
-//           fieldValue: 'fieldValue',
-//         }],
-//         fieldId: 'fieldId',
-//       },
-//     }],
-//     dataPathOptions: [{
-//       dataPathList: [{
-//         dataPathType: {
-//           pivotTableDataPathType: 'pivotTableDataPathType',
-//         },
-//         fieldId: 'fieldId',
-//         fieldValue: 'fieldValue',
-//       }],
-//       width: 'width',
-//     }],
-//     selectedFieldOptions: [{
-//       customLabel: 'customLabel',
-//       fieldId: 'fieldId',
-//       visibility: 'visibility',
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   pivotTableFieldOptionsProperty := &PivotTableFieldOptionsProperty{
+//   	CollapseStateOptions: &[]interface{}{
+//   		&PivotTableFieldCollapseStateOptionProperty{
+//   			State: jsii.String("state"),
+//   			Target: &PivotTableFieldCollapseStateTargetProperty{
+//   				FieldDataPathValues: &[]interface{}{
+//   					&DataPathValueProperty{
+//   						DataPathType: &DataPathTypeProperty{
+//   							PivotTableDataPathType: jsii.String("pivotTableDataPathType"),
+//   						},
+//   						FieldId: jsii.String("fieldId"),
+//   						FieldValue: jsii.String("fieldValue"),
+//   					},
+//   				},
+//   				FieldId: jsii.String("fieldId"),
+//   			},
+//   		},
+//   	},
+//   	DataPathOptions: &[]interface{}{
+//   		&PivotTableDataPathOptionProperty{
+//   			DataPathList: &[]interface{}{
+//   				&DataPathValueProperty{
+//   					DataPathType: &DataPathTypeProperty{
+//   						PivotTableDataPathType: jsii.String("pivotTableDataPathType"),
+//   					},
+//   					FieldId: jsii.String("fieldId"),
+//   					FieldValue: jsii.String("fieldValue"),
+//   				},
+//   			},
+//   			Width: jsii.String("width"),
+//   		},
+//   	},
+//   	SelectedFieldOptions: &[]interface{}{
+//   		&PivotTableFieldOptionProperty{
+//   			CustomLabel: jsii.String("customLabel"),
+//   			FieldId: jsii.String("fieldId"),
+//   			Visibility: jsii.String("visibility"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-analysis-pivottablefieldoptions.html
 //

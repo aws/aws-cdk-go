@@ -8,10 +8,11 @@ package awss3
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_s3 as s3 } from '@aws-cdk/cfn-property-mixins';
-//   const accelerateConfigurationProperty: s3.CfnBucketPropsMixin.AccelerateConfigurationProperty = {
-//     accelerationStatus: 'accelerationStatus',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   accelerateConfigurationProperty := &AccelerateConfigurationProperty{
+//   	AccelerationStatus: jsii.String("accelerationStatus"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-s3-bucket-accelerateconfiguration.html
 //

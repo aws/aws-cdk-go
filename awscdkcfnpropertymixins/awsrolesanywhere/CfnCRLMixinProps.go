@@ -9,18 +9,21 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_rolesanywhere as rolesanywhere } from '@aws-cdk/cfn-property-mixins';
-//   const cfnCRLMixinProps: rolesanywhere.CfnCRLMixinProps = {
-//     aliasName: 'aliasName',
-//     crlData: 'crlData',
-//     enabled: false,
-//     name: 'name',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//     trustAnchorArn: 'trustAnchorArn',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnCRLMixinProps := &CfnCRLMixinProps{
+//   	AliasName: jsii.String("aliasName"),
+//   	CrlData: jsii.String("crlData"),
+//   	Enabled: jsii.Boolean(false),
+//   	Name: jsii.String("name"),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	TrustAnchorArn: jsii.String("trustAnchorArn"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-rolesanywhere-crl.html
 //

@@ -9,50 +9,99 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as dataexchange_events } from '@aws-cdk/mixins-preview/aws-dataexchange';
-//   const dataUpdatedInDataSetProps: dataexchange_events.DataUpdatedInDataSet.DataUpdatedInDataSetProps = {
-//     dataSet: {
-//       assetType: ['assetType'],
-//       id: ['id'],
-//       name: ['name'],
-//     },
-//     eventMetadata: {
-//       region: ['region'],
-//       resources: ['resources'],
-//       version: ['version'],
-//     },
-//     notification: {
-//       comment: ['comment'],
-//       details: {
-//         dataUpdate: {
-//           dataUpdatedAt: ['dataUpdatedAt'],
-//         },
-//       },
-//       scope: {
-//         lakeFormationTagPolicies: [{
-//           database: ['database'],
-//           table: ['table'],
-//         }],
-//         redshiftDataShares: [{
-//           arn: ['arn'],
-//           database: ['database'],
-//           function: ['function'],
-//           schema: ['schema'],
-//           view: ['view'],
-//         }],
-//         s3DataAccesses: [{
-//           keyPrefixes: ['keyPrefixes'],
-//           keys: ['keys'],
-//         }],
-//       },
-//       type: ['type'],
-//     },
-//     product: {
-//       id: ['id'],
-//       name: ['name'],
-//       providerContact: ['providerContact'],
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   dataUpdatedInDataSetProps := &DataUpdatedInDataSetProps{
+//   	DataSet: &DataSet{
+//   		AssetType: &[]*string{
+//   			jsii.String("assetType"),
+//   		},
+//   		Id: &[]*string{
+//   			jsii.String("id"),
+//   		},
+//   		Name: &[]*string{
+//   			jsii.String("name"),
+//   		},
+//   	},
+//   	EventMetadata: &AWSEventMetadataProps{
+//   		Region: &[]*string{
+//   			jsii.String("region"),
+//   		},
+//   		Resources: &[]*string{
+//   			jsii.String("resources"),
+//   		},
+//   		Version: &[]*string{
+//   			jsii.String("version"),
+//   		},
+//   	},
+//   	Notification: &Notification{
+//   		Comment: &[]*string{
+//   			jsii.String("comment"),
+//   		},
+//   		Details: &Details{
+//   			DataUpdate: &DataUpdate{
+//   				DataUpdatedAt: &[]*string{
+//   					jsii.String("dataUpdatedAt"),
+//   				},
+//   			},
+//   		},
+//   		Scope: &Scope{
+//   			LakeFormationTagPolicies: &[]LakeFormationTagPolicyDetails{
+//   				&LakeFormationTagPolicyDetails{
+//   					Database: &[]*string{
+//   						jsii.String("database"),
+//   					},
+//   					Table: &[]*string{
+//   						jsii.String("table"),
+//   					},
+//   				},
+//   			},
+//   			RedshiftDataShares: &[]RedshiftDataShareDetails{
+//   				&RedshiftDataShareDetails{
+//   					Arn: &[]*string{
+//   						jsii.String("arn"),
+//   					},
+//   					Database: &[]*string{
+//   						jsii.String("database"),
+//   					},
+//   					Function: &[]*string{
+//   						jsii.String("function"),
+//   					},
+//   					Schema: &[]*string{
+//   						jsii.String("schema"),
+//   					},
+//   					View: &[]*string{
+//   						jsii.String("view"),
+//   					},
+//   				},
+//   			},
+//   			S3DataAccesses: &[]S3DataAccessDetails{
+//   				&S3DataAccessDetails{
+//   					KeyPrefixes: &[]*string{
+//   						jsii.String("keyPrefixes"),
+//   					},
+//   					Keys: &[]*string{
+//   						jsii.String("keys"),
+//   					},
+//   				},
+//   			},
+//   		},
+//   		Type: &[]*string{
+//   			jsii.String("type"),
+//   		},
+//   	},
+//   	Product: &Product{
+//   		Id: &[]*string{
+//   			jsii.String("id"),
+//   		},
+//   		Name: &[]*string{
+//   			jsii.String("name"),
+//   		},
+//   		ProviderContact: &[]*string{
+//   			jsii.String("providerContact"),
+//   		},
+//   	},
+//   }
 //
 // Experimental.
 type DataUpdatedInDataSet_DataUpdatedInDataSetProps struct {

@@ -12,8 +12,9 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as ecr_events } from '@aws-cdk/mixins-preview/aws-ecr';
-//   const eCRReferrerAction = new ecr_events.ECRReferrerAction();
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   eCRReferrerAction := awscdkmixinspreview.Events.NewECRReferrerAction()
 //
 // Experimental.
 type ECRReferrerAction interface {

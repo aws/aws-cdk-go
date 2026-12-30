@@ -9,21 +9,24 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_refactorspaces as refactorspaces } from '@aws-cdk/cfn-property-mixins';
-//   const cfnApplicationMixinProps: refactorspaces.CfnApplicationMixinProps = {
-//     apiGatewayProxy: {
-//       endpointType: 'endpointType',
-//       stageName: 'stageName',
-//     },
-//     environmentIdentifier: 'environmentIdentifier',
-//     name: 'name',
-//     proxyType: 'proxyType',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//     vpcId: 'vpcId',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnApplicationMixinProps := &CfnApplicationMixinProps{
+//   	ApiGatewayProxy: &ApiGatewayProxyInputProperty{
+//   		EndpointType: jsii.String("endpointType"),
+//   		StageName: jsii.String("stageName"),
+//   	},
+//   	EnvironmentIdentifier: jsii.String("environmentIdentifier"),
+//   	Name: jsii.String("name"),
+//   	ProxyType: jsii.String("proxyType"),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	VpcId: jsii.String("vpcId"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-refactorspaces-application.html
 //

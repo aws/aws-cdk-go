@@ -9,21 +9,42 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as omics_events } from '@aws-cdk/mixins-preview/aws-omics';
-//   const readSetStatusChangeProps: omics_events.ReadSetStatusChange.ReadSetStatusChangeProps = {
-//     arn: ['arn'],
-//     creationJobId: ['creationJobId'],
-//     eventMetadata: {
-//       region: ['region'],
-//       resources: ['resources'],
-//       version: ['version'],
-//     },
-//     id: ['id'],
-//     omicsVersion: ['omicsVersion'],
-//     sequenceStoreId: ['sequenceStoreId'],
-//     status: ['status'],
-//     statusMessage: ['statusMessage'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   readSetStatusChangeProps := &ReadSetStatusChangeProps{
+//   	Arn: &[]*string{
+//   		jsii.String("arn"),
+//   	},
+//   	CreationJobId: &[]*string{
+//   		jsii.String("creationJobId"),
+//   	},
+//   	EventMetadata: &AWSEventMetadataProps{
+//   		Region: &[]*string{
+//   			jsii.String("region"),
+//   		},
+//   		Resources: &[]*string{
+//   			jsii.String("resources"),
+//   		},
+//   		Version: &[]*string{
+//   			jsii.String("version"),
+//   		},
+//   	},
+//   	Id: &[]*string{
+//   		jsii.String("id"),
+//   	},
+//   	OmicsVersion: &[]*string{
+//   		jsii.String("omicsVersion"),
+//   	},
+//   	SequenceStoreId: &[]*string{
+//   		jsii.String("sequenceStoreId"),
+//   	},
+//   	Status: &[]*string{
+//   		jsii.String("status"),
+//   	},
+//   	StatusMessage: &[]*string{
+//   		jsii.String("statusMessage"),
+//   	},
+//   }
 //
 // Experimental.
 type ReadSetStatusChange_ReadSetStatusChangeProps struct {

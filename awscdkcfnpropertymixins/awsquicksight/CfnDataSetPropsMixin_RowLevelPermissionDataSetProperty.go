@@ -10,14 +10,15 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
-//   const rowLevelPermissionDataSetProperty: quicksight.CfnDataSetPropsMixin.RowLevelPermissionDataSetProperty = {
-//     arn: 'arn',
-//     formatVersion: 'formatVersion',
-//     namespace: 'namespace',
-//     permissionPolicy: 'permissionPolicy',
-//     status: 'status',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   rowLevelPermissionDataSetProperty := &RowLevelPermissionDataSetProperty{
+//   	Arn: jsii.String("arn"),
+//   	FormatVersion: jsii.String("formatVersion"),
+//   	Namespace: jsii.String("namespace"),
+//   	PermissionPolicy: jsii.String("permissionPolicy"),
+//   	Status: jsii.String("status"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-dataset-rowlevelpermissiondataset.html
 //

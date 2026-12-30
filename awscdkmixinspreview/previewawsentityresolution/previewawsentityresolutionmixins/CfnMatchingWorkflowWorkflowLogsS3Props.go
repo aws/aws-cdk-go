@@ -7,15 +7,18 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { mixins as entityresolution_mixins } from '@aws-cdk/mixins-preview/aws-entityresolution';
-//   import { aws_kms as interfaces_kms } from 'aws-cdk-lib/interfaces';
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//   import "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const keyRef: interfaces_kms.IKeyRef;
-//   const cfnMatchingWorkflowWorkflowLogsS3Props: entityresolution_mixins.CfnMatchingWorkflowWorkflowLogsS3Props = {
-//     encryptionKey: keyRef,
-//     outputFormat: entityresolution_mixins.CfnMatchingWorkflowWorkflowLogsOutputFormat.S3.PLAIN,
-//     recordFields: [entityresolution_mixins.CfnMatchingWorkflowWorkflowLogsRecordFields.TIMESTAMP],
-//   };
+//   var keyRef IKeyRef
+//
+//   cfnMatchingWorkflowWorkflowLogsS3Props := &CfnMatchingWorkflowWorkflowLogsS3Props{
+//   	EncryptionKey: keyRef,
+//   	OutputFormat: awscdkmixinspreview.Mixins.CfnMatchingWorkflowWorkflowLogsOutputFormat.S3_PLAIN,
+//   	RecordFields: &[]CfnMatchingWorkflowWorkflowLogsRecordFields{
+//   		awscdkmixinspreview.*Mixins.CfnMatchingWorkflowWorkflowLogsRecordFields_TIMESTAMP,
+//   	},
+//   }
 //
 // Experimental.
 type CfnMatchingWorkflowWorkflowLogsS3Props struct {

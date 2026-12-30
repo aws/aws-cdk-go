@@ -7,15 +7,18 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { mixins as bedrock_mixins } from '@aws-cdk/mixins-preview/aws-bedrock';
-//   import { aws_kms as interfaces_kms } from 'aws-cdk-lib/interfaces';
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//   import "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const keyRef: interfaces_kms.IKeyRef;
-//   const cfnAgentAliasEventLogsS3Props: bedrock_mixins.CfnAgentAliasEventLogsS3Props = {
-//     encryptionKey: keyRef,
-//     outputFormat: bedrock_mixins.CfnAgentAliasEventLogsOutputFormat.S3.PLAIN,
-//     recordFields: [bedrock_mixins.CfnAgentAliasEventLogsRecordFields.RESOURCE_ID],
-//   };
+//   var keyRef IKeyRef
+//
+//   cfnAgentAliasEventLogsS3Props := &CfnAgentAliasEventLogsS3Props{
+//   	EncryptionKey: keyRef,
+//   	OutputFormat: awscdkmixinspreview.Mixins.CfnAgentAliasEventLogsOutputFormat.S3_PLAIN,
+//   	RecordFields: &[]CfnAgentAliasEventLogsRecordFields{
+//   		awscdkmixinspreview.*Mixins.CfnAgentAliasEventLogsRecordFields_RESOURCE_ID,
+//   	},
+//   }
 //
 // Experimental.
 type CfnAgentAliasEventLogsS3Props struct {

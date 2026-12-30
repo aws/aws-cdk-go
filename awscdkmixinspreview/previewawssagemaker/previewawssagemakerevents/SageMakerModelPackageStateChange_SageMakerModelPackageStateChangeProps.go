@@ -9,22 +9,43 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as sagemaker_events } from '@aws-cdk/mixins-preview/aws-sagemaker';
-//   const sageMakerModelPackageStateChangeProps: sagemaker_events.SageMakerModelPackageStateChange.SageMakerModelPackageStateChangeProps = {
-//     certifyForMarketplace: ['certifyForMarketplace'],
-//     eventMetadata: {
-//       region: ['region'],
-//       resources: ['resources'],
-//       version: ['version'],
-//     },
-//     modelPackageArn: ['modelPackageArn'],
-//     modelPackageDescription: ['modelPackageDescription'],
-//     modelPackageName: ['modelPackageName'],
-//     tags: [{
-//       key: ['key'],
-//       value: ['value'],
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   sageMakerModelPackageStateChangeProps := &SageMakerModelPackageStateChangeProps{
+//   	CertifyForMarketplace: &[]*string{
+//   		jsii.String("certifyForMarketplace"),
+//   	},
+//   	EventMetadata: &AWSEventMetadataProps{
+//   		Region: &[]*string{
+//   			jsii.String("region"),
+//   		},
+//   		Resources: &[]*string{
+//   			jsii.String("resources"),
+//   		},
+//   		Version: &[]*string{
+//   			jsii.String("version"),
+//   		},
+//   	},
+//   	ModelPackageArn: &[]*string{
+//   		jsii.String("modelPackageArn"),
+//   	},
+//   	ModelPackageDescription: &[]*string{
+//   		jsii.String("modelPackageDescription"),
+//   	},
+//   	ModelPackageName: &[]*string{
+//   		jsii.String("modelPackageName"),
+//   	},
+//   	Tags: &[]Tags{
+//   		&Tags{
+//   			Key: &[]*string{
+//   				jsii.String("key"),
+//   			},
+//   			Value: &[]*string{
+//   				jsii.String("value"),
+//   			},
+//   		},
+//   	},
+//   }
 //
 // Experimental.
 type SageMakerModelPackageStateChange_SageMakerModelPackageStateChangeProps struct {

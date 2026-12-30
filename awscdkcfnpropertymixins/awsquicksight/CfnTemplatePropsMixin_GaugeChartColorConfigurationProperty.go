@@ -6,11 +6,12 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
-//   const gaugeChartColorConfigurationProperty: quicksight.CfnTemplatePropsMixin.GaugeChartColorConfigurationProperty = {
-//     backgroundColor: 'backgroundColor',
-//     foregroundColor: 'foregroundColor',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   gaugeChartColorConfigurationProperty := &GaugeChartColorConfigurationProperty{
+//   	BackgroundColor: jsii.String("backgroundColor"),
+//   	ForegroundColor: jsii.String("foregroundColor"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-template-gaugechartcolorconfiguration.html
 //

@@ -6,18 +6,21 @@ package awswafregional
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_wafregional as wafregional } from '@aws-cdk/cfn-property-mixins';
-//   const cfnRateBasedRuleMixinProps: wafregional.CfnRateBasedRuleMixinProps = {
-//     matchPredicates: [{
-//       dataId: 'dataId',
-//       negated: false,
-//       type: 'type',
-//     }],
-//     metricName: 'metricName',
-//     name: 'name',
-//     rateKey: 'rateKey',
-//     rateLimit: 123,
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnRateBasedRuleMixinProps := &CfnRateBasedRuleMixinProps{
+//   	MatchPredicates: &[]interface{}{
+//   		&PredicateProperty{
+//   			DataId: jsii.String("dataId"),
+//   			Negated: jsii.Boolean(false),
+//   			Type: jsii.String("type"),
+//   		},
+//   	},
+//   	MetricName: jsii.String("metricName"),
+//   	Name: jsii.String("name"),
+//   	RateKey: jsii.String("rateKey"),
+//   	RateLimit: jsii.Number(123),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-wafregional-ratebasedrule.html
 //

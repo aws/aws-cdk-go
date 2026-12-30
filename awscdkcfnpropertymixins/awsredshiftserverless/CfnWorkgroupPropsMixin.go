@@ -15,77 +15,96 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_redshiftserverless as redshiftserverless } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnWorkgroupPropsMixin = new redshiftserverless.CfnWorkgroupPropsMixin({
-//     baseCapacity: 123,
-//     configParameters: [{
-//       parameterKey: 'parameterKey',
-//       parameterValue: 'parameterValue',
-//     }],
-//     enhancedVpcRouting: false,
-//     maxCapacity: 123,
-//     namespaceName: 'namespaceName',
-//     port: 123,
-//     pricePerformanceTarget: {
-//       level: 123,
-//       status: 'status',
-//     },
-//     publiclyAccessible: false,
-//     recoveryPointId: 'recoveryPointId',
-//     securityGroupIds: ['securityGroupIds'],
-//     snapshotArn: 'snapshotArn',
-//     snapshotName: 'snapshotName',
-//     snapshotOwnerAccount: 'snapshotOwnerAccount',
-//     subnetIds: ['subnetIds'],
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//     trackName: 'trackName',
-//     workgroup: {
-//       baseCapacity: 123,
-//       configParameters: [{
-//         parameterKey: 'parameterKey',
-//         parameterValue: 'parameterValue',
-//       }],
-//       creationDate: 'creationDate',
-//       endpoint: {
-//         address: 'address',
-//         port: 123,
-//         vpcEndpoints: [{
-//           networkInterfaces: [{
-//             availabilityZone: 'availabilityZone',
-//             networkInterfaceId: 'networkInterfaceId',
-//             privateIpAddress: 'privateIpAddress',
-//             subnetId: 'subnetId',
-//           }],
-//           vpcEndpointId: 'vpcEndpointId',
-//           vpcId: 'vpcId',
-//         }],
-//       },
-//       enhancedVpcRouting: false,
-//       maxCapacity: 123,
-//       namespaceName: 'namespaceName',
-//       pricePerformanceTarget: {
-//         level: 123,
-//         status: 'status',
-//       },
-//       publiclyAccessible: false,
-//       securityGroupIds: ['securityGroupIds'],
-//       status: 'status',
-//       subnetIds: ['subnetIds'],
-//       trackName: 'trackName',
-//       workgroupArn: 'workgroupArn',
-//       workgroupId: 'workgroupId',
-//       workgroupName: 'workgroupName',
-//     },
-//     workgroupName: 'workgroupName',
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnWorkgroupPropsMixin := awscdkcfnpropertymixins.Aws_redshiftserverless.NewCfnWorkgroupPropsMixin(&CfnWorkgroupMixinProps{
+//   	BaseCapacity: jsii.Number(123),
+//   	ConfigParameters: &[]interface{}{
+//   		&ConfigParameterProperty{
+//   			ParameterKey: jsii.String("parameterKey"),
+//   			ParameterValue: jsii.String("parameterValue"),
+//   		},
+//   	},
+//   	EnhancedVpcRouting: jsii.Boolean(false),
+//   	MaxCapacity: jsii.Number(123),
+//   	NamespaceName: jsii.String("namespaceName"),
+//   	Port: jsii.Number(123),
+//   	PricePerformanceTarget: &PerformanceTargetProperty{
+//   		Level: jsii.Number(123),
+//   		Status: jsii.String("status"),
+//   	},
+//   	PubliclyAccessible: jsii.Boolean(false),
+//   	RecoveryPointId: jsii.String("recoveryPointId"),
+//   	SecurityGroupIds: &[]interface{}{
+//   		jsii.String("securityGroupIds"),
+//   	},
+//   	SnapshotArn: jsii.String("snapshotArn"),
+//   	SnapshotName: jsii.String("snapshotName"),
+//   	SnapshotOwnerAccount: jsii.String("snapshotOwnerAccount"),
+//   	SubnetIds: &[]interface{}{
+//   		jsii.String("subnetIds"),
+//   	},
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	TrackName: jsii.String("trackName"),
+//   	Workgroup: &WorkgroupProperty{
+//   		BaseCapacity: jsii.Number(123),
+//   		ConfigParameters: &[]interface{}{
+//   			&ConfigParameterProperty{
+//   				ParameterKey: jsii.String("parameterKey"),
+//   				ParameterValue: jsii.String("parameterValue"),
+//   			},
+//   		},
+//   		CreationDate: jsii.String("creationDate"),
+//   		Endpoint: &EndpointProperty{
+//   			Address: jsii.String("address"),
+//   			Port: jsii.Number(123),
+//   			VpcEndpoints: &[]interface{}{
+//   				&VpcEndpointProperty{
+//   					NetworkInterfaces: &[]interface{}{
+//   						&NetworkInterfaceProperty{
+//   							AvailabilityZone: jsii.String("availabilityZone"),
+//   							NetworkInterfaceId: jsii.String("networkInterfaceId"),
+//   							PrivateIpAddress: jsii.String("privateIpAddress"),
+//   							SubnetId: jsii.String("subnetId"),
+//   						},
+//   					},
+//   					VpcEndpointId: jsii.String("vpcEndpointId"),
+//   					VpcId: jsii.String("vpcId"),
+//   				},
+//   			},
+//   		},
+//   		EnhancedVpcRouting: jsii.Boolean(false),
+//   		MaxCapacity: jsii.Number(123),
+//   		NamespaceName: jsii.String("namespaceName"),
+//   		PricePerformanceTarget: &PerformanceTargetProperty{
+//   			Level: jsii.Number(123),
+//   			Status: jsii.String("status"),
+//   		},
+//   		PubliclyAccessible: jsii.Boolean(false),
+//   		SecurityGroupIds: &[]*string{
+//   			jsii.String("securityGroupIds"),
+//   		},
+//   		Status: jsii.String("status"),
+//   		SubnetIds: &[]*string{
+//   			jsii.String("subnetIds"),
+//   		},
+//   		TrackName: jsii.String("trackName"),
+//   		WorkgroupArn: jsii.String("workgroupArn"),
+//   		WorkgroupId: jsii.String("workgroupId"),
+//   		WorkgroupName: jsii.String("workgroupName"),
+//   	},
+//   	WorkgroupName: jsii.String("workgroupName"),
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-redshiftserverless-workgroup.html
 //

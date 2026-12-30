@@ -4,15 +4,16 @@ package awssam
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sam as sam } from '@aws-cdk/cfn-property-mixins';
-//   const sAMPolicyTemplateProperty: sam.CfnStateMachinePropsMixin.SAMPolicyTemplateProperty = {
-//     lambdaInvokePolicy: {
-//       functionName: 'functionName',
-//     },
-//     stepFunctionsExecutionPolicy: {
-//       stateMachineName: 'stateMachineName',
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   sAMPolicyTemplateProperty := &SAMPolicyTemplateProperty{
+//   	LambdaInvokePolicy: &FunctionSAMPTProperty{
+//   		FunctionName: jsii.String("functionName"),
+//   	},
+//   	StepFunctionsExecutionPolicy: &StateMachineSAMPTProperty{
+//   		StateMachineName: jsii.String("stateMachineName"),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-serverless-statemachine-sampolicytemplate.html
 //

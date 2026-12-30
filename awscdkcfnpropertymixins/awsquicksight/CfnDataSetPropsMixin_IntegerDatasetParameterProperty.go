@@ -6,15 +6,18 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
-//   const integerDatasetParameterProperty: quicksight.CfnDataSetPropsMixin.IntegerDatasetParameterProperty = {
-//     defaultValues: {
-//       staticValues: [123],
-//     },
-//     id: 'id',
-//     name: 'name',
-//     valueType: 'valueType',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   integerDatasetParameterProperty := &IntegerDatasetParameterProperty{
+//   	DefaultValues: &IntegerDatasetParameterDefaultValuesProperty{
+//   		StaticValues: &[]interface{}{
+//   			jsii.Number(123),
+//   		},
+//   	},
+//   	Id: jsii.String("id"),
+//   	Name: jsii.String("name"),
+//   	ValueType: jsii.String("valueType"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-dataset-integerdatasetparameter.html
 //

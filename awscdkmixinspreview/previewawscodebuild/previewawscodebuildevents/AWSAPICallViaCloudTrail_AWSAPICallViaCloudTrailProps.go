@@ -9,187 +9,440 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as codebuild_events } from '@aws-cdk/mixins-preview/aws-codebuild';
-//   const aWSAPICallViaCloudTrailProps: codebuild_events.AWSAPICallViaCloudTrail.AWSAPICallViaCloudTrailProps = {
-//     awsRegion: ['awsRegion'],
-//     errorCode: ['errorCode'],
-//     errorMessage: ['errorMessage'],
-//     eventId: ['eventId'],
-//     eventMetadata: {
-//       region: ['region'],
-//       resources: ['resources'],
-//       version: ['version'],
-//     },
-//     eventName: ['eventName'],
-//     eventSource: ['eventSource'],
-//     eventTime: ['eventTime'],
-//     eventType: ['eventType'],
-//     eventVersion: ['eventVersion'],
-//     requestId: ['requestId'],
-//     requestParameters: {
-//       awsActId: ['awsActId'],
-//       invokedBy: ['invokedBy'],
-//       payerId: ['payerId'],
-//       userArn: ['userArn'],
-//     },
-//     responseElements: {
-//       buildProperty: {
-//         arn: ['arn'],
-//         artifacts: {
-//           encryptionDisabled: ['encryptionDisabled'],
-//           location: ['location'],
-//         },
-//         buildComplete: ['buildComplete'],
-//         buildStatus: ['buildStatus'],
-//         cache: {
-//           location: ['location'],
-//           type: ['type'],
-//         },
-//         currentPhase: ['currentPhase'],
-//         encryptionKey: ['encryptionKey'],
-//         endTime: ['endTime'],
-//         environment: {
-//           certificate: ['certificate'],
-//           computeType: ['computeType'],
-//           environmentVariables: [{
-//             name: ['name'],
-//             type: ['type'],
-//             value: ['value'],
-//           }],
-//           image: ['image'],
-//           imagePullCredentialsType: ['imagePullCredentialsType'],
-//           privilegedMode: ['privilegedMode'],
-//           type: ['type'],
-//         },
-//         id: ['id'],
-//         initiator: ['initiator'],
-//         logs: {
-//           deepLink: ['deepLink'],
-//           groupName: ['groupName'],
-//           streamName: ['streamName'],
-//         },
-//         phases: [{
-//           durationInSeconds: ['durationInSeconds'],
-//           endTime: ['endTime'],
-//           phaseContext: ['phaseContext'],
-//           phaseStatus: ['phaseStatus'],
-//           phaseType: ['phaseType'],
-//           startTime: ['startTime'],
-//         }],
-//         projectName: ['projectName'],
-//         queuedTimeoutInMinutes: ['queuedTimeoutInMinutes'],
-//         resolvedSourceVersion: ['resolvedSourceVersion'],
-//         serviceRole: ['serviceRole'],
-//         source: {
-//           auth: {
-//             type: ['type'],
-//           },
-//           buildspec: ['buildspec'],
-//           insecureSsl: ['insecureSsl'],
-//           location: ['location'],
-//           reportBuildStatus: ['reportBuildStatus'],
-//           type: ['type'],
-//         },
-//         sourceVersion: ['sourceVersion'],
-//         startTime: ['startTime'],
-//         timeoutInMinutes: ['timeoutInMinutes'],
-//         vpcConfig: {
-//           securityGroupIds: ['securityGroupIds'],
-//           subnets: ['subnets'],
-//           vpcId: ['vpcId'],
-//         },
-//       },
-//       message: ['message'],
-//       project: {
-//         arn: ['arn'],
-//         artifacts: {
-//           encryptionDisabled: ['encryptionDisabled'],
-//           location: ['location'],
-//           name: ['name'],
-//           namespaceType: ['namespaceType'],
-//           packaging: ['packaging'],
-//           type: ['type'],
-//         },
-//         badge: {
-//           badgeEnabled: ['badgeEnabled'],
-//           badgeRequestUrl: ['badgeRequestUrl'],
-//         },
-//         cache: {
-//           location: ['location'],
-//           type: ['type'],
-//         },
-//         created: ['created'],
-//         description: ['description'],
-//         encryptionKey: ['encryptionKey'],
-//         environment: {
-//           computeType: ['computeType'],
-//           environmentVariables: [{
-//             name: ['name'],
-//             type: ['type'],
-//             value: ['value'],
-//           }],
-//           image: ['image'],
-//           imagePullCredentialsType: ['imagePullCredentialsType'],
-//           privilegedMode: ['privilegedMode'],
-//           type: ['type'],
-//         },
-//         lastModified: ['lastModified'],
-//         name: ['name'],
-//         queuedTimeoutInMinutes: ['queuedTimeoutInMinutes'],
-//         serviceRole: ['serviceRole'],
-//         source: {
-//           auth: {
-//             type: ['type'],
-//           },
-//           buildspec: ['buildspec'],
-//           gitCloneDepth: ['gitCloneDepth'],
-//           gitSubmodulesConfig: {
-//             fetchSubmodules: ['fetchSubmodules'],
-//           },
-//           insecureSsl: ['insecureSsl'],
-//           location: ['location'],
-//           reportBuildStatus: ['reportBuildStatus'],
-//           type: ['type'],
-//         },
-//         sourceVersion: ['sourceVersion'],
-//         tags: [{
-//           key: ['key'],
-//           value: ['value'],
-//         }],
-//         timeoutInMinutes: ['timeoutInMinutes'],
-//       },
-//       webhook: {
-//         branchFilter: ['branchFilter'],
-//         lastModifiedSecret: ['lastModifiedSecret'],
-//         payloadUrl: ['payloadUrl'],
-//         url: ['url'],
-//       },
-//       webhookDeletedStatus: ['webhookDeletedStatus'],
-//     },
-//     sourceIpAddress: ['sourceIpAddress'],
-//     userAgent: ['userAgent'],
-//     userIdentity: {
-//       accessKeyId: ['accessKeyId'],
-//       accountId: ['accountId'],
-//       arn: ['arn'],
-//       invokedBy: ['invokedBy'],
-//       principalId: ['principalId'],
-//       sessionContext: {
-//         attributes: {
-//           creationDate: ['creationDate'],
-//           mfaAuthenticated: ['mfaAuthenticated'],
-//         },
-//         sessionIssuer: {
-//           accountId: ['accountId'],
-//           arn: ['arn'],
-//           principalId: ['principalId'],
-//           type: ['type'],
-//           userName: ['userName'],
-//         },
-//       },
-//       type: ['type'],
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   aWSAPICallViaCloudTrailProps := &AWSAPICallViaCloudTrailProps{
+//   	AwsRegion: &[]*string{
+//   		jsii.String("awsRegion"),
+//   	},
+//   	ErrorCode: &[]*string{
+//   		jsii.String("errorCode"),
+//   	},
+//   	ErrorMessage: &[]*string{
+//   		jsii.String("errorMessage"),
+//   	},
+//   	EventId: &[]*string{
+//   		jsii.String("eventId"),
+//   	},
+//   	EventMetadata: &AWSEventMetadataProps{
+//   		Region: &[]*string{
+//   			jsii.String("region"),
+//   		},
+//   		Resources: &[]*string{
+//   			jsii.String("resources"),
+//   		},
+//   		Version: &[]*string{
+//   			jsii.String("version"),
+//   		},
+//   	},
+//   	EventName: &[]*string{
+//   		jsii.String("eventName"),
+//   	},
+//   	EventSource: &[]*string{
+//   		jsii.String("eventSource"),
+//   	},
+//   	EventTime: &[]*string{
+//   		jsii.String("eventTime"),
+//   	},
+//   	EventType: &[]*string{
+//   		jsii.String("eventType"),
+//   	},
+//   	EventVersion: &[]*string{
+//   		jsii.String("eventVersion"),
+//   	},
+//   	RequestId: &[]*string{
+//   		jsii.String("requestId"),
+//   	},
+//   	RequestParameters: &RequestParameters{
+//   		AwsActId: &[]*string{
+//   			jsii.String("awsActId"),
+//   		},
+//   		InvokedBy: &[]*string{
+//   			jsii.String("invokedBy"),
+//   		},
+//   		PayerId: &[]*string{
+//   			jsii.String("payerId"),
+//   		},
+//   		UserArn: &[]*string{
+//   			jsii.String("userArn"),
+//   		},
+//   	},
+//   	ResponseElements: &ResponseElements{
+//   		BuildProperty: &Build{
+//   			Arn: &[]*string{
+//   				jsii.String("arn"),
+//   			},
+//   			Artifacts: &Artifacts{
+//   				EncryptionDisabled: &[]*string{
+//   					jsii.String("encryptionDisabled"),
+//   				},
+//   				Location: &[]*string{
+//   					jsii.String("location"),
+//   				},
+//   			},
+//   			BuildComplete: &[]*string{
+//   				jsii.String("buildComplete"),
+//   			},
+//   			BuildStatus: &[]*string{
+//   				jsii.String("buildStatus"),
+//   			},
+//   			Cache: &Cache{
+//   				Location: &[]*string{
+//   					jsii.String("location"),
+//   				},
+//   				Type: &[]*string{
+//   					jsii.String("type"),
+//   				},
+//   			},
+//   			CurrentPhase: &[]*string{
+//   				jsii.String("currentPhase"),
+//   			},
+//   			EncryptionKey: &[]*string{
+//   				jsii.String("encryptionKey"),
+//   			},
+//   			EndTime: &[]*string{
+//   				jsii.String("endTime"),
+//   			},
+//   			Environment: &Environment{
+//   				Certificate: &[]*string{
+//   					jsii.String("certificate"),
+//   				},
+//   				ComputeType: &[]*string{
+//   					jsii.String("computeType"),
+//   				},
+//   				EnvironmentVariables: &[]EnvironmentItem{
+//   					&EnvironmentItem{
+//   						Name: &[]*string{
+//   							jsii.String("name"),
+//   						},
+//   						Type: &[]*string{
+//   							jsii.String("type"),
+//   						},
+//   						Value: &[]*string{
+//   							jsii.String("value"),
+//   						},
+//   					},
+//   				},
+//   				Image: &[]*string{
+//   					jsii.String("image"),
+//   				},
+//   				ImagePullCredentialsType: &[]*string{
+//   					jsii.String("imagePullCredentialsType"),
+//   				},
+//   				PrivilegedMode: &[]*string{
+//   					jsii.String("privilegedMode"),
+//   				},
+//   				Type: &[]*string{
+//   					jsii.String("type"),
+//   				},
+//   			},
+//   			Id: &[]*string{
+//   				jsii.String("id"),
+//   			},
+//   			Initiator: &[]*string{
+//   				jsii.String("initiator"),
+//   			},
+//   			Logs: &Logs{
+//   				DeepLink: &[]*string{
+//   					jsii.String("deepLink"),
+//   				},
+//   				GroupName: &[]*string{
+//   					jsii.String("groupName"),
+//   				},
+//   				StreamName: &[]*string{
+//   					jsii.String("streamName"),
+//   				},
+//   			},
+//   			Phases: &[]BuildPhase{
+//   				&BuildPhase{
+//   					DurationInSeconds: &[]*string{
+//   						jsii.String("durationInSeconds"),
+//   					},
+//   					EndTime: &[]*string{
+//   						jsii.String("endTime"),
+//   					},
+//   					PhaseContext: &[]*string{
+//   						jsii.String("phaseContext"),
+//   					},
+//   					PhaseStatus: &[]*string{
+//   						jsii.String("phaseStatus"),
+//   					},
+//   					PhaseType: &[]*string{
+//   						jsii.String("phaseType"),
+//   					},
+//   					StartTime: &[]*string{
+//   						jsii.String("startTime"),
+//   					},
+//   				},
+//   			},
+//   			ProjectName: &[]*string{
+//   				jsii.String("projectName"),
+//   			},
+//   			QueuedTimeoutInMinutes: &[]*string{
+//   				jsii.String("queuedTimeoutInMinutes"),
+//   			},
+//   			ResolvedSourceVersion: &[]*string{
+//   				jsii.String("resolvedSourceVersion"),
+//   			},
+//   			ServiceRole: &[]*string{
+//   				jsii.String("serviceRole"),
+//   			},
+//   			Source: &Source{
+//   				Auth: &Auth{
+//   					Type: &[]*string{
+//   						jsii.String("type"),
+//   					},
+//   				},
+//   				Buildspec: &[]*string{
+//   					jsii.String("buildspec"),
+//   				},
+//   				InsecureSsl: &[]*string{
+//   					jsii.String("insecureSsl"),
+//   				},
+//   				Location: &[]*string{
+//   					jsii.String("location"),
+//   				},
+//   				ReportBuildStatus: &[]*string{
+//   					jsii.String("reportBuildStatus"),
+//   				},
+//   				Type: &[]*string{
+//   					jsii.String("type"),
+//   				},
+//   			},
+//   			SourceVersion: &[]*string{
+//   				jsii.String("sourceVersion"),
+//   			},
+//   			StartTime: &[]*string{
+//   				jsii.String("startTime"),
+//   			},
+//   			TimeoutInMinutes: &[]*string{
+//   				jsii.String("timeoutInMinutes"),
+//   			},
+//   			VpcConfig: &VpcConfig{
+//   				SecurityGroupIds: &[]*string{
+//   					jsii.String("securityGroupIds"),
+//   				},
+//   				Subnets: &[]*string{
+//   					jsii.String("subnets"),
+//   				},
+//   				VpcId: &[]*string{
+//   					jsii.String("vpcId"),
+//   				},
+//   			},
+//   		},
+//   		Message: &[]*string{
+//   			jsii.String("message"),
+//   		},
+//   		Project: &Project{
+//   			Arn: &[]*string{
+//   				jsii.String("arn"),
+//   			},
+//   			Artifacts: &Artifacts1{
+//   				EncryptionDisabled: &[]*string{
+//   					jsii.String("encryptionDisabled"),
+//   				},
+//   				Location: &[]*string{
+//   					jsii.String("location"),
+//   				},
+//   				Name: &[]*string{
+//   					jsii.String("name"),
+//   				},
+//   				NamespaceType: &[]*string{
+//   					jsii.String("namespaceType"),
+//   				},
+//   				Packaging: &[]*string{
+//   					jsii.String("packaging"),
+//   				},
+//   				Type: &[]*string{
+//   					jsii.String("type"),
+//   				},
+//   			},
+//   			Badge: &Badge{
+//   				BadgeEnabled: &[]*string{
+//   					jsii.String("badgeEnabled"),
+//   				},
+//   				BadgeRequestUrl: &[]*string{
+//   					jsii.String("badgeRequestUrl"),
+//   				},
+//   			},
+//   			Cache: &Cache{
+//   				Location: &[]*string{
+//   					jsii.String("location"),
+//   				},
+//   				Type: &[]*string{
+//   					jsii.String("type"),
+//   				},
+//   			},
+//   			Created: &[]*string{
+//   				jsii.String("created"),
+//   			},
+//   			Description: &[]*string{
+//   				jsii.String("description"),
+//   			},
+//   			EncryptionKey: &[]*string{
+//   				jsii.String("encryptionKey"),
+//   			},
+//   			Environment: &Environment1{
+//   				ComputeType: &[]*string{
+//   					jsii.String("computeType"),
+//   				},
+//   				EnvironmentVariables: &[]EnvironmentItem{
+//   					&EnvironmentItem{
+//   						Name: &[]*string{
+//   							jsii.String("name"),
+//   						},
+//   						Type: &[]*string{
+//   							jsii.String("type"),
+//   						},
+//   						Value: &[]*string{
+//   							jsii.String("value"),
+//   						},
+//   					},
+//   				},
+//   				Image: &[]*string{
+//   					jsii.String("image"),
+//   				},
+//   				ImagePullCredentialsType: &[]*string{
+//   					jsii.String("imagePullCredentialsType"),
+//   				},
+//   				PrivilegedMode: &[]*string{
+//   					jsii.String("privilegedMode"),
+//   				},
+//   				Type: &[]*string{
+//   					jsii.String("type"),
+//   				},
+//   			},
+//   			LastModified: &[]*string{
+//   				jsii.String("lastModified"),
+//   			},
+//   			Name: &[]*string{
+//   				jsii.String("name"),
+//   			},
+//   			QueuedTimeoutInMinutes: &[]*string{
+//   				jsii.String("queuedTimeoutInMinutes"),
+//   			},
+//   			ServiceRole: &[]*string{
+//   				jsii.String("serviceRole"),
+//   			},
+//   			Source: &Source1{
+//   				Auth: &Auth{
+//   					Type: &[]*string{
+//   						jsii.String("type"),
+//   					},
+//   				},
+//   				Buildspec: &[]*string{
+//   					jsii.String("buildspec"),
+//   				},
+//   				GitCloneDepth: &[]*string{
+//   					jsii.String("gitCloneDepth"),
+//   				},
+//   				GitSubmodulesConfig: &GitSubmodulesConfig{
+//   					FetchSubmodules: &[]*string{
+//   						jsii.String("fetchSubmodules"),
+//   					},
+//   				},
+//   				InsecureSsl: &[]*string{
+//   					jsii.String("insecureSsl"),
+//   				},
+//   				Location: &[]*string{
+//   					jsii.String("location"),
+//   				},
+//   				ReportBuildStatus: &[]*string{
+//   					jsii.String("reportBuildStatus"),
+//   				},
+//   				Type: &[]*string{
+//   					jsii.String("type"),
+//   				},
+//   			},
+//   			SourceVersion: &[]*string{
+//   				jsii.String("sourceVersion"),
+//   			},
+//   			Tags: &[]ProjectItem{
+//   				&ProjectItem{
+//   					Key: &[]*string{
+//   						jsii.String("key"),
+//   					},
+//   					Value: &[]*string{
+//   						jsii.String("value"),
+//   					},
+//   				},
+//   			},
+//   			TimeoutInMinutes: &[]*string{
+//   				jsii.String("timeoutInMinutes"),
+//   			},
+//   		},
+//   		Webhook: &Webhook{
+//   			BranchFilter: &[]*string{
+//   				jsii.String("branchFilter"),
+//   			},
+//   			LastModifiedSecret: &[]*string{
+//   				jsii.String("lastModifiedSecret"),
+//   			},
+//   			PayloadUrl: &[]*string{
+//   				jsii.String("payloadUrl"),
+//   			},
+//   			Url: &[]*string{
+//   				jsii.String("url"),
+//   			},
+//   		},
+//   		WebhookDeletedStatus: &[]*string{
+//   			jsii.String("webhookDeletedStatus"),
+//   		},
+//   	},
+//   	SourceIpAddress: &[]*string{
+//   		jsii.String("sourceIpAddress"),
+//   	},
+//   	UserAgent: &[]*string{
+//   		jsii.String("userAgent"),
+//   	},
+//   	UserIdentity: &UserIdentity{
+//   		AccessKeyId: &[]*string{
+//   			jsii.String("accessKeyId"),
+//   		},
+//   		AccountId: &[]*string{
+//   			jsii.String("accountId"),
+//   		},
+//   		Arn: &[]*string{
+//   			jsii.String("arn"),
+//   		},
+//   		InvokedBy: &[]*string{
+//   			jsii.String("invokedBy"),
+//   		},
+//   		PrincipalId: &[]*string{
+//   			jsii.String("principalId"),
+//   		},
+//   		SessionContext: &SessionContext{
+//   			Attributes: &Attributes{
+//   				CreationDate: &[]*string{
+//   					jsii.String("creationDate"),
+//   				},
+//   				MfaAuthenticated: &[]*string{
+//   					jsii.String("mfaAuthenticated"),
+//   				},
+//   			},
+//   			SessionIssuer: &SessionIssuer{
+//   				AccountId: &[]*string{
+//   					jsii.String("accountId"),
+//   				},
+//   				Arn: &[]*string{
+//   					jsii.String("arn"),
+//   				},
+//   				PrincipalId: &[]*string{
+//   					jsii.String("principalId"),
+//   				},
+//   				Type: &[]*string{
+//   					jsii.String("type"),
+//   				},
+//   				UserName: &[]*string{
+//   					jsii.String("userName"),
+//   				},
+//   			},
+//   		},
+//   		Type: &[]*string{
+//   			jsii.String("type"),
+//   		},
+//   	},
+//   }
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_AWSAPICallViaCloudTrailProps struct {

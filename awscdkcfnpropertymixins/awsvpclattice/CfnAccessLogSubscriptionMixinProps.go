@@ -9,16 +9,19 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_vpclattice as vpclattice } from '@aws-cdk/cfn-property-mixins';
-//   const cfnAccessLogSubscriptionMixinProps: vpclattice.CfnAccessLogSubscriptionMixinProps = {
-//     destinationArn: 'destinationArn',
-//     resourceIdentifier: 'resourceIdentifier',
-//     serviceNetworkLogType: 'serviceNetworkLogType',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnAccessLogSubscriptionMixinProps := &CfnAccessLogSubscriptionMixinProps{
+//   	DestinationArn: jsii.String("destinationArn"),
+//   	ResourceIdentifier: jsii.String("resourceIdentifier"),
+//   	ServiceNetworkLogType: jsii.String("serviceNetworkLogType"),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-vpclattice-accesslogsubscription.html
 //

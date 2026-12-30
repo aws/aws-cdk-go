@@ -9,30 +9,69 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as codecommit_events } from '@aws-cdk/mixins-preview/aws-codecommit';
-//   const codeCommitRepositoryStateChangeProps: codecommit_events.CodeCommitRepositoryStateChange.CodeCommitRepositoryStateChangeProps = {
-//     baseCommitId: ['baseCommitId'],
-//     callerUserArn: ['callerUserArn'],
-//     commitId: ['commitId'],
-//     conflictDetailLevel: ['conflictDetailLevel'],
-//     conflictDetailsLevel: ['conflictDetailsLevel'],
-//     conflictResolutionStrategy: ['conflictResolutionStrategy'],
-//     destinationCommitId: ['destinationCommitId'],
-//     event: ['event'],
-//     eventMetadata: {
-//       region: ['region'],
-//       resources: ['resources'],
-//       version: ['version'],
-//     },
-//     mergeOption: ['mergeOption'],
-//     oldCommitId: ['oldCommitId'],
-//     referenceFullName: ['referenceFullName'],
-//     referenceName: ['referenceName'],
-//     referenceType: ['referenceType'],
-//     repositoryId: ['repositoryId'],
-//     repositoryName: ['repositoryName'],
-//     sourceCommitId: ['sourceCommitId'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   codeCommitRepositoryStateChangeProps := &CodeCommitRepositoryStateChangeProps{
+//   	BaseCommitId: &[]*string{
+//   		jsii.String("baseCommitId"),
+//   	},
+//   	CallerUserArn: &[]*string{
+//   		jsii.String("callerUserArn"),
+//   	},
+//   	CommitId: &[]*string{
+//   		jsii.String("commitId"),
+//   	},
+//   	ConflictDetailLevel: &[]*string{
+//   		jsii.String("conflictDetailLevel"),
+//   	},
+//   	ConflictDetailsLevel: &[]*string{
+//   		jsii.String("conflictDetailsLevel"),
+//   	},
+//   	ConflictResolutionStrategy: &[]*string{
+//   		jsii.String("conflictResolutionStrategy"),
+//   	},
+//   	DestinationCommitId: &[]*string{
+//   		jsii.String("destinationCommitId"),
+//   	},
+//   	Event: &[]*string{
+//   		jsii.String("event"),
+//   	},
+//   	EventMetadata: &AWSEventMetadataProps{
+//   		Region: &[]*string{
+//   			jsii.String("region"),
+//   		},
+//   		Resources: &[]*string{
+//   			jsii.String("resources"),
+//   		},
+//   		Version: &[]*string{
+//   			jsii.String("version"),
+//   		},
+//   	},
+//   	MergeOption: &[]*string{
+//   		jsii.String("mergeOption"),
+//   	},
+//   	OldCommitId: &[]*string{
+//   		jsii.String("oldCommitId"),
+//   	},
+//   	ReferenceFullName: &[]*string{
+//   		jsii.String("referenceFullName"),
+//   	},
+//   	ReferenceName: &[]*string{
+//   		jsii.String("referenceName"),
+//   	},
+//   	ReferenceType: &[]*string{
+//   		jsii.String("referenceType"),
+//   	},
+//   	RepositoryId: &[]*string{
+//   		jsii.String("repositoryId"),
+//   	},
+//   	RepositoryName: &[]*string{
+//   		jsii.String("repositoryName"),
+//   	},
+//   	SourceCommitId: &[]*string{
+//   		jsii.String("sourceCommitId"),
+//   	},
+//   }
 //
 // Experimental.
 type CodeCommitRepositoryStateChange_CodeCommitRepositoryStateChangeProps struct {

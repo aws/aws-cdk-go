@@ -6,12 +6,13 @@ package awssecurityhub
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_securityhub as securityhub } from '@aws-cdk/cfn-property-mixins';
-//   const numberFilterProperty: securityhub.CfnAutomationRulePropsMixin.NumberFilterProperty = {
-//     eq: 123,
-//     gte: 123,
-//     lte: 123,
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   numberFilterProperty := &NumberFilterProperty{
+//   	Eq: jsii.Number(123),
+//   	Gte: jsii.Number(123),
+//   	Lte: jsii.Number(123),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-securityhub-automationrule-numberfilter.html
 //

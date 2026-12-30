@@ -8,31 +8,32 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
-//   const axisLabelOptionsProperty: quicksight.CfnDashboardPropsMixin.AxisLabelOptionsProperty = {
-//     applyTo: {
-//       column: {
-//         columnName: 'columnName',
-//         dataSetIdentifier: 'dataSetIdentifier',
-//         topicIdentifier: 'topicIdentifier',
-//       },
-//       fieldId: 'fieldId',
-//     },
-//     customLabel: 'customLabel',
-//     fontConfiguration: {
-//       fontColor: 'fontColor',
-//       fontDecoration: 'fontDecoration',
-//       fontFamily: 'fontFamily',
-//       fontSize: {
-//         absolute: 'absolute',
-//         relative: 'relative',
-//       },
-//       fontStyle: 'fontStyle',
-//       fontWeight: {
-//         name: 'name',
-//       },
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   axisLabelOptionsProperty := &AxisLabelOptionsProperty{
+//   	ApplyTo: &AxisLabelReferenceOptionsProperty{
+//   		Column: &ColumnIdentifierProperty{
+//   			ColumnName: jsii.String("columnName"),
+//   			DataSetIdentifier: jsii.String("dataSetIdentifier"),
+//   			TopicIdentifier: jsii.String("topicIdentifier"),
+//   		},
+//   		FieldId: jsii.String("fieldId"),
+//   	},
+//   	CustomLabel: jsii.String("customLabel"),
+//   	FontConfiguration: &FontConfigurationProperty{
+//   		FontColor: jsii.String("fontColor"),
+//   		FontDecoration: jsii.String("fontDecoration"),
+//   		FontFamily: jsii.String("fontFamily"),
+//   		FontSize: &FontSizeProperty{
+//   			Absolute: jsii.String("absolute"),
+//   			Relative: jsii.String("relative"),
+//   		},
+//   		FontStyle: jsii.String("fontStyle"),
+//   		FontWeight: &FontWeightProperty{
+//   			Name: jsii.String("name"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-dashboard-axislabeloptions.html
 //

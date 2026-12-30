@@ -8,10 +8,11 @@ package awsstoragegateway
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_storagegateway as storagegateway } from '@aws-cdk/cfn-property-mixins';
-//   const cacheAttributesProperty: storagegateway.CfnSMBFileSharePropsMixin.CacheAttributesProperty = {
-//     cacheStaleTimeoutInSeconds: 123,
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cacheAttributesProperty := &CacheAttributesProperty{
+//   	CacheStaleTimeoutInSeconds: jsii.Number(123),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-storagegateway-smbfileshare-cacheattributes.html
 //

@@ -9,29 +9,34 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
-//   const cfnAIWorkloadConfigMixinProps: sagemaker.CfnAIWorkloadConfigMixinProps = {
-//     aiWorkloadConfigName: 'aiWorkloadConfigName',
-//     aiWorkloadConfigs: {
-//       workloadSpec: {
-//         inline: 'inline',
-//       },
-//     },
-//     datasetConfig: {
-//       inputDataConfig: [{
-//         channelName: 'channelName',
-//         dataSource: {
-//           s3DataSource: {
-//             s3Uri: 's3Uri',
-//           },
-//         },
-//       }],
-//     },
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnAIWorkloadConfigMixinProps := &CfnAIWorkloadConfigMixinProps{
+//   	AiWorkloadConfigName: jsii.String("aiWorkloadConfigName"),
+//   	AiWorkloadConfigs: &AIWorkloadConfigsProperty{
+//   		WorkloadSpec: &WorkloadSpecProperty{
+//   			Inline: jsii.String("inline"),
+//   		},
+//   	},
+//   	DatasetConfig: &AIDatasetConfigProperty{
+//   		InputDataConfig: &[]interface{}{
+//   			&AIWorkloadInputDataConfigProperty{
+//   				ChannelName: jsii.String("channelName"),
+//   				DataSource: &AIWorkloadDataSourceProperty{
+//   					S3DataSource: &AIWorkloadS3DataSourceProperty{
+//   						S3Uri: jsii.String("s3Uri"),
+//   					},
+//   				},
+//   			},
+//   		},
+//   	},
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-sagemaker-aiworkloadconfig.html
 //

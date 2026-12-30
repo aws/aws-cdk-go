@@ -8,13 +8,14 @@ package awsses
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_ses as ses } from '@aws-cdk/cfn-property-mixins';
-//   const topicProperty: ses.CfnContactListPropsMixin.TopicProperty = {
-//     defaultSubscriptionStatus: 'defaultSubscriptionStatus',
-//     description: 'description',
-//     displayName: 'displayName',
-//     topicName: 'topicName',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   topicProperty := &TopicProperty{
+//   	DefaultSubscriptionStatus: jsii.String("defaultSubscriptionStatus"),
+//   	Description: jsii.String("description"),
+//   	DisplayName: jsii.String("displayName"),
+//   	TopicName: jsii.String("topicName"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ses-contactlist-topic.html
 //

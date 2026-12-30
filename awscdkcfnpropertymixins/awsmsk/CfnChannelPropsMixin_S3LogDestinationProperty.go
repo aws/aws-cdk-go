@@ -6,12 +6,13 @@ package awsmsk
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_msk as msk } from '@aws-cdk/cfn-property-mixins';
-//   const s3LogDestinationProperty: msk.CfnChannelPropsMixin.S3LogDestinationProperty = {
-//     bucket: 'bucket',
-//     enabled: false,
-//     prefix: 'prefix',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   s3LogDestinationProperty := &S3LogDestinationProperty{
+//   	Bucket: jsii.String("bucket"),
+//   	Enabled: jsii.Boolean(false),
+//   	Prefix: jsii.String("prefix"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-msk-channel-s3logdestination.html
 //

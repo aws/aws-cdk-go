@@ -9,47 +9,54 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
-//   declare const template: any;
-//   const cfnKnowledgeBaseMixinProps: quicksight.CfnKnowledgeBaseMixinProps = {
-//     accessControlConfiguration: {
-//       isAclEnabled: false,
-//     },
-//     awsAccountId: 'awsAccountId',
-//     dataSourceArn: 'dataSourceArn',
-//     description: 'description',
-//     isEmailNotificationOptedForIngestionFailures: false,
-//     knowledgeBaseConfiguration: {
-//       templateConfiguration: {
-//         template: template,
-//       },
-//     },
-//     knowledgeBaseId: 'knowledgeBaseId',
-//     mediaExtractionConfiguration: {
-//       audioExtractionConfiguration: {
-//         audioExtractionStatus: 'audioExtractionStatus',
-//       },
-//       imageExtractionConfiguration: {
-//         imageExtractionStatus: 'imageExtractionStatus',
-//       },
-//       videoExtractionConfiguration: {
-//         videoExtractionStatus: 'videoExtractionStatus',
-//         videoExtractionType: 'videoExtractionType',
-//       },
-//     },
-//     name: 'name',
-//     permissions: [{
-//       actions: ['actions'],
-//       principal: 'principal',
-//       resource: 'resource',
-//     }],
-//     primaryOwnerArn: 'primaryOwnerArn',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   };
+//   var template interface{}
+//
+//   cfnKnowledgeBaseMixinProps := &CfnKnowledgeBaseMixinProps{
+//   	AccessControlConfiguration: &AccessControlConfigurationProperty{
+//   		IsAclEnabled: jsii.Boolean(false),
+//   	},
+//   	AwsAccountId: jsii.String("awsAccountId"),
+//   	DataSourceArn: jsii.String("dataSourceArn"),
+//   	Description: jsii.String("description"),
+//   	IsEmailNotificationOptedForIngestionFailures: jsii.Boolean(false),
+//   	KnowledgeBaseConfiguration: &KnowledgeBaseConfigurationProperty{
+//   		TemplateConfiguration: &KbTemplateConfigurationProperty{
+//   			Template: template,
+//   		},
+//   	},
+//   	KnowledgeBaseId: jsii.String("knowledgeBaseId"),
+//   	MediaExtractionConfiguration: &MediaExtractionConfigurationProperty{
+//   		AudioExtractionConfiguration: &AudioExtractionConfigurationProperty{
+//   			AudioExtractionStatus: jsii.String("audioExtractionStatus"),
+//   		},
+//   		ImageExtractionConfiguration: &ImageExtractionConfigurationProperty{
+//   			ImageExtractionStatus: jsii.String("imageExtractionStatus"),
+//   		},
+//   		VideoExtractionConfiguration: &VideoExtractionConfigurationProperty{
+//   			VideoExtractionStatus: jsii.String("videoExtractionStatus"),
+//   			VideoExtractionType: jsii.String("videoExtractionType"),
+//   		},
+//   	},
+//   	Name: jsii.String("name"),
+//   	Permissions: &[]interface{}{
+//   		&ResourcePermissionProperty{
+//   			Actions: &[]*string{
+//   				jsii.String("actions"),
+//   			},
+//   			Principal: jsii.String("principal"),
+//   			Resource: jsii.String("resource"),
+//   		},
+//   	},
+//   	PrimaryOwnerArn: jsii.String("primaryOwnerArn"),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-quicksight-knowledgebase.html
 //

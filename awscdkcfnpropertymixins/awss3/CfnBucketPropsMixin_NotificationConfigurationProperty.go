@@ -14,48 +14,61 @@ package awss3
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_s3 as s3 } from '@aws-cdk/cfn-property-mixins';
-//   const notificationConfigurationProperty: s3.CfnBucketPropsMixin.NotificationConfigurationProperty = {
-//     eventBridgeConfiguration: {
-//       eventBridgeEnabled: false,
-//     },
-//     lambdaConfigurations: [{
-//       event: 'event',
-//       filter: {
-//         s3Key: {
-//           rules: [{
-//             name: 'name',
-//             value: 'value',
-//           }],
-//         },
-//       },
-//       function: 'function',
-//     }],
-//     queueConfigurations: [{
-//       event: 'event',
-//       filter: {
-//         s3Key: {
-//           rules: [{
-//             name: 'name',
-//             value: 'value',
-//           }],
-//         },
-//       },
-//       queue: 'queue',
-//     }],
-//     topicConfigurations: [{
-//       event: 'event',
-//       filter: {
-//         s3Key: {
-//           rules: [{
-//             name: 'name',
-//             value: 'value',
-//           }],
-//         },
-//       },
-//       topic: 'topic',
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   notificationConfigurationProperty := &NotificationConfigurationProperty{
+//   	EventBridgeConfiguration: &EventBridgeConfigurationProperty{
+//   		EventBridgeEnabled: jsii.Boolean(false),
+//   	},
+//   	LambdaConfigurations: &[]interface{}{
+//   		&LambdaConfigurationProperty{
+//   			Event: jsii.String("event"),
+//   			Filter: &NotificationFilterProperty{
+//   				S3Key: &S3KeyFilterProperty{
+//   					Rules: &[]interface{}{
+//   						&FilterRuleProperty{
+//   							Name: jsii.String("name"),
+//   							Value: jsii.String("value"),
+//   						},
+//   					},
+//   				},
+//   			},
+//   			Function: jsii.String("function"),
+//   		},
+//   	},
+//   	QueueConfigurations: &[]interface{}{
+//   		&QueueConfigurationProperty{
+//   			Event: jsii.String("event"),
+//   			Filter: &NotificationFilterProperty{
+//   				S3Key: &S3KeyFilterProperty{
+//   					Rules: &[]interface{}{
+//   						&FilterRuleProperty{
+//   							Name: jsii.String("name"),
+//   							Value: jsii.String("value"),
+//   						},
+//   					},
+//   				},
+//   			},
+//   			Queue: jsii.String("queue"),
+//   		},
+//   	},
+//   	TopicConfigurations: &[]interface{}{
+//   		&TopicConfigurationProperty{
+//   			Event: jsii.String("event"),
+//   			Filter: &NotificationFilterProperty{
+//   				S3Key: &S3KeyFilterProperty{
+//   					Rules: &[]interface{}{
+//   						&FilterRuleProperty{
+//   							Name: jsii.String("name"),
+//   							Value: jsii.String("value"),
+//   						},
+//   					},
+//   				},
+//   			},
+//   			Topic: jsii.String("topic"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-s3-bucket-notificationconfiguration.html
 //

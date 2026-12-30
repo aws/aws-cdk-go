@@ -17,36 +17,39 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnActionPropsMixin = new sagemaker.CfnActionPropsMixin({
-//     actionName: 'actionName',
-//     actionType: 'actionType',
-//     description: 'description',
-//     metadataProperties: {
-//       commitId: 'commitId',
-//       generatedBy: 'generatedBy',
-//       projectId: 'projectId',
-//       repository: 'repository',
-//     },
-//     properties: {
-//       propertiesKey: 'properties',
-//     },
-//     source: {
-//       sourceId: 'sourceId',
-//       sourceType: 'sourceType',
-//       sourceUri: 'sourceUri',
-//     },
-//     status: 'status',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnActionPropsMixin := awscdkcfnpropertymixins.Aws_sagemaker.NewCfnActionPropsMixin(&CfnActionMixinProps{
+//   	ActionName: jsii.String("actionName"),
+//   	ActionType: jsii.String("actionType"),
+//   	Description: jsii.String("description"),
+//   	MetadataProperties: &MetadataPropertiesProperty{
+//   		CommitId: jsii.String("commitId"),
+//   		GeneratedBy: jsii.String("generatedBy"),
+//   		ProjectId: jsii.String("projectId"),
+//   		Repository: jsii.String("repository"),
+//   	},
+//   	Properties: map[string]*string{
+//   		"propertiesKey": jsii.String("properties"),
+//   	},
+//   	Source: &ActionSourceProperty{
+//   		SourceId: jsii.String("sourceId"),
+//   		SourceType: jsii.String("sourceType"),
+//   		SourceUri: jsii.String("sourceUri"),
+//   	},
+//   	Status: jsii.String("status"),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-sagemaker-action.html
 //

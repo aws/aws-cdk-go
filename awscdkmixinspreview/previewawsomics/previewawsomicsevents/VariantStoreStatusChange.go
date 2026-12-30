@@ -12,8 +12,9 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as omics_events } from '@aws-cdk/mixins-preview/aws-omics';
-//   const variantStoreStatusChange = new omics_events.VariantStoreStatusChange();
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   variantStoreStatusChange := awscdkmixinspreview.Events.NewVariantStoreStatusChange()
 //
 // Experimental.
 type VariantStoreStatusChange interface {

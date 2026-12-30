@@ -13,11 +13,12 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as networkmanager_events } from '@aws-cdk/mixins-preview/aws-networkmanager';
-//   import { aws_networkmanager as interfaces_networkmanager } from 'aws-cdk-lib/interfaces';
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//   import "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const coreNetworkRef: interfaces_networkmanager.ICoreNetworkRef;
-//   const coreNetworkEvents = networkmanager_events.CoreNetworkEvents.fromCoreNetwork(coreNetworkRef);
+//   var coreNetworkRef ICoreNetworkRef
+//
+//   coreNetworkEvents := awscdkmixinspreview.Events.CoreNetworkEvents_FromCoreNetwork(coreNetworkRef)
 //
 // Experimental.
 type CoreNetworkEvents interface {

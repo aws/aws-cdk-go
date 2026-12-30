@@ -8,12 +8,13 @@ package awss3tables
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_s3tables as s3tables } from '@aws-cdk/cfn-property-mixins';
-//   const unreferencedFileRemovalProperty: s3tables.CfnTableBucketPropsMixin.UnreferencedFileRemovalProperty = {
-//     noncurrentDays: 123,
-//     status: 'status',
-//     unreferencedDays: 123,
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   unreferencedFileRemovalProperty := &UnreferencedFileRemovalProperty{
+//   	NoncurrentDays: jsii.Number(123),
+//   	Status: jsii.String("status"),
+//   	UnreferencedDays: jsii.Number(123),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-s3tables-tablebucket-unreferencedfileremoval.html
 //

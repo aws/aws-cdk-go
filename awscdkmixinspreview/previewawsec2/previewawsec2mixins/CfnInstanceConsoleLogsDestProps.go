@@ -4,10 +4,13 @@ package previewawsec2mixins
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { mixins as ec2_mixins } from '@aws-cdk/mixins-preview/aws-ec2';
-//   const cfnInstanceConsoleLogsDestProps: ec2_mixins.CfnInstanceConsoleLogsDestProps = {
-//     recordFields: [ec2_mixins.CfnInstanceConsoleLogsRecordFields.TIMESTAMP],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   cfnInstanceConsoleLogsDestProps := &CfnInstanceConsoleLogsDestProps{
+//   	RecordFields: &[]CfnInstanceConsoleLogsRecordFields{
+//   		awscdkmixinspreview.Mixins.CfnInstanceConsoleLogsRecordFields_TIMESTAMP,
+//   	},
+//   }
 //
 // Experimental.
 type CfnInstanceConsoleLogsDestProps struct {

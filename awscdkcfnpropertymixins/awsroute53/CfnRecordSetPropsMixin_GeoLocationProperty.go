@@ -6,12 +6,13 @@ package awsroute53
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_route53 as route53 } from '@aws-cdk/cfn-property-mixins';
-//   const geoLocationProperty: route53.CfnRecordSetPropsMixin.GeoLocationProperty = {
-//     continentCode: 'continentCode',
-//     countryCode: 'countryCode',
-//     subdivisionCode: 'subdivisionCode',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   geoLocationProperty := &GeoLocationProperty{
+//   	ContinentCode: jsii.String("continentCode"),
+//   	CountryCode: jsii.String("countryCode"),
+//   	SubdivisionCode: jsii.String("subdivisionCode"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-route53-recordset-geolocation.html
 //

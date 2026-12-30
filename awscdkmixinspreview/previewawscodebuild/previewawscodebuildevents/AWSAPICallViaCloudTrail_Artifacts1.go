@@ -6,15 +6,28 @@ package previewawscodebuildevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as codebuild_events } from '@aws-cdk/mixins-preview/aws-codebuild';
-//   const artifacts1: codebuild_events.AWSAPICallViaCloudTrail.Artifacts1 = {
-//     encryptionDisabled: ['encryptionDisabled'],
-//     location: ['location'],
-//     name: ['name'],
-//     namespaceType: ['namespaceType'],
-//     packaging: ['packaging'],
-//     type: ['type'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   artifacts1 := &Artifacts1{
+//   	EncryptionDisabled: &[]*string{
+//   		jsii.String("encryptionDisabled"),
+//   	},
+//   	Location: &[]*string{
+//   		jsii.String("location"),
+//   	},
+//   	Name: &[]*string{
+//   		jsii.String("name"),
+//   	},
+//   	NamespaceType: &[]*string{
+//   		jsii.String("namespaceType"),
+//   	},
+//   	Packaging: &[]*string{
+//   		jsii.String("packaging"),
+//   	},
+//   	Type: &[]*string{
+//   		jsii.String("type"),
+//   	},
+//   }
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_Artifacts1 struct {

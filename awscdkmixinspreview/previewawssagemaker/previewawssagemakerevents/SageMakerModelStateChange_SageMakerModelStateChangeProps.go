@@ -9,27 +9,54 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as sagemaker_events } from '@aws-cdk/mixins-preview/aws-sagemaker';
-//   const sageMakerModelStateChangeProps: sagemaker_events.SageMakerModelStateChange.SageMakerModelStateChangeProps = {
-//     creationTime: ['creationTime'],
-//     eventMetadata: {
-//       region: ['region'],
-//       resources: ['resources'],
-//       version: ['version'],
-//     },
-//     executionRoleArn: ['executionRoleArn'],
-//     modelArn: ['modelArn'],
-//     modelName: ['modelName'],
-//     primaryContainer: {
-//       containerHostname: ['containerHostname'],
-//       image: ['image'],
-//       modelDataUrl: ['modelDataUrl'],
-//     },
-//     tags: [{
-//       key: ['key'],
-//       value: ['value'],
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   sageMakerModelStateChangeProps := &SageMakerModelStateChangeProps{
+//   	CreationTime: &[]*string{
+//   		jsii.String("creationTime"),
+//   	},
+//   	EventMetadata: &AWSEventMetadataProps{
+//   		Region: &[]*string{
+//   			jsii.String("region"),
+//   		},
+//   		Resources: &[]*string{
+//   			jsii.String("resources"),
+//   		},
+//   		Version: &[]*string{
+//   			jsii.String("version"),
+//   		},
+//   	},
+//   	ExecutionRoleArn: &[]*string{
+//   		jsii.String("executionRoleArn"),
+//   	},
+//   	ModelArn: &[]*string{
+//   		jsii.String("modelArn"),
+//   	},
+//   	ModelName: &[]*string{
+//   		jsii.String("modelName"),
+//   	},
+//   	PrimaryContainer: &PrimaryContainer{
+//   		ContainerHostname: &[]*string{
+//   			jsii.String("containerHostname"),
+//   		},
+//   		Image: &[]*string{
+//   			jsii.String("image"),
+//   		},
+//   		ModelDataUrl: &[]*string{
+//   			jsii.String("modelDataUrl"),
+//   		},
+//   	},
+//   	Tags: &[]Tags{
+//   		&Tags{
+//   			Key: &[]*string{
+//   				jsii.String("key"),
+//   			},
+//   			Value: &[]*string{
+//   				jsii.String("value"),
+//   			},
+//   		},
+//   	},
+//   }
 //
 // Experimental.
 type SageMakerModelStateChange_SageMakerModelStateChangeProps struct {

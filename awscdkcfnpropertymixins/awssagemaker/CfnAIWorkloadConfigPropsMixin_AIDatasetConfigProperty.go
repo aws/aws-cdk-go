@@ -6,17 +6,20 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
-//   const aIDatasetConfigProperty: sagemaker.CfnAIWorkloadConfigPropsMixin.AIDatasetConfigProperty = {
-//     inputDataConfig: [{
-//       channelName: 'channelName',
-//       dataSource: {
-//         s3DataSource: {
-//           s3Uri: 's3Uri',
-//         },
-//       },
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   aIDatasetConfigProperty := &AIDatasetConfigProperty{
+//   	InputDataConfig: &[]interface{}{
+//   		&AIWorkloadInputDataConfigProperty{
+//   			ChannelName: jsii.String("channelName"),
+//   			DataSource: &AIWorkloadDataSourceProperty{
+//   				S3DataSource: &AIWorkloadS3DataSourceProperty{
+//   					S3Uri: jsii.String("s3Uri"),
+//   				},
+//   			},
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-aiworkloadconfig-aidatasetconfig.html
 //

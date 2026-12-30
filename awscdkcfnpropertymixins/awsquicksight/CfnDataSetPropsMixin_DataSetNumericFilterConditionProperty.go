@@ -6,26 +6,27 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
-//   const dataSetNumericFilterConditionProperty: quicksight.CfnDataSetPropsMixin.DataSetNumericFilterConditionProperty = {
-//     columnName: 'columnName',
-//     comparisonFilterCondition: {
-//       operator: 'operator',
-//       value: {
-//         staticValue: 123,
-//       },
-//     },
-//     rangeFilterCondition: {
-//       includeMaximum: false,
-//       includeMinimum: false,
-//       rangeMaximum: {
-//         staticValue: 123,
-//       },
-//       rangeMinimum: {
-//         staticValue: 123,
-//       },
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   dataSetNumericFilterConditionProperty := &DataSetNumericFilterConditionProperty{
+//   	ColumnName: jsii.String("columnName"),
+//   	ComparisonFilterCondition: &DataSetNumericComparisonFilterConditionProperty{
+//   		Operator: jsii.String("operator"),
+//   		Value: &DataSetNumericFilterValueProperty{
+//   			StaticValue: jsii.Number(123),
+//   		},
+//   	},
+//   	RangeFilterCondition: &DataSetNumericRangeFilterConditionProperty{
+//   		IncludeMaximum: jsii.Boolean(false),
+//   		IncludeMinimum: jsii.Boolean(false),
+//   		RangeMaximum: &DataSetNumericFilterValueProperty{
+//   			StaticValue: jsii.Number(123),
+//   		},
+//   		RangeMinimum: &DataSetNumericFilterValueProperty{
+//   			StaticValue: jsii.Number(123),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-dataset-datasetnumericfiltercondition.html
 //

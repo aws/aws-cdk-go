@@ -6,21 +6,26 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
-//   const modelOverviewProperty: sagemaker.CfnModelCardPropsMixin.ModelOverviewProperty = {
-//     algorithmType: 'algorithmType',
-//     inferenceEnvironment: {
-//       containerImage: ['containerImage'],
-//     },
-//     modelArtifact: ['modelArtifact'],
-//     modelCreator: 'modelCreator',
-//     modelDescription: 'modelDescription',
-//     modelId: 'modelId',
-//     modelName: 'modelName',
-//     modelOwner: 'modelOwner',
-//     modelVersion: 123,
-//     problemType: 'problemType',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   modelOverviewProperty := &ModelOverviewProperty{
+//   	AlgorithmType: jsii.String("algorithmType"),
+//   	InferenceEnvironment: &InferenceEnvironmentProperty{
+//   		ContainerImage: &[]*string{
+//   			jsii.String("containerImage"),
+//   		},
+//   	},
+//   	ModelArtifact: &[]*string{
+//   		jsii.String("modelArtifact"),
+//   	},
+//   	ModelCreator: jsii.String("modelCreator"),
+//   	ModelDescription: jsii.String("modelDescription"),
+//   	ModelId: jsii.String("modelId"),
+//   	ModelName: jsii.String("modelName"),
+//   	ModelOwner: jsii.String("modelOwner"),
+//   	ModelVersion: jsii.Number(123),
+//   	ProblemType: jsii.String("problemType"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-modelcard-modeloverview.html
 //

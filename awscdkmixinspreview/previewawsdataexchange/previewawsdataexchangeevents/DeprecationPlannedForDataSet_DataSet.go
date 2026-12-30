@@ -6,12 +6,19 @@ package previewawsdataexchangeevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as dataexchange_events } from '@aws-cdk/mixins-preview/aws-dataexchange';
-//   const dataSet: dataexchange_events.DeprecationPlannedForDataSet.DataSet = {
-//     assetType: ['assetType'],
-//     id: ['id'],
-//     name: ['name'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   dataSet := &DataSet{
+//   	AssetType: &[]*string{
+//   		jsii.String("assetType"),
+//   	},
+//   	Id: &[]*string{
+//   		jsii.String("id"),
+//   	},
+//   	Name: &[]*string{
+//   		jsii.String("name"),
+//   	},
+//   }
 //
 // Experimental.
 type DeprecationPlannedForDataSet_DataSet struct {

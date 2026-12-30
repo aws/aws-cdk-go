@@ -6,34 +6,65 @@ package previewawsguarddutyevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as guardduty_events } from '@aws-cdk/mixins-preview/aws-guardduty';
-//   const kubernetesApiCallAction: guardduty_events.GuardDutyFinding.KubernetesApiCallAction = {
-//     parameters: ['parameters'],
-//     remoteIpDetails: {
-//       city: {
-//         cityName: ['cityName'],
-//       },
-//       country: {
-//         countryName: ['countryName'],
-//       },
-//       geoLocation: {
-//         lat: ['lat'],
-//         lon: ['lon'],
-//       },
-//       ipAddressV4: ['ipAddressV4'],
-//       organization: {
-//         asn: ['asn'],
-//         asnOrg: ['asnOrg'],
-//         isp: ['isp'],
-//         org: ['org'],
-//       },
-//     },
-//     requestUri: ['requestUri'],
-//     sourceIPs: ['sourceIPs'],
-//     statusCode: ['statusCode'],
-//     userAgent: ['userAgent'],
-//     verb: ['verb'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   kubernetesApiCallAction := &KubernetesApiCallAction{
+//   	Parameters: &[]*string{
+//   		jsii.String("parameters"),
+//   	},
+//   	RemoteIpDetails: &RemoteIpDetails2{
+//   		City: &City2{
+//   			CityName: &[]*string{
+//   				jsii.String("cityName"),
+//   			},
+//   		},
+//   		Country: &Country2{
+//   			CountryName: &[]*string{
+//   				jsii.String("countryName"),
+//   			},
+//   		},
+//   		GeoLocation: &GeoLocation{
+//   			Lat: &[]*string{
+//   				jsii.String("lat"),
+//   			},
+//   			Lon: &[]*string{
+//   				jsii.String("lon"),
+//   			},
+//   		},
+//   		IpAddressV4: &[]*string{
+//   			jsii.String("ipAddressV4"),
+//   		},
+//   		Organization: &Organization2{
+//   			Asn: &[]*string{
+//   				jsii.String("asn"),
+//   			},
+//   			AsnOrg: &[]*string{
+//   				jsii.String("asnOrg"),
+//   			},
+//   			Isp: &[]*string{
+//   				jsii.String("isp"),
+//   			},
+//   			Org: &[]*string{
+//   				jsii.String("org"),
+//   			},
+//   		},
+//   	},
+//   	RequestUri: &[]*string{
+//   		jsii.String("requestUri"),
+//   	},
+//   	SourceIPs: &[]*string{
+//   		jsii.String("sourceIPs"),
+//   	},
+//   	StatusCode: &[]*string{
+//   		jsii.String("statusCode"),
+//   	},
+//   	UserAgent: &[]*string{
+//   		jsii.String("userAgent"),
+//   	},
+//   	Verb: &[]*string{
+//   		jsii.String("verb"),
+//   	},
+//   }
 //
 // Experimental.
 type GuardDutyFinding_KubernetesApiCallAction struct {

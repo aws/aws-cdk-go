@@ -4,13 +4,14 @@ package awstranscribe
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_transcribe as transcribe } from '@aws-cdk/cfn-property-mixins';
-//   const absoluteTimeRangeProperty: transcribe.CfnCallAnalyticsCategoryPropsMixin.AbsoluteTimeRangeProperty = {
-//     endTime: 123,
-//     first: 123,
-//     last: 123,
-//     startTime: 123,
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   absoluteTimeRangeProperty := &AbsoluteTimeRangeProperty{
+//   	EndTime: jsii.Number(123),
+//   	First: jsii.Number(123),
+//   	Last: jsii.Number(123),
+//   	StartTime: jsii.Number(123),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-transcribe-callanalyticscategory-absolutetimerange.html
 //

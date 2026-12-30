@@ -10,8 +10,9 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { mixins as bedrockagentcore_mixins } from '@aws-cdk/mixins-preview/aws-bedrockagentcore';
-//   const cfnBrowserCustomUsageLogsOutputFormat = new bedrockagentcore_mixins.CfnBrowserCustomUsageLogsOutputFormat();
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   cfnBrowserCustomUsageLogsOutputFormat := awscdkmixinspreview.Mixins.NewCfnBrowserCustomUsageLogsOutputFormat()
 //
 // Experimental.
 type CfnBrowserCustomUsageLogsOutputFormat interface {

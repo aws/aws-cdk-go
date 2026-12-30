@@ -6,39 +6,40 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
-//   const tableSideBorderOptionsProperty: quicksight.CfnTemplatePropsMixin.TableSideBorderOptionsProperty = {
-//     bottom: {
-//       color: 'color',
-//       style: 'style',
-//       thickness: 123,
-//     },
-//     innerHorizontal: {
-//       color: 'color',
-//       style: 'style',
-//       thickness: 123,
-//     },
-//     innerVertical: {
-//       color: 'color',
-//       style: 'style',
-//       thickness: 123,
-//     },
-//     left: {
-//       color: 'color',
-//       style: 'style',
-//       thickness: 123,
-//     },
-//     right: {
-//       color: 'color',
-//       style: 'style',
-//       thickness: 123,
-//     },
-//     top: {
-//       color: 'color',
-//       style: 'style',
-//       thickness: 123,
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   tableSideBorderOptionsProperty := &TableSideBorderOptionsProperty{
+//   	Bottom: &TableBorderOptionsProperty{
+//   		Color: jsii.String("color"),
+//   		Style: jsii.String("style"),
+//   		Thickness: jsii.Number(123),
+//   	},
+//   	InnerHorizontal: &TableBorderOptionsProperty{
+//   		Color: jsii.String("color"),
+//   		Style: jsii.String("style"),
+//   		Thickness: jsii.Number(123),
+//   	},
+//   	InnerVertical: &TableBorderOptionsProperty{
+//   		Color: jsii.String("color"),
+//   		Style: jsii.String("style"),
+//   		Thickness: jsii.Number(123),
+//   	},
+//   	Left: &TableBorderOptionsProperty{
+//   		Color: jsii.String("color"),
+//   		Style: jsii.String("style"),
+//   		Thickness: jsii.Number(123),
+//   	},
+//   	Right: &TableBorderOptionsProperty{
+//   		Color: jsii.String("color"),
+//   		Style: jsii.String("style"),
+//   		Thickness: jsii.Number(123),
+//   	},
+//   	Top: &TableBorderOptionsProperty{
+//   		Color: jsii.String("color"),
+//   		Style: jsii.String("style"),
+//   		Thickness: jsii.Number(123),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-template-tablesideborderoptions.html
 //

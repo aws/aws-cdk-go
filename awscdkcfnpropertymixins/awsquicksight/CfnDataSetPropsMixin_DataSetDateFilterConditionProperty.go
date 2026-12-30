@@ -6,26 +6,27 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
-//   const dataSetDateFilterConditionProperty: quicksight.CfnDataSetPropsMixin.DataSetDateFilterConditionProperty = {
-//     columnName: 'columnName',
-//     comparisonFilterCondition: {
-//       operator: 'operator',
-//       value: {
-//         staticValue: 'staticValue',
-//       },
-//     },
-//     rangeFilterCondition: {
-//       includeMaximum: false,
-//       includeMinimum: false,
-//       rangeMaximum: {
-//         staticValue: 'staticValue',
-//       },
-//       rangeMinimum: {
-//         staticValue: 'staticValue',
-//       },
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   dataSetDateFilterConditionProperty := &DataSetDateFilterConditionProperty{
+//   	ColumnName: jsii.String("columnName"),
+//   	ComparisonFilterCondition: &DataSetDateComparisonFilterConditionProperty{
+//   		Operator: jsii.String("operator"),
+//   		Value: &DataSetDateFilterValueProperty{
+//   			StaticValue: jsii.String("staticValue"),
+//   		},
+//   	},
+//   	RangeFilterCondition: &DataSetDateRangeFilterConditionProperty{
+//   		IncludeMaximum: jsii.Boolean(false),
+//   		IncludeMinimum: jsii.Boolean(false),
+//   		RangeMaximum: &DataSetDateFilterValueProperty{
+//   			StaticValue: jsii.String("staticValue"),
+//   		},
+//   		RangeMinimum: &DataSetDateFilterValueProperty{
+//   			StaticValue: jsii.String("staticValue"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-dataset-datasetdatefiltercondition.html
 //

@@ -9,18 +9,33 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as storagegateway_events } from '@aws-cdk/mixins-preview/aws-storagegateway';
-//   const storageGatewayFileUploadEventProps: storagegateway_events.StorageGatewayFileUploadEvent.StorageGatewayFileUploadEventProps = {
-//     completed: ['completed'],
-//     eventMetadata: {
-//       region: ['region'],
-//       resources: ['resources'],
-//       version: ['version'],
-//     },
-//     eventType: ['eventType'],
-//     notificationId: ['notificationId'],
-//     requestReceived: ['requestReceived'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   storageGatewayFileUploadEventProps := &StorageGatewayFileUploadEventProps{
+//   	Completed: &[]*string{
+//   		jsii.String("completed"),
+//   	},
+//   	EventMetadata: &AWSEventMetadataProps{
+//   		Region: &[]*string{
+//   			jsii.String("region"),
+//   		},
+//   		Resources: &[]*string{
+//   			jsii.String("resources"),
+//   		},
+//   		Version: &[]*string{
+//   			jsii.String("version"),
+//   		},
+//   	},
+//   	EventType: &[]*string{
+//   		jsii.String("eventType"),
+//   	},
+//   	NotificationId: &[]*string{
+//   		jsii.String("notificationId"),
+//   	},
+//   	RequestReceived: &[]*string{
+//   		jsii.String("requestReceived"),
+//   	},
+//   }
 //
 // Experimental.
 type StorageGatewayFileUploadEvent_StorageGatewayFileUploadEventProps struct {

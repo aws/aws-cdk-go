@@ -6,12 +6,13 @@ package awsscheduler
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_scheduler as scheduler } from '@aws-cdk/cfn-property-mixins';
-//   const eventBridgePutRawEventsParametersProperty: scheduler.CfnSchedulePropsMixin.EventBridgePutRawEventsParametersProperty = {
-//     metadata: {
-//       metadataKey: 'metadata',
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   eventBridgePutRawEventsParametersProperty := &EventBridgePutRawEventsParametersProperty{
+//   	Metadata: map[string]*string{
+//   		"metadataKey": jsii.String("metadata"),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-scheduler-schedule-eventbridgeputraweventsparameters.html
 //

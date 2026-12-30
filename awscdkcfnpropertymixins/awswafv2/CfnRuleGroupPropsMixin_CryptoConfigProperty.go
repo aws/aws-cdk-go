@@ -6,17 +6,22 @@ package awswafv2
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_wafv2 as wafv2 } from '@aws-cdk/cfn-property-mixins';
-//   const cryptoConfigProperty: wafv2.CfnRuleGroupPropsMixin.CryptoConfigProperty = {
-//     paymentNetworks: [{
-//       chain: 'chain',
-//       prices: [{
-//         amount: 'amount',
-//         currency: 'currency',
-//       }],
-//       walletAddress: 'walletAddress',
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cryptoConfigProperty := &CryptoConfigProperty{
+//   	PaymentNetworks: &[]interface{}{
+//   		&PaymentNetworkProperty{
+//   			Chain: jsii.String("chain"),
+//   			Prices: &[]interface{}{
+//   				&PriceProperty{
+//   					Amount: jsii.String("amount"),
+//   					Currency: jsii.String("currency"),
+//   				},
+//   			},
+//   			WalletAddress: jsii.String("walletAddress"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-wafv2-rulegroup-cryptoconfig.html
 //

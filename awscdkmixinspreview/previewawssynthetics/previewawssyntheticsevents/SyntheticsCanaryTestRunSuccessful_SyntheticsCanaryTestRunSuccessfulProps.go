@@ -9,26 +9,53 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as synthetics_events } from '@aws-cdk/mixins-preview/aws-synthetics';
-//   const syntheticsCanaryTestRunSuccessfulProps: synthetics_events.SyntheticsCanaryTestRunSuccessful.SyntheticsCanaryTestRunSuccessfulProps = {
-//     accountId: ['accountId'],
-//     artifactLocation: ['artifactLocation'],
-//     canaryId: ['canaryId'],
-//     canaryName: ['canaryName'],
-//     canaryRunId: ['canaryRunId'],
-//     canaryRunTimeline: {
-//       completed: ['completed'],
-//       started: ['started'],
-//     },
-//     eventMetadata: {
-//       region: ['region'],
-//       resources: ['resources'],
-//       version: ['version'],
-//     },
-//     message: ['message'],
-//     stateReason: ['stateReason'],
-//     testRunStatus: ['testRunStatus'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   syntheticsCanaryTestRunSuccessfulProps := &SyntheticsCanaryTestRunSuccessfulProps{
+//   	AccountId: &[]*string{
+//   		jsii.String("accountId"),
+//   	},
+//   	ArtifactLocation: &[]*string{
+//   		jsii.String("artifactLocation"),
+//   	},
+//   	CanaryId: &[]*string{
+//   		jsii.String("canaryId"),
+//   	},
+//   	CanaryName: &[]*string{
+//   		jsii.String("canaryName"),
+//   	},
+//   	CanaryRunId: &[]*string{
+//   		jsii.String("canaryRunId"),
+//   	},
+//   	CanaryRunTimeline: &CanaryRunTimeline{
+//   		Completed: &[]*string{
+//   			jsii.String("completed"),
+//   		},
+//   		Started: &[]*string{
+//   			jsii.String("started"),
+//   		},
+//   	},
+//   	EventMetadata: &AWSEventMetadataProps{
+//   		Region: &[]*string{
+//   			jsii.String("region"),
+//   		},
+//   		Resources: &[]*string{
+//   			jsii.String("resources"),
+//   		},
+//   		Version: &[]*string{
+//   			jsii.String("version"),
+//   		},
+//   	},
+//   	Message: &[]*string{
+//   		jsii.String("message"),
+//   	},
+//   	StateReason: &[]*string{
+//   		jsii.String("stateReason"),
+//   	},
+//   	TestRunStatus: &[]*string{
+//   		jsii.String("testRunStatus"),
+//   	},
+//   }
 //
 // Experimental.
 type SyntheticsCanaryTestRunSuccessful_SyntheticsCanaryTestRunSuccessfulProps struct {

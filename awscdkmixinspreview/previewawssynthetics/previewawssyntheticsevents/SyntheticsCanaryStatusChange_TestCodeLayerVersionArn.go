@@ -6,11 +6,16 @@ package previewawssyntheticsevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as synthetics_events } from '@aws-cdk/mixins-preview/aws-synthetics';
-//   const testCodeLayerVersionArn: synthetics_events.SyntheticsCanaryStatusChange.TestCodeLayerVersionArn = {
-//     currentValue: ['currentValue'],
-//     previousValue: ['previousValue'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   testCodeLayerVersionArn := &TestCodeLayerVersionArn{
+//   	CurrentValue: &[]*string{
+//   		jsii.String("currentValue"),
+//   	},
+//   	PreviousValue: &[]*string{
+//   		jsii.String("previousValue"),
+//   	},
+//   }
 //
 // Experimental.
 type SyntheticsCanaryStatusChange_TestCodeLayerVersionArn struct {

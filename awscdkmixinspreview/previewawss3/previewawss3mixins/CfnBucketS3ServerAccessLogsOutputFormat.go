@@ -10,8 +10,9 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { mixins as s3_mixins } from '@aws-cdk/mixins-preview/aws-s3';
-//   const cfnBucketS3ServerAccessLogsOutputFormat = new s3_mixins.CfnBucketS3ServerAccessLogsOutputFormat();
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   cfnBucketS3ServerAccessLogsOutputFormat := awscdkmixinspreview.Mixins.NewCfnBucketS3ServerAccessLogsOutputFormat()
 //
 // Experimental.
 type CfnBucketS3ServerAccessLogsOutputFormat interface {

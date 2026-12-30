@@ -12,8 +12,9 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as networkfirewall_events } from '@aws-cdk/mixins-preview/aws-networkfirewall';
-//   const firewallTransitGatewayAttachmentStatusChanged = new networkfirewall_events.FirewallTransitGatewayAttachmentStatusChanged();
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   firewallTransitGatewayAttachmentStatusChanged := awscdkmixinspreview.Events.NewFirewallTransitGatewayAttachmentStatusChanged()
 //
 // Experimental.
 type FirewallTransitGatewayAttachmentStatusChanged interface {

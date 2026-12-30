@@ -6,11 +6,12 @@ package awsredshift
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_redshift as redshift } from '@aws-cdk/cfn-property-mixins';
-//   const parameterProperty: redshift.CfnClusterParameterGroupPropsMixin.ParameterProperty = {
-//     parameterName: 'parameterName',
-//     parameterValue: 'parameterValue',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   parameterProperty := &ParameterProperty{
+//   	ParameterName: jsii.String("parameterName"),
+//   	ParameterValue: jsii.String("parameterValue"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-redshift-clusterparametergroup-parameter.html
 //

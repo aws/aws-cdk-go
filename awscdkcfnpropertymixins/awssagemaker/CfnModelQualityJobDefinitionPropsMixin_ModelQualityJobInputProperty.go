@@ -8,43 +8,44 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
-//   const modelQualityJobInputProperty: sagemaker.CfnModelQualityJobDefinitionPropsMixin.ModelQualityJobInputProperty = {
-//     batchTransformInput: {
-//       dataCapturedDestinationS3Uri: 'dataCapturedDestinationS3Uri',
-//       datasetFormat: {
-//         csv: {
-//           header: false,
-//         },
-//         json: {
-//           line: false,
-//         },
-//         parquet: false,
-//       },
-//       endTimeOffset: 'endTimeOffset',
-//       inferenceAttribute: 'inferenceAttribute',
-//       localPath: 'localPath',
-//       probabilityAttribute: 'probabilityAttribute',
-//       probabilityThresholdAttribute: 123,
-//       s3DataDistributionType: 's3DataDistributionType',
-//       s3InputMode: 's3InputMode',
-//       startTimeOffset: 'startTimeOffset',
-//     },
-//     endpointInput: {
-//       endpointName: 'endpointName',
-//       endTimeOffset: 'endTimeOffset',
-//       inferenceAttribute: 'inferenceAttribute',
-//       localPath: 'localPath',
-//       probabilityAttribute: 'probabilityAttribute',
-//       probabilityThresholdAttribute: 123,
-//       s3DataDistributionType: 's3DataDistributionType',
-//       s3InputMode: 's3InputMode',
-//       startTimeOffset: 'startTimeOffset',
-//     },
-//     groundTruthS3Input: {
-//       s3Uri: 's3Uri',
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   modelQualityJobInputProperty := &ModelQualityJobInputProperty{
+//   	BatchTransformInput: &BatchTransformInputProperty{
+//   		DataCapturedDestinationS3Uri: jsii.String("dataCapturedDestinationS3Uri"),
+//   		DatasetFormat: &DatasetFormatProperty{
+//   			Csv: &CsvProperty{
+//   				Header: jsii.Boolean(false),
+//   			},
+//   			Json: &JsonProperty{
+//   				Line: jsii.Boolean(false),
+//   			},
+//   			Parquet: jsii.Boolean(false),
+//   		},
+//   		EndTimeOffset: jsii.String("endTimeOffset"),
+//   		InferenceAttribute: jsii.String("inferenceAttribute"),
+//   		LocalPath: jsii.String("localPath"),
+//   		ProbabilityAttribute: jsii.String("probabilityAttribute"),
+//   		ProbabilityThresholdAttribute: jsii.Number(123),
+//   		S3DataDistributionType: jsii.String("s3DataDistributionType"),
+//   		S3InputMode: jsii.String("s3InputMode"),
+//   		StartTimeOffset: jsii.String("startTimeOffset"),
+//   	},
+//   	EndpointInput: &EndpointInputProperty{
+//   		EndpointName: jsii.String("endpointName"),
+//   		EndTimeOffset: jsii.String("endTimeOffset"),
+//   		InferenceAttribute: jsii.String("inferenceAttribute"),
+//   		LocalPath: jsii.String("localPath"),
+//   		ProbabilityAttribute: jsii.String("probabilityAttribute"),
+//   		ProbabilityThresholdAttribute: jsii.Number(123),
+//   		S3DataDistributionType: jsii.String("s3DataDistributionType"),
+//   		S3InputMode: jsii.String("s3InputMode"),
+//   		StartTimeOffset: jsii.String("startTimeOffset"),
+//   	},
+//   	GroundTruthS3Input: &MonitoringGroundTruthS3InputProperty{
+//   		S3Uri: jsii.String("s3Uri"),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-modelqualityjobdefinition-modelqualityjobinput.html
 //

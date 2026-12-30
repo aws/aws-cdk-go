@@ -6,16 +6,17 @@ package awss3
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_s3 as s3 } from '@aws-cdk/cfn-property-mixins';
-//   const costAndUsageReportsPublishProperty: s3.CfnStorageLensPropsMixin.CostAndUsageReportsPublishProperty = {
-//     prefixLevel: {
-//       isEnabled: false,
-//       selectionCriteria: {
-//         maxDepth: 123,
-//         minDepth: 123,
-//       },
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   costAndUsageReportsPublishProperty := &CostAndUsageReportsPublishProperty{
+//   	PrefixLevel: &CostAndUsageReportsPrefixLevelProperty{
+//   		IsEnabled: jsii.Boolean(false),
+//   		SelectionCriteria: &CostAndUsageReportsSelectionCriteriaProperty{
+//   			MaxDepth: jsii.Number(123),
+//   			MinDepth: jsii.Number(123),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-s3-storagelens-costandusagereportspublish.html
 //

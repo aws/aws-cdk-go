@@ -15,21 +15,24 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_redshiftserverless as redshiftserverless } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnSnapshotPropsMixin = new redshiftserverless.CfnSnapshotPropsMixin({
-//     namespaceName: 'namespaceName',
-//     retentionPeriod: 123,
-//     snapshotName: 'snapshotName',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnSnapshotPropsMixin := awscdkcfnpropertymixins.Aws_redshiftserverless.NewCfnSnapshotPropsMixin(&CfnSnapshotMixinProps{
+//   	NamespaceName: jsii.String("namespaceName"),
+//   	RetentionPeriod: jsii.Number(123),
+//   	SnapshotName: jsii.String("snapshotName"),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-redshiftserverless-snapshot.html
 //

@@ -9,28 +9,39 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_rds as rds } from '@aws-cdk/cfn-property-mixins';
-//   const cfnOptionGroupMixinProps: rds.CfnOptionGroupMixinProps = {
-//     engineName: 'engineName',
-//     majorEngineVersion: 'majorEngineVersion',
-//     optionConfigurations: [{
-//       dbSecurityGroupMemberships: ['dbSecurityGroupMemberships'],
-//       optionName: 'optionName',
-//       optionSettings: [{
-//         name: 'name',
-//         value: 'value',
-//       }],
-//       optionVersion: 'optionVersion',
-//       port: 123,
-//       vpcSecurityGroupMemberships: ['vpcSecurityGroupMemberships'],
-//     }],
-//     optionGroupDescription: 'optionGroupDescription',
-//     optionGroupName: 'optionGroupName',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnOptionGroupMixinProps := &CfnOptionGroupMixinProps{
+//   	EngineName: jsii.String("engineName"),
+//   	MajorEngineVersion: jsii.String("majorEngineVersion"),
+//   	OptionConfigurations: &[]interface{}{
+//   		&OptionConfigurationProperty{
+//   			DbSecurityGroupMemberships: &[]*string{
+//   				jsii.String("dbSecurityGroupMemberships"),
+//   			},
+//   			OptionName: jsii.String("optionName"),
+//   			OptionSettings: &[]interface{}{
+//   				&OptionSettingProperty{
+//   					Name: jsii.String("name"),
+//   					Value: jsii.String("value"),
+//   				},
+//   			},
+//   			OptionVersion: jsii.String("optionVersion"),
+//   			Port: jsii.Number(123),
+//   			VpcSecurityGroupMemberships: &[]*string{
+//   				jsii.String("vpcSecurityGroupMemberships"),
+//   			},
+//   		},
+//   	},
+//   	OptionGroupDescription: jsii.String("optionGroupDescription"),
+//   	OptionGroupName: jsii.String("optionGroupName"),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-rds-optiongroup.html
 //

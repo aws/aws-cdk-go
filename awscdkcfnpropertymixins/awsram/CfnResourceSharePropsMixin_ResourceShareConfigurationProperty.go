@@ -6,11 +6,12 @@ package awsram
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_ram as ram } from '@aws-cdk/cfn-property-mixins';
-//   const resourceShareConfigurationProperty: ram.CfnResourceSharePropsMixin.ResourceShareConfigurationProperty = {
-//     exclusiveAccountAccess: false,
-//     retainSharingOnAccountLeaveOrganization: false,
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   resourceShareConfigurationProperty := &ResourceShareConfigurationProperty{
+//   	ExclusiveAccountAccess: jsii.Boolean(false),
+//   	RetainSharingOnAccountLeaveOrganization: jsii.Boolean(false),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ram-resourceshare-resourceshareconfiguration.html
 //

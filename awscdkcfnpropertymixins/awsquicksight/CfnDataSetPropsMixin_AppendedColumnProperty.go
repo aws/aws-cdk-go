@@ -6,11 +6,12 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
-//   const appendedColumnProperty: quicksight.CfnDataSetPropsMixin.AppendedColumnProperty = {
-//     columnName: 'columnName',
-//     newColumnId: 'newColumnId',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   appendedColumnProperty := &AppendedColumnProperty{
+//   	ColumnName: jsii.String("columnName"),
+//   	NewColumnId: jsii.String("newColumnId"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-dataset-appendedcolumn.html
 //

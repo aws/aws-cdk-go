@@ -6,10 +6,13 @@ package previewawss3events
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as s3_events } from '@aws-cdk/mixins-preview/aws-s3';
-//   const bucket: s3_events.ObjectAccessTierChanged.Bucket = {
-//     name: ['name'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   bucket := &Bucket{
+//   	Name: &[]*string{
+//   		jsii.String("name"),
+//   	},
+//   }
 //
 // Experimental.
 type ObjectAccessTierChanged_Bucket struct {

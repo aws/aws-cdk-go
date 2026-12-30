@@ -4,11 +4,14 @@ package previewawsecsmixins
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { mixins as ecs_mixins } from '@aws-cdk/mixins-preview/aws-ecs';
-//   const cfnClusterActionLogsLogGroupProps: ecs_mixins.CfnClusterActionLogsLogGroupProps = {
-//     outputFormat: ecs_mixins.CfnClusterActionLogsOutputFormat.LogGroup.JSON,
-//     recordFields: [ecs_mixins.CfnClusterActionLogsRecordFields.TIMESTAMP],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   cfnClusterActionLogsLogGroupProps := &CfnClusterActionLogsLogGroupProps{
+//   	OutputFormat: awscdkmixinspreview.Mixins.CfnClusterActionLogsOutputFormat.LogGroup_JSON,
+//   	RecordFields: &[]CfnClusterActionLogsRecordFields{
+//   		awscdkmixinspreview.*Mixins.CfnClusterActionLogsRecordFields_TIMESTAMP,
+//   	},
+//   }
 //
 // Experimental.
 type CfnClusterActionLogsLogGroupProps struct {

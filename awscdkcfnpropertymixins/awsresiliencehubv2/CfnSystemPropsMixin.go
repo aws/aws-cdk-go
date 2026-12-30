@@ -15,22 +15,25 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_resiliencehubv2 as resiliencehubv2 } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnSystemPropsMixin = new resiliencehubv2.CfnSystemPropsMixin({
-//     description: 'description',
-//     kmsKeyId: 'kmsKeyId',
-//     name: 'name',
-//     sharingEnabled: false,
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnSystemPropsMixin := awscdkcfnpropertymixins.Aws_resiliencehubv2.NewCfnSystemPropsMixin(&CfnSystemMixinProps{
+//   	Description: jsii.String("description"),
+//   	KmsKeyId: jsii.String("kmsKeyId"),
+//   	Name: jsii.String("name"),
+//   	SharingEnabled: jsii.Boolean(false),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-resiliencehubv2-system.html
 //

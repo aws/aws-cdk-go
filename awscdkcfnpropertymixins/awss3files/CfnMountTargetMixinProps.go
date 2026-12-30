@@ -6,15 +6,18 @@ package awss3files
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_s3files as s3files } from '@aws-cdk/cfn-property-mixins';
-//   const cfnMountTargetMixinProps: s3files.CfnMountTargetMixinProps = {
-//     fileSystemId: 'fileSystemId',
-//     ipAddressType: 'ipAddressType',
-//     ipv4Address: 'ipv4Address',
-//     ipv6Address: 'ipv6Address',
-//     securityGroups: ['securityGroups'],
-//     subnetId: 'subnetId',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnMountTargetMixinProps := &CfnMountTargetMixinProps{
+//   	FileSystemId: jsii.String("fileSystemId"),
+//   	IpAddressType: jsii.String("ipAddressType"),
+//   	Ipv4Address: jsii.String("ipv4Address"),
+//   	Ipv6Address: jsii.String("ipv6Address"),
+//   	SecurityGroups: &[]*string{
+//   		jsii.String("securityGroups"),
+//   	},
+//   	SubnetId: jsii.String("subnetId"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-s3files-mounttarget.html
 //

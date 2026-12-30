@@ -6,15 +6,16 @@ package awswellarchitected
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_wellarchitected as wellarchitected } from '@aws-cdk/cfn-property-mixins';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
-//   declare const content: any;
-//   const cfnAgentContextMixinProps: wellarchitected.CfnAgentContextMixinProps = {
-//     content: content,
-//     contextType: 'contextType',
-//     profileArn: 'profileArn',
-//     title: 'title',
-//   };
+//   var content interface{}
+//
+//   cfnAgentContextMixinProps := &CfnAgentContextMixinProps{
+//   	Content: content,
+//   	ContextType: jsii.String("contextType"),
+//   	ProfileArn: jsii.String("profileArn"),
+//   	Title: jsii.String("title"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-wellarchitected-agentcontext.html
 //

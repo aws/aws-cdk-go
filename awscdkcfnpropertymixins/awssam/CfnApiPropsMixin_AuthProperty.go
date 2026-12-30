@@ -4,14 +4,15 @@ package awssam
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sam as sam } from '@aws-cdk/cfn-property-mixins';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
-//   declare const authorizers: any;
-//   const authProperty: sam.CfnApiPropsMixin.AuthProperty = {
-//     addDefaultAuthorizerToCorsPreflight: false,
-//     authorizers: authorizers,
-//     defaultAuthorizer: 'defaultAuthorizer',
-//   };
+//   var authorizers interface{}
+//
+//   authProperty := &AuthProperty{
+//   	AddDefaultAuthorizerToCorsPreflight: jsii.Boolean(false),
+//   	Authorizers: authorizers,
+//   	DefaultAuthorizer: jsii.String("defaultAuthorizer"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-serverless-api-auth.html
 //

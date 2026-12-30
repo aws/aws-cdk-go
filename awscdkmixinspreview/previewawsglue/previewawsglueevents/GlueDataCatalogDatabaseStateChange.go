@@ -12,8 +12,9 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as glue_events } from '@aws-cdk/mixins-preview/aws-glue';
-//   const glueDataCatalogDatabaseStateChange = new glue_events.GlueDataCatalogDatabaseStateChange();
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   glueDataCatalogDatabaseStateChange := awscdkmixinspreview.Events.NewGlueDataCatalogDatabaseStateChange()
 //
 // Experimental.
 type GlueDataCatalogDatabaseStateChange interface {

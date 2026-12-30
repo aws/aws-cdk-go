@@ -4,11 +4,16 @@ package awsmsk
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_msk as msk } from '@aws-cdk/cfn-property-mixins';
-//   const vpcConfigProperty: msk.CfnServerlessClusterPropsMixin.VpcConfigProperty = {
-//     securityGroups: ['securityGroups'],
-//     subnetIds: ['subnetIds'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   vpcConfigProperty := &VpcConfigProperty{
+//   	SecurityGroups: &[]interface{}{
+//   		jsii.String("securityGroups"),
+//   	},
+//   	SubnetIds: &[]interface{}{
+//   		jsii.String("subnetIds"),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-msk-serverlesscluster-vpcconfig.html
 //

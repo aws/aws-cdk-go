@@ -9,46 +9,93 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as codepipeline_events } from '@aws-cdk/mixins-preview/aws-codepipeline';
-//   const codePipelineActionExecutionStateChangeProps: codepipeline_events.CodePipelineActionExecutionStateChange.CodePipelineActionExecutionStateChangeProps = {
-//     action: ['action'],
-//     eventMetadata: {
-//       region: ['region'],
-//       resources: ['resources'],
-//       version: ['version'],
-//     },
-//     executionId: ['executionId'],
-//     executionResult: {
-//       externalExecutionId: ['externalExecutionId'],
-//       externalExecutionSummary: ['externalExecutionSummary'],
-//       externalExecutionUrl: ['externalExecutionUrl'],
-//     },
-//     inputArtifacts: {
-//       name: ['name'],
-//       s3Location: {
-//         bucket: ['bucket'],
-//         key: ['key'],
-//       },
-//     },
-//     outputArtifacts: {
-//       name: ['name'],
-//       s3Location: {
-//         bucket: ['bucket'],
-//         key: ['key'],
-//       },
-//     },
-//     pipeline: ['pipeline'],
-//     region: ['region'],
-//     stage: ['stage'],
-//     state: ['state'],
-//     type: {
-//       category: ['category'],
-//       owner: ['owner'],
-//       provider: ['provider'],
-//       version: ['version'],
-//     },
-//     version: ['version'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   codePipelineActionExecutionStateChangeProps := &CodePipelineActionExecutionStateChangeProps{
+//   	Action: &[]*string{
+//   		jsii.String("action"),
+//   	},
+//   	EventMetadata: &AWSEventMetadataProps{
+//   		Region: &[]*string{
+//   			jsii.String("region"),
+//   		},
+//   		Resources: &[]*string{
+//   			jsii.String("resources"),
+//   		},
+//   		Version: &[]*string{
+//   			jsii.String("version"),
+//   		},
+//   	},
+//   	ExecutionId: &[]*string{
+//   		jsii.String("executionId"),
+//   	},
+//   	ExecutionResult: &ExecutionResult{
+//   		ExternalExecutionId: &[]*string{
+//   			jsii.String("externalExecutionId"),
+//   		},
+//   		ExternalExecutionSummary: &[]*string{
+//   			jsii.String("externalExecutionSummary"),
+//   		},
+//   		ExternalExecutionUrl: &[]*string{
+//   			jsii.String("externalExecutionUrl"),
+//   		},
+//   	},
+//   	InputArtifacts: &InputArtifacts{
+//   		Name: &[]*string{
+//   			jsii.String("name"),
+//   		},
+//   		S3Location: &S3Location{
+//   			Bucket: &[]*string{
+//   				jsii.String("bucket"),
+//   			},
+//   			Key: &[]*string{
+//   				jsii.String("key"),
+//   			},
+//   		},
+//   	},
+//   	OutputArtifacts: &OutputArtifacts{
+//   		Name: &[]*string{
+//   			jsii.String("name"),
+//   		},
+//   		S3Location: &S3Location{
+//   			Bucket: &[]*string{
+//   				jsii.String("bucket"),
+//   			},
+//   			Key: &[]*string{
+//   				jsii.String("key"),
+//   			},
+//   		},
+//   	},
+//   	Pipeline: &[]*string{
+//   		jsii.String("pipeline"),
+//   	},
+//   	Region: &[]*string{
+//   		jsii.String("region"),
+//   	},
+//   	Stage: &[]*string{
+//   		jsii.String("stage"),
+//   	},
+//   	State: &[]*string{
+//   		jsii.String("state"),
+//   	},
+//   	Type: &Type{
+//   		Category: &[]*string{
+//   			jsii.String("category"),
+//   		},
+//   		Owner: &[]*string{
+//   			jsii.String("owner"),
+//   		},
+//   		Provider: &[]*string{
+//   			jsii.String("provider"),
+//   		},
+//   		Version: &[]*string{
+//   			jsii.String("version"),
+//   		},
+//   	},
+//   	Version: &[]*string{
+//   		jsii.String("version"),
+//   	},
+//   }
 //
 // Experimental.
 type CodePipelineActionExecutionStateChange_CodePipelineActionExecutionStateChangeProps struct {

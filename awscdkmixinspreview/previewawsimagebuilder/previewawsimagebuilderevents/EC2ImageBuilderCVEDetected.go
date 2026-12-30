@@ -12,8 +12,9 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as imagebuilder_events } from '@aws-cdk/mixins-preview/aws-imagebuilder';
-//   const eC2ImageBuilderCVEDetected = new imagebuilder_events.EC2ImageBuilderCVEDetected();
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   eC2ImageBuilderCVEDetected := awscdkmixinspreview.Events.NewEC2ImageBuilderCVEDetected()
 //
 // Experimental.
 type EC2ImageBuilderCVEDetected interface {

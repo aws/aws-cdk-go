@@ -6,17 +6,18 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
-//   const managedInstanceScalingProperty: sagemaker.CfnEndpointConfigPropsMixin.ManagedInstanceScalingProperty = {
-//     maxInstanceCount: 123,
-//     minInstanceCount: 123,
-//     scaleInPolicy: {
-//       cooldownInMinutes: 123,
-//       maximumStepSize: 123,
-//       strategy: 'strategy',
-//     },
-//     status: 'status',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   managedInstanceScalingProperty := &ManagedInstanceScalingProperty{
+//   	MaxInstanceCount: jsii.Number(123),
+//   	MinInstanceCount: jsii.Number(123),
+//   	ScaleInPolicy: &ScaleInPolicyProperty{
+//   		CooldownInMinutes: jsii.Number(123),
+//   		MaximumStepSize: jsii.Number(123),
+//   		Strategy: jsii.String("strategy"),
+//   	},
+//   	Status: jsii.String("status"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-endpointconfig-managedinstancescaling.html
 //

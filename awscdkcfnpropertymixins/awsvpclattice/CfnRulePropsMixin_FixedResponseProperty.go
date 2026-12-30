@@ -6,10 +6,11 @@ package awsvpclattice
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_vpclattice as vpclattice } from '@aws-cdk/cfn-property-mixins';
-//   const fixedResponseProperty: vpclattice.CfnRulePropsMixin.FixedResponseProperty = {
-//     statusCode: 123,
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   fixedResponseProperty := &FixedResponseProperty{
+//   	StatusCode: jsii.Number(123),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-vpclattice-rule-fixedresponse.html
 //

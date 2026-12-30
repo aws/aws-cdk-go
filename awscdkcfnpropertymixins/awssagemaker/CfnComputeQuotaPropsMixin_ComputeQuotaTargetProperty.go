@@ -6,11 +6,12 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
-//   const computeQuotaTargetProperty: sagemaker.CfnComputeQuotaPropsMixin.ComputeQuotaTargetProperty = {
-//     fairShareWeight: 123,
-//     teamName: 'teamName',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   computeQuotaTargetProperty := &ComputeQuotaTargetProperty{
+//   	FairShareWeight: jsii.Number(123),
+//   	TeamName: jsii.String("teamName"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-computequota-computequotatarget.html
 //

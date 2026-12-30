@@ -9,14 +9,21 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as events_events } from '@aws-cdk/mixins-preview/aws-events';
-//   const scheduledJsonProps: events_events.ScheduledJson.ScheduledJsonProps = {
-//     eventMetadata: {
-//       region: ['region'],
-//       resources: ['resources'],
-//       version: ['version'],
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   scheduledJsonProps := &ScheduledJsonProps{
+//   	EventMetadata: &AWSEventMetadataProps{
+//   		Region: &[]*string{
+//   			jsii.String("region"),
+//   		},
+//   		Resources: &[]*string{
+//   			jsii.String("resources"),
+//   		},
+//   		Version: &[]*string{
+//   			jsii.String("version"),
+//   		},
+//   	},
+//   }
 //
 // Experimental.
 type ScheduledJson_ScheduledJsonProps struct {

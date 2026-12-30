@@ -9,28 +9,57 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as chime_events } from '@aws-cdk/mixins-preview/aws-chime';
-//   const chimeVoiceConnectorStreamingStatusProps: chime_events.ChimeVoiceConnectorStreamingStatus.ChimeVoiceConnectorStreamingStatusProps = {
-//     callId: ['callId'],
-//     direction: ['direction'],
-//     eventMetadata: {
-//       region: ['region'],
-//       resources: ['resources'],
-//       version: ['version'],
-//     },
-//     inviteHeaders: {
-//       inviteHeadersKey: 'inviteHeaders',
-//     },
-//     mediaType: ['mediaType'],
-//     siprecMetadata: ['siprecMetadata'],
-//     startFragmentNumber: ['startFragmentNumber'],
-//     startTime: ['startTime'],
-//     streamArn: ['streamArn'],
-//     streamingStatus: ['streamingStatus'],
-//     transactionId: ['transactionId'],
-//     version: ['version'],
-//     voiceConnectorId: ['voiceConnectorId'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   chimeVoiceConnectorStreamingStatusProps := &ChimeVoiceConnectorStreamingStatusProps{
+//   	CallId: &[]*string{
+//   		jsii.String("callId"),
+//   	},
+//   	Direction: &[]*string{
+//   		jsii.String("direction"),
+//   	},
+//   	EventMetadata: &AWSEventMetadataProps{
+//   		Region: &[]*string{
+//   			jsii.String("region"),
+//   		},
+//   		Resources: &[]*string{
+//   			jsii.String("resources"),
+//   		},
+//   		Version: &[]*string{
+//   			jsii.String("version"),
+//   		},
+//   	},
+//   	InviteHeaders: map[string]*string{
+//   		"inviteHeadersKey": jsii.String("inviteHeaders"),
+//   	},
+//   	MediaType: &[]*string{
+//   		jsii.String("mediaType"),
+//   	},
+//   	SiprecMetadata: &[]*string{
+//   		jsii.String("siprecMetadata"),
+//   	},
+//   	StartFragmentNumber: &[]*string{
+//   		jsii.String("startFragmentNumber"),
+//   	},
+//   	StartTime: &[]*string{
+//   		jsii.String("startTime"),
+//   	},
+//   	StreamArn: &[]*string{
+//   		jsii.String("streamArn"),
+//   	},
+//   	StreamingStatus: &[]*string{
+//   		jsii.String("streamingStatus"),
+//   	},
+//   	TransactionId: &[]*string{
+//   		jsii.String("transactionId"),
+//   	},
+//   	Version: &[]*string{
+//   		jsii.String("version"),
+//   	},
+//   	VoiceConnectorId: &[]*string{
+//   		jsii.String("voiceConnectorId"),
+//   	},
+//   }
 //
 // Experimental.
 type ChimeVoiceConnectorStreamingStatus_ChimeVoiceConnectorStreamingStatusProps struct {

@@ -21,25 +21,26 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_ssm as ssm } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnParameterPropsMixin = new ssm.CfnParameterPropsMixin({
-//     allowedPattern: 'allowedPattern',
-//     dataType: 'dataType',
-//     description: 'description',
-//     name: 'name',
-//     policies: 'policies',
-//     tags: {
-//       tagsKey: 'tags',
-//     },
-//     tier: 'tier',
-//     type: 'type',
-//     value: 'value',
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnParameterPropsMixin := awscdkcfnpropertymixins.Aws_ssm.NewCfnParameterPropsMixin(&CfnParameterMixinProps{
+//   	AllowedPattern: jsii.String("allowedPattern"),
+//   	DataType: jsii.String("dataType"),
+//   	Description: jsii.String("description"),
+//   	Name: jsii.String("name"),
+//   	Policies: jsii.String("policies"),
+//   	Tags: map[string]*string{
+//   		"tagsKey": jsii.String("tags"),
+//   	},
+//   	Tier: jsii.String("tier"),
+//   	Type: jsii.String("type"),
+//   	Value: jsii.String("value"),
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ssm-parameter.html
 //

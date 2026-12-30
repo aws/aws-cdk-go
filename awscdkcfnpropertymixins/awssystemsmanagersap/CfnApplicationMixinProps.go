@@ -9,29 +9,38 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_systemsmanagersap as systemsmanagersap } from '@aws-cdk/cfn-property-mixins';
-//   const cfnApplicationMixinProps: systemsmanagersap.CfnApplicationMixinProps = {
-//     applicationId: 'applicationId',
-//     applicationType: 'applicationType',
-//     componentsInfo: [{
-//       componentType: 'componentType',
-//       ec2InstanceId: 'ec2InstanceId',
-//       sid: 'sid',
-//     }],
-//     credentials: [{
-//       credentialType: 'credentialType',
-//       databaseName: 'databaseName',
-//       secretId: 'secretId',
-//     }],
-//     databaseArn: 'databaseArn',
-//     instances: ['instances'],
-//     sapInstanceNumber: 'sapInstanceNumber',
-//     sid: 'sid',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnApplicationMixinProps := &CfnApplicationMixinProps{
+//   	ApplicationId: jsii.String("applicationId"),
+//   	ApplicationType: jsii.String("applicationType"),
+//   	ComponentsInfo: &[]interface{}{
+//   		&ComponentInfoProperty{
+//   			ComponentType: jsii.String("componentType"),
+//   			Ec2InstanceId: jsii.String("ec2InstanceId"),
+//   			Sid: jsii.String("sid"),
+//   		},
+//   	},
+//   	Credentials: &[]interface{}{
+//   		&CredentialProperty{
+//   			CredentialType: jsii.String("credentialType"),
+//   			DatabaseName: jsii.String("databaseName"),
+//   			SecretId: jsii.String("secretId"),
+//   		},
+//   	},
+//   	DatabaseArn: jsii.String("databaseArn"),
+//   	Instances: &[]*string{
+//   		jsii.String("instances"),
+//   	},
+//   	SapInstanceNumber: jsii.String("sapInstanceNumber"),
+//   	Sid: jsii.String("sid"),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-systemsmanagersap-application.html
 //

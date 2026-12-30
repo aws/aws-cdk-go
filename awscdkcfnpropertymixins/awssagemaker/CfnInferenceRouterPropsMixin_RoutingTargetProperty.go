@@ -8,28 +8,31 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
-//   const routingTargetProperty: sagemaker.CfnInferenceRouterPropsMixin.RoutingTargetProperty = {
-//     asyncInferenceConfig: {
-//       clientConfig: {
-//         maxTimeInBacklogSeconds: 123,
-//       },
-//       outputConfig: {
-//         kmsKeyId: 'kmsKeyId',
-//         notificationConfig: {
-//           errorTopic: 'errorTopic',
-//           successTopic: 'successTopic',
-//         },
-//         s3FailurePath: 's3FailurePath',
-//         s3OutputPath: 's3OutputPath',
-//       },
-//     },
-//     destinations: [{
-//       resourceArn: 'resourceArn',
-//     }],
-//     name: 'name',
-//     routingPreference: 'routingPreference',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   routingTargetProperty := &RoutingTargetProperty{
+//   	AsyncInferenceConfig: &AsyncInferenceConfigProperty{
+//   		ClientConfig: &AsyncInferenceClientConfigProperty{
+//   			MaxTimeInBacklogSeconds: jsii.Number(123),
+//   		},
+//   		OutputConfig: &AsyncInferenceOutputConfigProperty{
+//   			KmsKeyId: jsii.String("kmsKeyId"),
+//   			NotificationConfig: &AsyncInferenceNotificationConfigProperty{
+//   				ErrorTopic: jsii.String("errorTopic"),
+//   				SuccessTopic: jsii.String("successTopic"),
+//   			},
+//   			S3FailurePath: jsii.String("s3FailurePath"),
+//   			S3OutputPath: jsii.String("s3OutputPath"),
+//   		},
+//   	},
+//   	Destinations: &[]interface{}{
+//   		&DestinationProperty{
+//   			ResourceArn: jsii.String("resourceArn"),
+//   		},
+//   	},
+//   	Name: jsii.String("name"),
+//   	RoutingPreference: jsii.String("routingPreference"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-inferencerouter-routingtarget.html
 //

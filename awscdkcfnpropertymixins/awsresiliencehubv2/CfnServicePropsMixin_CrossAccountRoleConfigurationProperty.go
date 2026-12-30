@@ -4,11 +4,12 @@ package awsresiliencehubv2
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_resiliencehubv2 as resiliencehubv2 } from '@aws-cdk/cfn-property-mixins';
-//   const crossAccountRoleConfigurationProperty: resiliencehubv2.CfnServicePropsMixin.CrossAccountRoleConfigurationProperty = {
-//     crossAccountRoleArn: 'crossAccountRoleArn',
-//     externalId: 'externalId',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   crossAccountRoleConfigurationProperty := &CrossAccountRoleConfigurationProperty{
+//   	CrossAccountRoleArn: jsii.String("crossAccountRoleArn"),
+//   	ExternalId: jsii.String("externalId"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-resiliencehubv2-service-crossaccountroleconfiguration.html
 //

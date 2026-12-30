@@ -14,8 +14,9 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { mixins as networkfirewall_mixins } from '@aws-cdk/mixins-preview/aws-networkfirewall';
-//   const cfnFirewallDenyLogs = new networkfirewall_mixins.CfnFirewallDenyLogs();
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   cfnFirewallDenyLogs := awscdkmixinspreview.Mixins.NewCfnFirewallDenyLogs()
 //
 type CfnFirewallDenyLogs interface {
 	// Delivers logs to a pre-created delivery destination.

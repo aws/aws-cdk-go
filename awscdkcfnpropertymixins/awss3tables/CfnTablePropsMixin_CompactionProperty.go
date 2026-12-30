@@ -6,11 +6,12 @@ package awss3tables
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_s3tables as s3tables } from '@aws-cdk/cfn-property-mixins';
-//   const compactionProperty: s3tables.CfnTablePropsMixin.CompactionProperty = {
-//     status: 'status',
-//     targetFileSizeMb: 123,
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   compactionProperty := &CompactionProperty{
+//   	Status: jsii.String("status"),
+//   	TargetFileSizeMb: jsii.Number(123),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-s3tables-table-compaction.html
 //

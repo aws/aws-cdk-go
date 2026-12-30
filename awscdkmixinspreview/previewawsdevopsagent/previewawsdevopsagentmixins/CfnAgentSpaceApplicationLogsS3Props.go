@@ -7,15 +7,18 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { mixins as devopsagent_mixins } from '@aws-cdk/mixins-preview/aws-devopsagent';
-//   import { aws_kms as interfaces_kms } from 'aws-cdk-lib/interfaces';
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//   import "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const keyRef: interfaces_kms.IKeyRef;
-//   const cfnAgentSpaceApplicationLogsS3Props: devopsagent_mixins.CfnAgentSpaceApplicationLogsS3Props = {
-//     encryptionKey: keyRef,
-//     outputFormat: devopsagent_mixins.CfnAgentSpaceApplicationLogsOutputFormat.S3.PLAIN,
-//     recordFields: [devopsagent_mixins.CfnAgentSpaceApplicationLogsRecordFields.TIMESTAMP],
-//   };
+//   var keyRef IKeyRef
+//
+//   cfnAgentSpaceApplicationLogsS3Props := &CfnAgentSpaceApplicationLogsS3Props{
+//   	EncryptionKey: keyRef,
+//   	OutputFormat: awscdkmixinspreview.Mixins.CfnAgentSpaceApplicationLogsOutputFormat.S3_PLAIN,
+//   	RecordFields: &[]CfnAgentSpaceApplicationLogsRecordFields{
+//   		awscdkmixinspreview.*Mixins.CfnAgentSpaceApplicationLogsRecordFields_TIMESTAMP,
+//   	},
+//   }
 //
 // Experimental.
 type CfnAgentSpaceApplicationLogsS3Props struct {

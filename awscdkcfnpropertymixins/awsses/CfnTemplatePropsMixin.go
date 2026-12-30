@@ -17,24 +17,27 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_ses as ses } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnTemplatePropsMixin = new ses.CfnTemplatePropsMixin({
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//     template: {
-//       htmlPart: 'htmlPart',
-//       subjectPart: 'subjectPart',
-//       templateName: 'templateName',
-//       textPart: 'textPart',
-//     },
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnTemplatePropsMixin := awscdkcfnpropertymixins.Aws_ses.NewCfnTemplatePropsMixin(&CfnTemplateMixinProps{
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	Template: &TemplateProperty{
+//   		HtmlPart: jsii.String("htmlPart"),
+//   		SubjectPart: jsii.String("subjectPart"),
+//   		TemplateName: jsii.String("templateName"),
+//   		TextPart: jsii.String("textPart"),
+//   	},
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ses-template.html
 //

@@ -12,8 +12,9 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as sagemaker_events } from '@aws-cdk/mixins-preview/aws-sagemaker';
-//   const sageMakerTrainingJobStateChange = new sagemaker_events.SageMakerTrainingJobStateChange();
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   sageMakerTrainingJobStateChange := awscdkmixinspreview.Events.NewSageMakerTrainingJobStateChange()
 //
 // Experimental.
 type SageMakerTrainingJobStateChange interface {

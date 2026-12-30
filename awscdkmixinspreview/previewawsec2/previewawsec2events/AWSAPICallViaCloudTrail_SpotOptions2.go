@@ -6,11 +6,16 @@ package previewawsec2events
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as ec2_events } from '@aws-cdk/mixins-preview/aws-ec2';
-//   const spotOptions2: ec2_events.AWSAPICallViaCloudTrail.SpotOptions2 = {
-//     maxPrice: ['maxPrice'],
-//     spotInstanceType: ['spotInstanceType'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   spotOptions2 := &SpotOptions2{
+//   	MaxPrice: &[]*string{
+//   		jsii.String("maxPrice"),
+//   	},
+//   	SpotInstanceType: &[]*string{
+//   		jsii.String("spotInstanceType"),
+//   	},
+//   }
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_SpotOptions2 struct {

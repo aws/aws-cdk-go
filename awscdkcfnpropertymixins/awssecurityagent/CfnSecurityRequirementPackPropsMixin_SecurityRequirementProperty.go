@@ -4,14 +4,15 @@ package awssecurityagent
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_securityagent as securityagent } from '@aws-cdk/cfn-property-mixins';
-//   const securityRequirementProperty: securityagent.CfnSecurityRequirementPackPropsMixin.SecurityRequirementProperty = {
-//     description: 'description',
-//     domain: 'domain',
-//     evaluation: 'evaluation',
-//     name: 'name',
-//     remediation: 'remediation',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   securityRequirementProperty := &SecurityRequirementProperty{
+//   	Description: jsii.String("description"),
+//   	Domain: jsii.String("domain"),
+//   	Evaluation: jsii.String("evaluation"),
+//   	Name: jsii.String("name"),
+//   	Remediation: jsii.String("remediation"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-securityagent-securityrequirementpack-securityrequirement.html
 //

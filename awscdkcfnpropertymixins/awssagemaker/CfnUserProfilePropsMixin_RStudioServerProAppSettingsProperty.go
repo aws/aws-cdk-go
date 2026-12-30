@@ -6,11 +6,12 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
-//   const rStudioServerProAppSettingsProperty: sagemaker.CfnUserProfilePropsMixin.RStudioServerProAppSettingsProperty = {
-//     accessStatus: 'accessStatus',
-//     userGroup: 'userGroup',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   rStudioServerProAppSettingsProperty := &RStudioServerProAppSettingsProperty{
+//   	AccessStatus: jsii.String("accessStatus"),
+//   	UserGroup: jsii.String("userGroup"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-userprofile-rstudioserverproappsettings.html
 //

@@ -15,21 +15,22 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_securityhub as securityhub } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnHubV2PropsMixin = new securityhub.CfnHubV2PropsMixin({
-//     networkScanning: {
-//       status: 'status',
-//     },
-//     securityHubPlan: 'securityHubPlan',
-//     tags: {
-//       tagsKey: 'tags',
-//     },
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnHubV2PropsMixin := awscdkcfnpropertymixins.Aws_securityhub.NewCfnHubV2PropsMixin(&CfnHubV2MixinProps{
+//   	NetworkScanning: &NetworkScanningProperty{
+//   		Status: jsii.String("status"),
+//   	},
+//   	SecurityHubPlan: jsii.String("securityHubPlan"),
+//   	Tags: map[string]*string{
+//   		"tagsKey": jsii.String("tags"),
+//   	},
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-securityhub-hubv2.html
 //

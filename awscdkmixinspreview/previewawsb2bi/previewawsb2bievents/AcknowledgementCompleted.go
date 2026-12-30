@@ -12,8 +12,9 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as b2bi_events } from '@aws-cdk/mixins-preview/aws-b2bi';
-//   const acknowledgementCompleted = new b2bi_events.AcknowledgementCompleted();
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   acknowledgementCompleted := awscdkmixinspreview.Events.NewAcknowledgementCompleted()
 //
 // Experimental.
 type AcknowledgementCompleted interface {

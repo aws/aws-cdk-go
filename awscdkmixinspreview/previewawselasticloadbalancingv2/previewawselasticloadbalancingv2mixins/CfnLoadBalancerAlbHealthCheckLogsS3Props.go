@@ -7,15 +7,18 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { mixins as elasticloadbalancingv2_mixins } from '@aws-cdk/mixins-preview/aws-elasticloadbalancingv2';
-//   import { aws_kms as interfaces_kms } from 'aws-cdk-lib/interfaces';
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//   import "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const keyRef: interfaces_kms.IKeyRef;
-//   const cfnLoadBalancerAlbHealthCheckLogsS3Props: elasticloadbalancingv2_mixins.CfnLoadBalancerAlbHealthCheckLogsS3Props = {
-//     encryptionKey: keyRef,
-//     outputFormat: elasticloadbalancingv2_mixins.CfnLoadBalancerAlbHealthCheckLogsOutputFormat.S3.PLAIN,
-//     recordFields: [elasticloadbalancingv2_mixins.CfnLoadBalancerAlbHealthCheckLogsRecordFields.TYPE],
-//   };
+//   var keyRef IKeyRef
+//
+//   cfnLoadBalancerAlbHealthCheckLogsS3Props := &CfnLoadBalancerAlbHealthCheckLogsS3Props{
+//   	EncryptionKey: keyRef,
+//   	OutputFormat: awscdkmixinspreview.Mixins.CfnLoadBalancerAlbHealthCheckLogsOutputFormat.S3_PLAIN,
+//   	RecordFields: &[]CfnLoadBalancerAlbHealthCheckLogsRecordFields{
+//   		awscdkmixinspreview.*Mixins.CfnLoadBalancerAlbHealthCheckLogsRecordFields_TYPE,
+//   	},
+//   }
 //
 // Experimental.
 type CfnLoadBalancerAlbHealthCheckLogsS3Props struct {

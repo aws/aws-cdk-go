@@ -12,8 +12,9 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as healthlake_events } from '@aws-cdk/mixins-preview/aws-healthlake';
-//   const importJobCompletedWithErrors = new healthlake_events.ImportJobCompletedWithErrors();
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   importJobCompletedWithErrors := awscdkmixinspreview.Events.NewImportJobCompletedWithErrors()
 //
 // Experimental.
 type ImportJobCompletedWithErrors interface {

@@ -6,10 +6,13 @@ package previewawscodeguruprofilerevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as codeguruprofiler_events } from '@aws-cdk/mixins-preview/aws-codeguruprofiler';
-//   const name: codeguruprofiler_events.CodeGuruProfilerRecommendationStateChange.Name = {
-//     value: ['value'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   name := &Name{
+//   	Value: &[]*string{
+//   		jsii.String("value"),
+//   	},
+//   }
 //
 // Experimental.
 type CodeGuruProfilerRecommendationStateChange_Name struct {

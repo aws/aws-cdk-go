@@ -6,104 +6,107 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
-//   const typographyProperty: quicksight.CfnThemePropsMixin.TypographyProperty = {
-//     axisLabelFontConfiguration: {
-//       fontColor: 'fontColor',
-//       fontDecoration: 'fontDecoration',
-//       fontFamily: 'fontFamily',
-//       fontSize: {
-//         absolute: 'absolute',
-//       },
-//       fontStyle: 'fontStyle',
-//       fontWeight: {
-//         name: 'name',
-//       },
-//     },
-//     axisTitleFontConfiguration: {
-//       fontColor: 'fontColor',
-//       fontDecoration: 'fontDecoration',
-//       fontFamily: 'fontFamily',
-//       fontSize: {
-//         absolute: 'absolute',
-//       },
-//       fontStyle: 'fontStyle',
-//       fontWeight: {
-//         name: 'name',
-//       },
-//     },
-//     dataLabelFontConfiguration: {
-//       fontColor: 'fontColor',
-//       fontDecoration: 'fontDecoration',
-//       fontFamily: 'fontFamily',
-//       fontSize: {
-//         absolute: 'absolute',
-//       },
-//       fontStyle: 'fontStyle',
-//       fontWeight: {
-//         name: 'name',
-//       },
-//     },
-//     fontFamilies: [{
-//       fontFamily: 'fontFamily',
-//     }],
-//     legendTitleFontConfiguration: {
-//       fontColor: 'fontColor',
-//       fontDecoration: 'fontDecoration',
-//       fontFamily: 'fontFamily',
-//       fontSize: {
-//         absolute: 'absolute',
-//       },
-//       fontStyle: 'fontStyle',
-//       fontWeight: {
-//         name: 'name',
-//       },
-//     },
-//     legendValueFontConfiguration: {
-//       fontColor: 'fontColor',
-//       fontDecoration: 'fontDecoration',
-//       fontFamily: 'fontFamily',
-//       fontSize: {
-//         absolute: 'absolute',
-//       },
-//       fontStyle: 'fontStyle',
-//       fontWeight: {
-//         name: 'name',
-//       },
-//     },
-//     visualSubtitleFontConfiguration: {
-//       fontConfiguration: {
-//         fontColor: 'fontColor',
-//         fontDecoration: 'fontDecoration',
-//         fontFamily: 'fontFamily',
-//         fontSize: {
-//           absolute: 'absolute',
-//         },
-//         fontStyle: 'fontStyle',
-//         fontWeight: {
-//           name: 'name',
-//         },
-//       },
-//       textAlignment: 'textAlignment',
-//       textTransform: 'textTransform',
-//     },
-//     visualTitleFontConfiguration: {
-//       fontConfiguration: {
-//         fontColor: 'fontColor',
-//         fontDecoration: 'fontDecoration',
-//         fontFamily: 'fontFamily',
-//         fontSize: {
-//           absolute: 'absolute',
-//         },
-//         fontStyle: 'fontStyle',
-//         fontWeight: {
-//           name: 'name',
-//         },
-//       },
-//       textAlignment: 'textAlignment',
-//       textTransform: 'textTransform',
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   typographyProperty := &TypographyProperty{
+//   	AxisLabelFontConfiguration: &FontConfigurationProperty{
+//   		FontColor: jsii.String("fontColor"),
+//   		FontDecoration: jsii.String("fontDecoration"),
+//   		FontFamily: jsii.String("fontFamily"),
+//   		FontSize: &FontSizeProperty{
+//   			Absolute: jsii.String("absolute"),
+//   		},
+//   		FontStyle: jsii.String("fontStyle"),
+//   		FontWeight: &FontWeightProperty{
+//   			Name: jsii.String("name"),
+//   		},
+//   	},
+//   	AxisTitleFontConfiguration: &FontConfigurationProperty{
+//   		FontColor: jsii.String("fontColor"),
+//   		FontDecoration: jsii.String("fontDecoration"),
+//   		FontFamily: jsii.String("fontFamily"),
+//   		FontSize: &FontSizeProperty{
+//   			Absolute: jsii.String("absolute"),
+//   		},
+//   		FontStyle: jsii.String("fontStyle"),
+//   		FontWeight: &FontWeightProperty{
+//   			Name: jsii.String("name"),
+//   		},
+//   	},
+//   	DataLabelFontConfiguration: &FontConfigurationProperty{
+//   		FontColor: jsii.String("fontColor"),
+//   		FontDecoration: jsii.String("fontDecoration"),
+//   		FontFamily: jsii.String("fontFamily"),
+//   		FontSize: &FontSizeProperty{
+//   			Absolute: jsii.String("absolute"),
+//   		},
+//   		FontStyle: jsii.String("fontStyle"),
+//   		FontWeight: &FontWeightProperty{
+//   			Name: jsii.String("name"),
+//   		},
+//   	},
+//   	FontFamilies: &[]interface{}{
+//   		&FontProperty{
+//   			FontFamily: jsii.String("fontFamily"),
+//   		},
+//   	},
+//   	LegendTitleFontConfiguration: &FontConfigurationProperty{
+//   		FontColor: jsii.String("fontColor"),
+//   		FontDecoration: jsii.String("fontDecoration"),
+//   		FontFamily: jsii.String("fontFamily"),
+//   		FontSize: &FontSizeProperty{
+//   			Absolute: jsii.String("absolute"),
+//   		},
+//   		FontStyle: jsii.String("fontStyle"),
+//   		FontWeight: &FontWeightProperty{
+//   			Name: jsii.String("name"),
+//   		},
+//   	},
+//   	LegendValueFontConfiguration: &FontConfigurationProperty{
+//   		FontColor: jsii.String("fontColor"),
+//   		FontDecoration: jsii.String("fontDecoration"),
+//   		FontFamily: jsii.String("fontFamily"),
+//   		FontSize: &FontSizeProperty{
+//   			Absolute: jsii.String("absolute"),
+//   		},
+//   		FontStyle: jsii.String("fontStyle"),
+//   		FontWeight: &FontWeightProperty{
+//   			Name: jsii.String("name"),
+//   		},
+//   	},
+//   	VisualSubtitleFontConfiguration: &VisualSubtitleFontConfigurationProperty{
+//   		FontConfiguration: &FontConfigurationProperty{
+//   			FontColor: jsii.String("fontColor"),
+//   			FontDecoration: jsii.String("fontDecoration"),
+//   			FontFamily: jsii.String("fontFamily"),
+//   			FontSize: &FontSizeProperty{
+//   				Absolute: jsii.String("absolute"),
+//   			},
+//   			FontStyle: jsii.String("fontStyle"),
+//   			FontWeight: &FontWeightProperty{
+//   				Name: jsii.String("name"),
+//   			},
+//   		},
+//   		TextAlignment: jsii.String("textAlignment"),
+//   		TextTransform: jsii.String("textTransform"),
+//   	},
+//   	VisualTitleFontConfiguration: &VisualTitleFontConfigurationProperty{
+//   		FontConfiguration: &FontConfigurationProperty{
+//   			FontColor: jsii.String("fontColor"),
+//   			FontDecoration: jsii.String("fontDecoration"),
+//   			FontFamily: jsii.String("fontFamily"),
+//   			FontSize: &FontSizeProperty{
+//   				Absolute: jsii.String("absolute"),
+//   			},
+//   			FontStyle: jsii.String("fontStyle"),
+//   			FontWeight: &FontWeightProperty{
+//   				Name: jsii.String("name"),
+//   			},
+//   		},
+//   		TextAlignment: jsii.String("textAlignment"),
+//   		TextTransform: jsii.String("textTransform"),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-theme-typography.html
 //

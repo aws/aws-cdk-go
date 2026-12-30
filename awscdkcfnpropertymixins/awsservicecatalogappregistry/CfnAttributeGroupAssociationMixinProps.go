@@ -6,11 +6,12 @@ package awsservicecatalogappregistry
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_servicecatalogappregistry as servicecatalogappregistry } from '@aws-cdk/cfn-property-mixins';
-//   const cfnAttributeGroupAssociationMixinProps: servicecatalogappregistry.CfnAttributeGroupAssociationMixinProps = {
-//     application: 'application',
-//     attributeGroup: 'attributeGroup',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnAttributeGroupAssociationMixinProps := &CfnAttributeGroupAssociationMixinProps{
+//   	Application: jsii.String("application"),
+//   	AttributeGroup: jsii.String("attributeGroup"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-servicecatalogappregistry-attributegroupassociation.html
 //

@@ -6,11 +6,12 @@ package awsroute53
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_route53 as route53 } from '@aws-cdk/cfn-property-mixins';
-//   const coordinatesProperty: route53.CfnRecordSetGroupPropsMixin.CoordinatesProperty = {
-//     latitude: 'latitude',
-//     longitude: 'longitude',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   coordinatesProperty := &CoordinatesProperty{
+//   	Latitude: jsii.String("latitude"),
+//   	Longitude: jsii.String("longitude"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-route53-recordsetgroup-coordinates.html
 //

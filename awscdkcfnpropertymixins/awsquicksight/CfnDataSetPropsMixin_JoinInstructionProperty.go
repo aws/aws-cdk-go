@@ -6,19 +6,20 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
-//   const joinInstructionProperty: quicksight.CfnDataSetPropsMixin.JoinInstructionProperty = {
-//     leftJoinKeyProperties: {
-//       uniqueKey: false,
-//     },
-//     leftOperand: 'leftOperand',
-//     onClause: 'onClause',
-//     rightJoinKeyProperties: {
-//       uniqueKey: false,
-//     },
-//     rightOperand: 'rightOperand',
-//     type: 'type',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   joinInstructionProperty := &JoinInstructionProperty{
+//   	LeftJoinKeyProperties: &JoinKeyPropertiesProperty{
+//   		UniqueKey: jsii.Boolean(false),
+//   	},
+//   	LeftOperand: jsii.String("leftOperand"),
+//   	OnClause: jsii.String("onClause"),
+//   	RightJoinKeyProperties: &JoinKeyPropertiesProperty{
+//   		UniqueKey: jsii.Boolean(false),
+//   	},
+//   	RightOperand: jsii.String("rightOperand"),
+//   	Type: jsii.String("type"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-dataset-joininstruction.html
 //

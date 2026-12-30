@@ -6,83 +6,172 @@ package previewawssagemakerevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as sagemaker_events } from '@aws-cdk/mixins-preview/aws-sagemaker';
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
-//   declare const tags: any;
-//   const requestParameters: sagemaker_events.AWSAPICallViaCloudTrail.RequestParameters = {
-//     algorithmSpecification: {
-//       trainingImage: ['trainingImage'],
-//       trainingInputMode: ['trainingInputMode'],
-//     },
-//     enableInterContainerTrafficEncryption: ['enableInterContainerTrafficEncryption'],
-//     enableManagedSpotTraining: ['enableManagedSpotTraining'],
-//     enableNetworkIsolation: ['enableNetworkIsolation'],
-//     endpointConfigName: ['endpointConfigName'],
-//     endpointName: ['endpointName'],
-//     executionRoleArn: ['executionRoleArn'],
-//     hyperParameters: {
-//       evalMetric: ['evalMetric'],
-//       numRound: ['numRound'],
-//       objective: ['objective'],
-//     },
-//     inputDataConfig: [{
-//       channelName: ['channelName'],
-//       contentType: ['contentType'],
-//       dataSource: {
-//         s3DataSource: {
-//           s3DataDistributionType: ['s3DataDistributionType'],
-//           s3DataType: ['s3DataType'],
-//           s3Uri: ['s3Uri'],
-//         },
-//       },
-//     }],
-//     modelName: ['modelName'],
-//     outputDataConfig: {
-//       removeJobNameFromS3OutputPath: ['removeJobNameFromS3OutputPath'],
-//       s3OutputPath: ['s3OutputPath'],
-//     },
-//     primaryContainer: {
-//       containerHostname: ['containerHostname'],
-//       image: ['image'],
-//       modelDataUrl: ['modelDataUrl'],
-//     },
-//     productionVariants: [{
-//       initialInstanceCount: ['initialInstanceCount'],
-//       initialVariantWeight: ['initialVariantWeight'],
-//       instanceType: ['instanceType'],
-//       modelName: ['modelName'],
-//       variantName: ['variantName'],
-//     }],
-//     resourceConfig: {
-//       instanceCount: ['instanceCount'],
-//       instanceType: ['instanceType'],
-//       volumeSizeInGb: ['volumeSizeInGb'],
-//     },
-//     roleArn: ['roleArn'],
-//     stoppingCondition: {
-//       maxRuntimeInSeconds: ['maxRuntimeInSeconds'],
-//     },
-//     tags: [tags],
-//     trainingJobName: ['trainingJobName'],
-//     transformInput: {
-//       compressionType: ['compressionType'],
-//       contentType: ['contentType'],
-//       dataSource: {
-//         s3DataSource: {
-//           s3DataType: ['s3DataType'],
-//           s3Uri: ['s3Uri'],
-//         },
-//       },
-//     },
-//     transformJobName: ['transformJobName'],
-//     transformOutput: {
-//       s3OutputPath: ['s3OutputPath'],
-//     },
-//     transformResources: {
-//       instanceCount: ['instanceCount'],
-//       instanceType: ['instanceType'],
-//     },
-//   };
+//   var tags interface{}
+//
+//   requestParameters := &RequestParameters{
+//   	AlgorithmSpecification: &AlgorithmSpecification{
+//   		TrainingImage: &[]*string{
+//   			jsii.String("trainingImage"),
+//   		},
+//   		TrainingInputMode: &[]*string{
+//   			jsii.String("trainingInputMode"),
+//   		},
+//   	},
+//   	EnableInterContainerTrafficEncryption: &[]*string{
+//   		jsii.String("enableInterContainerTrafficEncryption"),
+//   	},
+//   	EnableManagedSpotTraining: &[]*string{
+//   		jsii.String("enableManagedSpotTraining"),
+//   	},
+//   	EnableNetworkIsolation: &[]*string{
+//   		jsii.String("enableNetworkIsolation"),
+//   	},
+//   	EndpointConfigName: &[]*string{
+//   		jsii.String("endpointConfigName"),
+//   	},
+//   	EndpointName: &[]*string{
+//   		jsii.String("endpointName"),
+//   	},
+//   	ExecutionRoleArn: &[]*string{
+//   		jsii.String("executionRoleArn"),
+//   	},
+//   	HyperParameters: &HyperParameters{
+//   		EvalMetric: &[]*string{
+//   			jsii.String("evalMetric"),
+//   		},
+//   		NumRound: &[]*string{
+//   			jsii.String("numRound"),
+//   		},
+//   		Objective: &[]*string{
+//   			jsii.String("objective"),
+//   		},
+//   	},
+//   	InputDataConfig: &[]RequestParametersItem2{
+//   		&RequestParametersItem2{
+//   			ChannelName: &[]*string{
+//   				jsii.String("channelName"),
+//   			},
+//   			ContentType: &[]*string{
+//   				jsii.String("contentType"),
+//   			},
+//   			DataSource: &DataSource1{
+//   				S3DataSource: &S3DataSource1{
+//   					S3DataDistributionType: &[]*string{
+//   						jsii.String("s3DataDistributionType"),
+//   					},
+//   					S3DataType: &[]*string{
+//   						jsii.String("s3DataType"),
+//   					},
+//   					S3Uri: &[]*string{
+//   						jsii.String("s3Uri"),
+//   					},
+//   				},
+//   			},
+//   		},
+//   	},
+//   	ModelName: &[]*string{
+//   		jsii.String("modelName"),
+//   	},
+//   	OutputDataConfig: &OutputDataConfig{
+//   		RemoveJobNameFromS3OutputPath: &[]*string{
+//   			jsii.String("removeJobNameFromS3OutputPath"),
+//   		},
+//   		S3OutputPath: &[]*string{
+//   			jsii.String("s3OutputPath"),
+//   		},
+//   	},
+//   	PrimaryContainer: &PrimaryContainer{
+//   		ContainerHostname: &[]*string{
+//   			jsii.String("containerHostname"),
+//   		},
+//   		Image: &[]*string{
+//   			jsii.String("image"),
+//   		},
+//   		ModelDataUrl: &[]*string{
+//   			jsii.String("modelDataUrl"),
+//   		},
+//   	},
+//   	ProductionVariants: &[]RequestParametersItem{
+//   		&RequestParametersItem{
+//   			InitialInstanceCount: &[]*string{
+//   				jsii.String("initialInstanceCount"),
+//   			},
+//   			InitialVariantWeight: &[]*string{
+//   				jsii.String("initialVariantWeight"),
+//   			},
+//   			InstanceType: &[]*string{
+//   				jsii.String("instanceType"),
+//   			},
+//   			ModelName: &[]*string{
+//   				jsii.String("modelName"),
+//   			},
+//   			VariantName: &[]*string{
+//   				jsii.String("variantName"),
+//   			},
+//   		},
+//   	},
+//   	ResourceConfig: &ResourceConfig{
+//   		InstanceCount: &[]*string{
+//   			jsii.String("instanceCount"),
+//   		},
+//   		InstanceType: &[]*string{
+//   			jsii.String("instanceType"),
+//   		},
+//   		VolumeSizeInGb: &[]*string{
+//   			jsii.String("volumeSizeInGb"),
+//   		},
+//   	},
+//   	RoleArn: &[]*string{
+//   		jsii.String("roleArn"),
+//   	},
+//   	StoppingCondition: &StoppingCondition{
+//   		MaxRuntimeInSeconds: &[]*string{
+//   			jsii.String("maxRuntimeInSeconds"),
+//   		},
+//   	},
+//   	Tags: &[]interface{}{
+//   		tags,
+//   	},
+//   	TrainingJobName: &[]*string{
+//   		jsii.String("trainingJobName"),
+//   	},
+//   	TransformInput: &TransformInput{
+//   		CompressionType: &[]*string{
+//   			jsii.String("compressionType"),
+//   		},
+//   		ContentType: &[]*string{
+//   			jsii.String("contentType"),
+//   		},
+//   		DataSource: &DataSource{
+//   			S3DataSource: &S3DataSource{
+//   				S3DataType: &[]*string{
+//   					jsii.String("s3DataType"),
+//   				},
+//   				S3Uri: &[]*string{
+//   					jsii.String("s3Uri"),
+//   				},
+//   			},
+//   		},
+//   	},
+//   	TransformJobName: &[]*string{
+//   		jsii.String("transformJobName"),
+//   	},
+//   	TransformOutput: &TransformOutput{
+//   		S3OutputPath: &[]*string{
+//   			jsii.String("s3OutputPath"),
+//   		},
+//   	},
+//   	TransformResources: &TransformResources{
+//   		InstanceCount: &[]*string{
+//   			jsii.String("instanceCount"),
+//   		},
+//   		InstanceType: &[]*string{
+//   			jsii.String("instanceType"),
+//   		},
+//   	},
+//   }
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_RequestParameters struct {

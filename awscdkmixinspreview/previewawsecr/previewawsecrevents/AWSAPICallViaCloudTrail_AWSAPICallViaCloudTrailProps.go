@@ -9,59 +9,132 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as ecr_events } from '@aws-cdk/mixins-preview/aws-ecr';
-//   const aWSAPICallViaCloudTrailProps: ecr_events.AWSAPICallViaCloudTrail.AWSAPICallViaCloudTrailProps = {
-//     awsRegion: ['awsRegion'],
-//     eventId: ['eventId'],
-//     eventMetadata: {
-//       region: ['region'],
-//       resources: ['resources'],
-//       version: ['version'],
-//     },
-//     eventName: ['eventName'],
-//     eventSource: ['eventSource'],
-//     eventTime: ['eventTime'],
-//     eventType: ['eventType'],
-//     eventVersion: ['eventVersion'],
-//     requestId: ['requestId'],
-//     requestParameters: {
-//       acceptedMediaTypes: ['acceptedMediaTypes'],
-//       imageIds: [{
-//         imageTag: ['imageTag'],
-//       }],
-//       registryId: ['registryId'],
-//       repositoryName: ['repositoryName'],
-//     },
-//     resources: [{
-//       accountId: ['accountId'],
-//       arn: ['arn'],
-//     }],
-//     responseElements: ['responseElements'],
-//     sourceIpAddress: ['sourceIpAddress'],
-//     userAgent: ['userAgent'],
-//     userIdentity: {
-//       accessKeyId: ['accessKeyId'],
-//       accountId: ['accountId'],
-//       arn: ['arn'],
-//       invokedBy: ['invokedBy'],
-//       principalId: ['principalId'],
-//       sessionContext: {
-//         attributes: {
-//           creationDate: ['creationDate'],
-//           mfaAuthenticated: ['mfaAuthenticated'],
-//         },
-//         sessionIssuer: {
-//           accountId: ['accountId'],
-//           arn: ['arn'],
-//           principalId: ['principalId'],
-//           type: ['type'],
-//           userName: ['userName'],
-//         },
-//         webIdFederationData: ['webIdFederationData'],
-//       },
-//       type: ['type'],
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   aWSAPICallViaCloudTrailProps := &AWSAPICallViaCloudTrailProps{
+//   	AwsRegion: &[]*string{
+//   		jsii.String("awsRegion"),
+//   	},
+//   	EventId: &[]*string{
+//   		jsii.String("eventId"),
+//   	},
+//   	EventMetadata: &AWSEventMetadataProps{
+//   		Region: &[]*string{
+//   			jsii.String("region"),
+//   		},
+//   		Resources: &[]*string{
+//   			jsii.String("resources"),
+//   		},
+//   		Version: &[]*string{
+//   			jsii.String("version"),
+//   		},
+//   	},
+//   	EventName: &[]*string{
+//   		jsii.String("eventName"),
+//   	},
+//   	EventSource: &[]*string{
+//   		jsii.String("eventSource"),
+//   	},
+//   	EventTime: &[]*string{
+//   		jsii.String("eventTime"),
+//   	},
+//   	EventType: &[]*string{
+//   		jsii.String("eventType"),
+//   	},
+//   	EventVersion: &[]*string{
+//   		jsii.String("eventVersion"),
+//   	},
+//   	RequestId: &[]*string{
+//   		jsii.String("requestId"),
+//   	},
+//   	RequestParameters: &RequestParameters{
+//   		AcceptedMediaTypes: &[]*string{
+//   			jsii.String("acceptedMediaTypes"),
+//   		},
+//   		ImageIds: &[]RequestParametersItem{
+//   			&RequestParametersItem{
+//   				ImageTag: &[]*string{
+//   					jsii.String("imageTag"),
+//   				},
+//   			},
+//   		},
+//   		RegistryId: &[]*string{
+//   			jsii.String("registryId"),
+//   		},
+//   		RepositoryName: &[]*string{
+//   			jsii.String("repositoryName"),
+//   		},
+//   	},
+//   	Resources: &[]AwsapiCallViaCloudTrailItem{
+//   		&AwsapiCallViaCloudTrailItem{
+//   			AccountId: &[]*string{
+//   				jsii.String("accountId"),
+//   			},
+//   			Arn: &[]*string{
+//   				jsii.String("arn"),
+//   			},
+//   		},
+//   	},
+//   	ResponseElements: &[]*string{
+//   		jsii.String("responseElements"),
+//   	},
+//   	SourceIpAddress: &[]*string{
+//   		jsii.String("sourceIpAddress"),
+//   	},
+//   	UserAgent: &[]*string{
+//   		jsii.String("userAgent"),
+//   	},
+//   	UserIdentity: &UserIdentity{
+//   		AccessKeyId: &[]*string{
+//   			jsii.String("accessKeyId"),
+//   		},
+//   		AccountId: &[]*string{
+//   			jsii.String("accountId"),
+//   		},
+//   		Arn: &[]*string{
+//   			jsii.String("arn"),
+//   		},
+//   		InvokedBy: &[]*string{
+//   			jsii.String("invokedBy"),
+//   		},
+//   		PrincipalId: &[]*string{
+//   			jsii.String("principalId"),
+//   		},
+//   		SessionContext: &SessionContext{
+//   			Attributes: &Attributes{
+//   				CreationDate: &[]*string{
+//   					jsii.String("creationDate"),
+//   				},
+//   				MfaAuthenticated: &[]*string{
+//   					jsii.String("mfaAuthenticated"),
+//   				},
+//   			},
+//   			SessionIssuer: &SessionIssuer{
+//   				AccountId: &[]*string{
+//   					jsii.String("accountId"),
+//   				},
+//   				Arn: &[]*string{
+//   					jsii.String("arn"),
+//   				},
+//   				PrincipalId: &[]*string{
+//   					jsii.String("principalId"),
+//   				},
+//   				Type: &[]*string{
+//   					jsii.String("type"),
+//   				},
+//   				UserName: &[]*string{
+//   					jsii.String("userName"),
+//   				},
+//   			},
+//   			WebIdFederationData: &[]*string{
+//   				jsii.String("webIdFederationData"),
+//   			},
+//   		},
+//   		Type: &[]*string{
+//   			jsii.String("type"),
+//   		},
+//   	},
+//   }
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_AWSAPICallViaCloudTrailProps struct {

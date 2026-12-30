@@ -6,11 +6,16 @@ package previewawsecrevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as ecr_events } from '@aws-cdk/mixins-preview/aws-ecr';
-//   const awsapiCallViaCloudTrailItem: ecr_events.AWSAPICallViaCloudTrail.AwsapiCallViaCloudTrailItem = {
-//     accountId: ['accountId'],
-//     arn: ['arn'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   awsapiCallViaCloudTrailItem := &AwsapiCallViaCloudTrailItem{
+//   	AccountId: &[]*string{
+//   		jsii.String("accountId"),
+//   	},
+//   	Arn: &[]*string{
+//   		jsii.String("arn"),
+//   	},
+//   }
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_AwsapiCallViaCloudTrailItem struct {

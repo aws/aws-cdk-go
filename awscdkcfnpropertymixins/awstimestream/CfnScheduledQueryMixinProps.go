@@ -9,64 +9,75 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_timestream as timestream } from '@aws-cdk/cfn-property-mixins';
-//   const cfnScheduledQueryMixinProps: timestream.CfnScheduledQueryMixinProps = {
-//     clientToken: 'clientToken',
-//     errorReportConfiguration: {
-//       s3Configuration: {
-//         bucketName: 'bucketName',
-//         encryptionOption: 'encryptionOption',
-//         objectKeyPrefix: 'objectKeyPrefix',
-//       },
-//     },
-//     kmsKeyId: 'kmsKeyId',
-//     notificationConfiguration: {
-//       snsConfiguration: {
-//         topicArn: 'topicArn',
-//       },
-//     },
-//     queryString: 'queryString',
-//     scheduleConfiguration: {
-//       scheduleExpression: 'scheduleExpression',
-//     },
-//     scheduledQueryExecutionRoleArn: 'scheduledQueryExecutionRoleArn',
-//     scheduledQueryName: 'scheduledQueryName',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//     targetConfiguration: {
-//       timestreamConfiguration: {
-//         databaseName: 'databaseName',
-//         dimensionMappings: [{
-//           dimensionValueType: 'dimensionValueType',
-//           name: 'name',
-//         }],
-//         measureNameColumn: 'measureNameColumn',
-//         mixedMeasureMappings: [{
-//           measureName: 'measureName',
-//           measureValueType: 'measureValueType',
-//           multiMeasureAttributeMappings: [{
-//             measureValueType: 'measureValueType',
-//             sourceColumn: 'sourceColumn',
-//             targetMultiMeasureAttributeName: 'targetMultiMeasureAttributeName',
-//           }],
-//           sourceColumn: 'sourceColumn',
-//           targetMeasureName: 'targetMeasureName',
-//         }],
-//         multiMeasureMappings: {
-//           multiMeasureAttributeMappings: [{
-//             measureValueType: 'measureValueType',
-//             sourceColumn: 'sourceColumn',
-//             targetMultiMeasureAttributeName: 'targetMultiMeasureAttributeName',
-//           }],
-//           targetMultiMeasureName: 'targetMultiMeasureName',
-//         },
-//         tableName: 'tableName',
-//         timeColumn: 'timeColumn',
-//       },
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnScheduledQueryMixinProps := &CfnScheduledQueryMixinProps{
+//   	ClientToken: jsii.String("clientToken"),
+//   	ErrorReportConfiguration: &ErrorReportConfigurationProperty{
+//   		S3Configuration: &S3ConfigurationProperty{
+//   			BucketName: jsii.String("bucketName"),
+//   			EncryptionOption: jsii.String("encryptionOption"),
+//   			ObjectKeyPrefix: jsii.String("objectKeyPrefix"),
+//   		},
+//   	},
+//   	KmsKeyId: jsii.String("kmsKeyId"),
+//   	NotificationConfiguration: &NotificationConfigurationProperty{
+//   		SnsConfiguration: &SnsConfigurationProperty{
+//   			TopicArn: jsii.String("topicArn"),
+//   		},
+//   	},
+//   	QueryString: jsii.String("queryString"),
+//   	ScheduleConfiguration: &ScheduleConfigurationProperty{
+//   		ScheduleExpression: jsii.String("scheduleExpression"),
+//   	},
+//   	ScheduledQueryExecutionRoleArn: jsii.String("scheduledQueryExecutionRoleArn"),
+//   	ScheduledQueryName: jsii.String("scheduledQueryName"),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	TargetConfiguration: &TargetConfigurationProperty{
+//   		TimestreamConfiguration: &TimestreamConfigurationProperty{
+//   			DatabaseName: jsii.String("databaseName"),
+//   			DimensionMappings: &[]interface{}{
+//   				&DimensionMappingProperty{
+//   					DimensionValueType: jsii.String("dimensionValueType"),
+//   					Name: jsii.String("name"),
+//   				},
+//   			},
+//   			MeasureNameColumn: jsii.String("measureNameColumn"),
+//   			MixedMeasureMappings: &[]interface{}{
+//   				&MixedMeasureMappingProperty{
+//   					MeasureName: jsii.String("measureName"),
+//   					MeasureValueType: jsii.String("measureValueType"),
+//   					MultiMeasureAttributeMappings: &[]interface{}{
+//   						&MultiMeasureAttributeMappingProperty{
+//   							MeasureValueType: jsii.String("measureValueType"),
+//   							SourceColumn: jsii.String("sourceColumn"),
+//   							TargetMultiMeasureAttributeName: jsii.String("targetMultiMeasureAttributeName"),
+//   						},
+//   					},
+//   					SourceColumn: jsii.String("sourceColumn"),
+//   					TargetMeasureName: jsii.String("targetMeasureName"),
+//   				},
+//   			},
+//   			MultiMeasureMappings: &MultiMeasureMappingsProperty{
+//   				MultiMeasureAttributeMappings: &[]interface{}{
+//   					&MultiMeasureAttributeMappingProperty{
+//   						MeasureValueType: jsii.String("measureValueType"),
+//   						SourceColumn: jsii.String("sourceColumn"),
+//   						TargetMultiMeasureAttributeName: jsii.String("targetMultiMeasureAttributeName"),
+//   					},
+//   				},
+//   				TargetMultiMeasureName: jsii.String("targetMultiMeasureName"),
+//   			},
+//   			TableName: jsii.String("tableName"),
+//   			TimeColumn: jsii.String("timeColumn"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-timestream-scheduledquery.html
 //

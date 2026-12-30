@@ -6,14 +6,17 @@ package awsses
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_ses as ses } from '@aws-cdk/cfn-property-mixins';
-//   const ingressIpv4ExpressionProperty: ses.CfnMailManagerTrafficPolicyPropsMixin.IngressIpv4ExpressionProperty = {
-//     evaluate: {
-//       attribute: 'attribute',
-//     },
-//     operator: 'operator',
-//     values: ['values'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   ingressIpv4ExpressionProperty := &IngressIpv4ExpressionProperty{
+//   	Evaluate: &IngressIpToEvaluateProperty{
+//   		Attribute: jsii.String("attribute"),
+//   	},
+//   	Operator: jsii.String("operator"),
+//   	Values: &[]*string{
+//   		jsii.String("values"),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ses-mailmanagertrafficpolicy-ingressipv4expression.html
 //

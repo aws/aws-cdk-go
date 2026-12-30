@@ -12,8 +12,9 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as devopsguru_events } from '@aws-cdk/mixins-preview/aws-devopsguru';
-//   const devOpsGuruInsightSeverityUpgraded = new devopsguru_events.DevOpsGuruInsightSeverityUpgraded();
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   devOpsGuruInsightSeverityUpgraded := awscdkmixinspreview.Events.NewDevOpsGuruInsightSeverityUpgraded()
 //
 // Experimental.
 type DevOpsGuruInsightSeverityUpgraded interface {

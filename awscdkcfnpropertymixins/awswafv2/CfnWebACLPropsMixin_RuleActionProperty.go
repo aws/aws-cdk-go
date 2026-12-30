@@ -8,54 +8,65 @@ package awswafv2
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_wafv2 as wafv2 } from '@aws-cdk/cfn-property-mixins';
-//   const ruleActionProperty: wafv2.CfnWebACLPropsMixin.RuleActionProperty = {
-//     allow: {
-//       customRequestHandling: {
-//         insertHeaders: [{
-//           name: 'name',
-//           value: 'value',
-//         }],
-//       },
-//     },
-//     block: {
-//       customResponse: {
-//         customResponseBodyKey: 'customResponseBodyKey',
-//         responseCode: 123,
-//         responseHeaders: [{
-//           name: 'name',
-//           value: 'value',
-//         }],
-//       },
-//     },
-//     captcha: {
-//       customRequestHandling: {
-//         insertHeaders: [{
-//           name: 'name',
-//           value: 'value',
-//         }],
-//       },
-//     },
-//     challenge: {
-//       customRequestHandling: {
-//         insertHeaders: [{
-//           name: 'name',
-//           value: 'value',
-//         }],
-//       },
-//     },
-//     count: {
-//       customRequestHandling: {
-//         insertHeaders: [{
-//           name: 'name',
-//           value: 'value',
-//         }],
-//       },
-//     },
-//     monetize: {
-//       priceMultiplier: 'priceMultiplier',
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   ruleActionProperty := &RuleActionProperty{
+//   	Allow: &AllowActionProperty{
+//   		CustomRequestHandling: &CustomRequestHandlingProperty{
+//   			InsertHeaders: &[]interface{}{
+//   				&CustomHTTPHeaderProperty{
+//   					Name: jsii.String("name"),
+//   					Value: jsii.String("value"),
+//   				},
+//   			},
+//   		},
+//   	},
+//   	Block: &BlockActionProperty{
+//   		CustomResponse: &CustomResponseProperty{
+//   			CustomResponseBodyKey: jsii.String("customResponseBodyKey"),
+//   			ResponseCode: jsii.Number(123),
+//   			ResponseHeaders: &[]interface{}{
+//   				&CustomHTTPHeaderProperty{
+//   					Name: jsii.String("name"),
+//   					Value: jsii.String("value"),
+//   				},
+//   			},
+//   		},
+//   	},
+//   	Captcha: &CaptchaActionProperty{
+//   		CustomRequestHandling: &CustomRequestHandlingProperty{
+//   			InsertHeaders: &[]interface{}{
+//   				&CustomHTTPHeaderProperty{
+//   					Name: jsii.String("name"),
+//   					Value: jsii.String("value"),
+//   				},
+//   			},
+//   		},
+//   	},
+//   	Challenge: &ChallengeActionProperty{
+//   		CustomRequestHandling: &CustomRequestHandlingProperty{
+//   			InsertHeaders: &[]interface{}{
+//   				&CustomHTTPHeaderProperty{
+//   					Name: jsii.String("name"),
+//   					Value: jsii.String("value"),
+//   				},
+//   			},
+//   		},
+//   	},
+//   	Count: &CountActionProperty{
+//   		CustomRequestHandling: &CustomRequestHandlingProperty{
+//   			InsertHeaders: &[]interface{}{
+//   				&CustomHTTPHeaderProperty{
+//   					Name: jsii.String("name"),
+//   					Value: jsii.String("value"),
+//   				},
+//   			},
+//   		},
+//   	},
+//   	Monetize: &MonetizeActionProperty{
+//   		PriceMultiplier: jsii.String("priceMultiplier"),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-wafv2-webacl-ruleaction.html
 //

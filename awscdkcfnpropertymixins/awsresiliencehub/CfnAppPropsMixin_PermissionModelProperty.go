@@ -6,12 +6,15 @@ package awsresiliencehub
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_resiliencehub as resiliencehub } from '@aws-cdk/cfn-property-mixins';
-//   const permissionModelProperty: resiliencehub.CfnAppPropsMixin.PermissionModelProperty = {
-//     crossAccountRoleArns: ['crossAccountRoleArns'],
-//     invokerRoleName: 'invokerRoleName',
-//     type: 'type',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   permissionModelProperty := &PermissionModelProperty{
+//   	CrossAccountRoleArns: &[]*string{
+//   		jsii.String("crossAccountRoleArns"),
+//   	},
+//   	InvokerRoleName: jsii.String("invokerRoleName"),
+//   	Type: jsii.String("type"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-resiliencehub-app-permissionmodel.html
 //

@@ -25,34 +25,43 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_route53recoverycontrol as route53recoverycontrol } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnSafetyRulePropsMixin = new route53recoverycontrol.CfnSafetyRulePropsMixin({
-//     assertionRule: {
-//       assertedControls: ['assertedControls'],
-//       waitPeriodMs: 123,
-//     },
-//     controlPanelArn: 'controlPanelArn',
-//     gatingRule: {
-//       gatingControls: ['gatingControls'],
-//       targetControls: ['targetControls'],
-//       waitPeriodMs: 123,
-//     },
-//     name: 'name',
-//     ruleConfig: {
-//       inverted: false,
-//       threshold: 123,
-//       type: 'type',
-//     },
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnSafetyRulePropsMixin := awscdkcfnpropertymixins.Aws_route53recoverycontrol.NewCfnSafetyRulePropsMixin(&CfnSafetyRuleMixinProps{
+//   	AssertionRule: &AssertionRuleProperty{
+//   		AssertedControls: &[]interface{}{
+//   			jsii.String("assertedControls"),
+//   		},
+//   		WaitPeriodMs: jsii.Number(123),
+//   	},
+//   	ControlPanelArn: jsii.String("controlPanelArn"),
+//   	GatingRule: &GatingRuleProperty{
+//   		GatingControls: &[]*string{
+//   			jsii.String("gatingControls"),
+//   		},
+//   		TargetControls: &[]*string{
+//   			jsii.String("targetControls"),
+//   		},
+//   		WaitPeriodMs: jsii.Number(123),
+//   	},
+//   	Name: jsii.String("name"),
+//   	RuleConfig: &RuleConfigProperty{
+//   		Inverted: jsii.Boolean(false),
+//   		Threshold: jsii.Number(123),
+//   		Type: jsii.String("type"),
+//   	},
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-route53recoverycontrol-safetyrule.html
 //

@@ -17,26 +17,27 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_securitylake as securitylake } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   declare const sqsNotificationConfiguration: any;
-//   const cfnSubscriberNotificationPropsMixin = new securitylake.CfnSubscriberNotificationPropsMixin({
-//     notificationConfiguration: {
-//       httpsNotificationConfiguration: {
-//         authorizationApiKeyName: 'authorizationApiKeyName',
-//         authorizationApiKeyValue: 'authorizationApiKeyValue',
-//         endpoint: 'endpoint',
-//         httpMethod: 'httpMethod',
-//         targetRoleArn: 'targetRoleArn',
-//       },
-//       sqsNotificationConfiguration: sqsNotificationConfiguration,
-//     },
-//     subscriberArn: 'subscriberArn',
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//   var sqsNotificationConfiguration interface{}
+//
+//   cfnSubscriberNotificationPropsMixin := awscdkcfnpropertymixins.Aws_securitylake.NewCfnSubscriberNotificationPropsMixin(&CfnSubscriberNotificationMixinProps{
+//   	NotificationConfiguration: &NotificationConfigurationProperty{
+//   		HttpsNotificationConfiguration: &HttpsNotificationConfigurationProperty{
+//   			AuthorizationApiKeyName: jsii.String("authorizationApiKeyName"),
+//   			AuthorizationApiKeyValue: jsii.String("authorizationApiKeyValue"),
+//   			Endpoint: jsii.String("endpoint"),
+//   			HttpMethod: jsii.String("httpMethod"),
+//   			TargetRoleArn: jsii.String("targetRoleArn"),
+//   		},
+//   		SqsNotificationConfiguration: sqsNotificationConfiguration,
+//   	},
+//   	SubscriberArn: jsii.String("subscriberArn"),
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-securitylake-subscribernotification.html
 //

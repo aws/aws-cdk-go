@@ -4,11 +4,14 @@ package previewawsdevopsagentmixins
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { mixins as devopsagent_mixins } from '@aws-cdk/mixins-preview/aws-devopsagent';
-//   const cfnAgentSpaceApplicationLogsLogGroupProps: devopsagent_mixins.CfnAgentSpaceApplicationLogsLogGroupProps = {
-//     outputFormat: devopsagent_mixins.CfnAgentSpaceApplicationLogsOutputFormat.LogGroup.PLAIN,
-//     recordFields: [devopsagent_mixins.CfnAgentSpaceApplicationLogsRecordFields.TIMESTAMP],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   cfnAgentSpaceApplicationLogsLogGroupProps := &CfnAgentSpaceApplicationLogsLogGroupProps{
+//   	OutputFormat: awscdkmixinspreview.Mixins.CfnAgentSpaceApplicationLogsOutputFormat.LogGroup_PLAIN,
+//   	RecordFields: &[]CfnAgentSpaceApplicationLogsRecordFields{
+//   		awscdkmixinspreview.*Mixins.CfnAgentSpaceApplicationLogsRecordFields_TIMESTAMP,
+//   	},
+//   }
 //
 // Experimental.
 type CfnAgentSpaceApplicationLogsLogGroupProps struct {

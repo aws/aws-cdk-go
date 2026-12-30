@@ -9,105 +9,140 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_synthetics as synthetics } from '@aws-cdk/cfn-property-mixins';
-//   const cfnCanaryMixinProps: synthetics.CfnCanaryMixinProps = {
-//     artifactConfig: {
-//       s3Encryption: {
-//         encryptionMode: 'encryptionMode',
-//         kmsKeyArn: 'kmsKeyArn',
-//       },
-//     },
-//     artifactS3Location: 'artifactS3Location',
-//     browserConfigs: [{
-//       browserType: 'browserType',
-//     }],
-//     code: {
-//       blueprintTypes: ['blueprintTypes'],
-//       dependencies: [{
-//         reference: 'reference',
-//         type: 'type',
-//       }],
-//       handler: 'handler',
-//       s3Bucket: 's3Bucket',
-//       s3Key: 's3Key',
-//       s3ObjectVersion: 's3ObjectVersion',
-//       script: 'script',
-//       sourceLocationArn: 'sourceLocationArn',
-//     },
-//     deleteLambdaResourcesOnCanaryDeletion: false,
-//     dryRunAndUpdate: false,
-//     executionRoleArn: 'executionRoleArn',
-//     failureRetentionPeriod: 123,
-//     kmsKeyArn: 'kmsKeyArn',
-//     name: 'name',
-//     provisionedResourceCleanup: 'provisionedResourceCleanup',
-//     replicas: [{
-//       canaryState: 'canaryState',
-//       kmsKeyArn: 'kmsKeyArn',
-//       lastModified: 123,
-//       location: 'location',
-//       replicationStatus: {
-//         state: 'state',
-//       },
-//       resourcesToReplicateTags: ['resourcesToReplicateTags'],
-//       tags: [{
-//         key: 'key',
-//         value: 'value',
-//       }],
-//       vpcConfig: {
-//         ipv6AllowedForDualStack: false,
-//         securityGroupIds: ['securityGroupIds'],
-//         subnetIds: ['subnetIds'],
-//         vpcId: 'vpcId',
-//       },
-//     }],
-//     resourcesToReplicateTags: ['resourcesToReplicateTags'],
-//     runConfig: {
-//       activeTracing: false,
-//       environmentVariables: {
-//         environmentVariablesKey: 'environmentVariables',
-//       },
-//       ephemeralStorage: 123,
-//       memoryInMb: 123,
-//       timeoutInSeconds: 123,
-//     },
-//     runtimeVersion: 'runtimeVersion',
-//     schedule: {
-//       durationInSeconds: 'durationInSeconds',
-//       expression: 'expression',
-//       retryConfig: {
-//         maxRetries: 123,
-//       },
-//     },
-//     startCanaryAfterCreation: false,
-//     successRetentionPeriod: 123,
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//     visualReference: {
-//       baseCanaryRunId: 'baseCanaryRunId',
-//       baseScreenshots: [{
-//         ignoreCoordinates: ['ignoreCoordinates'],
-//         screenshotName: 'screenshotName',
-//       }],
-//       browserType: 'browserType',
-//     },
-//     visualReferences: [{
-//       baseCanaryRunId: 'baseCanaryRunId',
-//       baseScreenshots: [{
-//         ignoreCoordinates: ['ignoreCoordinates'],
-//         screenshotName: 'screenshotName',
-//       }],
-//       browserType: 'browserType',
-//     }],
-//     vpcConfig: {
-//       ipv6AllowedForDualStack: false,
-//       securityGroupIds: ['securityGroupIds'],
-//       subnetIds: ['subnetIds'],
-//       vpcId: 'vpcId',
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnCanaryMixinProps := &CfnCanaryMixinProps{
+//   	ArtifactConfig: &ArtifactConfigProperty{
+//   		S3Encryption: &S3EncryptionProperty{
+//   			EncryptionMode: jsii.String("encryptionMode"),
+//   			KmsKeyArn: jsii.String("kmsKeyArn"),
+//   		},
+//   	},
+//   	ArtifactS3Location: jsii.String("artifactS3Location"),
+//   	BrowserConfigs: &[]interface{}{
+//   		&BrowserConfigProperty{
+//   			BrowserType: jsii.String("browserType"),
+//   		},
+//   	},
+//   	Code: &CodeProperty{
+//   		BlueprintTypes: &[]*string{
+//   			jsii.String("blueprintTypes"),
+//   		},
+//   		Dependencies: &[]interface{}{
+//   			&DependencyProperty{
+//   				Reference: jsii.String("reference"),
+//   				Type: jsii.String("type"),
+//   			},
+//   		},
+//   		Handler: jsii.String("handler"),
+//   		S3Bucket: jsii.String("s3Bucket"),
+//   		S3Key: jsii.String("s3Key"),
+//   		S3ObjectVersion: jsii.String("s3ObjectVersion"),
+//   		Script: jsii.String("script"),
+//   		SourceLocationArn: jsii.String("sourceLocationArn"),
+//   	},
+//   	DeleteLambdaResourcesOnCanaryDeletion: jsii.Boolean(false),
+//   	DryRunAndUpdate: jsii.Boolean(false),
+//   	ExecutionRoleArn: jsii.String("executionRoleArn"),
+//   	FailureRetentionPeriod: jsii.Number(123),
+//   	KmsKeyArn: jsii.String("kmsKeyArn"),
+//   	Name: jsii.String("name"),
+//   	ProvisionedResourceCleanup: jsii.String("provisionedResourceCleanup"),
+//   	Replicas: &[]interface{}{
+//   		&ReplicaProperty{
+//   			CanaryState: jsii.String("canaryState"),
+//   			KmsKeyArn: jsii.String("kmsKeyArn"),
+//   			LastModified: jsii.Number(123),
+//   			Location: jsii.String("location"),
+//   			ReplicationStatus: &ReplicaReplicationStatusProperty{
+//   				State: jsii.String("state"),
+//   			},
+//   			ResourcesToReplicateTags: &[]*string{
+//   				jsii.String("resourcesToReplicateTags"),
+//   			},
+//   			Tags: &[]CfnTag{
+//   				&CfnTag{
+//   					Key: jsii.String("key"),
+//   					Value: jsii.String("value"),
+//   				},
+//   			},
+//   			VpcConfig: &VPCConfigProperty{
+//   				Ipv6AllowedForDualStack: jsii.Boolean(false),
+//   				SecurityGroupIds: &[]*string{
+//   					jsii.String("securityGroupIds"),
+//   				},
+//   				SubnetIds: &[]interface{}{
+//   					jsii.String("subnetIds"),
+//   				},
+//   				VpcId: jsii.String("vpcId"),
+//   			},
+//   		},
+//   	},
+//   	ResourcesToReplicateTags: &[]*string{
+//   		jsii.String("resourcesToReplicateTags"),
+//   	},
+//   	RunConfig: &RunConfigProperty{
+//   		ActiveTracing: jsii.Boolean(false),
+//   		EnvironmentVariables: map[string]*string{
+//   			"environmentVariablesKey": jsii.String("environmentVariables"),
+//   		},
+//   		EphemeralStorage: jsii.Number(123),
+//   		MemoryInMb: jsii.Number(123),
+//   		TimeoutInSeconds: jsii.Number(123),
+//   	},
+//   	RuntimeVersion: jsii.String("runtimeVersion"),
+//   	Schedule: &ScheduleProperty{
+//   		DurationInSeconds: jsii.String("durationInSeconds"),
+//   		Expression: jsii.String("expression"),
+//   		RetryConfig: &RetryConfigProperty{
+//   			MaxRetries: jsii.Number(123),
+//   		},
+//   	},
+//   	StartCanaryAfterCreation: jsii.Boolean(false),
+//   	SuccessRetentionPeriod: jsii.Number(123),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	VisualReference: &VisualReferenceProperty{
+//   		BaseCanaryRunId: jsii.String("baseCanaryRunId"),
+//   		BaseScreenshots: &[]interface{}{
+//   			&BaseScreenshotProperty{
+//   				IgnoreCoordinates: &[]*string{
+//   					jsii.String("ignoreCoordinates"),
+//   				},
+//   				ScreenshotName: jsii.String("screenshotName"),
+//   			},
+//   		},
+//   		BrowserType: jsii.String("browserType"),
+//   	},
+//   	VisualReferences: &[]interface{}{
+//   		&VisualReferenceProperty{
+//   			BaseCanaryRunId: jsii.String("baseCanaryRunId"),
+//   			BaseScreenshots: &[]interface{}{
+//   				&BaseScreenshotProperty{
+//   					IgnoreCoordinates: &[]*string{
+//   						jsii.String("ignoreCoordinates"),
+//   					},
+//   					ScreenshotName: jsii.String("screenshotName"),
+//   				},
+//   			},
+//   			BrowserType: jsii.String("browserType"),
+//   		},
+//   	},
+//   	VpcConfig: &VPCConfigProperty{
+//   		Ipv6AllowedForDualStack: jsii.Boolean(false),
+//   		SecurityGroupIds: &[]*string{
+//   			jsii.String("securityGroupIds"),
+//   		},
+//   		SubnetIds: &[]interface{}{
+//   			jsii.String("subnetIds"),
+//   		},
+//   		VpcId: jsii.String("vpcId"),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-synthetics-canary.html
 //

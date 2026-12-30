@@ -6,41 +6,78 @@ package previewawsguarddutyevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as guardduty_events } from '@aws-cdk/mixins-preview/aws-guardduty';
-//   const awsApiCallAction1: guardduty_events.GuardDutyFinding.AwsApiCallAction1 = {
-//     affectedResources: {
-//       awsCloudTrailTrail: ['awsCloudTrailTrail'],
-//       awsEc2Instance: ['awsEc2Instance'],
-//       awsS3Bucket: ['awsS3Bucket'],
-//     },
-//     api: ['api'],
-//     callerType: ['callerType'],
-//     errorCode: ['errorCode'],
-//     remoteAccountDetails: {
-//       accountId: ['accountId'],
-//       affiliated: ['affiliated'],
-//     },
-//     remoteIpDetails: {
-//       city: {
-//         cityName: ['cityName'],
-//       },
-//       country: {
-//         countryName: ['countryName'],
-//       },
-//       geoLocation: {
-//         lat: ['lat'],
-//         lon: ['lon'],
-//       },
-//       ipAddressV4: ['ipAddressV4'],
-//       organization: {
-//         asn: ['asn'],
-//         asnOrg: ['asnOrg'],
-//         isp: ['isp'],
-//         org: ['org'],
-//       },
-//     },
-//     serviceName: ['serviceName'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   awsApiCallAction1 := &AwsApiCallAction1{
+//   	AffectedResources: &AffectedResources1{
+//   		AwsCloudTrailTrail: &[]*string{
+//   			jsii.String("awsCloudTrailTrail"),
+//   		},
+//   		AwsEc2Instance: &[]*string{
+//   			jsii.String("awsEc2Instance"),
+//   		},
+//   		AwsS3Bucket: &[]*string{
+//   			jsii.String("awsS3Bucket"),
+//   		},
+//   	},
+//   	Api: &[]*string{
+//   		jsii.String("api"),
+//   	},
+//   	CallerType: &[]*string{
+//   		jsii.String("callerType"),
+//   	},
+//   	ErrorCode: &[]*string{
+//   		jsii.String("errorCode"),
+//   	},
+//   	RemoteAccountDetails: &RemoteAccountDetails{
+//   		AccountId: &[]*string{
+//   			jsii.String("accountId"),
+//   		},
+//   		Affiliated: &[]*string{
+//   			jsii.String("affiliated"),
+//   		},
+//   	},
+//   	RemoteIpDetails: &RemoteIpDetails1{
+//   		City: &City1{
+//   			CityName: &[]*string{
+//   				jsii.String("cityName"),
+//   			},
+//   		},
+//   		Country: &Country1{
+//   			CountryName: &[]*string{
+//   				jsii.String("countryName"),
+//   			},
+//   		},
+//   		GeoLocation: &GeoLocation{
+//   			Lat: &[]*string{
+//   				jsii.String("lat"),
+//   			},
+//   			Lon: &[]*string{
+//   				jsii.String("lon"),
+//   			},
+//   		},
+//   		IpAddressV4: &[]*string{
+//   			jsii.String("ipAddressV4"),
+//   		},
+//   		Organization: &Organization1{
+//   			Asn: &[]*string{
+//   				jsii.String("asn"),
+//   			},
+//   			AsnOrg: &[]*string{
+//   				jsii.String("asnOrg"),
+//   			},
+//   			Isp: &[]*string{
+//   				jsii.String("isp"),
+//   			},
+//   			Org: &[]*string{
+//   				jsii.String("org"),
+//   			},
+//   		},
+//   	},
+//   	ServiceName: &[]*string{
+//   		jsii.String("serviceName"),
+//   	},
+//   }
 //
 // Experimental.
 type GuardDutyFinding_AwsApiCallAction1 struct {

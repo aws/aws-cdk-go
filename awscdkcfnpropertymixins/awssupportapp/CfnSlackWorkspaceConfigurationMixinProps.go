@@ -6,11 +6,12 @@ package awssupportapp
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_supportapp as supportapp } from '@aws-cdk/cfn-property-mixins';
-//   const cfnSlackWorkspaceConfigurationMixinProps: supportapp.CfnSlackWorkspaceConfigurationMixinProps = {
-//     teamId: 'teamId',
-//     versionId: 'versionId',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnSlackWorkspaceConfigurationMixinProps := &CfnSlackWorkspaceConfigurationMixinProps{
+//   	TeamId: jsii.String("teamId"),
+//   	VersionId: jsii.String("versionId"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-supportapp-slackworkspaceconfiguration.html
 //

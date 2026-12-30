@@ -6,11 +6,12 @@ package awswisdom
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_wisdom as wisdom } from '@aws-cdk/cfn-property-mixins';
-//   const guardrailContextualGroundingFilterConfigProperty: wisdom.CfnAIGuardrailPropsMixin.GuardrailContextualGroundingFilterConfigProperty = {
-//     threshold: 123,
-//     type: 'type',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   guardrailContextualGroundingFilterConfigProperty := &GuardrailContextualGroundingFilterConfigProperty{
+//   	Threshold: jsii.Number(123),
+//   	Type: jsii.String("type"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-wisdom-aiguardrail-guardrailcontextualgroundingfilterconfig.html
 //

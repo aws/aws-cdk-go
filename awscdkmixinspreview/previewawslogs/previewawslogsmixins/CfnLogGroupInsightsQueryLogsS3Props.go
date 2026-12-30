@@ -7,15 +7,18 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { mixins as logs_mixins } from '@aws-cdk/mixins-preview/aws-logs';
-//   import { aws_kms as interfaces_kms } from 'aws-cdk-lib/interfaces';
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//   import "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const keyRef: interfaces_kms.IKeyRef;
-//   const cfnLogGroupInsightsQueryLogsS3Props: logs_mixins.CfnLogGroupInsightsQueryLogsS3Props = {
-//     encryptionKey: keyRef,
-//     outputFormat: logs_mixins.CfnLogGroupInsightsQueryLogsOutputFormat.S3.PLAIN,
-//     recordFields: [logs_mixins.CfnLogGroupInsightsQueryLogsRecordFields.TIMESTAMP],
-//   };
+//   var keyRef IKeyRef
+//
+//   cfnLogGroupInsightsQueryLogsS3Props := &CfnLogGroupInsightsQueryLogsS3Props{
+//   	EncryptionKey: keyRef,
+//   	OutputFormat: awscdkmixinspreview.Mixins.CfnLogGroupInsightsQueryLogsOutputFormat.S3_PLAIN,
+//   	RecordFields: &[]CfnLogGroupInsightsQueryLogsRecordFields{
+//   		awscdkmixinspreview.*Mixins.CfnLogGroupInsightsQueryLogsRecordFields_TIMESTAMP,
+//   	},
+//   }
 //
 // Experimental.
 type CfnLogGroupInsightsQueryLogsS3Props struct {

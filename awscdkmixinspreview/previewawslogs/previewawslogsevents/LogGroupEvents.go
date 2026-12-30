@@ -13,11 +13,12 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as logs_events } from '@aws-cdk/mixins-preview/aws-logs';
-//   import { aws_logs as interfaces_logs } from 'aws-cdk-lib/interfaces';
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//   import "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const logGroupRef: interfaces_logs.ILogGroupRef;
-//   const logGroupEvents = logs_events.LogGroupEvents.fromLogGroup(logGroupRef);
+//   var logGroupRef ILogGroupRef
+//
+//   logGroupEvents := awscdkmixinspreview.Events.LogGroupEvents_FromLogGroup(logGroupRef)
 //
 // Experimental.
 type LogGroupEvents interface {

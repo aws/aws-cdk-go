@@ -6,13 +6,14 @@ package awss3objectlambda
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_s3objectlambda as s3objectlambda } from '@aws-cdk/cfn-property-mixins';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
-//   declare const policyDocument: any;
-//   const cfnAccessPointPolicyMixinProps: s3objectlambda.CfnAccessPointPolicyMixinProps = {
-//     objectLambdaAccessPoint: 'objectLambdaAccessPoint',
-//     policyDocument: policyDocument,
-//   };
+//   var policyDocument interface{}
+//
+//   cfnAccessPointPolicyMixinProps := &CfnAccessPointPolicyMixinProps{
+//   	ObjectLambdaAccessPoint: jsii.String("objectLambdaAccessPoint"),
+//   	PolicyDocument: policyDocument,
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-s3objectlambda-accesspointpolicy.html
 //

@@ -8,15 +8,16 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
-//   const oAuthParametersProperty: quicksight.CfnDataSourcePropsMixin.OAuthParametersProperty = {
-//     identityProviderResourceUri: 'identityProviderResourceUri',
-//     identityProviderVpcConnectionProperties: {
-//       vpcConnectionArn: 'vpcConnectionArn',
-//     },
-//     oAuthScope: 'oAuthScope',
-//     tokenProviderUrl: 'tokenProviderUrl',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   oAuthParametersProperty := &OAuthParametersProperty{
+//   	IdentityProviderResourceUri: jsii.String("identityProviderResourceUri"),
+//   	IdentityProviderVpcConnectionProperties: &VpcConnectionPropertiesProperty{
+//   		VpcConnectionArn: jsii.String("vpcConnectionArn"),
+//   	},
+//   	OAuthScope: jsii.String("oAuthScope"),
+//   	TokenProviderUrl: jsii.String("tokenProviderUrl"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-datasource-oauthparameters.html
 //

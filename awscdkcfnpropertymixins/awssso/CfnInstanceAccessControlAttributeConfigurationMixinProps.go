@@ -6,24 +6,33 @@ package awssso
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sso as sso } from '@aws-cdk/cfn-property-mixins';
-//   const cfnInstanceAccessControlAttributeConfigurationMixinProps: sso.CfnInstanceAccessControlAttributeConfigurationMixinProps = {
-//     accessControlAttributes: [{
-//       key: 'key',
-//       value: {
-//         source: ['source'],
-//       },
-//     }],
-//     instanceAccessControlAttributeConfiguration: {
-//       accessControlAttributes: [{
-//         key: 'key',
-//         value: {
-//           source: ['source'],
-//         },
-//       }],
-//     },
-//     instanceArn: 'instanceArn',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnInstanceAccessControlAttributeConfigurationMixinProps := &CfnInstanceAccessControlAttributeConfigurationMixinProps{
+//   	AccessControlAttributes: &[]interface{}{
+//   		&AccessControlAttributeProperty{
+//   			Key: jsii.String("key"),
+//   			Value: &AccessControlAttributeValueProperty{
+//   				Source: &[]*string{
+//   					jsii.String("source"),
+//   				},
+//   			},
+//   		},
+//   	},
+//   	InstanceAccessControlAttributeConfiguration: &InstanceAccessControlAttributeConfigurationProperty{
+//   		AccessControlAttributes: &[]interface{}{
+//   			&AccessControlAttributeProperty{
+//   				Key: jsii.String("key"),
+//   				Value: &AccessControlAttributeValueProperty{
+//   					Source: &[]*string{
+//   						jsii.String("source"),
+//   					},
+//   				},
+//   			},
+//   		},
+//   	},
+//   	InstanceArn: jsii.String("instanceArn"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-sso-instanceaccesscontrolattributeconfiguration.html
 //

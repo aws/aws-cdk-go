@@ -8,13 +8,16 @@ package awssupportauthz
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_supportauthz as supportauthz } from '@aws-cdk/cfn-property-mixins';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
-//   declare const allActions: any;
-//   const actionSetProperty: supportauthz.CfnSupportPermitPropsMixin.ActionSetProperty = {
-//     actions: ['actions'],
-//     allActions: allActions,
-//   };
+//   var allActions interface{}
+//
+//   actionSetProperty := &ActionSetProperty{
+//   	Actions: &[]*string{
+//   		jsii.String("actions"),
+//   	},
+//   	AllActions: allActions,
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-supportauthz-supportpermit-actionset.html
 //

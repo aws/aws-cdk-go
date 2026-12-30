@@ -8,20 +8,25 @@ package awssynthetics
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_synthetics as synthetics } from '@aws-cdk/cfn-property-mixins';
-//   const codeProperty: synthetics.CfnCanaryPropsMixin.CodeProperty = {
-//     blueprintTypes: ['blueprintTypes'],
-//     dependencies: [{
-//       reference: 'reference',
-//       type: 'type',
-//     }],
-//     handler: 'handler',
-//     s3Bucket: 's3Bucket',
-//     s3Key: 's3Key',
-//     s3ObjectVersion: 's3ObjectVersion',
-//     script: 'script',
-//     sourceLocationArn: 'sourceLocationArn',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   codeProperty := &CodeProperty{
+//   	BlueprintTypes: &[]*string{
+//   		jsii.String("blueprintTypes"),
+//   	},
+//   	Dependencies: &[]interface{}{
+//   		&DependencyProperty{
+//   			Reference: jsii.String("reference"),
+//   			Type: jsii.String("type"),
+//   		},
+//   	},
+//   	Handler: jsii.String("handler"),
+//   	S3Bucket: jsii.String("s3Bucket"),
+//   	S3Key: jsii.String("s3Key"),
+//   	S3ObjectVersion: jsii.String("s3ObjectVersion"),
+//   	Script: jsii.String("script"),
+//   	SourceLocationArn: jsii.String("sourceLocationArn"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-synthetics-canary-code.html
 //

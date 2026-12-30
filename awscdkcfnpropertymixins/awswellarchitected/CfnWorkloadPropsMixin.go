@@ -15,36 +15,53 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_wellarchitected as wellarchitected } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnWorkloadPropsMixin = new wellarchitected.CfnWorkloadPropsMixin({
-//     accountIds: ['accountIds'],
-//     architecturalDesign: 'architecturalDesign',
-//     awsRegions: ['awsRegions'],
-//     description: 'description',
-//     discoveryConfig: {
-//       trustedAdvisorIntegrationStatus: 'trustedAdvisorIntegrationStatus',
-//       workloadResourceDefinition: ['workloadResourceDefinition'],
-//     },
-//     environment: 'environment',
-//     industry: 'industry',
-//     industryType: 'industryType',
-//     lenses: ['lenses'],
-//     nonAwsRegions: ['nonAwsRegions'],
-//     notes: 'notes',
-//     pillarPriorities: ['pillarPriorities'],
-//     profileArns: ['profileArns'],
-//     reviewOwner: 'reviewOwner',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//     workloadName: 'workloadName',
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnWorkloadPropsMixin := awscdkcfnpropertymixins.Aws_wellarchitected.NewCfnWorkloadPropsMixin(&CfnWorkloadMixinProps{
+//   	AccountIds: &[]*string{
+//   		jsii.String("accountIds"),
+//   	},
+//   	ArchitecturalDesign: jsii.String("architecturalDesign"),
+//   	AwsRegions: &[]*string{
+//   		jsii.String("awsRegions"),
+//   	},
+//   	Description: jsii.String("description"),
+//   	DiscoveryConfig: &DiscoveryConfigProperty{
+//   		TrustedAdvisorIntegrationStatus: jsii.String("trustedAdvisorIntegrationStatus"),
+//   		WorkloadResourceDefinition: &[]*string{
+//   			jsii.String("workloadResourceDefinition"),
+//   		},
+//   	},
+//   	Environment: jsii.String("environment"),
+//   	Industry: jsii.String("industry"),
+//   	IndustryType: jsii.String("industryType"),
+//   	Lenses: &[]*string{
+//   		jsii.String("lenses"),
+//   	},
+//   	NonAwsRegions: &[]*string{
+//   		jsii.String("nonAwsRegions"),
+//   	},
+//   	Notes: jsii.String("notes"),
+//   	PillarPriorities: &[]*string{
+//   		jsii.String("pillarPriorities"),
+//   	},
+//   	ProfileArns: &[]*string{
+//   		jsii.String("profileArns"),
+//   	},
+//   	ReviewOwner: jsii.String("reviewOwner"),
+//   	Tags: &[]TagsItemsProperty{
+//   		&TagsItemsProperty{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	WorkloadName: jsii.String("workloadName"),
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-wellarchitected-workload.html
 //

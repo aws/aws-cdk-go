@@ -8,11 +8,12 @@ package awstransfer
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_transfer as transfer } from '@aws-cdk/cfn-property-mixins';
-//   const workflowDetailProperty: transfer.CfnServerPropsMixin.WorkflowDetailProperty = {
-//     executionRole: 'executionRole',
-//     workflowId: 'workflowId',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   workflowDetailProperty := &WorkflowDetailProperty{
+//   	ExecutionRole: jsii.String("executionRole"),
+//   	WorkflowId: jsii.String("workflowId"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-transfer-server-workflowdetail.html
 //

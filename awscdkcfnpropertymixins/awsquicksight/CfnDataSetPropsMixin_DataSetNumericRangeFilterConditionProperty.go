@@ -6,17 +6,18 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
-//   const dataSetNumericRangeFilterConditionProperty: quicksight.CfnDataSetPropsMixin.DataSetNumericRangeFilterConditionProperty = {
-//     includeMaximum: false,
-//     includeMinimum: false,
-//     rangeMaximum: {
-//       staticValue: 123,
-//     },
-//     rangeMinimum: {
-//       staticValue: 123,
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   dataSetNumericRangeFilterConditionProperty := &DataSetNumericRangeFilterConditionProperty{
+//   	IncludeMaximum: jsii.Boolean(false),
+//   	IncludeMinimum: jsii.Boolean(false),
+//   	RangeMaximum: &DataSetNumericFilterValueProperty{
+//   		StaticValue: jsii.Number(123),
+//   	},
+//   	RangeMinimum: &DataSetNumericFilterValueProperty{
+//   		StaticValue: jsii.Number(123),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-dataset-datasetnumericrangefiltercondition.html
 //

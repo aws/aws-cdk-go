@@ -19,35 +19,44 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_ssm as ssm } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const content: any;
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnDocumentPropsMixin = new ssm.CfnDocumentPropsMixin({
-//     attachments: [{
-//       key: 'key',
-//       name: 'name',
-//       values: ['values'],
-//     }],
-//     content: content,
-//     documentFormat: 'documentFormat',
-//     documentType: 'documentType',
-//     name: 'name',
-//     requires: [{
-//       name: 'name',
-//       version: 'version',
-//     }],
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//     targetType: 'targetType',
-//     updateMethod: 'updateMethod',
-//     versionName: 'versionName',
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var content interface{}
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnDocumentPropsMixin := awscdkcfnpropertymixins.Aws_ssm.NewCfnDocumentPropsMixin(&CfnDocumentMixinProps{
+//   	Attachments: &[]interface{}{
+//   		&AttachmentsSourceProperty{
+//   			Key: jsii.String("key"),
+//   			Name: jsii.String("name"),
+//   			Values: &[]*string{
+//   				jsii.String("values"),
+//   			},
+//   		},
+//   	},
+//   	Content: content,
+//   	DocumentFormat: jsii.String("documentFormat"),
+//   	DocumentType: jsii.String("documentType"),
+//   	Name: jsii.String("name"),
+//   	Requires: &[]interface{}{
+//   		&DocumentRequiresProperty{
+//   			Name: jsii.String("name"),
+//   			Version: jsii.String("version"),
+//   		},
+//   	},
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	TargetType: jsii.String("targetType"),
+//   	UpdateMethod: jsii.String("updateMethod"),
+//   	VersionName: jsii.String("versionName"),
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ssm-document.html
 //

@@ -9,21 +9,24 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_route53globalresolver as route53globalresolver } from '@aws-cdk/cfn-property-mixins';
-//   const cfnAccessSourceMixinProps: route53globalresolver.CfnAccessSourceMixinProps = {
-//     cidr: 'cidr',
-//     clientToken: 'clientToken',
-//     coreNetworkEndpointId: 'coreNetworkEndpointId',
-//     dnsViewId: 'dnsViewId',
-//     ipAddressType: 'ipAddressType',
-//     name: 'name',
-//     protocol: 'protocol',
-//     segment: 'segment',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnAccessSourceMixinProps := &CfnAccessSourceMixinProps{
+//   	Cidr: jsii.String("cidr"),
+//   	ClientToken: jsii.String("clientToken"),
+//   	CoreNetworkEndpointId: jsii.String("coreNetworkEndpointId"),
+//   	DnsViewId: jsii.String("dnsViewId"),
+//   	IpAddressType: jsii.String("ipAddressType"),
+//   	Name: jsii.String("name"),
+//   	Protocol: jsii.String("protocol"),
+//   	Segment: jsii.String("segment"),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-route53globalresolver-accesssource.html
 //

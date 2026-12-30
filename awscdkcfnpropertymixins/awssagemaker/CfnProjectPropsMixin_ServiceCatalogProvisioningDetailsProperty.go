@@ -8,16 +8,19 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
-//   const serviceCatalogProvisioningDetailsProperty: sagemaker.CfnProjectPropsMixin.ServiceCatalogProvisioningDetailsProperty = {
-//     pathId: 'pathId',
-//     productId: 'productId',
-//     provisioningArtifactId: 'provisioningArtifactId',
-//     provisioningParameters: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   serviceCatalogProvisioningDetailsProperty := &ServiceCatalogProvisioningDetailsProperty{
+//   	PathId: jsii.String("pathId"),
+//   	ProductId: jsii.String("productId"),
+//   	ProvisioningArtifactId: jsii.String("provisioningArtifactId"),
+//   	ProvisioningParameters: &[]interface{}{
+//   		&ProvisioningParameterProperty{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-project-servicecatalogprovisioningdetails.html
 //

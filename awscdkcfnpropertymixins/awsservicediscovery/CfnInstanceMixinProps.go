@@ -6,14 +6,15 @@ package awsservicediscovery
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_servicediscovery as servicediscovery } from '@aws-cdk/cfn-property-mixins';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
-//   declare const instanceAttributes: any;
-//   const cfnInstanceMixinProps: servicediscovery.CfnInstanceMixinProps = {
-//     instanceAttributes: instanceAttributes,
-//     instanceId: 'instanceId',
-//     serviceId: 'serviceId',
-//   };
+//   var instanceAttributes interface{}
+//
+//   cfnInstanceMixinProps := &CfnInstanceMixinProps{
+//   	InstanceAttributes: instanceAttributes,
+//   	InstanceId: jsii.String("instanceId"),
+//   	ServiceId: jsii.String("serviceId"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-servicediscovery-instance.html
 //

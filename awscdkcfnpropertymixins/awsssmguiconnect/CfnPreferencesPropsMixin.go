@@ -15,23 +15,26 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_ssmguiconnect as ssmguiconnect } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnPreferencesPropsMixin = new ssmguiconnect.CfnPreferencesPropsMixin({
-//     connectionRecordingPreferences: {
-//       kmsKeyArn: 'kmsKeyArn',
-//       recordingDestinations: {
-//         s3Buckets: [{
-//           bucketName: 'bucketName',
-//           bucketOwner: 'bucketOwner',
-//         }],
-//       },
-//     },
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnPreferencesPropsMixin := awscdkcfnpropertymixins.Aws_ssmguiconnect.NewCfnPreferencesPropsMixin(&CfnPreferencesMixinProps{
+//   	ConnectionRecordingPreferences: &ConnectionRecordingPreferencesProperty{
+//   		KmsKeyArn: jsii.String("kmsKeyArn"),
+//   		RecordingDestinations: &RecordingDestinationsProperty{
+//   			S3Buckets: &[]interface{}{
+//   				&S3BucketProperty{
+//   					BucketName: jsii.String("bucketName"),
+//   					BucketOwner: jsii.String("bucketOwner"),
+//   				},
+//   			},
+//   		},
+//   	},
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ssmguiconnect-preferences.html
 //

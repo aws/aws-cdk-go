@@ -8,64 +8,69 @@ package awss3
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_s3 as s3 } from '@aws-cdk/cfn-property-mixins';
-//   const replicationConfigurationProperty: s3.CfnBucketPropsMixin.ReplicationConfigurationProperty = {
-//     role: 'role',
-//     rules: [{
-//       deleteMarkerReplication: {
-//         status: 'status',
-//       },
-//       destination: {
-//         accessControlTranslation: {
-//           owner: 'owner',
-//         },
-//         account: 'account',
-//         bucket: 'bucket',
-//         encryptionConfiguration: {
-//           replicaKmsKeyId: 'replicaKmsKeyId',
-//         },
-//         metrics: {
-//           eventThreshold: {
-//             minutes: 123,
-//           },
-//           status: 'status',
-//         },
-//         replicationTime: {
-//           status: 'status',
-//           time: {
-//             minutes: 123,
-//           },
-//         },
-//         storageClass: 'storageClass',
-//       },
-//       filter: {
-//         and: {
-//           prefix: 'prefix',
-//           tagFilters: [{
-//             key: 'key',
-//             value: 'value',
-//           }],
-//         },
-//         prefix: 'prefix',
-//         tagFilter: {
-//           key: 'key',
-//           value: 'value',
-//         },
-//       },
-//       id: 'id',
-//       prefix: 'prefix',
-//       priority: 123,
-//       sourceSelectionCriteria: {
-//         replicaModifications: {
-//           status: 'status',
-//         },
-//         sseKmsEncryptedObjects: {
-//           status: 'status',
-//         },
-//       },
-//       status: 'status',
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   replicationConfigurationProperty := &ReplicationConfigurationProperty{
+//   	Role: jsii.String("role"),
+//   	Rules: &[]interface{}{
+//   		&ReplicationRuleProperty{
+//   			DeleteMarkerReplication: &DeleteMarkerReplicationProperty{
+//   				Status: jsii.String("status"),
+//   			},
+//   			Destination: &ReplicationDestinationProperty{
+//   				AccessControlTranslation: &AccessControlTranslationProperty{
+//   					Owner: jsii.String("owner"),
+//   				},
+//   				Account: jsii.String("account"),
+//   				Bucket: jsii.String("bucket"),
+//   				EncryptionConfiguration: &EncryptionConfigurationProperty{
+//   					ReplicaKmsKeyId: jsii.String("replicaKmsKeyId"),
+//   				},
+//   				Metrics: &MetricsProperty{
+//   					EventThreshold: &ReplicationTimeValueProperty{
+//   						Minutes: jsii.Number(123),
+//   					},
+//   					Status: jsii.String("status"),
+//   				},
+//   				ReplicationTime: &ReplicationTimeProperty{
+//   					Status: jsii.String("status"),
+//   					Time: &ReplicationTimeValueProperty{
+//   						Minutes: jsii.Number(123),
+//   					},
+//   				},
+//   				StorageClass: jsii.String("storageClass"),
+//   			},
+//   			Filter: &ReplicationRuleFilterProperty{
+//   				And: &ReplicationRuleAndOperatorProperty{
+//   					Prefix: jsii.String("prefix"),
+//   					TagFilters: &[]interface{}{
+//   						&TagFilterProperty{
+//   							Key: jsii.String("key"),
+//   							Value: jsii.String("value"),
+//   						},
+//   					},
+//   				},
+//   				Prefix: jsii.String("prefix"),
+//   				TagFilter: &TagFilterProperty{
+//   					Key: jsii.String("key"),
+//   					Value: jsii.String("value"),
+//   				},
+//   			},
+//   			Id: jsii.String("id"),
+//   			Prefix: jsii.String("prefix"),
+//   			Priority: jsii.Number(123),
+//   			SourceSelectionCriteria: &SourceSelectionCriteriaProperty{
+//   				ReplicaModifications: &ReplicaModificationsProperty{
+//   					Status: jsii.String("status"),
+//   				},
+//   				SseKmsEncryptedObjects: &SseKmsEncryptedObjectsProperty{
+//   					Status: jsii.String("status"),
+//   				},
+//   			},
+//   			Status: jsii.String("status"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-s3-bucket-replicationconfiguration.html
 //

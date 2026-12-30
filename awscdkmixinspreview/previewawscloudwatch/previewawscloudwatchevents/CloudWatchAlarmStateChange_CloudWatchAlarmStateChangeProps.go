@@ -9,53 +9,116 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as cloudwatch_events } from '@aws-cdk/mixins-preview/aws-cloudwatch';
-//   const cloudWatchAlarmStateChangeProps: cloudwatch_events.CloudWatchAlarmStateChange.CloudWatchAlarmStateChangeProps = {
-//     alarmName: ['alarmName'],
-//     configuration: {
-//       actionsSuppressor: ['actionsSuppressor'],
-//       actionsSuppressorExtensionPeriod: ['actionsSuppressorExtensionPeriod'],
-//       actionsSuppressorWaitPeriod: ['actionsSuppressorWaitPeriod'],
-//       alarmRule: ['alarmRule'],
-//       description: ['description'],
-//       metrics: [{
-//         id: ['id'],
-//         metricStat: {
-//           metric: {
-//             dimensions: ['dimensions'],
-//             name: ['name'],
-//             namespace: ['namespace'],
-//           },
-//           period: ['period'],
-//           stat: ['stat'],
-//         },
-//         returnData: ['returnData'],
-//       }],
-//     },
-//     eventMetadata: {
-//       region: ['region'],
-//       resources: ['resources'],
-//       version: ['version'],
-//     },
-//     previousState: {
-//       actionsSuppressedBy: ['actionsSuppressedBy'],
-//       actionsSuppressedReason: ['actionsSuppressedReason'],
-//       evaluationState: ['evaluationState'],
-//       reason: ['reason'],
-//       reasonData: ['reasonData'],
-//       timestamp: ['timestamp'],
-//       value: ['value'],
-//     },
-//     state: {
-//       actionsSuppressedBy: ['actionsSuppressedBy'],
-//       actionsSuppressedReason: ['actionsSuppressedReason'],
-//       evaluationState: ['evaluationState'],
-//       reason: ['reason'],
-//       reasonData: ['reasonData'],
-//       timestamp: ['timestamp'],
-//       value: ['value'],
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   cloudWatchAlarmStateChangeProps := &CloudWatchAlarmStateChangeProps{
+//   	AlarmName: &[]*string{
+//   		jsii.String("alarmName"),
+//   	},
+//   	Configuration: &Configuration{
+//   		ActionsSuppressor: &[]*string{
+//   			jsii.String("actionsSuppressor"),
+//   		},
+//   		ActionsSuppressorExtensionPeriod: &[]*string{
+//   			jsii.String("actionsSuppressorExtensionPeriod"),
+//   		},
+//   		ActionsSuppressorWaitPeriod: &[]*string{
+//   			jsii.String("actionsSuppressorWaitPeriod"),
+//   		},
+//   		AlarmRule: &[]*string{
+//   			jsii.String("alarmRule"),
+//   		},
+//   		Description: &[]*string{
+//   			jsii.String("description"),
+//   		},
+//   		Metrics: &[]ConfigurationItem{
+//   			&ConfigurationItem{
+//   				Id: &[]*string{
+//   					jsii.String("id"),
+//   				},
+//   				MetricStat: &MetricStat{
+//   					Metric: &Metric{
+//   						Dimensions: &[]*string{
+//   							jsii.String("dimensions"),
+//   						},
+//   						Name: &[]*string{
+//   							jsii.String("name"),
+//   						},
+//   						Namespace: &[]*string{
+//   							jsii.String("namespace"),
+//   						},
+//   					},
+//   					Period: &[]*string{
+//   						jsii.String("period"),
+//   					},
+//   					Stat: &[]*string{
+//   						jsii.String("stat"),
+//   					},
+//   				},
+//   				ReturnData: &[]*string{
+//   					jsii.String("returnData"),
+//   				},
+//   			},
+//   		},
+//   	},
+//   	EventMetadata: &AWSEventMetadataProps{
+//   		Region: &[]*string{
+//   			jsii.String("region"),
+//   		},
+//   		Resources: &[]*string{
+//   			jsii.String("resources"),
+//   		},
+//   		Version: &[]*string{
+//   			jsii.String("version"),
+//   		},
+//   	},
+//   	PreviousState: &State{
+//   		ActionsSuppressedBy: &[]*string{
+//   			jsii.String("actionsSuppressedBy"),
+//   		},
+//   		ActionsSuppressedReason: &[]*string{
+//   			jsii.String("actionsSuppressedReason"),
+//   		},
+//   		EvaluationState: &[]*string{
+//   			jsii.String("evaluationState"),
+//   		},
+//   		Reason: &[]*string{
+//   			jsii.String("reason"),
+//   		},
+//   		ReasonData: &[]*string{
+//   			jsii.String("reasonData"),
+//   		},
+//   		Timestamp: &[]*string{
+//   			jsii.String("timestamp"),
+//   		},
+//   		Value: &[]*string{
+//   			jsii.String("value"),
+//   		},
+//   	},
+//   	State: &State{
+//   		ActionsSuppressedBy: &[]*string{
+//   			jsii.String("actionsSuppressedBy"),
+//   		},
+//   		ActionsSuppressedReason: &[]*string{
+//   			jsii.String("actionsSuppressedReason"),
+//   		},
+//   		EvaluationState: &[]*string{
+//   			jsii.String("evaluationState"),
+//   		},
+//   		Reason: &[]*string{
+//   			jsii.String("reason"),
+//   		},
+//   		ReasonData: &[]*string{
+//   			jsii.String("reasonData"),
+//   		},
+//   		Timestamp: &[]*string{
+//   			jsii.String("timestamp"),
+//   		},
+//   		Value: &[]*string{
+//   			jsii.String("value"),
+//   		},
+//   	},
+//   }
 //
 // Experimental.
 type CloudWatchAlarmStateChange_CloudWatchAlarmStateChangeProps struct {

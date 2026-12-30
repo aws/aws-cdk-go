@@ -9,19 +9,22 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_rds as rds } from '@aws-cdk/cfn-property-mixins';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
-//   declare const parameters: any;
-//   const cfnDBParameterGroupMixinProps: rds.CfnDBParameterGroupMixinProps = {
-//     dbParameterGroupName: 'dbParameterGroupName',
-//     description: 'description',
-//     family: 'family',
-//     parameters: parameters,
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   };
+//   var parameters interface{}
+//
+//   cfnDBParameterGroupMixinProps := &CfnDBParameterGroupMixinProps{
+//   	DbParameterGroupName: jsii.String("dbParameterGroupName"),
+//   	Description: jsii.String("description"),
+//   	Family: jsii.String("family"),
+//   	Parameters: parameters,
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-rds-dbparametergroup.html
 //

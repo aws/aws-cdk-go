@@ -9,18 +9,23 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_wafv2 as wafv2 } from '@aws-cdk/cfn-property-mixins';
-//   const cfnIPSetMixinProps: wafv2.CfnIPSetMixinProps = {
-//     addresses: ['addresses'],
-//     description: 'description',
-//     ipAddressVersion: 'ipAddressVersion',
-//     name: 'name',
-//     scope: 'scope',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnIPSetMixinProps := &CfnIPSetMixinProps{
+//   	Addresses: &[]*string{
+//   		jsii.String("addresses"),
+//   	},
+//   	Description: jsii.String("description"),
+//   	IpAddressVersion: jsii.String("ipAddressVersion"),
+//   	Name: jsii.String("name"),
+//   	Scope: jsii.String("scope"),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-wafv2-ipset.html
 //

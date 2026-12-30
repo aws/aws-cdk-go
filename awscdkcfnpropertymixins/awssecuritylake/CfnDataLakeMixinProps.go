@@ -9,30 +9,37 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_securitylake as securitylake } from '@aws-cdk/cfn-property-mixins';
-//   const cfnDataLakeMixinProps: securitylake.CfnDataLakeMixinProps = {
-//     encryptionConfiguration: {
-//       kmsKeyId: 'kmsKeyId',
-//     },
-//     lifecycleConfiguration: {
-//       expiration: {
-//         days: 123,
-//       },
-//       transitions: [{
-//         days: 123,
-//         storageClass: 'storageClass',
-//       }],
-//     },
-//     metaStoreManagerRoleArn: 'metaStoreManagerRoleArn',
-//     replicationConfiguration: {
-//       regions: ['regions'],
-//       roleArn: 'roleArn',
-//     },
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnDataLakeMixinProps := &CfnDataLakeMixinProps{
+//   	EncryptionConfiguration: &EncryptionConfigurationProperty{
+//   		KmsKeyId: jsii.String("kmsKeyId"),
+//   	},
+//   	LifecycleConfiguration: &LifecycleConfigurationProperty{
+//   		Expiration: &ExpirationProperty{
+//   			Days: jsii.Number(123),
+//   		},
+//   		Transitions: &[]interface{}{
+//   			&TransitionsProperty{
+//   				Days: jsii.Number(123),
+//   				StorageClass: jsii.String("storageClass"),
+//   			},
+//   		},
+//   	},
+//   	MetaStoreManagerRoleArn: jsii.String("metaStoreManagerRoleArn"),
+//   	ReplicationConfiguration: &ReplicationConfigurationProperty{
+//   		Regions: &[]*string{
+//   			jsii.String("regions"),
+//   		},
+//   		RoleArn: jsii.String("roleArn"),
+//   	},
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-securitylake-datalake.html
 //

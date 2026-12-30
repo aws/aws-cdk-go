@@ -12,10 +12,11 @@ package awsrds
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_rds as rds } from '@aws-cdk/cfn-property-mixins';
-//   const readEndpointProperty: rds.CfnDBClusterPropsMixin.ReadEndpointProperty = {
-//     address: 'address',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   readEndpointProperty := &ReadEndpointProperty{
+//   	Address: jsii.String("address"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-rds-dbcluster-readendpoint.html
 //

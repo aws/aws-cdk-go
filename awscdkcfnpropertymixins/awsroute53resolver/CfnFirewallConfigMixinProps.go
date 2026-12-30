@@ -6,11 +6,12 @@ package awsroute53resolver
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_route53resolver as route53resolver } from '@aws-cdk/cfn-property-mixins';
-//   const cfnFirewallConfigMixinProps: route53resolver.CfnFirewallConfigMixinProps = {
-//     firewallFailOpen: 'firewallFailOpen',
-//     resourceId: 'resourceId',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnFirewallConfigMixinProps := &CfnFirewallConfigMixinProps{
+//   	FirewallFailOpen: jsii.String("firewallFailOpen"),
+//   	ResourceId: jsii.String("resourceId"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-route53resolver-firewallconfig.html
 //

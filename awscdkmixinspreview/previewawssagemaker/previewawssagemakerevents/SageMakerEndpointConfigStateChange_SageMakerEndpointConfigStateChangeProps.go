@@ -9,28 +9,59 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as sagemaker_events } from '@aws-cdk/mixins-preview/aws-sagemaker';
-//   const sageMakerEndpointConfigStateChangeProps: sagemaker_events.SageMakerEndpointConfigStateChange.SageMakerEndpointConfigStateChangeProps = {
-//     creationTime: ['creationTime'],
-//     endpointConfigArn: ['endpointConfigArn'],
-//     endpointConfigName: ['endpointConfigName'],
-//     eventMetadata: {
-//       region: ['region'],
-//       resources: ['resources'],
-//       version: ['version'],
-//     },
-//     productionVariants: [{
-//       initialInstanceCount: ['initialInstanceCount'],
-//       initialVariantWeight: ['initialVariantWeight'],
-//       instanceType: ['instanceType'],
-//       modelName: ['modelName'],
-//       variantName: ['variantName'],
-//     }],
-//     tags: [{
-//       key: ['key'],
-//       value: ['value'],
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   sageMakerEndpointConfigStateChangeProps := &SageMakerEndpointConfigStateChangeProps{
+//   	CreationTime: &[]*string{
+//   		jsii.String("creationTime"),
+//   	},
+//   	EndpointConfigArn: &[]*string{
+//   		jsii.String("endpointConfigArn"),
+//   	},
+//   	EndpointConfigName: &[]*string{
+//   		jsii.String("endpointConfigName"),
+//   	},
+//   	EventMetadata: &AWSEventMetadataProps{
+//   		Region: &[]*string{
+//   			jsii.String("region"),
+//   		},
+//   		Resources: &[]*string{
+//   			jsii.String("resources"),
+//   		},
+//   		Version: &[]*string{
+//   			jsii.String("version"),
+//   		},
+//   	},
+//   	ProductionVariants: &[]SageMakerEndpointConfigStateChangeItem{
+//   		&SageMakerEndpointConfigStateChangeItem{
+//   			InitialInstanceCount: &[]*string{
+//   				jsii.String("initialInstanceCount"),
+//   			},
+//   			InitialVariantWeight: &[]*string{
+//   				jsii.String("initialVariantWeight"),
+//   			},
+//   			InstanceType: &[]*string{
+//   				jsii.String("instanceType"),
+//   			},
+//   			ModelName: &[]*string{
+//   				jsii.String("modelName"),
+//   			},
+//   			VariantName: &[]*string{
+//   				jsii.String("variantName"),
+//   			},
+//   		},
+//   	},
+//   	Tags: &[]Tags{
+//   		&Tags{
+//   			Key: &[]*string{
+//   				jsii.String("key"),
+//   			},
+//   			Value: &[]*string{
+//   				jsii.String("value"),
+//   			},
+//   		},
+//   	},
+//   }
 //
 // Experimental.
 type SageMakerEndpointConfigStateChange_SageMakerEndpointConfigStateChangeProps struct {

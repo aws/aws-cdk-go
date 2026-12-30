@@ -8,11 +8,12 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
-//   const drainPolicyProperty: sagemaker.CfnClusterPropsMixin.DrainPolicyProperty = {
-//     drainTimeoutInSeconds: 123,
-//     onDrainTimeout: 'onDrainTimeout',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   drainPolicyProperty := &DrainPolicyProperty{
+//   	DrainTimeoutInSeconds: jsii.Number(123),
+//   	OnDrainTimeout: jsii.String("onDrainTimeout"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-cluster-drainpolicy.html
 //

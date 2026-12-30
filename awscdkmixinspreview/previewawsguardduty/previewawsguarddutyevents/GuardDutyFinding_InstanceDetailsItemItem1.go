@@ -6,11 +6,16 @@ package previewawsguarddutyevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as guardduty_events } from '@aws-cdk/mixins-preview/aws-guardduty';
-//   const instanceDetailsItemItem1: guardduty_events.GuardDutyFinding.InstanceDetailsItemItem1 = {
-//     groupId: ['groupId'],
-//     groupName: ['groupName'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   instanceDetailsItemItem1 := &InstanceDetailsItemItem1{
+//   	GroupId: &[]*string{
+//   		jsii.String("groupId"),
+//   	},
+//   	GroupName: &[]*string{
+//   		jsii.String("groupName"),
+//   	},
+//   }
 //
 // Experimental.
 type GuardDutyFinding_InstanceDetailsItemItem1 struct {

@@ -15,24 +15,27 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_securityagent as securityagent } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnApplicationPropsMixin = new securityagent.CfnApplicationPropsMixin({
-//     defaultKmsKeyId: 'defaultKmsKeyId',
-//     idCConfiguration: {
-//       idCApplicationArn: 'idCApplicationArn',
-//       idCInstanceArn: 'idCInstanceArn',
-//     },
-//     roleArn: 'roleArn',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnApplicationPropsMixin := awscdkcfnpropertymixins.Aws_securityagent.NewCfnApplicationPropsMixin(&CfnApplicationMixinProps{
+//   	DefaultKmsKeyId: jsii.String("defaultKmsKeyId"),
+//   	IdCConfiguration: &IdCConfigurationProperty{
+//   		IdCApplicationArn: jsii.String("idCApplicationArn"),
+//   		IdCInstanceArn: jsii.String("idCInstanceArn"),
+//   	},
+//   	RoleArn: jsii.String("roleArn"),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-securityagent-application.html
 //

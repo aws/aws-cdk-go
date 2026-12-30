@@ -4,22 +4,25 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
-//   const geospatialCategoricalColorProperty: quicksight.CfnTemplatePropsMixin.GeospatialCategoricalColorProperty = {
-//     categoryDataColors: [{
-//       color: 'color',
-//       dataValue: 'dataValue',
-//     }],
-//     defaultOpacity: 123,
-//     nullDataSettings: {
-//       symbolStyle: {
-//         fillColor: 'fillColor',
-//         strokeColor: 'strokeColor',
-//         strokeWidth: 123,
-//       },
-//     },
-//     nullDataVisibility: 'nullDataVisibility',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   geospatialCategoricalColorProperty := &GeospatialCategoricalColorProperty{
+//   	CategoryDataColors: &[]interface{}{
+//   		&GeospatialCategoricalDataColorProperty{
+//   			Color: jsii.String("color"),
+//   			DataValue: jsii.String("dataValue"),
+//   		},
+//   	},
+//   	DefaultOpacity: jsii.Number(123),
+//   	NullDataSettings: &GeospatialNullDataSettingsProperty{
+//   		SymbolStyle: &GeospatialNullSymbolStyleProperty{
+//   			FillColor: jsii.String("fillColor"),
+//   			StrokeColor: jsii.String("strokeColor"),
+//   			StrokeWidth: jsii.Number(123),
+//   		},
+//   	},
+//   	NullDataVisibility: jsii.String("nullDataVisibility"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-template-geospatialcategoricalcolor.html
 //

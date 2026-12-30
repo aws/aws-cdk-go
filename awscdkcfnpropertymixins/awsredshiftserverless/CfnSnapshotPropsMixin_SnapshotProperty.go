@@ -6,19 +6,20 @@ package awsredshiftserverless
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_redshiftserverless as redshiftserverless } from '@aws-cdk/cfn-property-mixins';
-//   const snapshotProperty: redshiftserverless.CfnSnapshotPropsMixin.SnapshotProperty = {
-//     adminUsername: 'adminUsername',
-//     kmsKeyId: 'kmsKeyId',
-//     namespaceArn: 'namespaceArn',
-//     namespaceName: 'namespaceName',
-//     ownerAccount: 'ownerAccount',
-//     retentionPeriod: 123,
-//     snapshotArn: 'snapshotArn',
-//     snapshotCreateTime: 'snapshotCreateTime',
-//     snapshotName: 'snapshotName',
-//     status: 'status',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   snapshotProperty := &SnapshotProperty{
+//   	AdminUsername: jsii.String("adminUsername"),
+//   	KmsKeyId: jsii.String("kmsKeyId"),
+//   	NamespaceArn: jsii.String("namespaceArn"),
+//   	NamespaceName: jsii.String("namespaceName"),
+//   	OwnerAccount: jsii.String("ownerAccount"),
+//   	RetentionPeriod: jsii.Number(123),
+//   	SnapshotArn: jsii.String("snapshotArn"),
+//   	SnapshotCreateTime: jsii.String("snapshotCreateTime"),
+//   	SnapshotName: jsii.String("snapshotName"),
+//   	Status: jsii.String("status"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-redshiftserverless-snapshot-snapshot.html
 //

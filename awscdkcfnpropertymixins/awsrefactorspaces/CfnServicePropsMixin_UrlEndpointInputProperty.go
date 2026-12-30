@@ -6,11 +6,12 @@ package awsrefactorspaces
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_refactorspaces as refactorspaces } from '@aws-cdk/cfn-property-mixins';
-//   const urlEndpointInputProperty: refactorspaces.CfnServicePropsMixin.UrlEndpointInputProperty = {
-//     healthUrl: 'healthUrl',
-//     url: 'url',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   urlEndpointInputProperty := &UrlEndpointInputProperty{
+//   	HealthUrl: jsii.String("healthUrl"),
+//   	Url: jsii.String("url"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-refactorspaces-service-urlendpointinput.html
 //

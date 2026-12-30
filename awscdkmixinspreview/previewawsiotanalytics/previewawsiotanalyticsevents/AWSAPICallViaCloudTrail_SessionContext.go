@@ -6,26 +6,43 @@ package previewawsiotanalyticsevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as iotanalytics_events } from '@aws-cdk/mixins-preview/aws-iotanalytics';
-//   const sessionContext: iotanalytics_events.AWSAPICallViaCloudTrail.SessionContext = {
-//     attributes: {
-//       creationDate: ['creationDate'],
-//       mfaAuthenticated: ['mfaAuthenticated'],
-//     },
-//     sessionIssuer: {
-//       accountId: ['accountId'],
-//       arn: ['arn'],
-//       principalId: ['principalId'],
-//       type: ['type'],
-//       userName: ['userName'],
-//     },
-//     webIdFederationData: {
-//       attributes: {
-//         attributesKey: 'attributes',
-//       },
-//       federatedProvider: ['federatedProvider'],
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   sessionContext := &SessionContext{
+//   	Attributes: &Attributes{
+//   		CreationDate: &[]*string{
+//   			jsii.String("creationDate"),
+//   		},
+//   		MfaAuthenticated: &[]*string{
+//   			jsii.String("mfaAuthenticated"),
+//   		},
+//   	},
+//   	SessionIssuer: &SessionIssuer{
+//   		AccountId: &[]*string{
+//   			jsii.String("accountId"),
+//   		},
+//   		Arn: &[]*string{
+//   			jsii.String("arn"),
+//   		},
+//   		PrincipalId: &[]*string{
+//   			jsii.String("principalId"),
+//   		},
+//   		Type: &[]*string{
+//   			jsii.String("type"),
+//   		},
+//   		UserName: &[]*string{
+//   			jsii.String("userName"),
+//   		},
+//   	},
+//   	WebIdFederationData: &WebIdFederationData{
+//   		Attributes: map[string]*string{
+//   			"attributesKey": jsii.String("attributes"),
+//   		},
+//   		FederatedProvider: &[]*string{
+//   			jsii.String("federatedProvider"),
+//   		},
+//   	},
+//   }
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_SessionContext struct {

@@ -9,20 +9,23 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_route53globalresolver as route53globalresolver } from '@aws-cdk/cfn-property-mixins';
-//   const cfnDnsViewMixinProps: route53globalresolver.CfnDnsViewMixinProps = {
-//     clientToken: 'clientToken',
-//     description: 'description',
-//     dnssecValidation: 'dnssecValidation',
-//     ednsClientSubnet: 'ednsClientSubnet',
-//     firewallRulesFailOpen: 'firewallRulesFailOpen',
-//     globalResolverId: 'globalResolverId',
-//     name: 'name',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnDnsViewMixinProps := &CfnDnsViewMixinProps{
+//   	ClientToken: jsii.String("clientToken"),
+//   	Description: jsii.String("description"),
+//   	DnssecValidation: jsii.String("dnssecValidation"),
+//   	EdnsClientSubnet: jsii.String("ednsClientSubnet"),
+//   	FirewallRulesFailOpen: jsii.String("firewallRulesFailOpen"),
+//   	GlobalResolverId: jsii.String("globalResolverId"),
+//   	Name: jsii.String("name"),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-route53globalresolver-dnsview.html
 //

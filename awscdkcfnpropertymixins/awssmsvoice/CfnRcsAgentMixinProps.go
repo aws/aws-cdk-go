@@ -9,23 +9,28 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_smsvoice as smsvoice } from '@aws-cdk/cfn-property-mixins';
-//   const cfnRcsAgentMixinProps: smsvoice.CfnRcsAgentMixinProps = {
-//     deletionProtectionEnabled: false,
-//     optOutListName: 'optOutListName',
-//     selfManagedOptOutsEnabled: false,
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//     twoWayChannelArn: 'twoWayChannelArn',
-//     twoWayChannelRole: 'twoWayChannelRole',
-//     twoWayEnabled: false,
-//     twoWayMediaS3BucketName: 'twoWayMediaS3BucketName',
-//     twoWayMediaS3KeyPrefix: 'twoWayMediaS3KeyPrefix',
-//     twoWayMediaS3Role: 'twoWayMediaS3Role',
-//     twoWayRcsEventsEnabled: ['twoWayRcsEventsEnabled'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnRcsAgentMixinProps := &CfnRcsAgentMixinProps{
+//   	DeletionProtectionEnabled: jsii.Boolean(false),
+//   	OptOutListName: jsii.String("optOutListName"),
+//   	SelfManagedOptOutsEnabled: jsii.Boolean(false),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	TwoWayChannelArn: jsii.String("twoWayChannelArn"),
+//   	TwoWayChannelRole: jsii.String("twoWayChannelRole"),
+//   	TwoWayEnabled: jsii.Boolean(false),
+//   	TwoWayMediaS3BucketName: jsii.String("twoWayMediaS3BucketName"),
+//   	TwoWayMediaS3KeyPrefix: jsii.String("twoWayMediaS3KeyPrefix"),
+//   	TwoWayMediaS3Role: jsii.String("twoWayMediaS3Role"),
+//   	TwoWayRcsEventsEnabled: &[]*string{
+//   		jsii.String("twoWayRcsEventsEnabled"),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-smsvoice-rcsagent.html
 //

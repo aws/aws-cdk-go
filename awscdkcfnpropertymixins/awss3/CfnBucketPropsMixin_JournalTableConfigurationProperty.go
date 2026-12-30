@@ -6,19 +6,20 @@ package awss3
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_s3 as s3 } from '@aws-cdk/cfn-property-mixins';
-//   const journalTableConfigurationProperty: s3.CfnBucketPropsMixin.JournalTableConfigurationProperty = {
-//     encryptionConfiguration: {
-//       kmsKeyArn: 'kmsKeyArn',
-//       sseAlgorithm: 'sseAlgorithm',
-//     },
-//     recordExpiration: {
-//       days: 123,
-//       expiration: 'expiration',
-//     },
-//     tableArn: 'tableArn',
-//     tableName: 'tableName',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   journalTableConfigurationProperty := &JournalTableConfigurationProperty{
+//   	EncryptionConfiguration: &MetadataTableEncryptionConfigurationProperty{
+//   		KmsKeyArn: jsii.String("kmsKeyArn"),
+//   		SseAlgorithm: jsii.String("sseAlgorithm"),
+//   	},
+//   	RecordExpiration: &RecordExpirationProperty{
+//   		Days: jsii.Number(123),
+//   		Expiration: jsii.String("expiration"),
+//   	},
+//   	TableArn: jsii.String("tableArn"),
+//   	TableName: jsii.String("tableName"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-s3-bucket-journaltableconfiguration.html
 //

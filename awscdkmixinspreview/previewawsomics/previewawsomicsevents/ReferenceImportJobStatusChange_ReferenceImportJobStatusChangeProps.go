@@ -9,19 +9,36 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as omics_events } from '@aws-cdk/mixins-preview/aws-omics';
-//   const referenceImportJobStatusChangeProps: omics_events.ReferenceImportJobStatusChange.ReferenceImportJobStatusChangeProps = {
-//     eventMetadata: {
-//       region: ['region'],
-//       resources: ['resources'],
-//       version: ['version'],
-//     },
-//     id: ['id'],
-//     omicsVersion: ['omicsVersion'],
-//     referenceStoreId: ['referenceStoreId'],
-//     status: ['status'],
-//     statusMessage: ['statusMessage'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   referenceImportJobStatusChangeProps := &ReferenceImportJobStatusChangeProps{
+//   	EventMetadata: &AWSEventMetadataProps{
+//   		Region: &[]*string{
+//   			jsii.String("region"),
+//   		},
+//   		Resources: &[]*string{
+//   			jsii.String("resources"),
+//   		},
+//   		Version: &[]*string{
+//   			jsii.String("version"),
+//   		},
+//   	},
+//   	Id: &[]*string{
+//   		jsii.String("id"),
+//   	},
+//   	OmicsVersion: &[]*string{
+//   		jsii.String("omicsVersion"),
+//   	},
+//   	ReferenceStoreId: &[]*string{
+//   		jsii.String("referenceStoreId"),
+//   	},
+//   	Status: &[]*string{
+//   		jsii.String("status"),
+//   	},
+//   	StatusMessage: &[]*string{
+//   		jsii.String("statusMessage"),
+//   	},
+//   }
 //
 // Experimental.
 type ReferenceImportJobStatusChange_ReferenceImportJobStatusChangeProps struct {

@@ -9,19 +9,22 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
-//   const cfnCodeRepositoryMixinProps: sagemaker.CfnCodeRepositoryMixinProps = {
-//     codeRepositoryName: 'codeRepositoryName',
-//     gitConfig: {
-//       branch: 'branch',
-//       repositoryUrl: 'repositoryUrl',
-//       secretArn: 'secretArn',
-//     },
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnCodeRepositoryMixinProps := &CfnCodeRepositoryMixinProps{
+//   	CodeRepositoryName: jsii.String("codeRepositoryName"),
+//   	GitConfig: &GitConfigProperty{
+//   		Branch: jsii.String("branch"),
+//   		RepositoryUrl: jsii.String("repositoryUrl"),
+//   		SecretArn: jsii.String("secretArn"),
+//   	},
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-sagemaker-coderepository.html
 //

@@ -6,15 +6,28 @@ package previewawscodebuildevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as codebuild_events } from '@aws-cdk/mixins-preview/aws-codebuild';
-//   const buildPhase: codebuild_events.AWSAPICallViaCloudTrail.BuildPhase = {
-//     durationInSeconds: ['durationInSeconds'],
-//     endTime: ['endTime'],
-//     phaseContext: ['phaseContext'],
-//     phaseStatus: ['phaseStatus'],
-//     phaseType: ['phaseType'],
-//     startTime: ['startTime'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   buildPhase := &BuildPhase{
+//   	DurationInSeconds: &[]*string{
+//   		jsii.String("durationInSeconds"),
+//   	},
+//   	EndTime: &[]*string{
+//   		jsii.String("endTime"),
+//   	},
+//   	PhaseContext: &[]*string{
+//   		jsii.String("phaseContext"),
+//   	},
+//   	PhaseStatus: &[]*string{
+//   		jsii.String("phaseStatus"),
+//   	},
+//   	PhaseType: &[]*string{
+//   		jsii.String("phaseType"),
+//   	},
+//   	StartTime: &[]*string{
+//   		jsii.String("startTime"),
+//   	},
+//   }
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_BuildPhase struct {

@@ -9,43 +9,48 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_servicecatalog as servicecatalog } from '@aws-cdk/cfn-property-mixins';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
-//   declare const info: any;
-//   const cfnCloudFormationProductMixinProps: servicecatalog.CfnCloudFormationProductMixinProps = {
-//     acceptLanguage: 'acceptLanguage',
-//     description: 'description',
-//     distributor: 'distributor',
-//     name: 'name',
-//     owner: 'owner',
-//     productType: 'productType',
-//     provisioningArtifactParameters: [{
-//       description: 'description',
-//       disableTemplateValidation: false,
-//       info: info,
-//       name: 'name',
-//       type: 'type',
-//     }],
-//     replaceProvisioningArtifacts: false,
-//     sourceConnection: {
-//       connectionParameters: {
-//         codeStar: {
-//           artifactPath: 'artifactPath',
-//           branch: 'branch',
-//           connectionArn: 'connectionArn',
-//           repository: 'repository',
-//         },
-//       },
-//       type: 'type',
-//     },
-//     supportDescription: 'supportDescription',
-//     supportEmail: 'supportEmail',
-//     supportUrl: 'supportUrl',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   };
+//   var info interface{}
+//
+//   cfnCloudFormationProductMixinProps := &CfnCloudFormationProductMixinProps{
+//   	AcceptLanguage: jsii.String("acceptLanguage"),
+//   	Description: jsii.String("description"),
+//   	Distributor: jsii.String("distributor"),
+//   	Name: jsii.String("name"),
+//   	Owner: jsii.String("owner"),
+//   	ProductType: jsii.String("productType"),
+//   	ProvisioningArtifactParameters: &[]interface{}{
+//   		&ProvisioningArtifactPropertiesProperty{
+//   			Description: jsii.String("description"),
+//   			DisableTemplateValidation: jsii.Boolean(false),
+//   			Info: info,
+//   			Name: jsii.String("name"),
+//   			Type: jsii.String("type"),
+//   		},
+//   	},
+//   	ReplaceProvisioningArtifacts: jsii.Boolean(false),
+//   	SourceConnection: &SourceConnectionProperty{
+//   		ConnectionParameters: &ConnectionParametersProperty{
+//   			CodeStar: &CodeStarParametersProperty{
+//   				ArtifactPath: jsii.String("artifactPath"),
+//   				Branch: jsii.String("branch"),
+//   				ConnectionArn: jsii.String("connectionArn"),
+//   				Repository: jsii.String("repository"),
+//   			},
+//   		},
+//   		Type: jsii.String("type"),
+//   	},
+//   	SupportDescription: jsii.String("supportDescription"),
+//   	SupportEmail: jsii.String("supportEmail"),
+//   	SupportUrl: jsii.String("supportUrl"),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-servicecatalog-cloudformationproduct.html
 //

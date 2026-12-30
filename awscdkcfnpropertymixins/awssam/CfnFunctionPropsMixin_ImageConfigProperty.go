@@ -4,12 +4,17 @@ package awssam
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sam as sam } from '@aws-cdk/cfn-property-mixins';
-//   const imageConfigProperty: sam.CfnFunctionPropsMixin.ImageConfigProperty = {
-//     command: ['command'],
-//     entryPoint: ['entryPoint'],
-//     workingDirectory: 'workingDirectory',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   imageConfigProperty := &ImageConfigProperty{
+//   	Command: &[]*string{
+//   		jsii.String("command"),
+//   	},
+//   	EntryPoint: &[]*string{
+//   		jsii.String("entryPoint"),
+//   	},
+//   	WorkingDirectory: jsii.String("workingDirectory"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-serverless-function-imageconfig.html
 //

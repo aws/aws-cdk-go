@@ -6,11 +6,12 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
-//   const capacityReservationConfigProperty: sagemaker.CfnEndpointConfigPropsMixin.CapacityReservationConfigProperty = {
-//     capacityReservationPreference: 'capacityReservationPreference',
-//     mlReservationArn: 'mlReservationArn',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   capacityReservationConfigProperty := &CapacityReservationConfigProperty{
+//   	CapacityReservationPreference: jsii.String("capacityReservationPreference"),
+//   	MlReservationArn: jsii.String("mlReservationArn"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-endpointconfig-capacityreservationconfig.html
 //

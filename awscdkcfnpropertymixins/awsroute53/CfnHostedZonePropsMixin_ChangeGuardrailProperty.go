@@ -8,11 +8,12 @@ package awsroute53
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_route53 as route53 } from '@aws-cdk/cfn-property-mixins';
-//   const changeGuardrailProperty: route53.CfnHostedZonePropsMixin.ChangeGuardrailProperty = {
-//     name: 'name',
-//     status: 'status',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   changeGuardrailProperty := &ChangeGuardrailProperty{
+//   	Name: jsii.String("name"),
+//   	Status: jsii.String("status"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-route53-hostedzone-changeguardrail.html
 //

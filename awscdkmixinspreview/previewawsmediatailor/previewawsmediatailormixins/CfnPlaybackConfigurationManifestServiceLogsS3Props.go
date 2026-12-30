@@ -7,15 +7,18 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { mixins as mediatailor_mixins } from '@aws-cdk/mixins-preview/aws-mediatailor';
-//   import { aws_kms as interfaces_kms } from 'aws-cdk-lib/interfaces';
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//   import "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const keyRef: interfaces_kms.IKeyRef;
-//   const cfnPlaybackConfigurationManifestServiceLogsS3Props: mediatailor_mixins.CfnPlaybackConfigurationManifestServiceLogsS3Props = {
-//     encryptionKey: keyRef,
-//     outputFormat: mediatailor_mixins.CfnPlaybackConfigurationManifestServiceLogsOutputFormat.S3.PLAIN,
-//     recordFields: [mediatailor_mixins.CfnPlaybackConfigurationManifestServiceLogsRecordFields.TIMESTAMP],
-//   };
+//   var keyRef IKeyRef
+//
+//   cfnPlaybackConfigurationManifestServiceLogsS3Props := &CfnPlaybackConfigurationManifestServiceLogsS3Props{
+//   	EncryptionKey: keyRef,
+//   	OutputFormat: awscdkmixinspreview.Mixins.CfnPlaybackConfigurationManifestServiceLogsOutputFormat.S3_PLAIN,
+//   	RecordFields: &[]CfnPlaybackConfigurationManifestServiceLogsRecordFields{
+//   		awscdkmixinspreview.*Mixins.CfnPlaybackConfigurationManifestServiceLogsRecordFields_TIMESTAMP,
+//   	},
+//   }
 //
 // Experimental.
 type CfnPlaybackConfigurationManifestServiceLogsS3Props struct {

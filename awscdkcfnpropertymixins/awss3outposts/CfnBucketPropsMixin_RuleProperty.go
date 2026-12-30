@@ -6,19 +6,20 @@ package awss3outposts
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_s3outposts as s3outposts } from '@aws-cdk/cfn-property-mixins';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
-//   declare const filter: any;
-//   const ruleProperty: s3outposts.CfnBucketPropsMixin.RuleProperty = {
-//     abortIncompleteMultipartUpload: {
-//       daysAfterInitiation: 123,
-//     },
-//     expirationDate: 'expirationDate',
-//     expirationInDays: 123,
-//     filter: filter,
-//     id: 'id',
-//     status: 'status',
-//   };
+//   var filter interface{}
+//
+//   ruleProperty := &RuleProperty{
+//   	AbortIncompleteMultipartUpload: &AbortIncompleteMultipartUploadProperty{
+//   		DaysAfterInitiation: jsii.Number(123),
+//   	},
+//   	ExpirationDate: jsii.String("expirationDate"),
+//   	ExpirationInDays: jsii.Number(123),
+//   	Filter: filter,
+//   	Id: jsii.String("id"),
+//   	Status: jsii.String("status"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-s3outposts-bucket-rule.html
 //

@@ -9,45 +9,62 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
-//   const cfnAppImageConfigMixinProps: sagemaker.CfnAppImageConfigMixinProps = {
-//     appImageConfigName: 'appImageConfigName',
-//     codeEditorAppImageConfig: {
-//       containerConfig: {
-//         containerArguments: ['containerArguments'],
-//         containerEntrypoint: ['containerEntrypoint'],
-//         containerEnvironmentVariables: [{
-//           key: 'key',
-//           value: 'value',
-//         }],
-//       },
-//     },
-//     jupyterLabAppImageConfig: {
-//       containerConfig: {
-//         containerArguments: ['containerArguments'],
-//         containerEntrypoint: ['containerEntrypoint'],
-//         containerEnvironmentVariables: [{
-//           key: 'key',
-//           value: 'value',
-//         }],
-//       },
-//     },
-//     kernelGatewayImageConfig: {
-//       fileSystemConfig: {
-//         defaultGid: 123,
-//         defaultUid: 123,
-//         mountPath: 'mountPath',
-//       },
-//       kernelSpecs: [{
-//         displayName: 'displayName',
-//         name: 'name',
-//       }],
-//     },
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnAppImageConfigMixinProps := &CfnAppImageConfigMixinProps{
+//   	AppImageConfigName: jsii.String("appImageConfigName"),
+//   	CodeEditorAppImageConfig: &CodeEditorAppImageConfigProperty{
+//   		ContainerConfig: &ContainerConfigProperty{
+//   			ContainerArguments: &[]*string{
+//   				jsii.String("containerArguments"),
+//   			},
+//   			ContainerEntrypoint: &[]*string{
+//   				jsii.String("containerEntrypoint"),
+//   			},
+//   			ContainerEnvironmentVariables: &[]interface{}{
+//   				&CustomImageContainerEnvironmentVariableProperty{
+//   					Key: jsii.String("key"),
+//   					Value: jsii.String("value"),
+//   				},
+//   			},
+//   		},
+//   	},
+//   	JupyterLabAppImageConfig: &JupyterLabAppImageConfigProperty{
+//   		ContainerConfig: &ContainerConfigProperty{
+//   			ContainerArguments: &[]*string{
+//   				jsii.String("containerArguments"),
+//   			},
+//   			ContainerEntrypoint: &[]*string{
+//   				jsii.String("containerEntrypoint"),
+//   			},
+//   			ContainerEnvironmentVariables: &[]interface{}{
+//   				&CustomImageContainerEnvironmentVariableProperty{
+//   					Key: jsii.String("key"),
+//   					Value: jsii.String("value"),
+//   				},
+//   			},
+//   		},
+//   	},
+//   	KernelGatewayImageConfig: &KernelGatewayImageConfigProperty{
+//   		FileSystemConfig: &FileSystemConfigProperty{
+//   			DefaultGid: jsii.Number(123),
+//   			DefaultUid: jsii.Number(123),
+//   			MountPath: jsii.String("mountPath"),
+//   		},
+//   		KernelSpecs: &[]interface{}{
+//   			&KernelSpecProperty{
+//   				DisplayName: jsii.String("displayName"),
+//   				Name: jsii.String("name"),
+//   			},
+//   		},
+//   	},
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-sagemaker-appimageconfig.html
 //

@@ -4,25 +4,28 @@ package awssam
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sam as sam } from '@aws-cdk/cfn-property-mixins';
-//   const httpApiEventProperty: sam.CfnFunctionPropsMixin.HttpApiEventProperty = {
-//     apiId: 'apiId',
-//     auth: {
-//       authorizationScopes: ['authorizationScopes'],
-//       authorizer: 'authorizer',
-//     },
-//     method: 'method',
-//     path: 'path',
-//     payloadFormatVersion: 'payloadFormatVersion',
-//     routeSettings: {
-//       dataTraceEnabled: false,
-//       detailedMetricsEnabled: false,
-//       loggingLevel: 'loggingLevel',
-//       throttlingBurstLimit: 123,
-//       throttlingRateLimit: 123,
-//     },
-//     timeoutInMillis: 123,
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   httpApiEventProperty := &HttpApiEventProperty{
+//   	ApiId: jsii.String("apiId"),
+//   	Auth: &HttpApiFunctionAuthProperty{
+//   		AuthorizationScopes: &[]*string{
+//   			jsii.String("authorizationScopes"),
+//   		},
+//   		Authorizer: jsii.String("authorizer"),
+//   	},
+//   	Method: jsii.String("method"),
+//   	Path: jsii.String("path"),
+//   	PayloadFormatVersion: jsii.String("payloadFormatVersion"),
+//   	RouteSettings: &RouteSettingsProperty{
+//   		DataTraceEnabled: jsii.Boolean(false),
+//   		DetailedMetricsEnabled: jsii.Boolean(false),
+//   		LoggingLevel: jsii.String("loggingLevel"),
+//   		ThrottlingBurstLimit: jsii.Number(123),
+//   		ThrottlingRateLimit: jsii.Number(123),
+//   	},
+//   	TimeoutInMillis: jsii.Number(123),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-serverless-function-httpapievent.html
 //

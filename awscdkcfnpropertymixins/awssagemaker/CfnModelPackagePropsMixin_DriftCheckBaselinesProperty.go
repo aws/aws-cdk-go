@@ -6,62 +6,63 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
-//   const driftCheckBaselinesProperty: sagemaker.CfnModelPackagePropsMixin.DriftCheckBaselinesProperty = {
-//     bias: {
-//       configFile: {
-//         contentDigest: 'contentDigest',
-//         contentType: 'contentType',
-//         s3Uri: 's3Uri',
-//       },
-//       postTrainingConstraints: {
-//         contentDigest: 'contentDigest',
-//         contentType: 'contentType',
-//         s3Uri: 's3Uri',
-//       },
-//       preTrainingConstraints: {
-//         contentDigest: 'contentDigest',
-//         contentType: 'contentType',
-//         s3Uri: 's3Uri',
-//       },
-//     },
-//     explainability: {
-//       configFile: {
-//         contentDigest: 'contentDigest',
-//         contentType: 'contentType',
-//         s3Uri: 's3Uri',
-//       },
-//       constraints: {
-//         contentDigest: 'contentDigest',
-//         contentType: 'contentType',
-//         s3Uri: 's3Uri',
-//       },
-//     },
-//     modelDataQuality: {
-//       constraints: {
-//         contentDigest: 'contentDigest',
-//         contentType: 'contentType',
-//         s3Uri: 's3Uri',
-//       },
-//       statistics: {
-//         contentDigest: 'contentDigest',
-//         contentType: 'contentType',
-//         s3Uri: 's3Uri',
-//       },
-//     },
-//     modelQuality: {
-//       constraints: {
-//         contentDigest: 'contentDigest',
-//         contentType: 'contentType',
-//         s3Uri: 's3Uri',
-//       },
-//       statistics: {
-//         contentDigest: 'contentDigest',
-//         contentType: 'contentType',
-//         s3Uri: 's3Uri',
-//       },
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   driftCheckBaselinesProperty := &DriftCheckBaselinesProperty{
+//   	Bias: &DriftCheckBiasProperty{
+//   		ConfigFile: &FileSourceProperty{
+//   			ContentDigest: jsii.String("contentDigest"),
+//   			ContentType: jsii.String("contentType"),
+//   			S3Uri: jsii.String("s3Uri"),
+//   		},
+//   		PostTrainingConstraints: &MetricsSourceProperty{
+//   			ContentDigest: jsii.String("contentDigest"),
+//   			ContentType: jsii.String("contentType"),
+//   			S3Uri: jsii.String("s3Uri"),
+//   		},
+//   		PreTrainingConstraints: &MetricsSourceProperty{
+//   			ContentDigest: jsii.String("contentDigest"),
+//   			ContentType: jsii.String("contentType"),
+//   			S3Uri: jsii.String("s3Uri"),
+//   		},
+//   	},
+//   	Explainability: &DriftCheckExplainabilityProperty{
+//   		ConfigFile: &FileSourceProperty{
+//   			ContentDigest: jsii.String("contentDigest"),
+//   			ContentType: jsii.String("contentType"),
+//   			S3Uri: jsii.String("s3Uri"),
+//   		},
+//   		Constraints: &MetricsSourceProperty{
+//   			ContentDigest: jsii.String("contentDigest"),
+//   			ContentType: jsii.String("contentType"),
+//   			S3Uri: jsii.String("s3Uri"),
+//   		},
+//   	},
+//   	ModelDataQuality: &DriftCheckModelDataQualityProperty{
+//   		Constraints: &MetricsSourceProperty{
+//   			ContentDigest: jsii.String("contentDigest"),
+//   			ContentType: jsii.String("contentType"),
+//   			S3Uri: jsii.String("s3Uri"),
+//   		},
+//   		Statistics: &MetricsSourceProperty{
+//   			ContentDigest: jsii.String("contentDigest"),
+//   			ContentType: jsii.String("contentType"),
+//   			S3Uri: jsii.String("s3Uri"),
+//   		},
+//   	},
+//   	ModelQuality: &DriftCheckModelQualityProperty{
+//   		Constraints: &MetricsSourceProperty{
+//   			ContentDigest: jsii.String("contentDigest"),
+//   			ContentType: jsii.String("contentType"),
+//   			S3Uri: jsii.String("s3Uri"),
+//   		},
+//   		Statistics: &MetricsSourceProperty{
+//   			ContentDigest: jsii.String("contentDigest"),
+//   			ContentType: jsii.String("contentType"),
+//   			S3Uri: jsii.String("s3Uri"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-modelpackage-driftcheckbaselines.html
 //

@@ -6,42 +6,57 @@ package awssecurityhub
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_securityhub as securityhub } from '@aws-cdk/cfn-property-mixins';
-//   const cfnConfigurationPolicyMixinProps: securityhub.CfnConfigurationPolicyMixinProps = {
-//     configurationPolicy: {
-//       securityHub: {
-//         enabledStandardIdentifiers: ['enabledStandardIdentifiers'],
-//         securityControlsConfiguration: {
-//           disabledSecurityControlIdentifiers: ['disabledSecurityControlIdentifiers'],
-//           enabledSecurityControlIdentifiers: ['enabledSecurityControlIdentifiers'],
-//           securityControlCustomParameters: [{
-//             parameters: {
-//               parametersKey: {
-//                 value: {
-//                   boolean: false,
-//                   double: 123,
-//                   enum: 'enum',
-//                   enumList: ['enumList'],
-//                   integer: 123,
-//                   integerList: [123],
-//                   string: 'string',
-//                   stringList: ['stringList'],
-//                 },
-//                 valueType: 'valueType',
-//               },
-//             },
-//             securityControlId: 'securityControlId',
-//           }],
-//         },
-//         serviceEnabled: false,
-//       },
-//     },
-//     description: 'description',
-//     name: 'name',
-//     tags: {
-//       tagsKey: 'tags',
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnConfigurationPolicyMixinProps := &CfnConfigurationPolicyMixinProps{
+//   	ConfigurationPolicy: &PolicyProperty{
+//   		SecurityHub: &SecurityHubPolicyProperty{
+//   			EnabledStandardIdentifiers: &[]*string{
+//   				jsii.String("enabledStandardIdentifiers"),
+//   			},
+//   			SecurityControlsConfiguration: &SecurityControlsConfigurationProperty{
+//   				DisabledSecurityControlIdentifiers: &[]*string{
+//   					jsii.String("disabledSecurityControlIdentifiers"),
+//   				},
+//   				EnabledSecurityControlIdentifiers: &[]*string{
+//   					jsii.String("enabledSecurityControlIdentifiers"),
+//   				},
+//   				SecurityControlCustomParameters: &[]interface{}{
+//   					&SecurityControlCustomParameterProperty{
+//   						Parameters: map[string]interface{}{
+//   							"parametersKey": &ParameterConfigurationProperty{
+//   								Value: &ParameterValueProperty{
+//   									Boolean: jsii.Boolean(false),
+//   									Double: jsii.Number(123),
+//   									Enum: jsii.String("enum"),
+//   									EnumList: &[]*string{
+//   										jsii.String("enumList"),
+//   									},
+//   									Integer: jsii.Number(123),
+//   									IntegerList: &[]interface{}{
+//   										jsii.Number(123),
+//   									},
+//   									String: jsii.String("string"),
+//   									StringList: &[]*string{
+//   										jsii.String("stringList"),
+//   									},
+//   								},
+//   								ValueType: jsii.String("valueType"),
+//   							},
+//   						},
+//   						SecurityControlId: jsii.String("securityControlId"),
+//   					},
+//   				},
+//   			},
+//   			ServiceEnabled: jsii.Boolean(false),
+//   		},
+//   	},
+//   	Description: jsii.String("description"),
+//   	Name: jsii.String("name"),
+//   	Tags: map[string]*string{
+//   		"tagsKey": jsii.String("tags"),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-securityhub-configurationpolicy.html
 //

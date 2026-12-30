@@ -9,38 +9,81 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as organizations_events } from '@aws-cdk/mixins-preview/aws-organizations';
-//   const aWSServiceEventViaCloudTrailProps: organizations_events.AWSServiceEventViaCloudTrail.AWSServiceEventViaCloudTrailProps = {
-//     awsRegion: ['awsRegion'],
-//     eventId: ['eventId'],
-//     eventMetadata: {
-//       region: ['region'],
-//       resources: ['resources'],
-//       version: ['version'],
-//     },
-//     eventName: ['eventName'],
-//     eventSource: ['eventSource'],
-//     eventTime: ['eventTime'],
-//     eventType: ['eventType'],
-//     eventVersion: ['eventVersion'],
-//     readOnly: ['readOnly'],
-//     serviceEventDetails: {
-//       createAccountStatus: {
-//         accountId: ['accountId'],
-//         accountName: ['accountName'],
-//         completedTimestamp: ['completedTimestamp'],
-//         id: ['id'],
-//         requestedTimestamp: ['requestedTimestamp'],
-//         state: ['state'],
-//       },
-//     },
-//     sourceIpAddress: ['sourceIpAddress'],
-//     userAgent: ['userAgent'],
-//     userIdentity: {
-//       accountId: ['accountId'],
-//       invokedBy: ['invokedBy'],
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   aWSServiceEventViaCloudTrailProps := &AWSServiceEventViaCloudTrailProps{
+//   	AwsRegion: &[]*string{
+//   		jsii.String("awsRegion"),
+//   	},
+//   	EventId: &[]*string{
+//   		jsii.String("eventId"),
+//   	},
+//   	EventMetadata: &AWSEventMetadataProps{
+//   		Region: &[]*string{
+//   			jsii.String("region"),
+//   		},
+//   		Resources: &[]*string{
+//   			jsii.String("resources"),
+//   		},
+//   		Version: &[]*string{
+//   			jsii.String("version"),
+//   		},
+//   	},
+//   	EventName: &[]*string{
+//   		jsii.String("eventName"),
+//   	},
+//   	EventSource: &[]*string{
+//   		jsii.String("eventSource"),
+//   	},
+//   	EventTime: &[]*string{
+//   		jsii.String("eventTime"),
+//   	},
+//   	EventType: &[]*string{
+//   		jsii.String("eventType"),
+//   	},
+//   	EventVersion: &[]*string{
+//   		jsii.String("eventVersion"),
+//   	},
+//   	ReadOnly: &[]*string{
+//   		jsii.String("readOnly"),
+//   	},
+//   	ServiceEventDetails: &ServiceEventDetails{
+//   		CreateAccountStatus: &CreateAccountStatus{
+//   			AccountId: &[]*string{
+//   				jsii.String("accountId"),
+//   			},
+//   			AccountName: &[]*string{
+//   				jsii.String("accountName"),
+//   			},
+//   			CompletedTimestamp: &[]*string{
+//   				jsii.String("completedTimestamp"),
+//   			},
+//   			Id: &[]*string{
+//   				jsii.String("id"),
+//   			},
+//   			RequestedTimestamp: &[]*string{
+//   				jsii.String("requestedTimestamp"),
+//   			},
+//   			State: &[]*string{
+//   				jsii.String("state"),
+//   			},
+//   		},
+//   	},
+//   	SourceIpAddress: &[]*string{
+//   		jsii.String("sourceIpAddress"),
+//   	},
+//   	UserAgent: &[]*string{
+//   		jsii.String("userAgent"),
+//   	},
+//   	UserIdentity: &UserIdentity{
+//   		AccountId: &[]*string{
+//   			jsii.String("accountId"),
+//   		},
+//   		InvokedBy: &[]*string{
+//   			jsii.String("invokedBy"),
+//   		},
+//   	},
+//   }
 //
 // Experimental.
 type AWSServiceEventViaCloudTrail_AWSServiceEventViaCloudTrailProps struct {

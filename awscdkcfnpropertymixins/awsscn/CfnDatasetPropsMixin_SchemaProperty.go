@@ -6,18 +6,23 @@ package awsscn
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_scn as scn } from '@aws-cdk/cfn-property-mixins';
-//   const schemaProperty: scn.CfnDatasetPropsMixin.SchemaProperty = {
-//     fields: [{
-//       isRequired: false,
-//       name: 'name',
-//       type: 'type',
-//     }],
-//     name: 'name',
-//     primaryKeys: [{
-//       name: 'name',
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   schemaProperty := &SchemaProperty{
+//   	Fields: &[]interface{}{
+//   		&DataLakeDatasetSchemaFieldProperty{
+//   			IsRequired: jsii.Boolean(false),
+//   			Name: jsii.String("name"),
+//   			Type: jsii.String("type"),
+//   		},
+//   	},
+//   	Name: jsii.String("name"),
+//   	PrimaryKeys: &[]interface{}{
+//   		&DataLakeDatasetPrimaryKeyFieldProperty{
+//   			Name: jsii.String("name"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-scn-dataset-schema.html
 //

@@ -8,93 +8,96 @@ package awsses
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_ses as ses } from '@aws-cdk/cfn-property-mixins';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
-//   declare const drop: any;
-//   const ruleActionProperty: ses.CfnMailManagerRuleSetPropsMixin.RuleActionProperty = {
-//     addHeader: {
-//       headerName: 'headerName',
-//       headerValue: 'headerValue',
-//     },
-//     archive: {
-//       actionFailurePolicy: 'actionFailurePolicy',
-//       targetArchive: 'targetArchive',
-//     },
-//     bounce: {
-//       actionFailurePolicy: 'actionFailurePolicy',
-//       diagnosticMessage: 'diagnosticMessage',
-//       message: 'message',
-//       roleArn: 'roleArn',
-//       sender: 'sender',
-//       smtpReplyCode: 'smtpReplyCode',
-//       statusCode: 'statusCode',
-//     },
-//     deliverToMailbox: {
-//       actionFailurePolicy: 'actionFailurePolicy',
-//       mailboxArn: 'mailboxArn',
-//       roleArn: 'roleArn',
-//     },
-//     deliverToQBusiness: {
-//       actionFailurePolicy: 'actionFailurePolicy',
-//       applicationId: 'applicationId',
-//       indexId: 'indexId',
-//       roleArn: 'roleArn',
-//     },
-//     drop: drop,
-//     invokeLambda: {
-//       actionFailurePolicy: 'actionFailurePolicy',
-//       functionArn: 'functionArn',
-//       invocationType: 'invocationType',
-//       retryTimeMinutes: 123,
-//       roleArn: 'roleArn',
-//     },
-//     publishToSns: {
-//       actionFailurePolicy: 'actionFailurePolicy',
-//       encoding: 'encoding',
-//       payloadType: 'payloadType',
-//       roleArn: 'roleArn',
-//       topicArn: 'topicArn',
-//     },
-//     relay: {
-//       actionFailurePolicy: 'actionFailurePolicy',
-//       mailFrom: 'mailFrom',
-//       relay: 'relay',
-//     },
-//     replaceRecipient: {
-//       replaceWith: ['replaceWith'],
-//     },
-//     reply: {
-//       actionFailurePolicy: 'actionFailurePolicy',
-//       configurationSetName: 'configurationSetName',
-//       engine: {
-//         agentCoreHarness: {
-//           agentHarnessArn: 'agentHarnessArn',
-//           harnessQualifier: 'harnessQualifier',
-//         },
-//         agentCoreRuntime: {
-//           agentRuntimeArn: 'agentRuntimeArn',
-//           runtimeQualifier: 'runtimeQualifier',
-//         },
-//         lambda: {
-//           functionArn: 'functionArn',
-//         },
-//       },
-//       fromEmailAddress: 'fromEmailAddress',
-//       retryTimeMinutes: 123,
-//       roleArn: 'roleArn',
-//     },
-//     send: {
-//       actionFailurePolicy: 'actionFailurePolicy',
-//       roleArn: 'roleArn',
-//     },
-//     writeToS3: {
-//       actionFailurePolicy: 'actionFailurePolicy',
-//       roleArn: 'roleArn',
-//       s3Bucket: 's3Bucket',
-//       s3Prefix: 's3Prefix',
-//       s3SseKmsKeyId: 's3SseKmsKeyId',
-//     },
-//   };
+//   var drop interface{}
+//
+//   ruleActionProperty := &RuleActionProperty{
+//   	AddHeader: &AddHeaderActionProperty{
+//   		HeaderName: jsii.String("headerName"),
+//   		HeaderValue: jsii.String("headerValue"),
+//   	},
+//   	Archive: &ArchiveActionProperty{
+//   		ActionFailurePolicy: jsii.String("actionFailurePolicy"),
+//   		TargetArchive: jsii.String("targetArchive"),
+//   	},
+//   	Bounce: &BounceActionProperty{
+//   		ActionFailurePolicy: jsii.String("actionFailurePolicy"),
+//   		DiagnosticMessage: jsii.String("diagnosticMessage"),
+//   		Message: jsii.String("message"),
+//   		RoleArn: jsii.String("roleArn"),
+//   		Sender: jsii.String("sender"),
+//   		SmtpReplyCode: jsii.String("smtpReplyCode"),
+//   		StatusCode: jsii.String("statusCode"),
+//   	},
+//   	DeliverToMailbox: &DeliverToMailboxActionProperty{
+//   		ActionFailurePolicy: jsii.String("actionFailurePolicy"),
+//   		MailboxArn: jsii.String("mailboxArn"),
+//   		RoleArn: jsii.String("roleArn"),
+//   	},
+//   	DeliverToQBusiness: &DeliverToQBusinessActionProperty{
+//   		ActionFailurePolicy: jsii.String("actionFailurePolicy"),
+//   		ApplicationId: jsii.String("applicationId"),
+//   		IndexId: jsii.String("indexId"),
+//   		RoleArn: jsii.String("roleArn"),
+//   	},
+//   	Drop: drop,
+//   	InvokeLambda: &InvokeLambdaActionProperty{
+//   		ActionFailurePolicy: jsii.String("actionFailurePolicy"),
+//   		FunctionArn: jsii.String("functionArn"),
+//   		InvocationType: jsii.String("invocationType"),
+//   		RetryTimeMinutes: jsii.Number(123),
+//   		RoleArn: jsii.String("roleArn"),
+//   	},
+//   	PublishToSns: &SnsActionProperty{
+//   		ActionFailurePolicy: jsii.String("actionFailurePolicy"),
+//   		Encoding: jsii.String("encoding"),
+//   		PayloadType: jsii.String("payloadType"),
+//   		RoleArn: jsii.String("roleArn"),
+//   		TopicArn: jsii.String("topicArn"),
+//   	},
+//   	Relay: &RelayActionProperty{
+//   		ActionFailurePolicy: jsii.String("actionFailurePolicy"),
+//   		MailFrom: jsii.String("mailFrom"),
+//   		Relay: jsii.String("relay"),
+//   	},
+//   	ReplaceRecipient: &ReplaceRecipientActionProperty{
+//   		ReplaceWith: &[]*string{
+//   			jsii.String("replaceWith"),
+//   		},
+//   	},
+//   	Reply: &ReplyActionProperty{
+//   		ActionFailurePolicy: jsii.String("actionFailurePolicy"),
+//   		ConfigurationSetName: jsii.String("configurationSetName"),
+//   		Engine: &ReplyEngineProperty{
+//   			AgentCoreHarness: &AgentCoreHarnessReplyEngineProperty{
+//   				AgentHarnessArn: jsii.String("agentHarnessArn"),
+//   				HarnessQualifier: jsii.String("harnessQualifier"),
+//   			},
+//   			AgentCoreRuntime: &AgentCoreRuntimeReplyEngineProperty{
+//   				AgentRuntimeArn: jsii.String("agentRuntimeArn"),
+//   				RuntimeQualifier: jsii.String("runtimeQualifier"),
+//   			},
+//   			Lambda: &LambdaReplyEngineProperty{
+//   				FunctionArn: jsii.String("functionArn"),
+//   			},
+//   		},
+//   		FromEmailAddress: jsii.String("fromEmailAddress"),
+//   		RetryTimeMinutes: jsii.Number(123),
+//   		RoleArn: jsii.String("roleArn"),
+//   	},
+//   	Send: &SendActionProperty{
+//   		ActionFailurePolicy: jsii.String("actionFailurePolicy"),
+//   		RoleArn: jsii.String("roleArn"),
+//   	},
+//   	WriteToS3: &S3ActionProperty{
+//   		ActionFailurePolicy: jsii.String("actionFailurePolicy"),
+//   		RoleArn: jsii.String("roleArn"),
+//   		S3Bucket: jsii.String("s3Bucket"),
+//   		S3Prefix: jsii.String("s3Prefix"),
+//   		S3SseKmsKeyId: jsii.String("s3SseKmsKeyId"),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ses-mailmanagerruleset-ruleaction.html
 //

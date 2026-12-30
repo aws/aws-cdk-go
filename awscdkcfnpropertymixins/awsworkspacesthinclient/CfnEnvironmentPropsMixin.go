@@ -15,38 +15,45 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_workspacesthinclient as workspacesthinclient } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnEnvironmentPropsMixin = new workspacesthinclient.CfnEnvironmentPropsMixin({
-//     desiredSoftwareSetId: 'desiredSoftwareSetId',
-//     desktopArn: 'desktopArn',
-//     desktopEndpoint: 'desktopEndpoint',
-//     deviceCreationTags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//     kmsKeyArn: 'kmsKeyArn',
-//     maintenanceWindow: {
-//       applyTimeOf: 'applyTimeOf',
-//       daysOfTheWeek: ['daysOfTheWeek'],
-//       endTimeHour: 123,
-//       endTimeMinute: 123,
-//       startTimeHour: 123,
-//       startTimeMinute: 123,
-//       type: 'type',
-//     },
-//     name: 'name',
-//     softwareSetUpdateMode: 'softwareSetUpdateMode',
-//     softwareSetUpdateSchedule: 'softwareSetUpdateSchedule',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnEnvironmentPropsMixin := awscdkcfnpropertymixins.Aws_workspacesthinclient.NewCfnEnvironmentPropsMixin(&CfnEnvironmentMixinProps{
+//   	DesiredSoftwareSetId: jsii.String("desiredSoftwareSetId"),
+//   	DesktopArn: jsii.String("desktopArn"),
+//   	DesktopEndpoint: jsii.String("desktopEndpoint"),
+//   	DeviceCreationTags: &[]interface{}{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	KmsKeyArn: jsii.String("kmsKeyArn"),
+//   	MaintenanceWindow: &MaintenanceWindowProperty{
+//   		ApplyTimeOf: jsii.String("applyTimeOf"),
+//   		DaysOfTheWeek: &[]*string{
+//   			jsii.String("daysOfTheWeek"),
+//   		},
+//   		EndTimeHour: jsii.Number(123),
+//   		EndTimeMinute: jsii.Number(123),
+//   		StartTimeHour: jsii.Number(123),
+//   		StartTimeMinute: jsii.Number(123),
+//   		Type: jsii.String("type"),
+//   	},
+//   	Name: jsii.String("name"),
+//   	SoftwareSetUpdateMode: jsii.String("softwareSetUpdateMode"),
+//   	SoftwareSetUpdateSchedule: jsii.String("softwareSetUpdateSchedule"),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-workspacesthinclient-environment.html
 //

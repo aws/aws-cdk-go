@@ -12,8 +12,9 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as ecs_events } from '@aws-cdk/mixins-preview/aws-ecs';
-//   const eCSContainerInstanceStateChange = new ecs_events.ECSContainerInstanceStateChange();
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   eCSContainerInstanceStateChange := awscdkmixinspreview.Events.NewECSContainerInstanceStateChange()
 //
 // Experimental.
 type ECSContainerInstanceStateChange interface {

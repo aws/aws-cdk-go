@@ -10,8 +10,9 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { mixins as shield_mixins } from '@aws-cdk/mixins-preview/aws-shield';
-//   const cfnProtectionFlowLogsOutputFormat = new shield_mixins.CfnProtectionFlowLogsOutputFormat();
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   cfnProtectionFlowLogsOutputFormat := awscdkmixinspreview.Mixins.NewCfnProtectionFlowLogsOutputFormat()
 //
 // Experimental.
 type CfnProtectionFlowLogsOutputFormat interface {

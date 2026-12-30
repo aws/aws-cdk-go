@@ -6,11 +6,16 @@ package previewawsdevopsguruevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as devopsguru_events } from '@aws-cdk/mixins-preview/aws-devopsguru';
-//   const groupBy: devopsguru_events.DevOpsGuruInsightClosed.GroupBy = {
-//     dimensions: ['dimensions'],
-//     group: ['group'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   groupBy := &GroupBy{
+//   	Dimensions: &[]*string{
+//   		jsii.String("dimensions"),
+//   	},
+//   	Group: &[]*string{
+//   		jsii.String("group"),
+//   	},
+//   }
 //
 // Experimental.
 type DevOpsGuruInsightClosed_GroupBy struct {

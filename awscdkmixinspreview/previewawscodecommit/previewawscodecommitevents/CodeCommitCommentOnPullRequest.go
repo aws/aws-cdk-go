@@ -12,8 +12,9 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as codecommit_events } from '@aws-cdk/mixins-preview/aws-codecommit';
-//   const codeCommitCommentOnPullRequest = new codecommit_events.CodeCommitCommentOnPullRequest();
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   codeCommitCommentOnPullRequest := awscdkmixinspreview.Events.NewCodeCommitCommentOnPullRequest()
 //
 // Experimental.
 type CodeCommitCommentOnPullRequest interface {

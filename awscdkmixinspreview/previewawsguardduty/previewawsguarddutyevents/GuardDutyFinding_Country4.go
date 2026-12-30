@@ -6,10 +6,13 @@ package previewawsguarddutyevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as guardduty_events } from '@aws-cdk/mixins-preview/aws-guardduty';
-//   const country4: guardduty_events.GuardDutyFinding.Country4 = {
-//     countryName: ['countryName'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   country4 := &Country4{
+//   	CountryName: &[]*string{
+//   		jsii.String("countryName"),
+//   	},
+//   }
 //
 // Experimental.
 type GuardDutyFinding_Country4 struct {

@@ -8,12 +8,13 @@ package awss3tables
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_s3tables as s3tables } from '@aws-cdk/cfn-property-mixins';
-//   const snapshotManagementProperty: s3tables.CfnTablePropsMixin.SnapshotManagementProperty = {
-//     maxSnapshotAgeHours: 123,
-//     minSnapshotsToKeep: 123,
-//     status: 'status',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   snapshotManagementProperty := &SnapshotManagementProperty{
+//   	MaxSnapshotAgeHours: jsii.Number(123),
+//   	MinSnapshotsToKeep: jsii.Number(123),
+//   	Status: jsii.String("status"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-s3tables-table-snapshotmanagement.html
 //

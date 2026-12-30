@@ -9,34 +9,51 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_resourcegroups as resourcegroups } from '@aws-cdk/cfn-property-mixins';
-//   const cfnGroupMixinProps: resourcegroups.CfnGroupMixinProps = {
-//     configuration: [{
-//       parameters: [{
-//         name: 'name',
-//         values: ['values'],
-//       }],
-//       type: 'type',
-//     }],
-//     description: 'description',
-//     name: 'name',
-//     resourceQuery: {
-//       query: {
-//         resourceTypeFilters: ['resourceTypeFilters'],
-//         stackIdentifier: 'stackIdentifier',
-//         tagFilters: [{
-//           key: 'key',
-//           values: ['values'],
-//         }],
-//       },
-//       type: 'type',
-//     },
-//     resources: ['resources'],
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnGroupMixinProps := &CfnGroupMixinProps{
+//   	Configuration: &[]interface{}{
+//   		&ConfigurationItemProperty{
+//   			Parameters: &[]interface{}{
+//   				&ConfigurationParameterProperty{
+//   					Name: jsii.String("name"),
+//   					Values: &[]*string{
+//   						jsii.String("values"),
+//   					},
+//   				},
+//   			},
+//   			Type: jsii.String("type"),
+//   		},
+//   	},
+//   	Description: jsii.String("description"),
+//   	Name: jsii.String("name"),
+//   	ResourceQuery: &ResourceQueryProperty{
+//   		Query: &QueryProperty{
+//   			ResourceTypeFilters: &[]*string{
+//   				jsii.String("resourceTypeFilters"),
+//   			},
+//   			StackIdentifier: jsii.String("stackIdentifier"),
+//   			TagFilters: &[]interface{}{
+//   				&TagFilterProperty{
+//   					Key: jsii.String("key"),
+//   					Values: &[]*string{
+//   						jsii.String("values"),
+//   					},
+//   				},
+//   			},
+//   		},
+//   		Type: jsii.String("type"),
+//   	},
+//   	Resources: &[]*string{
+//   		jsii.String("resources"),
+//   	},
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-resourcegroups-group.html
 //

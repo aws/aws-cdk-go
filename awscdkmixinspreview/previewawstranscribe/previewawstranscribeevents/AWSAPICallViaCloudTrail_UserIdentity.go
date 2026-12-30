@@ -6,15 +6,28 @@ package previewawstranscribeevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as transcribe_events } from '@aws-cdk/mixins-preview/aws-transcribe';
-//   const userIdentity: transcribe_events.AWSAPICallViaCloudTrail.UserIdentity = {
-//     accessKeyId: ['accessKeyId'],
-//     accountId: ['accountId'],
-//     arn: ['arn'],
-//     principalId: ['principalId'],
-//     type: ['type'],
-//     userName: ['userName'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   userIdentity := &UserIdentity{
+//   	AccessKeyId: &[]*string{
+//   		jsii.String("accessKeyId"),
+//   	},
+//   	AccountId: &[]*string{
+//   		jsii.String("accountId"),
+//   	},
+//   	Arn: &[]*string{
+//   		jsii.String("arn"),
+//   	},
+//   	PrincipalId: &[]*string{
+//   		jsii.String("principalId"),
+//   	},
+//   	Type: &[]*string{
+//   		jsii.String("type"),
+//   	},
+//   	UserName: &[]*string{
+//   		jsii.String("userName"),
+//   	},
+//   }
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_UserIdentity struct {

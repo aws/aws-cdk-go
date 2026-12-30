@@ -15,30 +15,39 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnSpacePropsMixin = new quicksight.CfnSpacePropsMixin({
-//     awsAccountId: 'awsAccountId',
-//     description: 'description',
-//     name: 'name',
-//     permissions: [{
-//       actions: ['actions'],
-//       principal: 'principal',
-//     }],
-//     resources: [{
-//       resourceArn: 'resourceArn',
-//       resourceType: 'resourceType',
-//     }],
-//     spaceId: 'spaceId',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnSpacePropsMixin := awscdkcfnpropertymixins.Aws_quicksight.NewCfnSpacePropsMixin(&CfnSpaceMixinProps{
+//   	AwsAccountId: jsii.String("awsAccountId"),
+//   	Description: jsii.String("description"),
+//   	Name: jsii.String("name"),
+//   	Permissions: &[]interface{}{
+//   		&ResourcePermissionProperty{
+//   			Actions: &[]*string{
+//   				jsii.String("actions"),
+//   			},
+//   			Principal: jsii.String("principal"),
+//   		},
+//   	},
+//   	Resources: &[]interface{}{
+//   		&SpaceResourceProperty{
+//   			ResourceArn: jsii.String("resourceArn"),
+//   			ResourceType: jsii.String("resourceType"),
+//   		},
+//   	},
+//   	SpaceId: jsii.String("spaceId"),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-quicksight-space.html
 //

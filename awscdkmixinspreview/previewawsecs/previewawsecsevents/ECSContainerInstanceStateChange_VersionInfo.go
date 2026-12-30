@@ -6,12 +6,19 @@ package previewawsecsevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as ecs_events } from '@aws-cdk/mixins-preview/aws-ecs';
-//   const versionInfo: ecs_events.ECSContainerInstanceStateChange.VersionInfo = {
-//     agentHash: ['agentHash'],
-//     agentVersion: ['agentVersion'],
-//     dockerVersion: ['dockerVersion'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   versionInfo := &VersionInfo{
+//   	AgentHash: &[]*string{
+//   		jsii.String("agentHash"),
+//   	},
+//   	AgentVersion: &[]*string{
+//   		jsii.String("agentVersion"),
+//   	},
+//   	DockerVersion: &[]*string{
+//   		jsii.String("dockerVersion"),
+//   	},
+//   }
 //
 // Experimental.
 type ECSContainerInstanceStateChange_VersionInfo struct {

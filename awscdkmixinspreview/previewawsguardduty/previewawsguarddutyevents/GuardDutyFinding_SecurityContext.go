@@ -6,10 +6,13 @@ package previewawsguarddutyevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as guardduty_events } from '@aws-cdk/mixins-preview/aws-guardduty';
-//   const securityContext: guardduty_events.GuardDutyFinding.SecurityContext = {
-//     privileged: ['privileged'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   securityContext := &SecurityContext{
+//   	Privileged: &[]*string{
+//   		jsii.String("privileged"),
+//   	},
+//   }
 //
 // Experimental.
 type GuardDutyFinding_SecurityContext struct {

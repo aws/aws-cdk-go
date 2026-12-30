@@ -10,8 +10,9 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { mixins as wisdom_mixins } from '@aws-cdk/mixins-preview/aws-wisdom';
-//   const cfnAssistantEventLogsOutputFormat = new wisdom_mixins.CfnAssistantEventLogsOutputFormat();
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   cfnAssistantEventLogsOutputFormat := awscdkmixinspreview.Mixins.NewCfnAssistantEventLogsOutputFormat()
 //
 // Experimental.
 type CfnAssistantEventLogsOutputFormat interface {

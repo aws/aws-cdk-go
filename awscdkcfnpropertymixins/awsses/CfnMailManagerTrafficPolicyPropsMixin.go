@@ -15,71 +15,86 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_ses as ses } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnMailManagerTrafficPolicyPropsMixin = new ses.CfnMailManagerTrafficPolicyPropsMixin({
-//     defaultAction: 'defaultAction',
-//     maxMessageSizeBytes: 123,
-//     policyStatements: [{
-//       action: 'action',
-//       conditions: [{
-//         booleanExpression: {
-//           evaluate: {
-//             analysis: {
-//               analyzer: 'analyzer',
-//               resultField: 'resultField',
-//             },
-//             isInAddressList: {
-//               addressLists: ['addressLists'],
-//               attribute: 'attribute',
-//             },
-//           },
-//           operator: 'operator',
-//         },
-//         ipExpression: {
-//           evaluate: {
-//             attribute: 'attribute',
-//           },
-//           operator: 'operator',
-//           values: ['values'],
-//         },
-//         ipv6Expression: {
-//           evaluate: {
-//             attribute: 'attribute',
-//           },
-//           operator: 'operator',
-//           values: ['values'],
-//         },
-//         stringExpression: {
-//           evaluate: {
-//             analysis: {
-//               analyzer: 'analyzer',
-//               resultField: 'resultField',
-//             },
-//             attribute: 'attribute',
-//           },
-//           operator: 'operator',
-//           values: ['values'],
-//         },
-//         tlsExpression: {
-//           evaluate: {
-//             attribute: 'attribute',
-//           },
-//           operator: 'operator',
-//           value: 'value',
-//         },
-//       }],
-//     }],
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//     trafficPolicyName: 'trafficPolicyName',
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnMailManagerTrafficPolicyPropsMixin := awscdkcfnpropertymixins.Aws_ses.NewCfnMailManagerTrafficPolicyPropsMixin(&CfnMailManagerTrafficPolicyMixinProps{
+//   	DefaultAction: jsii.String("defaultAction"),
+//   	MaxMessageSizeBytes: jsii.Number(123),
+//   	PolicyStatements: &[]interface{}{
+//   		&PolicyStatementProperty{
+//   			Action: jsii.String("action"),
+//   			Conditions: &[]interface{}{
+//   				&PolicyConditionProperty{
+//   					BooleanExpression: &IngressBooleanExpressionProperty{
+//   						Evaluate: &IngressBooleanToEvaluateProperty{
+//   							Analysis: &IngressAnalysisProperty{
+//   								Analyzer: jsii.String("analyzer"),
+//   								ResultField: jsii.String("resultField"),
+//   							},
+//   							IsInAddressList: &IngressIsInAddressListProperty{
+//   								AddressLists: &[]*string{
+//   									jsii.String("addressLists"),
+//   								},
+//   								Attribute: jsii.String("attribute"),
+//   							},
+//   						},
+//   						Operator: jsii.String("operator"),
+//   					},
+//   					IpExpression: &IngressIpv4ExpressionProperty{
+//   						Evaluate: &IngressIpToEvaluateProperty{
+//   							Attribute: jsii.String("attribute"),
+//   						},
+//   						Operator: jsii.String("operator"),
+//   						Values: &[]*string{
+//   							jsii.String("values"),
+//   						},
+//   					},
+//   					Ipv6Expression: &IngressIpv6ExpressionProperty{
+//   						Evaluate: &IngressIpv6ToEvaluateProperty{
+//   							Attribute: jsii.String("attribute"),
+//   						},
+//   						Operator: jsii.String("operator"),
+//   						Values: &[]*string{
+//   							jsii.String("values"),
+//   						},
+//   					},
+//   					StringExpression: &IngressStringExpressionProperty{
+//   						Evaluate: &IngressStringToEvaluateProperty{
+//   							Analysis: &IngressAnalysisProperty{
+//   								Analyzer: jsii.String("analyzer"),
+//   								ResultField: jsii.String("resultField"),
+//   							},
+//   							Attribute: jsii.String("attribute"),
+//   						},
+//   						Operator: jsii.String("operator"),
+//   						Values: &[]*string{
+//   							jsii.String("values"),
+//   						},
+//   					},
+//   					TlsExpression: &IngressTlsProtocolExpressionProperty{
+//   						Evaluate: &IngressTlsProtocolToEvaluateProperty{
+//   							Attribute: jsii.String("attribute"),
+//   						},
+//   						Operator: jsii.String("operator"),
+//   						Value: jsii.String("value"),
+//   					},
+//   				},
+//   			},
+//   		},
+//   	},
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	TrafficPolicyName: jsii.String("trafficPolicyName"),
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ses-mailmanagertrafficpolicy.html
 //

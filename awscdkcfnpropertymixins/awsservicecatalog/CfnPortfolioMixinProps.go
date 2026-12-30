@@ -9,17 +9,20 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_servicecatalog as servicecatalog } from '@aws-cdk/cfn-property-mixins';
-//   const cfnPortfolioMixinProps: servicecatalog.CfnPortfolioMixinProps = {
-//     acceptLanguage: 'acceptLanguage',
-//     description: 'description',
-//     displayName: 'displayName',
-//     providerName: 'providerName',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnPortfolioMixinProps := &CfnPortfolioMixinProps{
+//   	AcceptLanguage: jsii.String("acceptLanguage"),
+//   	Description: jsii.String("description"),
+//   	DisplayName: jsii.String("displayName"),
+//   	ProviderName: jsii.String("providerName"),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-servicecatalog-portfolio.html
 //

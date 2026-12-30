@@ -15,16 +15,17 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_ram as ram } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnPrincipalAssociationPropsMixin = new ram.CfnPrincipalAssociationPropsMixin({
-//     principal: 'principal',
-//     resourceShareArn: 'resourceShareArn',
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnPrincipalAssociationPropsMixin := awscdkcfnpropertymixins.Aws_ram.NewCfnPrincipalAssociationPropsMixin(&CfnPrincipalAssociationMixinProps{
+//   	Principal: jsii.String("principal"),
+//   	ResourceShareArn: jsii.String("resourceShareArn"),
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ram-principalassociation.html
 //

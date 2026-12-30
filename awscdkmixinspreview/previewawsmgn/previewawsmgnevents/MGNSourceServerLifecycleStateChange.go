@@ -12,8 +12,9 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as mgn_events } from '@aws-cdk/mixins-preview/aws-mgn';
-//   const mGNSourceServerLifecycleStateChange = new mgn_events.MGNSourceServerLifecycleStateChange();
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   mGNSourceServerLifecycleStateChange := awscdkmixinspreview.Events.NewMGNSourceServerLifecycleStateChange()
 //
 // Experimental.
 type MGNSourceServerLifecycleStateChange interface {

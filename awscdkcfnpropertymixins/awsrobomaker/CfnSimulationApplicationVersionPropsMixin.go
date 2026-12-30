@@ -15,16 +15,17 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_robomaker as robomaker } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnSimulationApplicationVersionPropsMixin = new robomaker.CfnSimulationApplicationVersionPropsMixin({
-//     application: 'application',
-//     currentRevisionId: 'currentRevisionId',
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnSimulationApplicationVersionPropsMixin := awscdkcfnpropertymixins.Aws_robomaker.NewCfnSimulationApplicationVersionPropsMixin(&CfnSimulationApplicationVersionMixinProps{
+//   	Application: jsii.String("application"),
+//   	CurrentRevisionId: jsii.String("currentRevisionId"),
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-robomaker-simulationapplicationversion.html
 //

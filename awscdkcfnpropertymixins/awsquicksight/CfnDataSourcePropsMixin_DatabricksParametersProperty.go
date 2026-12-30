@@ -6,21 +6,22 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
-//   const databricksParametersProperty: quicksight.CfnDataSourcePropsMixin.DatabricksParametersProperty = {
-//     authenticationType: 'authenticationType',
-//     host: 'host',
-//     oAuthParameters: {
-//       identityProviderResourceUri: 'identityProviderResourceUri',
-//       identityProviderVpcConnectionProperties: {
-//         vpcConnectionArn: 'vpcConnectionArn',
-//       },
-//       oAuthScope: 'oAuthScope',
-//       tokenProviderUrl: 'tokenProviderUrl',
-//     },
-//     port: 123,
-//     sqlEndpointPath: 'sqlEndpointPath',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   databricksParametersProperty := &DatabricksParametersProperty{
+//   	AuthenticationType: jsii.String("authenticationType"),
+//   	Host: jsii.String("host"),
+//   	OAuthParameters: &OAuthParametersProperty{
+//   		IdentityProviderResourceUri: jsii.String("identityProviderResourceUri"),
+//   		IdentityProviderVpcConnectionProperties: &VpcConnectionPropertiesProperty{
+//   			VpcConnectionArn: jsii.String("vpcConnectionArn"),
+//   		},
+//   		OAuthScope: jsii.String("oAuthScope"),
+//   		TokenProviderUrl: jsii.String("tokenProviderUrl"),
+//   	},
+//   	Port: jsii.Number(123),
+//   	SqlEndpointPath: jsii.String("sqlEndpointPath"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-datasource-databricksparameters.html
 //

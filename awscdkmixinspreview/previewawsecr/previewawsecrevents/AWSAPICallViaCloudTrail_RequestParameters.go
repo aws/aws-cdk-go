@@ -6,15 +6,26 @@ package previewawsecrevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as ecr_events } from '@aws-cdk/mixins-preview/aws-ecr';
-//   const requestParameters: ecr_events.AWSAPICallViaCloudTrail.RequestParameters = {
-//     acceptedMediaTypes: ['acceptedMediaTypes'],
-//     imageIds: [{
-//       imageTag: ['imageTag'],
-//     }],
-//     registryId: ['registryId'],
-//     repositoryName: ['repositoryName'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   requestParameters := &RequestParameters{
+//   	AcceptedMediaTypes: &[]*string{
+//   		jsii.String("acceptedMediaTypes"),
+//   	},
+//   	ImageIds: &[]RequestParametersItem{
+//   		&RequestParametersItem{
+//   			ImageTag: &[]*string{
+//   				jsii.String("imageTag"),
+//   			},
+//   		},
+//   	},
+//   	RegistryId: &[]*string{
+//   		jsii.String("registryId"),
+//   	},
+//   	RepositoryName: &[]*string{
+//   		jsii.String("repositoryName"),
+//   	},
+//   }
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_RequestParameters struct {

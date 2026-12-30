@@ -15,26 +15,35 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnVPCConnectionPropsMixin = new quicksight.CfnVPCConnectionPropsMixin({
-//     availabilityStatus: 'availabilityStatus',
-//     awsAccountId: 'awsAccountId',
-//     dnsResolvers: ['dnsResolvers'],
-//     name: 'name',
-//     roleArn: 'roleArn',
-//     securityGroupIds: ['securityGroupIds'],
-//     subnetIds: ['subnetIds'],
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//     vpcConnectionId: 'vpcConnectionId',
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnVPCConnectionPropsMixin := awscdkcfnpropertymixins.Aws_quicksight.NewCfnVPCConnectionPropsMixin(&CfnVPCConnectionMixinProps{
+//   	AvailabilityStatus: jsii.String("availabilityStatus"),
+//   	AwsAccountId: jsii.String("awsAccountId"),
+//   	DnsResolvers: &[]*string{
+//   		jsii.String("dnsResolvers"),
+//   	},
+//   	Name: jsii.String("name"),
+//   	RoleArn: jsii.String("roleArn"),
+//   	SecurityGroupIds: &[]*string{
+//   		jsii.String("securityGroupIds"),
+//   	},
+//   	SubnetIds: &[]*string{
+//   		jsii.String("subnetIds"),
+//   	},
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	VpcConnectionId: jsii.String("vpcConnectionId"),
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-quicksight-vpcconnection.html
 //

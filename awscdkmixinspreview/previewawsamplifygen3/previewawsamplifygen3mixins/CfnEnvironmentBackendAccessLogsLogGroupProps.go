@@ -4,11 +4,14 @@ package previewawsamplifygen3mixins
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { mixins as amplifygen3_mixins } from '@aws-cdk/mixins-preview/aws-amplifygen3';
-//   const cfnEnvironmentBackendAccessLogsLogGroupProps: amplifygen3_mixins.CfnEnvironmentBackendAccessLogsLogGroupProps = {
-//     outputFormat: amplifygen3_mixins.CfnEnvironmentBackendAccessLogsOutputFormat.LogGroup.PLAIN,
-//     recordFields: [amplifygen3_mixins.CfnEnvironmentBackendAccessLogsRecordFields.TIMESTAMP],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   cfnEnvironmentBackendAccessLogsLogGroupProps := &CfnEnvironmentBackendAccessLogsLogGroupProps{
+//   	OutputFormat: awscdkmixinspreview.Mixins.CfnEnvironmentBackendAccessLogsOutputFormat.LogGroup_PLAIN,
+//   	RecordFields: &[]CfnEnvironmentBackendAccessLogsRecordFields{
+//   		awscdkmixinspreview.*Mixins.CfnEnvironmentBackendAccessLogsRecordFields_TIMESTAMP,
+//   	},
+//   }
 //
 // Experimental.
 type CfnEnvironmentBackendAccessLogsLogGroupProps struct {

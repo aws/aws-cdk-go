@@ -13,56 +13,57 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
-//   const dashboardPublishOptionsProperty: quicksight.CfnDashboardPropsMixin.DashboardPublishOptionsProperty = {
-//     adHocFilteringOption: {
-//       availabilityStatus: 'availabilityStatus',
-//     },
-//     dataPointDrillUpDownOption: {
-//       availabilityStatus: 'availabilityStatus',
-//     },
-//     dataPointMenuLabelOption: {
-//       availabilityStatus: 'availabilityStatus',
-//     },
-//     dataPointTooltipOption: {
-//       availabilityStatus: 'availabilityStatus',
-//     },
-//     dataQaEnabledOption: {
-//       availabilityStatus: 'availabilityStatus',
-//     },
-//     dataStoriesSharingOption: {
-//       availabilityStatus: 'availabilityStatus',
-//     },
-//     executiveSummaryOption: {
-//       availabilityStatus: 'availabilityStatus',
-//     },
-//     exportToCsvOption: {
-//       availabilityStatus: 'availabilityStatus',
-//     },
-//     exportWithHiddenFieldsOption: {
-//       availabilityStatus: 'availabilityStatus',
-//     },
-//     quickSuiteActionsOption: {
-//       availabilityStatus: 'availabilityStatus',
-//     },
-//     sheetControlsOption: {
-//       visibilityState: 'visibilityState',
-//     },
-//     sheetLayoutElementMaximizationOption: {
-//       availabilityStatus: 'availabilityStatus',
-//     },
-//     visualAxisSortOption: {
-//       availabilityStatus: 'availabilityStatus',
-//     },
-//     visualMenuOption: {
-//       availabilityStatus: 'availabilityStatus',
-//     },
-//     visualPublishOptions: {
-//       exportHiddenFieldsOption: {
-//         availabilityStatus: 'availabilityStatus',
-//       },
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   dashboardPublishOptionsProperty := &DashboardPublishOptionsProperty{
+//   	AdHocFilteringOption: &AdHocFilteringOptionProperty{
+//   		AvailabilityStatus: jsii.String("availabilityStatus"),
+//   	},
+//   	DataPointDrillUpDownOption: &DataPointDrillUpDownOptionProperty{
+//   		AvailabilityStatus: jsii.String("availabilityStatus"),
+//   	},
+//   	DataPointMenuLabelOption: &DataPointMenuLabelOptionProperty{
+//   		AvailabilityStatus: jsii.String("availabilityStatus"),
+//   	},
+//   	DataPointTooltipOption: &DataPointTooltipOptionProperty{
+//   		AvailabilityStatus: jsii.String("availabilityStatus"),
+//   	},
+//   	DataQaEnabledOption: &DataQAEnabledOptionProperty{
+//   		AvailabilityStatus: jsii.String("availabilityStatus"),
+//   	},
+//   	DataStoriesSharingOption: &DataStoriesSharingOptionProperty{
+//   		AvailabilityStatus: jsii.String("availabilityStatus"),
+//   	},
+//   	ExecutiveSummaryOption: &ExecutiveSummaryOptionProperty{
+//   		AvailabilityStatus: jsii.String("availabilityStatus"),
+//   	},
+//   	ExportToCsvOption: &ExportToCSVOptionProperty{
+//   		AvailabilityStatus: jsii.String("availabilityStatus"),
+//   	},
+//   	ExportWithHiddenFieldsOption: &ExportWithHiddenFieldsOptionProperty{
+//   		AvailabilityStatus: jsii.String("availabilityStatus"),
+//   	},
+//   	QuickSuiteActionsOption: &QuickSuiteActionsOptionProperty{
+//   		AvailabilityStatus: jsii.String("availabilityStatus"),
+//   	},
+//   	SheetControlsOption: &SheetControlsOptionProperty{
+//   		VisibilityState: jsii.String("visibilityState"),
+//   	},
+//   	SheetLayoutElementMaximizationOption: &SheetLayoutElementMaximizationOptionProperty{
+//   		AvailabilityStatus: jsii.String("availabilityStatus"),
+//   	},
+//   	VisualAxisSortOption: &VisualAxisSortOptionProperty{
+//   		AvailabilityStatus: jsii.String("availabilityStatus"),
+//   	},
+//   	VisualMenuOption: &VisualMenuOptionProperty{
+//   		AvailabilityStatus: jsii.String("availabilityStatus"),
+//   	},
+//   	VisualPublishOptions: &DashboardVisualPublishOptionsProperty{
+//   		ExportHiddenFieldsOption: &ExportHiddenFieldsOptionProperty{
+//   			AvailabilityStatus: jsii.String("availabilityStatus"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-dashboard-dashboardpublishoptions.html
 //

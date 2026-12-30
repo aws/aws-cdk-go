@@ -9,19 +9,22 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_xray as xray } from '@aws-cdk/cfn-property-mixins';
-//   const cfnGroupMixinProps: xray.CfnGroupMixinProps = {
-//     filterExpression: 'filterExpression',
-//     groupName: 'groupName',
-//     insightsConfiguration: {
-//       insightsEnabled: false,
-//       notificationsEnabled: false,
-//     },
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnGroupMixinProps := &CfnGroupMixinProps{
+//   	FilterExpression: jsii.String("filterExpression"),
+//   	GroupName: jsii.String("groupName"),
+//   	InsightsConfiguration: &InsightsConfigurationProperty{
+//   		InsightsEnabled: jsii.Boolean(false),
+//   		NotificationsEnabled: jsii.Boolean(false),
+//   	},
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-xray-group.html
 //

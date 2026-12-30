@@ -15,21 +15,24 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnAssignmentPropsMixin = new quicksight.CfnAssignmentPropsMixin({
-//     assignmentName: 'assignmentName',
-//     assignmentStatus: 'assignmentStatus',
-//     identities: {
-//       identitiesKey: ['identities'],
-//     },
-//     namespace: 'namespace',
-//     policyArn: 'policyArn',
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnAssignmentPropsMixin := awscdkcfnpropertymixins.Aws_quicksight.NewCfnAssignmentPropsMixin(&CfnAssignmentMixinProps{
+//   	AssignmentName: jsii.String("assignmentName"),
+//   	AssignmentStatus: jsii.String("assignmentStatus"),
+//   	Identities: map[string][]*string{
+//   		"identitiesKey": []*string{
+//   			jsii.String("identities"),
+//   		},
+//   	},
+//   	Namespace: jsii.String("namespace"),
+//   	PolicyArn: jsii.String("policyArn"),
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-quicksight-assignment.html
 //

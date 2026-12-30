@@ -8,12 +8,17 @@ package awsroute53recoverycontrol
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_route53recoverycontrol as route53recoverycontrol } from '@aws-cdk/cfn-property-mixins';
-//   const gatingRuleProperty: route53recoverycontrol.CfnSafetyRulePropsMixin.GatingRuleProperty = {
-//     gatingControls: ['gatingControls'],
-//     targetControls: ['targetControls'],
-//     waitPeriodMs: 123,
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   gatingRuleProperty := &GatingRuleProperty{
+//   	GatingControls: &[]*string{
+//   		jsii.String("gatingControls"),
+//   	},
+//   	TargetControls: &[]*string{
+//   		jsii.String("targetControls"),
+//   	},
+//   	WaitPeriodMs: jsii.Number(123),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-route53recoverycontrol-safetyrule-gatingrule.html
 //

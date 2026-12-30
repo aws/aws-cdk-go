@@ -6,16 +6,17 @@ package awswisdom
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_wisdom as wisdom } from '@aws-cdk/cfn-property-mixins';
-//   const systemAttributesProperty: wisdom.CfnMessageTemplatePropsMixin.SystemAttributesProperty = {
-//     customerEndpoint: {
-//       address: 'address',
-//     },
-//     name: 'name',
-//     systemEndpoint: {
-//       address: 'address',
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   systemAttributesProperty := &SystemAttributesProperty{
+//   	CustomerEndpoint: &SystemEndpointAttributesProperty{
+//   		Address: jsii.String("address"),
+//   	},
+//   	Name: jsii.String("name"),
+//   	SystemEndpoint: &SystemEndpointAttributesProperty{
+//   		Address: jsii.String("address"),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-wisdom-messagetemplate-systemattributes.html
 //

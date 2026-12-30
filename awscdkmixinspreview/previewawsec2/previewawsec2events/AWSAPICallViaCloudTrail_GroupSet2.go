@@ -6,13 +6,20 @@ package previewawsec2events
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as ec2_events } from '@aws-cdk/mixins-preview/aws-ec2';
-//   const groupSet2: ec2_events.AWSAPICallViaCloudTrail.GroupSet2 = {
-//     items: [{
-//       groupId: ['groupId'],
-//       groupName: ['groupName'],
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   groupSet2 := &GroupSet2{
+//   	Items: &[]GroupSet2Item{
+//   		&GroupSet2Item{
+//   			GroupId: &[]*string{
+//   				jsii.String("groupId"),
+//   			},
+//   			GroupName: &[]*string{
+//   				jsii.String("groupName"),
+//   			},
+//   		},
+//   	},
+//   }
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_GroupSet2 struct {

@@ -12,8 +12,9 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as omics_events } from '@aws-cdk/mixins-preview/aws-omics';
-//   const runStatusChange = new omics_events.RunStatusChange();
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   runStatusChange := awscdkmixinspreview.Events.NewRunStatusChange()
 //
 // Experimental.
 type RunStatusChange interface {

@@ -6,15 +6,16 @@ package awssecurityhub
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_securityhub as securityhub } from '@aws-cdk/cfn-property-mixins';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
-//   declare const tags: any;
-//   const cfnHubMixinProps: securityhub.CfnHubMixinProps = {
-//     autoEnableControls: false,
-//     controlFindingGenerator: 'controlFindingGenerator',
-//     enableDefaultStandards: false,
-//     tags: tags,
-//   };
+//   var tags interface{}
+//
+//   cfnHubMixinProps := &CfnHubMixinProps{
+//   	AutoEnableControls: jsii.Boolean(false),
+//   	ControlFindingGenerator: jsii.String("controlFindingGenerator"),
+//   	EnableDefaultStandards: jsii.Boolean(false),
+//   	Tags: tags,
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-securityhub-hub.html
 //

@@ -6,30 +6,31 @@ package awss3
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_s3 as s3 } from '@aws-cdk/cfn-property-mixins';
-//   const replicationDestinationProperty: s3.CfnBucketPropsMixin.ReplicationDestinationProperty = {
-//     accessControlTranslation: {
-//       owner: 'owner',
-//     },
-//     account: 'account',
-//     bucket: 'bucket',
-//     encryptionConfiguration: {
-//       replicaKmsKeyId: 'replicaKmsKeyId',
-//     },
-//     metrics: {
-//       eventThreshold: {
-//         minutes: 123,
-//       },
-//       status: 'status',
-//     },
-//     replicationTime: {
-//       status: 'status',
-//       time: {
-//         minutes: 123,
-//       },
-//     },
-//     storageClass: 'storageClass',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   replicationDestinationProperty := &ReplicationDestinationProperty{
+//   	AccessControlTranslation: &AccessControlTranslationProperty{
+//   		Owner: jsii.String("owner"),
+//   	},
+//   	Account: jsii.String("account"),
+//   	Bucket: jsii.String("bucket"),
+//   	EncryptionConfiguration: &EncryptionConfigurationProperty{
+//   		ReplicaKmsKeyId: jsii.String("replicaKmsKeyId"),
+//   	},
+//   	Metrics: &MetricsProperty{
+//   		EventThreshold: &ReplicationTimeValueProperty{
+//   			Minutes: jsii.Number(123),
+//   		},
+//   		Status: jsii.String("status"),
+//   	},
+//   	ReplicationTime: &ReplicationTimeProperty{
+//   		Status: jsii.String("status"),
+//   		Time: &ReplicationTimeValueProperty{
+//   			Minutes: jsii.Number(123),
+//   		},
+//   	},
+//   	StorageClass: jsii.String("storageClass"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-s3-bucket-replicationdestination.html
 //

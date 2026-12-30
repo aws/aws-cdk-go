@@ -9,31 +9,34 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sqs as sqs } from '@aws-cdk/cfn-property-mixins';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
-//   declare const redriveAllowPolicy: any;
-//   declare const redrivePolicy: any;
-//   const cfnQueueMixinProps: sqs.CfnQueueMixinProps = {
-//     contentBasedDeduplication: false,
-//     deduplicationScope: 'deduplicationScope',
-//     delaySeconds: 123,
-//     fifoQueue: false,
-//     fifoThroughputLimit: 'fifoThroughputLimit',
-//     kmsDataKeyReusePeriodSeconds: 123,
-//     kmsMasterKeyId: 'kmsMasterKeyId',
-//     maximumMessageSize: 123,
-//     messageRetentionPeriod: 123,
-//     queueName: 'queueName',
-//     receiveMessageWaitTimeSeconds: 123,
-//     redriveAllowPolicy: redriveAllowPolicy,
-//     redrivePolicy: redrivePolicy,
-//     sqsManagedSseEnabled: false,
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//     visibilityTimeout: 123,
-//   };
+//   var redriveAllowPolicy interface{}
+//   var redrivePolicy interface{}
+//
+//   cfnQueueMixinProps := &CfnQueueMixinProps{
+//   	ContentBasedDeduplication: jsii.Boolean(false),
+//   	DeduplicationScope: jsii.String("deduplicationScope"),
+//   	DelaySeconds: jsii.Number(123),
+//   	FifoQueue: jsii.Boolean(false),
+//   	FifoThroughputLimit: jsii.String("fifoThroughputLimit"),
+//   	KmsDataKeyReusePeriodSeconds: jsii.Number(123),
+//   	KmsMasterKeyId: jsii.String("kmsMasterKeyId"),
+//   	MaximumMessageSize: jsii.Number(123),
+//   	MessageRetentionPeriod: jsii.Number(123),
+//   	QueueName: jsii.String("queueName"),
+//   	ReceiveMessageWaitTimeSeconds: jsii.Number(123),
+//   	RedriveAllowPolicy: redriveAllowPolicy,
+//   	RedrivePolicy: redrivePolicy,
+//   	SqsManagedSseEnabled: jsii.Boolean(false),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	VisibilityTimeout: jsii.Number(123),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-sqs-queue.html
 //

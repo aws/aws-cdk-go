@@ -6,26 +6,45 @@ package previewawsguarddutyevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as guardduty_events } from '@aws-cdk/mixins-preview/aws-guardduty';
-//   const remoteIpDetails4: guardduty_events.GuardDutyFinding.RemoteIpDetails4 = {
-//     city: {
-//       cityName: ['cityName'],
-//     },
-//     country: {
-//       countryName: ['countryName'],
-//     },
-//     geoLocation: {
-//       lat: ['lat'],
-//       lon: ['lon'],
-//     },
-//     ipAddressV4: ['ipAddressV4'],
-//     organization: {
-//       asn: ['asn'],
-//       asnOrg: ['asnOrg'],
-//       isp: ['isp'],
-//       org: ['org'],
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   remoteIpDetails4 := &RemoteIpDetails4{
+//   	City: &City4{
+//   		CityName: &[]*string{
+//   			jsii.String("cityName"),
+//   		},
+//   	},
+//   	Country: &Country4{
+//   		CountryName: &[]*string{
+//   			jsii.String("countryName"),
+//   		},
+//   	},
+//   	GeoLocation: &GeoLocation1{
+//   		Lat: &[]*string{
+//   			jsii.String("lat"),
+//   		},
+//   		Lon: &[]*string{
+//   			jsii.String("lon"),
+//   		},
+//   	},
+//   	IpAddressV4: &[]*string{
+//   		jsii.String("ipAddressV4"),
+//   	},
+//   	Organization: &Organization4{
+//   		Asn: &[]*string{
+//   			jsii.String("asn"),
+//   		},
+//   		AsnOrg: &[]*string{
+//   			jsii.String("asnOrg"),
+//   		},
+//   		Isp: &[]*string{
+//   			jsii.String("isp"),
+//   		},
+//   		Org: &[]*string{
+//   			jsii.String("org"),
+//   		},
+//   	},
+//   }
 //
 // Experimental.
 type GuardDutyFinding_RemoteIpDetails4 struct {

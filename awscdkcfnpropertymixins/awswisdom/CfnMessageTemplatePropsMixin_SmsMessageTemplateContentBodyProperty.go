@@ -6,12 +6,13 @@ package awswisdom
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_wisdom as wisdom } from '@aws-cdk/cfn-property-mixins';
-//   const smsMessageTemplateContentBodyProperty: wisdom.CfnMessageTemplatePropsMixin.SmsMessageTemplateContentBodyProperty = {
-//     plainText: {
-//       content: 'content',
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   smsMessageTemplateContentBodyProperty := &SmsMessageTemplateContentBodyProperty{
+//   	PlainText: &MessageTemplateBodyContentProviderProperty{
+//   		Content: jsii.String("content"),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-wisdom-messagetemplate-smsmessagetemplatecontentbody.html
 //

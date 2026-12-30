@@ -9,26 +9,29 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_workspaces as workspaces } from '@aws-cdk/cfn-property-mixins';
-//   const cfnWorkspaceMixinProps: workspaces.CfnWorkspaceMixinProps = {
-//     bundleId: 'bundleId',
-//     directoryId: 'directoryId',
-//     rootVolumeEncryptionEnabled: false,
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//     userName: 'userName',
-//     userVolumeEncryptionEnabled: false,
-//     volumeEncryptionKey: 'volumeEncryptionKey',
-//     workspaceProperties: {
-//       computeTypeName: 'computeTypeName',
-//       rootVolumeSizeGib: 123,
-//       runningMode: 'runningMode',
-//       runningModeAutoStopTimeoutInMinutes: 123,
-//       userVolumeSizeGib: 123,
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnWorkspaceMixinProps := &CfnWorkspaceMixinProps{
+//   	BundleId: jsii.String("bundleId"),
+//   	DirectoryId: jsii.String("directoryId"),
+//   	RootVolumeEncryptionEnabled: jsii.Boolean(false),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	UserName: jsii.String("userName"),
+//   	UserVolumeEncryptionEnabled: jsii.Boolean(false),
+//   	VolumeEncryptionKey: jsii.String("volumeEncryptionKey"),
+//   	WorkspaceProperties: &WorkspacePropertiesProperty{
+//   		ComputeTypeName: jsii.String("computeTypeName"),
+//   		RootVolumeSizeGib: jsii.Number(123),
+//   		RunningMode: jsii.String("runningMode"),
+//   		RunningModeAutoStopTimeoutInMinutes: jsii.Number(123),
+//   		UserVolumeSizeGib: jsii.Number(123),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-workspaces-workspace.html
 //

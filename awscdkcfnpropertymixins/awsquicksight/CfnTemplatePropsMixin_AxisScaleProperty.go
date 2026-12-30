@@ -8,16 +8,17 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
-//   const axisScaleProperty: quicksight.CfnTemplatePropsMixin.AxisScaleProperty = {
-//     linear: {
-//       stepCount: 123,
-//       stepSize: 123,
-//     },
-//     logarithmic: {
-//       base: 123,
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   axisScaleProperty := &AxisScaleProperty{
+//   	Linear: &AxisLinearScaleProperty{
+//   		StepCount: jsii.Number(123),
+//   		StepSize: jsii.Number(123),
+//   	},
+//   	Logarithmic: &AxisLogarithmicScaleProperty{
+//   		Base: jsii.Number(123),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-template-axisscale.html
 //

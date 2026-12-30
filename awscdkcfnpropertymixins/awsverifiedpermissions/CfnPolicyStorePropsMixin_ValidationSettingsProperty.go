@@ -8,10 +8,11 @@ package awsverifiedpermissions
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_verifiedpermissions as verifiedpermissions } from '@aws-cdk/cfn-property-mixins';
-//   const validationSettingsProperty: verifiedpermissions.CfnPolicyStorePropsMixin.ValidationSettingsProperty = {
-//     mode: 'mode',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   validationSettingsProperty := &ValidationSettingsProperty{
+//   	Mode: jsii.String("mode"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-verifiedpermissions-policystore-validationsettings.html
 //

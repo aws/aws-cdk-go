@@ -6,11 +6,16 @@ package previewawsiotanalyticsevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as iotanalytics_events } from '@aws-cdk/mixins-preview/aws-iotanalytics';
-//   const requestParametersItem1: iotanalytics_events.AWSAPICallViaCloudTrail.RequestParametersItem1 = {
-//     key: ['key'],
-//     value: ['value'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   requestParametersItem1 := &RequestParametersItem1{
+//   	Key: &[]*string{
+//   		jsii.String("key"),
+//   	},
+//   	Value: &[]*string{
+//   		jsii.String("value"),
+//   	},
+//   }
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_RequestParametersItem1 struct {

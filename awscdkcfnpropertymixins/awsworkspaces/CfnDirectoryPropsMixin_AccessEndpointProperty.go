@@ -6,11 +6,12 @@ package awsworkspaces
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_workspaces as workspaces } from '@aws-cdk/cfn-property-mixins';
-//   const accessEndpointProperty: workspaces.CfnDirectoryPropsMixin.AccessEndpointProperty = {
-//     accessEndpointType: 'accessEndpointType',
-//     vpcEndpointId: 'vpcEndpointId',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   accessEndpointProperty := &AccessEndpointProperty{
+//   	AccessEndpointType: jsii.String("accessEndpointType"),
+//   	VpcEndpointId: jsii.String("vpcEndpointId"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-workspaces-directory-accessendpoint.html
 //

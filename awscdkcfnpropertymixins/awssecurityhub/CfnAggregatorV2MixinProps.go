@@ -6,14 +6,17 @@ package awssecurityhub
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_securityhub as securityhub } from '@aws-cdk/cfn-property-mixins';
-//   const cfnAggregatorV2MixinProps: securityhub.CfnAggregatorV2MixinProps = {
-//     linkedRegions: ['linkedRegions'],
-//     regionLinkingMode: 'regionLinkingMode',
-//     tags: {
-//       tagsKey: 'tags',
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnAggregatorV2MixinProps := &CfnAggregatorV2MixinProps{
+//   	LinkedRegions: &[]*string{
+//   		jsii.String("linkedRegions"),
+//   	},
+//   	RegionLinkingMode: jsii.String("regionLinkingMode"),
+//   	Tags: map[string]*string{
+//   		"tagsKey": jsii.String("tags"),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-securityhub-aggregatorv2.html
 //

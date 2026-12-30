@@ -6,10 +6,13 @@ package previewawssagemakerevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as sagemaker_events } from '@aws-cdk/mixins-preview/aws-sagemaker';
-//   const modelArtifacts: sagemaker_events.SageMakerTrainingJobStateChange.ModelArtifacts = {
-//     s3ModelArtifacts: ['s3ModelArtifacts'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   modelArtifacts := &ModelArtifacts{
+//   	S3ModelArtifacts: &[]*string{
+//   		jsii.String("s3ModelArtifacts"),
+//   	},
+//   }
 //
 // Experimental.
 type SageMakerTrainingJobStateChange_ModelArtifacts struct {

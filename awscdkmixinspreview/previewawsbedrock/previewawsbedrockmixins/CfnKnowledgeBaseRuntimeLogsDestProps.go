@@ -4,10 +4,13 @@ package previewawsbedrockmixins
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { mixins as bedrock_mixins } from '@aws-cdk/mixins-preview/aws-bedrock';
-//   const cfnKnowledgeBaseRuntimeLogsDestProps: bedrock_mixins.CfnKnowledgeBaseRuntimeLogsDestProps = {
-//     recordFields: [bedrock_mixins.CfnKnowledgeBaseRuntimeLogsRecordFields.TIMESTAMP],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   cfnKnowledgeBaseRuntimeLogsDestProps := &CfnKnowledgeBaseRuntimeLogsDestProps{
+//   	RecordFields: &[]CfnKnowledgeBaseRuntimeLogsRecordFields{
+//   		awscdkmixinspreview.Mixins.CfnKnowledgeBaseRuntimeLogsRecordFields_TIMESTAMP,
+//   	},
+//   }
 //
 // Experimental.
 type CfnKnowledgeBaseRuntimeLogsDestProps struct {

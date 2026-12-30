@@ -6,14 +6,15 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
-//   const arcAxisConfigurationProperty: quicksight.CfnTemplatePropsMixin.ArcAxisConfigurationProperty = {
-//     range: {
-//       max: 123,
-//       min: 123,
-//     },
-//     reserveRange: 123,
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   arcAxisConfigurationProperty := &ArcAxisConfigurationProperty{
+//   	Range: &ArcAxisDisplayRangeProperty{
+//   		Max: jsii.Number(123),
+//   		Min: jsii.Number(123),
+//   	},
+//   	ReserveRange: jsii.Number(123),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-template-arcaxisconfiguration.html
 //

@@ -6,12 +6,13 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
-//   const pivotedLabelProperty: quicksight.CfnDataSetPropsMixin.PivotedLabelProperty = {
-//     labelName: 'labelName',
-//     newColumnId: 'newColumnId',
-//     newColumnName: 'newColumnName',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   pivotedLabelProperty := &PivotedLabelProperty{
+//   	LabelName: jsii.String("labelName"),
+//   	NewColumnId: jsii.String("newColumnId"),
+//   	NewColumnName: jsii.String("newColumnName"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-dataset-pivotedlabel.html
 //

@@ -15,23 +15,26 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_route53resolver as route53resolver } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnFirewallRuleGroupAssociationPropsMixin = new route53resolver.CfnFirewallRuleGroupAssociationPropsMixin({
-//     firewallRuleGroupId: 'firewallRuleGroupId',
-//     mutationProtection: 'mutationProtection',
-//     name: 'name',
-//     priority: 123,
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//     vpcId: 'vpcId',
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnFirewallRuleGroupAssociationPropsMixin := awscdkcfnpropertymixins.Aws_route53resolver.NewCfnFirewallRuleGroupAssociationPropsMixin(&CfnFirewallRuleGroupAssociationMixinProps{
+//   	FirewallRuleGroupId: jsii.String("firewallRuleGroupId"),
+//   	MutationProtection: jsii.String("mutationProtection"),
+//   	Name: jsii.String("name"),
+//   	Priority: jsii.Number(123),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	VpcId: jsii.String("vpcId"),
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-route53resolver-firewallrulegroupassociation.html
 //

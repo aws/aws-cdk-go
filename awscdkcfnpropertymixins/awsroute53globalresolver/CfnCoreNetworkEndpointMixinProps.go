@@ -9,24 +9,31 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_route53globalresolver as route53globalresolver } from '@aws-cdk/cfn-property-mixins';
-//   const cfnCoreNetworkEndpointMixinProps: route53globalresolver.CfnCoreNetworkEndpointMixinProps = {
-//     clientToken: 'clientToken',
-//     coreNetworkArn: 'coreNetworkArn',
-//     globalResolverId: 'globalResolverId',
-//     ipAddresses: [{
-//       dnsLabel: 'dnsLabel',
-//       ipv4Address: 'ipv4Address',
-//       ipv6Address: 'ipv6Address',
-//       regions: ['regions'],
-//       regionScope: 'regionScope',
-//     }],
-//     name: 'name',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnCoreNetworkEndpointMixinProps := &CfnCoreNetworkEndpointMixinProps{
+//   	ClientToken: jsii.String("clientToken"),
+//   	CoreNetworkArn: jsii.String("coreNetworkArn"),
+//   	GlobalResolverId: jsii.String("globalResolverId"),
+//   	IpAddresses: &[]interface{}{
+//   		&IpAddressProperty{
+//   			DnsLabel: jsii.String("dnsLabel"),
+//   			Ipv4Address: jsii.String("ipv4Address"),
+//   			Ipv6Address: jsii.String("ipv6Address"),
+//   			Regions: &[]*string{
+//   				jsii.String("regions"),
+//   			},
+//   			RegionScope: jsii.String("regionScope"),
+//   		},
+//   	},
+//   	Name: jsii.String("name"),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-route53globalresolver-corenetworkendpoint.html
 //

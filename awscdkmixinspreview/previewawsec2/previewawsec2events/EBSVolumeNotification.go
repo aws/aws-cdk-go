@@ -12,8 +12,9 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as ec2_events } from '@aws-cdk/mixins-preview/aws-ec2';
-//   const eBSVolumeNotification = new ec2_events.EBSVolumeNotification();
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   eBSVolumeNotification := awscdkmixinspreview.Events.NewEBSVolumeNotification()
 //
 // Experimental.
 type EBSVolumeNotification interface {

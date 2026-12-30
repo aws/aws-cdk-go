@@ -12,8 +12,9 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as ec2_events } from '@aws-cdk/mixins-preview/aws-ec2';
-//   const eC2FastLaunchStateChangeNotification = new ec2_events.EC2FastLaunchStateChangeNotification();
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   eC2FastLaunchStateChangeNotification := awscdkmixinspreview.Events.NewEC2FastLaunchStateChangeNotification()
 //
 // Experimental.
 type EC2FastLaunchStateChangeNotification interface {

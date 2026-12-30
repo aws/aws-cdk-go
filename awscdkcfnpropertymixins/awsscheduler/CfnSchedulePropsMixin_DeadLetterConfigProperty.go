@@ -8,10 +8,11 @@ package awsscheduler
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_scheduler as scheduler } from '@aws-cdk/cfn-property-mixins';
-//   const deadLetterConfigProperty: scheduler.CfnSchedulePropsMixin.DeadLetterConfigProperty = {
-//     arn: 'arn',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   deadLetterConfigProperty := &DeadLetterConfigProperty{
+//   	Arn: jsii.String("arn"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-scheduler-schedule-deadletterconfig.html
 //

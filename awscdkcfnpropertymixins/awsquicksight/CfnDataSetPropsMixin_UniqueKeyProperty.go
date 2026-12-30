@@ -4,10 +4,13 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
-//   const uniqueKeyProperty: quicksight.CfnDataSetPropsMixin.UniqueKeyProperty = {
-//     columnNames: ['columnNames'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   uniqueKeyProperty := &UniqueKeyProperty{
+//   	ColumnNames: &[]*string{
+//   		jsii.String("columnNames"),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-dataset-uniquekey.html
 //

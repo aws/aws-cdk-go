@@ -6,18 +6,23 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
-//   const modelQualityAppSpecificationProperty: sagemaker.CfnModelQualityJobDefinitionPropsMixin.ModelQualityAppSpecificationProperty = {
-//     containerArguments: ['containerArguments'],
-//     containerEntrypoint: ['containerEntrypoint'],
-//     environment: {
-//       environmentKey: 'environment',
-//     },
-//     imageUri: 'imageUri',
-//     postAnalyticsProcessorSourceUri: 'postAnalyticsProcessorSourceUri',
-//     problemType: 'problemType',
-//     recordPreprocessorSourceUri: 'recordPreprocessorSourceUri',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   modelQualityAppSpecificationProperty := &ModelQualityAppSpecificationProperty{
+//   	ContainerArguments: &[]*string{
+//   		jsii.String("containerArguments"),
+//   	},
+//   	ContainerEntrypoint: &[]*string{
+//   		jsii.String("containerEntrypoint"),
+//   	},
+//   	Environment: map[string]*string{
+//   		"environmentKey": jsii.String("environment"),
+//   	},
+//   	ImageUri: jsii.String("imageUri"),
+//   	PostAnalyticsProcessorSourceUri: jsii.String("postAnalyticsProcessorSourceUri"),
+//   	ProblemType: jsii.String("problemType"),
+//   	RecordPreprocessorSourceUri: jsii.String("recordPreprocessorSourceUri"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-modelqualityjobdefinition-modelqualityappspecification.html
 //

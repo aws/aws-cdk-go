@@ -8,16 +8,27 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
-//   const studioWebPortalSettingsProperty: sagemaker.CfnDomainPropsMixin.StudioWebPortalSettingsProperty = {
-//     hiddenAppTypes: ['hiddenAppTypes'],
-//     hiddenInstanceTypes: ['hiddenInstanceTypes'],
-//     hiddenMlTools: ['hiddenMlTools'],
-//     hiddenSageMakerImageVersionAliases: [{
-//       sageMakerImageName: 'sageMakerImageName',
-//       versionAliases: ['versionAliases'],
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   studioWebPortalSettingsProperty := &StudioWebPortalSettingsProperty{
+//   	HiddenAppTypes: &[]*string{
+//   		jsii.String("hiddenAppTypes"),
+//   	},
+//   	HiddenInstanceTypes: &[]*string{
+//   		jsii.String("hiddenInstanceTypes"),
+//   	},
+//   	HiddenMlTools: &[]*string{
+//   		jsii.String("hiddenMlTools"),
+//   	},
+//   	HiddenSageMakerImageVersionAliases: &[]interface{}{
+//   		&HiddenSageMakerImageProperty{
+//   			SageMakerImageName: jsii.String("sageMakerImageName"),
+//   			VersionAliases: &[]*string{
+//   				jsii.String("versionAliases"),
+//   			},
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-domain-studiowebportalsettings.html
 //

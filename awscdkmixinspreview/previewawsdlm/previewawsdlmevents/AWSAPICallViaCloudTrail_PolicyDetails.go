@@ -6,35 +6,70 @@ package previewawsdlmevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as dlm_events } from '@aws-cdk/mixins-preview/aws-dlm';
-//   const policyDetails: dlm_events.AWSAPICallViaCloudTrail.PolicyDetails = {
-//     policyType: ['policyType'],
-//     resourceTypes: ['resourceTypes'],
-//     schedules: [{
-//       copyTags: ['copyTags'],
-//       createRule: {
-//         interval: ['interval'],
-//         intervalUnit: ['intervalUnit'],
-//         times: ['times'],
-//       },
-//       fastRestoreRule: {
-//         availabilityZones: ['availabilityZones'],
-//         count: ['count'],
-//       },
-//       name: ['name'],
-//       retainRule: {
-//         count: ['count'],
-//       },
-//       tagsToAdd: [{
-//         key: ['key'],
-//         value: ['value'],
-//       }],
-//     }],
-//     targetTags: [{
-//       key: ['key'],
-//       value: ['value'],
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   policyDetails := &PolicyDetails{
+//   	PolicyType: &[]*string{
+//   		jsii.String("policyType"),
+//   	},
+//   	ResourceTypes: &[]*string{
+//   		jsii.String("resourceTypes"),
+//   	},
+//   	Schedules: &[]PolicyDetailsItem{
+//   		&PolicyDetailsItem{
+//   			CopyTags: &[]*string{
+//   				jsii.String("copyTags"),
+//   			},
+//   			CreateRule: &CreateRule{
+//   				Interval: &[]*string{
+//   					jsii.String("interval"),
+//   				},
+//   				IntervalUnit: &[]*string{
+//   					jsii.String("intervalUnit"),
+//   				},
+//   				Times: &[]*string{
+//   					jsii.String("times"),
+//   				},
+//   			},
+//   			FastRestoreRule: &FastRestoreRule{
+//   				AvailabilityZones: &[]*string{
+//   					jsii.String("availabilityZones"),
+//   				},
+//   				Count: &[]*string{
+//   					jsii.String("count"),
+//   				},
+//   			},
+//   			Name: &[]*string{
+//   				jsii.String("name"),
+//   			},
+//   			RetainRule: &RetainRule{
+//   				Count: &[]*string{
+//   					jsii.String("count"),
+//   				},
+//   			},
+//   			TagsToAdd: &[]PolicyDetailsItemItem{
+//   				&PolicyDetailsItemItem{
+//   					Key: &[]*string{
+//   						jsii.String("key"),
+//   					},
+//   					Value: &[]*string{
+//   						jsii.String("value"),
+//   					},
+//   				},
+//   			},
+//   		},
+//   	},
+//   	TargetTags: &[]PolicyDetailsItem1{
+//   		&PolicyDetailsItem1{
+//   			Key: &[]*string{
+//   				jsii.String("key"),
+//   			},
+//   			Value: &[]*string{
+//   				jsii.String("value"),
+//   			},
+//   		},
+//   	},
+//   }
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_PolicyDetails struct {

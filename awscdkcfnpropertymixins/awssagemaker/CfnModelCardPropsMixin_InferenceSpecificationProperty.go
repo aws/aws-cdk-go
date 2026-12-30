@@ -6,14 +6,17 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
-//   const inferenceSpecificationProperty: sagemaker.CfnModelCardPropsMixin.InferenceSpecificationProperty = {
-//     containers: [{
-//       image: 'image',
-//       modelDataUrl: 'modelDataUrl',
-//       nearestModelName: 'nearestModelName',
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   inferenceSpecificationProperty := &InferenceSpecificationProperty{
+//   	Containers: &[]interface{}{
+//   		&ContainerProperty{
+//   			Image: jsii.String("image"),
+//   			ModelDataUrl: jsii.String("modelDataUrl"),
+//   			NearestModelName: jsii.String("nearestModelName"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-modelcard-inferencespecification.html
 //

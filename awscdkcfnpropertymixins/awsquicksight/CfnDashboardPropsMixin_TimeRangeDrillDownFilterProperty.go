@@ -6,17 +6,18 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
-//   const timeRangeDrillDownFilterProperty: quicksight.CfnDashboardPropsMixin.TimeRangeDrillDownFilterProperty = {
-//     column: {
-//       columnName: 'columnName',
-//       dataSetIdentifier: 'dataSetIdentifier',
-//       topicIdentifier: 'topicIdentifier',
-//     },
-//     rangeMaximum: 'rangeMaximum',
-//     rangeMinimum: 'rangeMinimum',
-//     timeGranularity: 'timeGranularity',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   timeRangeDrillDownFilterProperty := &TimeRangeDrillDownFilterProperty{
+//   	Column: &ColumnIdentifierProperty{
+//   		ColumnName: jsii.String("columnName"),
+//   		DataSetIdentifier: jsii.String("dataSetIdentifier"),
+//   		TopicIdentifier: jsii.String("topicIdentifier"),
+//   	},
+//   	RangeMaximum: jsii.String("rangeMaximum"),
+//   	RangeMinimum: jsii.String("rangeMinimum"),
+//   	TimeGranularity: jsii.String("timeGranularity"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-dashboard-timerangedrilldownfilter.html
 //

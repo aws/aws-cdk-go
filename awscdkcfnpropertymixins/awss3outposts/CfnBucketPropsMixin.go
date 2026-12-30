@@ -24,33 +24,38 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_s3outposts as s3outposts } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const filter: any;
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnBucketPropsMixin = new s3outposts.CfnBucketPropsMixin({
-//     bucketName: 'bucketName',
-//     lifecycleConfiguration: {
-//       rules: [{
-//         abortIncompleteMultipartUpload: {
-//           daysAfterInitiation: 123,
-//         },
-//         expirationDate: 'expirationDate',
-//         expirationInDays: 123,
-//         filter: filter,
-//         id: 'id',
-//         status: 'status',
-//       }],
-//     },
-//     outpostId: 'outpostId',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var filter interface{}
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnBucketPropsMixin := awscdkcfnpropertymixins.Aws_s3outposts.NewCfnBucketPropsMixin(&CfnBucketMixinProps{
+//   	BucketName: jsii.String("bucketName"),
+//   	LifecycleConfiguration: &LifecycleConfigurationProperty{
+//   		Rules: &[]interface{}{
+//   			&RuleProperty{
+//   				AbortIncompleteMultipartUpload: &AbortIncompleteMultipartUploadProperty{
+//   					DaysAfterInitiation: jsii.Number(123),
+//   				},
+//   				ExpirationDate: jsii.String("expirationDate"),
+//   				ExpirationInDays: jsii.Number(123),
+//   				Filter: filter,
+//   				Id: jsii.String("id"),
+//   				Status: jsii.String("status"),
+//   			},
+//   		},
+//   	},
+//   	OutpostId: jsii.String("outpostId"),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-s3outposts-bucket.html
 //

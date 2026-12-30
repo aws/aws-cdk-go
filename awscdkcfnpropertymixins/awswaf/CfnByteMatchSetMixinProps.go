@@ -6,20 +6,23 @@ package awswaf
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_waf as waf } from '@aws-cdk/cfn-property-mixins';
-//   const cfnByteMatchSetMixinProps: waf.CfnByteMatchSetMixinProps = {
-//     byteMatchTuples: [{
-//       fieldToMatch: {
-//         data: 'data',
-//         type: 'type',
-//       },
-//       positionalConstraint: 'positionalConstraint',
-//       targetString: 'targetString',
-//       targetStringBase64: 'targetStringBase64',
-//       textTransformation: 'textTransformation',
-//     }],
-//     name: 'name',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnByteMatchSetMixinProps := &CfnByteMatchSetMixinProps{
+//   	ByteMatchTuples: &[]interface{}{
+//   		&ByteMatchTupleProperty{
+//   			FieldToMatch: &FieldToMatchProperty{
+//   				Data: jsii.String("data"),
+//   				Type: jsii.String("type"),
+//   			},
+//   			PositionalConstraint: jsii.String("positionalConstraint"),
+//   			TargetString: jsii.String("targetString"),
+//   			TargetStringBase64: jsii.String("targetStringBase64"),
+//   			TextTransformation: jsii.String("textTransformation"),
+//   		},
+//   	},
+//   	Name: jsii.String("name"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-waf-bytematchset.html
 //

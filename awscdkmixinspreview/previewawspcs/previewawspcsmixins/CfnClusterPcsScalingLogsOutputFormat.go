@@ -10,8 +10,9 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { mixins as pcs_mixins } from '@aws-cdk/mixins-preview/aws-pcs';
-//   const cfnClusterPcsScalingLogsOutputFormat = new pcs_mixins.CfnClusterPcsScalingLogsOutputFormat();
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   cfnClusterPcsScalingLogsOutputFormat := awscdkmixinspreview.Mixins.NewCfnClusterPcsScalingLogsOutputFormat()
 //
 // Experimental.
 type CfnClusterPcsScalingLogsOutputFormat interface {

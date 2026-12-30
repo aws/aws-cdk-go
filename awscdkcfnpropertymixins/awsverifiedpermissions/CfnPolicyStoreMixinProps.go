@@ -9,34 +9,37 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_verifiedpermissions as verifiedpermissions } from '@aws-cdk/cfn-property-mixins';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
-//   declare const default_: any;
-//   const cfnPolicyStoreMixinProps: verifiedpermissions.CfnPolicyStoreMixinProps = {
-//     deletionProtection: {
-//       mode: 'mode',
-//     },
-//     description: 'description',
-//     encryptionSettings: {
-//       default: default_,
-//       kmsEncryptionSettings: {
-//         encryptionContext: {
-//           encryptionContextKey: 'encryptionContext',
-//         },
-//         key: 'key',
-//       },
-//     },
-//     schema: {
-//       cedarJson: 'cedarJson',
-//     },
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//     validationSettings: {
-//       mode: 'mode',
-//     },
-//   };
+//   var default_ interface{}
+//
+//   cfnPolicyStoreMixinProps := &CfnPolicyStoreMixinProps{
+//   	DeletionProtection: &DeletionProtectionProperty{
+//   		Mode: jsii.String("mode"),
+//   	},
+//   	Description: jsii.String("description"),
+//   	EncryptionSettings: &EncryptionSettingsProperty{
+//   		Default: default_,
+//   		KmsEncryptionSettings: &KmsEncryptionSettingsProperty{
+//   			EncryptionContext: map[string]*string{
+//   				"encryptionContextKey": jsii.String("encryptionContext"),
+//   			},
+//   			Key: jsii.String("key"),
+//   		},
+//   	},
+//   	Schema: &SchemaDefinitionProperty{
+//   		CedarJson: jsii.String("cedarJson"),
+//   	},
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	ValidationSettings: &ValidationSettingsProperty{
+//   		Mode: jsii.String("mode"),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-verifiedpermissions-policystore.html
 //

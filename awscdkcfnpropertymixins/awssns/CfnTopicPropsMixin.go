@@ -17,41 +17,48 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sns as sns } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const archivePolicy: any;
-//   declare const dataProtectionPolicy: any;
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnTopicPropsMixin = new sns.CfnTopicPropsMixin({
-//     archivePolicy: archivePolicy,
-//     contentBasedDeduplication: false,
-//     dataProtectionPolicy: dataProtectionPolicy,
-//     deliveryStatusLogging: [{
-//       failureFeedbackRoleArn: 'failureFeedbackRoleArn',
-//       protocol: 'protocol',
-//       successFeedbackRoleArn: 'successFeedbackRoleArn',
-//       successFeedbackSampleRate: 'successFeedbackSampleRate',
-//     }],
-//     displayName: 'displayName',
-//     fifoThroughputScope: 'fifoThroughputScope',
-//     fifoTopic: false,
-//     kmsMasterKeyId: 'kmsMasterKeyId',
-//     maximumMessageSize: 123,
-//     signatureVersion: 'signatureVersion',
-//     subscription: [{
-//       endpoint: 'endpoint',
-//       protocol: 'protocol',
-//     }],
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//     topicName: 'topicName',
-//     tracingConfig: 'tracingConfig',
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var archivePolicy interface{}
+//   var dataProtectionPolicy interface{}
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnTopicPropsMixin := awscdkcfnpropertymixins.Aws_sns.NewCfnTopicPropsMixin(&CfnTopicMixinProps{
+//   	ArchivePolicy: archivePolicy,
+//   	ContentBasedDeduplication: jsii.Boolean(false),
+//   	DataProtectionPolicy: dataProtectionPolicy,
+//   	DeliveryStatusLogging: &[]interface{}{
+//   		&LoggingConfigProperty{
+//   			FailureFeedbackRoleArn: jsii.String("failureFeedbackRoleArn"),
+//   			Protocol: jsii.String("protocol"),
+//   			SuccessFeedbackRoleArn: jsii.String("successFeedbackRoleArn"),
+//   			SuccessFeedbackSampleRate: jsii.String("successFeedbackSampleRate"),
+//   		},
+//   	},
+//   	DisplayName: jsii.String("displayName"),
+//   	FifoThroughputScope: jsii.String("fifoThroughputScope"),
+//   	FifoTopic: jsii.Boolean(false),
+//   	KmsMasterKeyId: jsii.String("kmsMasterKeyId"),
+//   	MaximumMessageSize: jsii.Number(123),
+//   	SignatureVersion: jsii.String("signatureVersion"),
+//   	Subscription: &[]interface{}{
+//   		&SubscriptionProperty{
+//   			Endpoint: jsii.String("endpoint"),
+//   			Protocol: jsii.String("protocol"),
+//   		},
+//   	},
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	TopicName: jsii.String("topicName"),
+//   	TracingConfig: jsii.String("tracingConfig"),
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-sns-topic.html
 //

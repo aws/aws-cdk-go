@@ -34,30 +34,35 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_wafv2 as wafv2 } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const jsonBody: any;
-//   declare const loggingFilter: any;
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   declare const method: any;
-//   declare const queryString: any;
-//   declare const singleHeader: any;
-//   declare const uriPath: any;
-//   const cfnLoggingConfigurationPropsMixin = new wafv2.CfnLoggingConfigurationPropsMixin({
-//     logDestinationConfigs: ['logDestinationConfigs'],
-//     loggingFilter: loggingFilter,
-//     redactedFields: [{
-//       jsonBody: jsonBody,
-//       method: method,
-//       queryString: queryString,
-//       singleHeader: singleHeader,
-//       uriPath: uriPath,
-//     }],
-//     resourceArn: 'resourceArn',
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var jsonBody interface{}
+//   var loggingFilter interface{}
+//   var mergeStrategy IMergeStrategy
+//   var method interface{}
+//   var queryString interface{}
+//   var singleHeader interface{}
+//   var uriPath interface{}
+//
+//   cfnLoggingConfigurationPropsMixin := awscdkcfnpropertymixins.Aws_wafv2.NewCfnLoggingConfigurationPropsMixin(&CfnLoggingConfigurationMixinProps{
+//   	LogDestinationConfigs: &[]interface{}{
+//   		jsii.String("logDestinationConfigs"),
+//   	},
+//   	LoggingFilter: loggingFilter,
+//   	RedactedFields: &[]interface{}{
+//   		&FieldToMatchProperty{
+//   			JsonBody: jsonBody,
+//   			Method: method,
+//   			QueryString: queryString,
+//   			SingleHeader: singleHeader,
+//   			UriPath: uriPath,
+//   		},
+//   	},
+//   	ResourceArn: jsii.String("resourceArn"),
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-wafv2-loggingconfiguration.html
 //

@@ -6,11 +6,16 @@ package previewawsconnectevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as connect_events } from '@aws-cdk/mixins-preview/aws-connect';
-//   const queueInfo: connect_events.CodeConnectContact.QueueInfo = {
-//     queueArn: ['queueArn'],
-//     queueType: ['queueType'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   queueInfo := &QueueInfo{
+//   	QueueArn: &[]*string{
+//   		jsii.String("queueArn"),
+//   	},
+//   	QueueType: &[]*string{
+//   		jsii.String("queueType"),
+//   	},
+//   }
 //
 // Experimental.
 type CodeConnectContact_QueueInfo struct {

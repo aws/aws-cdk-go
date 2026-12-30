@@ -6,18 +6,21 @@ package awsmsk
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_msk as msk } from '@aws-cdk/cfn-property-mixins';
-//   const cfnConfigurationMixinProps: msk.CfnConfigurationMixinProps = {
-//     description: 'description',
-//     kafkaVersionsList: ['kafkaVersionsList'],
-//     latestRevision: {
-//       creationTime: 'creationTime',
-//       description: 'description',
-//       revision: 123,
-//     },
-//     name: 'name',
-//     serverProperties: 'serverProperties',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnConfigurationMixinProps := &CfnConfigurationMixinProps{
+//   	Description: jsii.String("description"),
+//   	KafkaVersionsList: &[]*string{
+//   		jsii.String("kafkaVersionsList"),
+//   	},
+//   	LatestRevision: &LatestRevisionProperty{
+//   		CreationTime: jsii.String("creationTime"),
+//   		Description: jsii.String("description"),
+//   		Revision: jsii.Number(123),
+//   	},
+//   	Name: jsii.String("name"),
+//   	ServerProperties: jsii.String("serverProperties"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-msk-configuration.html
 //

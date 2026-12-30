@@ -6,12 +6,19 @@ package previewawsiotanalyticsevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as iotanalytics_events } from '@aws-cdk/mixins-preview/aws-iotanalytics';
-//   const customerManagedS3: iotanalytics_events.AWSAPICallViaCloudTrail.CustomerManagedS3 = {
-//     bucket: ['bucket'],
-//     keyPrefix: ['keyPrefix'],
-//     roleArn: ['roleArn'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   customerManagedS3 := &CustomerManagedS3{
+//   	Bucket: &[]*string{
+//   		jsii.String("bucket"),
+//   	},
+//   	KeyPrefix: &[]*string{
+//   		jsii.String("keyPrefix"),
+//   	},
+//   	RoleArn: &[]*string{
+//   		jsii.String("roleArn"),
+//   	},
+//   }
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_CustomerManagedS3 struct {

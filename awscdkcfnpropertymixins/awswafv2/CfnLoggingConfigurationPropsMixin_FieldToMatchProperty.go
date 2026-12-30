@@ -16,20 +16,21 @@ package awswafv2
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_wafv2 as wafv2 } from '@aws-cdk/cfn-property-mixins';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
-//   declare const jsonBody: any;
-//   declare const method: any;
-//   declare const queryString: any;
-//   declare const singleHeader: any;
-//   declare const uriPath: any;
-//   const fieldToMatchProperty: wafv2.CfnLoggingConfigurationPropsMixin.FieldToMatchProperty = {
-//     jsonBody: jsonBody,
-//     method: method,
-//     queryString: queryString,
-//     singleHeader: singleHeader,
-//     uriPath: uriPath,
-//   };
+//   var jsonBody interface{}
+//   var method interface{}
+//   var queryString interface{}
+//   var singleHeader interface{}
+//   var uriPath interface{}
+//
+//   fieldToMatchProperty := &FieldToMatchProperty{
+//   	JsonBody: jsonBody,
+//   	Method: method,
+//   	QueryString: queryString,
+//   	SingleHeader: singleHeader,
+//   	UriPath: uriPath,
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-wafv2-loggingconfiguration-fieldtomatch.html
 //

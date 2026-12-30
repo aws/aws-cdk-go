@@ -6,14 +6,21 @@ package previewawskmsevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as kms_events } from '@aws-cdk/mixins-preview/aws-kms';
-//   const requestParameters: kms_events.AWSAPICallViaCloudTrail.RequestParameters = {
-//     encryptionContext: {
-//       awsS3Arn: ['awsS3Arn'],
-//     },
-//     keyId: ['keyId'],
-//     keySpec: ['keySpec'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   requestParameters := &RequestParameters{
+//   	EncryptionContext: &EncryptionContext{
+//   		AwsS3Arn: &[]*string{
+//   			jsii.String("awsS3Arn"),
+//   		},
+//   	},
+//   	KeyId: &[]*string{
+//   		jsii.String("keyId"),
+//   	},
+//   	KeySpec: &[]*string{
+//   		jsii.String("keySpec"),
+//   	},
+//   }
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_RequestParameters struct {

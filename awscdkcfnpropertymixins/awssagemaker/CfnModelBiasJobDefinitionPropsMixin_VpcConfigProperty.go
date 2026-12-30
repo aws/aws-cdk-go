@@ -8,11 +8,16 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
-//   const vpcConfigProperty: sagemaker.CfnModelBiasJobDefinitionPropsMixin.VpcConfigProperty = {
-//     securityGroupIds: ['securityGroupIds'],
-//     subnets: ['subnets'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   vpcConfigProperty := &VpcConfigProperty{
+//   	SecurityGroupIds: &[]*string{
+//   		jsii.String("securityGroupIds"),
+//   	},
+//   	Subnets: &[]*string{
+//   		jsii.String("subnets"),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-modelbiasjobdefinition-vpcconfig.html
 //

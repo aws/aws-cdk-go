@@ -6,40 +6,41 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
-//   declare const environment: any;
-//   const containerDefinitionProperty: sagemaker.CfnModelPropsMixin.ContainerDefinitionProperty = {
-//     containerHostname: 'containerHostname',
-//     environment: environment,
-//     image: 'image',
-//     imageConfig: {
-//       repositoryAccessMode: 'repositoryAccessMode',
-//       repositoryAuthConfig: {
-//         repositoryCredentialsProviderArn: 'repositoryCredentialsProviderArn',
-//       },
-//     },
-//     inferenceSpecificationName: 'inferenceSpecificationName',
-//     mode: 'mode',
-//     modelDataSource: {
-//       s3DataSource: {
-//         compressionType: 'compressionType',
-//         hubAccessConfig: {
-//           hubContentArn: 'hubContentArn',
-//         },
-//         modelAccessConfig: {
-//           acceptEula: false,
-//         },
-//         s3DataType: 's3DataType',
-//         s3Uri: 's3Uri',
-//       },
-//     },
-//     modelDataUrl: 'modelDataUrl',
-//     modelPackageName: 'modelPackageName',
-//     multiModelConfig: {
-//       modelCacheSetting: 'modelCacheSetting',
-//     },
-//   };
+//   var environment interface{}
+//
+//   containerDefinitionProperty := &ContainerDefinitionProperty{
+//   	ContainerHostname: jsii.String("containerHostname"),
+//   	Environment: environment,
+//   	Image: jsii.String("image"),
+//   	ImageConfig: &ImageConfigProperty{
+//   		RepositoryAccessMode: jsii.String("repositoryAccessMode"),
+//   		RepositoryAuthConfig: &RepositoryAuthConfigProperty{
+//   			RepositoryCredentialsProviderArn: jsii.String("repositoryCredentialsProviderArn"),
+//   		},
+//   	},
+//   	InferenceSpecificationName: jsii.String("inferenceSpecificationName"),
+//   	Mode: jsii.String("mode"),
+//   	ModelDataSource: &ModelDataSourceProperty{
+//   		S3DataSource: &S3DataSourceProperty{
+//   			CompressionType: jsii.String("compressionType"),
+//   			HubAccessConfig: &HubAccessConfigProperty{
+//   				HubContentArn: jsii.String("hubContentArn"),
+//   			},
+//   			ModelAccessConfig: &ModelAccessConfigProperty{
+//   				AcceptEula: jsii.Boolean(false),
+//   			},
+//   			S3DataType: jsii.String("s3DataType"),
+//   			S3Uri: jsii.String("s3Uri"),
+//   		},
+//   	},
+//   	ModelDataUrl: jsii.String("modelDataUrl"),
+//   	ModelPackageName: jsii.String("modelPackageName"),
+//   	MultiModelConfig: &MultiModelConfigProperty{
+//   		ModelCacheSetting: jsii.String("modelCacheSetting"),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-model-containerdefinition.html
 //

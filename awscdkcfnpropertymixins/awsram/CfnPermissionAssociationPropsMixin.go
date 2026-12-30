@@ -17,21 +17,26 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_ram as ram } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnPermissionAssociationPropsMixin = new ram.CfnPermissionAssociationPropsMixin({
-//     permissionArn: 'permissionArn',
-//     permissionTemplateParameters: [{
-//       name: 'name',
-//       values: ['values'],
-//     }],
-//     replace: false,
-//     resourceShareArn: 'resourceShareArn',
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnPermissionAssociationPropsMixin := awscdkcfnpropertymixins.Aws_ram.NewCfnPermissionAssociationPropsMixin(&CfnPermissionAssociationMixinProps{
+//   	PermissionArn: jsii.String("permissionArn"),
+//   	PermissionTemplateParameters: &[]interface{}{
+//   		&PermissionTemplateParameterProperty{
+//   			Name: jsii.String("name"),
+//   			Values: &[]*string{
+//   				jsii.String("values"),
+//   			},
+//   		},
+//   	},
+//   	Replace: jsii.Boolean(false),
+//   	ResourceShareArn: jsii.String("resourceShareArn"),
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ram-permissionassociation.html
 //

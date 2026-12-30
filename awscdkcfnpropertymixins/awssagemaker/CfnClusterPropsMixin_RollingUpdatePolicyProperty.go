@@ -6,17 +6,18 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
-//   const rollingUpdatePolicyProperty: sagemaker.CfnClusterPropsMixin.RollingUpdatePolicyProperty = {
-//     maximumBatchSize: {
-//       type: 'type',
-//       value: 123,
-//     },
-//     rollbackMaximumBatchSize: {
-//       type: 'type',
-//       value: 123,
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   rollingUpdatePolicyProperty := &RollingUpdatePolicyProperty{
+//   	MaximumBatchSize: &CapacitySizeConfigProperty{
+//   		Type: jsii.String("type"),
+//   		Value: jsii.Number(123),
+//   	},
+//   	RollbackMaximumBatchSize: &CapacitySizeConfigProperty{
+//   		Type: jsii.String("type"),
+//   		Value: jsii.Number(123),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-cluster-rollingupdatepolicy.html
 //

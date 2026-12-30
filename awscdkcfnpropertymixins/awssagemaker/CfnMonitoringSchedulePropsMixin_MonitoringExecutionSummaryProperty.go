@@ -6,17 +6,18 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
-//   const monitoringExecutionSummaryProperty: sagemaker.CfnMonitoringSchedulePropsMixin.MonitoringExecutionSummaryProperty = {
-//     creationTime: 'creationTime',
-//     endpointName: 'endpointName',
-//     failureReason: 'failureReason',
-//     lastModifiedTime: 'lastModifiedTime',
-//     monitoringExecutionStatus: 'monitoringExecutionStatus',
-//     monitoringScheduleName: 'monitoringScheduleName',
-//     processingJobArn: 'processingJobArn',
-//     scheduledTime: 'scheduledTime',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   monitoringExecutionSummaryProperty := &MonitoringExecutionSummaryProperty{
+//   	CreationTime: jsii.String("creationTime"),
+//   	EndpointName: jsii.String("endpointName"),
+//   	FailureReason: jsii.String("failureReason"),
+//   	LastModifiedTime: jsii.String("lastModifiedTime"),
+//   	MonitoringExecutionStatus: jsii.String("monitoringExecutionStatus"),
+//   	MonitoringScheduleName: jsii.String("monitoringScheduleName"),
+//   	ProcessingJobArn: jsii.String("processingJobArn"),
+//   	ScheduledTime: jsii.String("scheduledTime"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-monitoringschedule-monitoringexecutionsummary.html
 //

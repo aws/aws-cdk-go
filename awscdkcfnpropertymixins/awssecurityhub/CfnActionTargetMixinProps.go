@@ -6,12 +6,13 @@ package awssecurityhub
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_securityhub as securityhub } from '@aws-cdk/cfn-property-mixins';
-//   const cfnActionTargetMixinProps: securityhub.CfnActionTargetMixinProps = {
-//     description: 'description',
-//     id: 'id',
-//     name: 'name',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnActionTargetMixinProps := &CfnActionTargetMixinProps{
+//   	Description: jsii.String("description"),
+//   	Id: jsii.String("id"),
+//   	Name: jsii.String("name"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-securityhub-actiontarget.html
 //

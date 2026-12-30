@@ -6,12 +6,15 @@ package previewawsdataexchangeevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as dataexchange_events } from '@aws-cdk/mixins-preview/aws-dataexchange';
-//   const details: dataexchange_events.DeprecationPlannedForDataSet.Details = {
-//     deprecation: {
-//       deprecationAt: ['deprecationAt'],
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   details := &Details{
+//   	Deprecation: &Deprecation{
+//   		DeprecationAt: &[]*string{
+//   			jsii.String("deprecationAt"),
+//   		},
+//   	},
+//   }
 //
 // Experimental.
 type DeprecationPlannedForDataSet_Details struct {

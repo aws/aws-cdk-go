@@ -19,35 +19,38 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_workspacesweb as workspacesweb } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnPortalPropsMixin = new workspacesweb.CfnPortalPropsMixin({
-//     additionalEncryptionContext: {
-//       additionalEncryptionContextKey: 'additionalEncryptionContext',
-//     },
-//     authenticationType: 'authenticationType',
-//     browserSettingsArn: 'browserSettingsArn',
-//     customerManagedKey: 'customerManagedKey',
-//     dataProtectionSettingsArn: 'dataProtectionSettingsArn',
-//     displayName: 'displayName',
-//     instanceType: 'instanceType',
-//     ipAccessSettingsArn: 'ipAccessSettingsArn',
-//     maxConcurrentSessions: 123,
-//     networkSettingsArn: 'networkSettingsArn',
-//     portalCustomDomain: 'portalCustomDomain',
-//     sessionLoggerArn: 'sessionLoggerArn',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//     trustStoreArn: 'trustStoreArn',
-//     userAccessLoggingSettingsArn: 'userAccessLoggingSettingsArn',
-//     userSettingsArn: 'userSettingsArn',
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnPortalPropsMixin := awscdkcfnpropertymixins.Aws_workspacesweb.NewCfnPortalPropsMixin(&CfnPortalMixinProps{
+//   	AdditionalEncryptionContext: map[string]*string{
+//   		"additionalEncryptionContextKey": jsii.String("additionalEncryptionContext"),
+//   	},
+//   	AuthenticationType: jsii.String("authenticationType"),
+//   	BrowserSettingsArn: jsii.String("browserSettingsArn"),
+//   	CustomerManagedKey: jsii.String("customerManagedKey"),
+//   	DataProtectionSettingsArn: jsii.String("dataProtectionSettingsArn"),
+//   	DisplayName: jsii.String("displayName"),
+//   	InstanceType: jsii.String("instanceType"),
+//   	IpAccessSettingsArn: jsii.String("ipAccessSettingsArn"),
+//   	MaxConcurrentSessions: jsii.Number(123),
+//   	NetworkSettingsArn: jsii.String("networkSettingsArn"),
+//   	PortalCustomDomain: jsii.String("portalCustomDomain"),
+//   	SessionLoggerArn: jsii.String("sessionLoggerArn"),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	TrustStoreArn: jsii.String("trustStoreArn"),
+//   	UserAccessLoggingSettingsArn: jsii.String("userAccessLoggingSettingsArn"),
+//   	UserSettingsArn: jsii.String("userSettingsArn"),
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-workspacesweb-portal.html
 //

@@ -6,18 +6,29 @@ package previewawss3events
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as s3_events } from '@aws-cdk/mixins-preview/aws-s3';
-//   const objectRetentionInfo: s3_events.AWSAPICallViaCloudTrail.ObjectRetentionInfo = {
-//     legalHoldInfo: {
-//       isUnderLegalHold: ['isUnderLegalHold'],
-//       lastModifiedTime: ['lastModifiedTime'],
-//     },
-//     retentionInfo: {
-//       lastModifiedTime: ['lastModifiedTime'],
-//       retainUntilMode: ['retainUntilMode'],
-//       retainUntilTime: ['retainUntilTime'],
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   objectRetentionInfo := &ObjectRetentionInfo{
+//   	LegalHoldInfo: &LegalHoldInfo{
+//   		IsUnderLegalHold: &[]*string{
+//   			jsii.String("isUnderLegalHold"),
+//   		},
+//   		LastModifiedTime: &[]*string{
+//   			jsii.String("lastModifiedTime"),
+//   		},
+//   	},
+//   	RetentionInfo: &RetentionInfo{
+//   		LastModifiedTime: &[]*string{
+//   			jsii.String("lastModifiedTime"),
+//   		},
+//   		RetainUntilMode: &[]*string{
+//   			jsii.String("retainUntilMode"),
+//   		},
+//   		RetainUntilTime: &[]*string{
+//   			jsii.String("retainUntilTime"),
+//   		},
+//   	},
+//   }
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_ObjectRetentionInfo struct {

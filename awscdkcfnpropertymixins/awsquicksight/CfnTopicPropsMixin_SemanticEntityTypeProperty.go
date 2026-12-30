@@ -6,14 +6,15 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
-//   const semanticEntityTypeProperty: quicksight.CfnTopicPropsMixin.SemanticEntityTypeProperty = {
-//     subTypeName: 'subTypeName',
-//     typeName: 'typeName',
-//     typeParameters: {
-//       typeParametersKey: 'typeParameters',
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   semanticEntityTypeProperty := &SemanticEntityTypeProperty{
+//   	SubTypeName: jsii.String("subTypeName"),
+//   	TypeName: jsii.String("typeName"),
+//   	TypeParameters: map[string]*string{
+//   		"typeParametersKey": jsii.String("typeParameters"),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-topic-semanticentitytype.html
 //

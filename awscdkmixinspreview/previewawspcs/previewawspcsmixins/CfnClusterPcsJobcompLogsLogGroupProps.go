@@ -4,11 +4,14 @@ package previewawspcsmixins
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { mixins as pcs_mixins } from '@aws-cdk/mixins-preview/aws-pcs';
-//   const cfnClusterPcsJobcompLogsLogGroupProps: pcs_mixins.CfnClusterPcsJobcompLogsLogGroupProps = {
-//     outputFormat: pcs_mixins.CfnClusterPcsJobcompLogsOutputFormat.LogGroup.PLAIN,
-//     recordFields: [pcs_mixins.CfnClusterPcsJobcompLogsRecordFields.TIMESTAMP],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   cfnClusterPcsJobcompLogsLogGroupProps := &CfnClusterPcsJobcompLogsLogGroupProps{
+//   	OutputFormat: awscdkmixinspreview.Mixins.CfnClusterPcsJobcompLogsOutputFormat.LogGroup_PLAIN,
+//   	RecordFields: &[]CfnClusterPcsJobcompLogsRecordFields{
+//   		awscdkmixinspreview.*Mixins.CfnClusterPcsJobcompLogsRecordFields_TIMESTAMP,
+//   	},
+//   }
 //
 // Experimental.
 type CfnClusterPcsJobcompLogsLogGroupProps struct {

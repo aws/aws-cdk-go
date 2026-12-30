@@ -9,18 +9,33 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as ec2_events } from '@aws-cdk/mixins-preview/aws-ec2';
-//   const eC2FastLaunchStateChangeNotificationProps: ec2_events.EC2FastLaunchStateChangeNotification.EC2FastLaunchStateChangeNotificationProps = {
-//     eventMetadata: {
-//       region: ['region'],
-//       resources: ['resources'],
-//       version: ['version'],
-//     },
-//     imageId: ['imageId'],
-//     resourceType: ['resourceType'],
-//     state: ['state'],
-//     stateTransitionReason: ['stateTransitionReason'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   eC2FastLaunchStateChangeNotificationProps := &EC2FastLaunchStateChangeNotificationProps{
+//   	EventMetadata: &AWSEventMetadataProps{
+//   		Region: &[]*string{
+//   			jsii.String("region"),
+//   		},
+//   		Resources: &[]*string{
+//   			jsii.String("resources"),
+//   		},
+//   		Version: &[]*string{
+//   			jsii.String("version"),
+//   		},
+//   	},
+//   	ImageId: &[]*string{
+//   		jsii.String("imageId"),
+//   	},
+//   	ResourceType: &[]*string{
+//   		jsii.String("resourceType"),
+//   	},
+//   	State: &[]*string{
+//   		jsii.String("state"),
+//   	},
+//   	StateTransitionReason: &[]*string{
+//   		jsii.String("stateTransitionReason"),
+//   	},
+//   }
 //
 // Experimental.
 type EC2FastLaunchStateChangeNotification_EC2FastLaunchStateChangeNotificationProps struct {

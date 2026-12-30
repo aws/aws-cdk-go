@@ -19,41 +19,48 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_transfer as transfer } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnWebAppPropsMixin = new transfer.CfnWebAppPropsMixin({
-//     accessEndpoint: 'accessEndpoint',
-//     endpointDetails: {
-//       vpc: {
-//         ipAddressType: 'ipAddressType',
-//         securityGroupIds: ['securityGroupIds'],
-//         subnetIds: ['subnetIds'],
-//         vpcId: 'vpcId',
-//       },
-//     },
-//     identityProviderDetails: {
-//       applicationArn: 'applicationArn',
-//       instanceArn: 'instanceArn',
-//       role: 'role',
-//     },
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//     webAppCustomization: {
-//       faviconFile: 'faviconFile',
-//       logoFile: 'logoFile',
-//       title: 'title',
-//     },
-//     webAppEndpointPolicy: 'webAppEndpointPolicy',
-//     webAppUnits: {
-//       provisioned: 123,
-//     },
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnWebAppPropsMixin := awscdkcfnpropertymixins.Aws_transfer.NewCfnWebAppPropsMixin(&CfnWebAppMixinProps{
+//   	AccessEndpoint: jsii.String("accessEndpoint"),
+//   	EndpointDetails: &EndpointDetailsProperty{
+//   		Vpc: &VpcProperty{
+//   			IpAddressType: jsii.String("ipAddressType"),
+//   			SecurityGroupIds: &[]*string{
+//   				jsii.String("securityGroupIds"),
+//   			},
+//   			SubnetIds: &[]*string{
+//   				jsii.String("subnetIds"),
+//   			},
+//   			VpcId: jsii.String("vpcId"),
+//   		},
+//   	},
+//   	IdentityProviderDetails: &IdentityProviderDetailsProperty{
+//   		ApplicationArn: jsii.String("applicationArn"),
+//   		InstanceArn: jsii.String("instanceArn"),
+//   		Role: jsii.String("role"),
+//   	},
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	WebAppCustomization: &WebAppCustomizationProperty{
+//   		FaviconFile: jsii.String("faviconFile"),
+//   		LogoFile: jsii.String("logoFile"),
+//   		Title: jsii.String("title"),
+//   	},
+//   	WebAppEndpointPolicy: jsii.String("webAppEndpointPolicy"),
+//   	WebAppUnits: &WebAppUnitsProperty{
+//   		Provisioned: jsii.Number(123),
+//   	},
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-transfer-webapp.html
 //

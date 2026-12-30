@@ -6,11 +6,12 @@ package awswellarchitected
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_wellarchitected as wellarchitected } from '@aws-cdk/cfn-property-mixins';
-//   const cfnAgentProfilePolicyMixinProps: wellarchitected.CfnAgentProfilePolicyMixinProps = {
-//     policy: 'policy',
-//     profileArn: 'profileArn',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnAgentProfilePolicyMixinProps := &CfnAgentProfilePolicyMixinProps{
+//   	Policy: jsii.String("policy"),
+//   	ProfileArn: jsii.String("profileArn"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-wellarchitected-agentprofilepolicy.html
 //

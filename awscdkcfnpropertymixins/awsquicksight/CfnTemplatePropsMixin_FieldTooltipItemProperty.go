@@ -6,13 +6,14 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
-//   const fieldTooltipItemProperty: quicksight.CfnTemplatePropsMixin.FieldTooltipItemProperty = {
-//     fieldId: 'fieldId',
-//     label: 'label',
-//     tooltipTarget: 'tooltipTarget',
-//     visibility: 'visibility',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   fieldTooltipItemProperty := &FieldTooltipItemProperty{
+//   	FieldId: jsii.String("fieldId"),
+//   	Label: jsii.String("label"),
+//   	TooltipTarget: jsii.String("tooltipTarget"),
+//   	Visibility: jsii.String("visibility"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-template-fieldtooltipitem.html
 //

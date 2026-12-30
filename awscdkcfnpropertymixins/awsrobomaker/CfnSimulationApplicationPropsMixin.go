@@ -15,37 +15,40 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_robomaker as robomaker } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnSimulationApplicationPropsMixin = new robomaker.CfnSimulationApplicationPropsMixin({
-//     currentRevisionId: 'currentRevisionId',
-//     environment: 'environment',
-//     name: 'name',
-//     renderingEngine: {
-//       name: 'name',
-//       version: 'version',
-//     },
-//     robotSoftwareSuite: {
-//       name: 'name',
-//       version: 'version',
-//     },
-//     simulationSoftwareSuite: {
-//       name: 'name',
-//       version: 'version',
-//     },
-//     sources: [{
-//       architecture: 'architecture',
-//       s3Bucket: 's3Bucket',
-//       s3Key: 's3Key',
-//     }],
-//     tags: {
-//       tagsKey: 'tags',
-//     },
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnSimulationApplicationPropsMixin := awscdkcfnpropertymixins.Aws_robomaker.NewCfnSimulationApplicationPropsMixin(&CfnSimulationApplicationMixinProps{
+//   	CurrentRevisionId: jsii.String("currentRevisionId"),
+//   	Environment: jsii.String("environment"),
+//   	Name: jsii.String("name"),
+//   	RenderingEngine: &RenderingEngineProperty{
+//   		Name: jsii.String("name"),
+//   		Version: jsii.String("version"),
+//   	},
+//   	RobotSoftwareSuite: &RobotSoftwareSuiteProperty{
+//   		Name: jsii.String("name"),
+//   		Version: jsii.String("version"),
+//   	},
+//   	SimulationSoftwareSuite: &SimulationSoftwareSuiteProperty{
+//   		Name: jsii.String("name"),
+//   		Version: jsii.String("version"),
+//   	},
+//   	Sources: &[]interface{}{
+//   		&SourceConfigProperty{
+//   			Architecture: jsii.String("architecture"),
+//   			S3Bucket: jsii.String("s3Bucket"),
+//   			S3Key: jsii.String("s3Key"),
+//   		},
+//   	},
+//   	Tags: map[string]*string{
+//   		"tagsKey": jsii.String("tags"),
+//   	},
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-robomaker-simulationapplication.html
 //

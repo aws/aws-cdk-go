@@ -6,70 +6,163 @@ package previewawsdevopsguruevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as devopsguru_events } from '@aws-cdk/mixins-preview/aws-devopsguru';
-//   const anomaly: devopsguru_events.DevOpsGuruInsightClosed.Anomaly = {
-//     anomalyResources: [{
-//       name: ['name'],
-//       type: ['type'],
-//     }],
-//     anomalySeverity: ['anomalySeverity'],
-//     associatedResourceArns: ['associatedResourceArns'],
-//     closeTime: ['closeTime'],
-//     closeTimeIso: ['closeTimeIso'],
-//     description: ['description'],
-//     earliestImpactTime: ['earliestImpactTime'],
-//     earliestImpactTimeIso: ['earliestImpactTimeIso'],
-//     endTime: ['endTime'],
-//     endTimeIso: ['endTimeIso'],
-//     id: ['id'],
-//     latestImpactTime: ['latestImpactTime'],
-//     latestImpactTimeIso: ['latestImpactTimeIso'],
-//     limit: ['limit'],
-//     openTime: ['openTime'],
-//     openTimeIso: ['openTimeIso'],
-//     sourceDetails: [{
-//       dataIdentifiers: {
-//         alarmCondition: {
-//           detectionBand: ['detectionBand'],
-//           referenceValue: {
-//             comparisonOperator: ['comparisonOperator'],
-//             datapointsToAlarm: ['datapointsToAlarm'],
-//             evaluationPeriod: ['evaluationPeriod'],
-//             threshold: ['threshold'],
-//           },
-//         },
-//         dimensions: [{
-//           name: ['name'],
-//           value: ['value'],
-//         }],
-//         metricDisplayName: ['metricDisplayName'],
-//         metricQuery: {
-//           groupBy: {
-//             dimensions: ['dimensions'],
-//             group: ['group'],
-//           },
-//           metric: ['metric'],
-//         },
-//         name: ['name'],
-//         namespace: ['namespace'],
-//         period: ['period'],
-//         resourceId: ['resourceId'],
-//         resourceType: ['resourceType'],
-//         stat: ['stat'],
-//         unit: ['unit'],
-//       },
-//       dataSource: ['dataSource'],
-//       dataSourceDetail: ['dataSourceDetail'],
-//     }],
-//     sourceMetadata: {
-//       source: ['source'],
-//       sourceResourceArn: ['sourceResourceArn'],
-//       sourceResourceType: ['sourceResourceType'],
-//     },
-//     startTime: ['startTime'],
-//     startTimeIso: ['startTimeIso'],
-//     type: ['type'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   anomaly := &Anomaly{
+//   	AnomalyResources: &[]AnomalyResource{
+//   		&AnomalyResource{
+//   			Name: &[]*string{
+//   				jsii.String("name"),
+//   			},
+//   			Type: &[]*string{
+//   				jsii.String("type"),
+//   			},
+//   		},
+//   	},
+//   	AnomalySeverity: &[]*string{
+//   		jsii.String("anomalySeverity"),
+//   	},
+//   	AssociatedResourceArns: &[]*string{
+//   		jsii.String("associatedResourceArns"),
+//   	},
+//   	CloseTime: &[]*string{
+//   		jsii.String("closeTime"),
+//   	},
+//   	CloseTimeIso: &[]*string{
+//   		jsii.String("closeTimeIso"),
+//   	},
+//   	Description: &[]*string{
+//   		jsii.String("description"),
+//   	},
+//   	EarliestImpactTime: &[]*string{
+//   		jsii.String("earliestImpactTime"),
+//   	},
+//   	EarliestImpactTimeIso: &[]*string{
+//   		jsii.String("earliestImpactTimeIso"),
+//   	},
+//   	EndTime: &[]*string{
+//   		jsii.String("endTime"),
+//   	},
+//   	EndTimeIso: &[]*string{
+//   		jsii.String("endTimeIso"),
+//   	},
+//   	Id: &[]*string{
+//   		jsii.String("id"),
+//   	},
+//   	LatestImpactTime: &[]*string{
+//   		jsii.String("latestImpactTime"),
+//   	},
+//   	LatestImpactTimeIso: &[]*string{
+//   		jsii.String("latestImpactTimeIso"),
+//   	},
+//   	Limit: &[]*string{
+//   		jsii.String("limit"),
+//   	},
+//   	OpenTime: &[]*string{
+//   		jsii.String("openTime"),
+//   	},
+//   	OpenTimeIso: &[]*string{
+//   		jsii.String("openTimeIso"),
+//   	},
+//   	SourceDetails: &[]SourceDetail{
+//   		&SourceDetail{
+//   			DataIdentifiers: &DataIdentifiers{
+//   				AlarmCondition: &AlarmCondition{
+//   					DetectionBand: &[]*string{
+//   						jsii.String("detectionBand"),
+//   					},
+//   					ReferenceValue: &ReferenceValue{
+//   						ComparisonOperator: &[]*string{
+//   							jsii.String("comparisonOperator"),
+//   						},
+//   						DatapointsToAlarm: &[]*string{
+//   							jsii.String("datapointsToAlarm"),
+//   						},
+//   						EvaluationPeriod: &[]*string{
+//   							jsii.String("evaluationPeriod"),
+//   						},
+//   						Threshold: &[]*string{
+//   							jsii.String("threshold"),
+//   						},
+//   					},
+//   				},
+//   				Dimensions: &[]CloudWatchDimension{
+//   					&CloudWatchDimension{
+//   						Name: &[]*string{
+//   							jsii.String("name"),
+//   						},
+//   						Value: &[]*string{
+//   							jsii.String("value"),
+//   						},
+//   					},
+//   				},
+//   				MetricDisplayName: &[]*string{
+//   					jsii.String("metricDisplayName"),
+//   				},
+//   				MetricQuery: &MetricQuery{
+//   					GroupBy: &GroupBy{
+//   						Dimensions: &[]*string{
+//   							jsii.String("dimensions"),
+//   						},
+//   						Group: &[]*string{
+//   							jsii.String("group"),
+//   						},
+//   					},
+//   					Metric: &[]*string{
+//   						jsii.String("metric"),
+//   					},
+//   				},
+//   				Name: &[]*string{
+//   					jsii.String("name"),
+//   				},
+//   				Namespace: &[]*string{
+//   					jsii.String("namespace"),
+//   				},
+//   				Period: &[]*string{
+//   					jsii.String("period"),
+//   				},
+//   				ResourceId: &[]*string{
+//   					jsii.String("resourceId"),
+//   				},
+//   				ResourceType: &[]*string{
+//   					jsii.String("resourceType"),
+//   				},
+//   				Stat: &[]*string{
+//   					jsii.String("stat"),
+//   				},
+//   				Unit: &[]*string{
+//   					jsii.String("unit"),
+//   				},
+//   			},
+//   			DataSource: &[]*string{
+//   				jsii.String("dataSource"),
+//   			},
+//   			DataSourceDetail: &[]*string{
+//   				jsii.String("dataSourceDetail"),
+//   			},
+//   		},
+//   	},
+//   	SourceMetadata: &AnomalySourceMetadata{
+//   		Source: &[]*string{
+//   			jsii.String("source"),
+//   		},
+//   		SourceResourceArn: &[]*string{
+//   			jsii.String("sourceResourceArn"),
+//   		},
+//   		SourceResourceType: &[]*string{
+//   			jsii.String("sourceResourceType"),
+//   		},
+//   	},
+//   	StartTime: &[]*string{
+//   		jsii.String("startTime"),
+//   	},
+//   	StartTimeIso: &[]*string{
+//   		jsii.String("startTimeIso"),
+//   	},
+//   	Type: &[]*string{
+//   		jsii.String("type"),
+//   	},
+//   }
 //
 // Experimental.
 type DevOpsGuruInsightClosed_Anomaly struct {

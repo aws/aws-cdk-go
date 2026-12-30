@@ -6,18 +6,21 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
-//   const templateProviderDetailProperty: sagemaker.CfnProjectPropsMixin.TemplateProviderDetailProperty = {
-//     cfnTemplateProviderDetail: {
-//       parameters: [{
-//         key: 'key',
-//         value: 'value',
-//       }],
-//       roleArn: 'roleArn',
-//       templateName: 'templateName',
-//       templateUrl: 'templateUrl',
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   templateProviderDetailProperty := &TemplateProviderDetailProperty{
+//   	CfnTemplateProviderDetail: &CfnTemplateProviderDetailProperty{
+//   		Parameters: &[]interface{}{
+//   			&CfnStackParameterProperty{
+//   				Key: jsii.String("key"),
+//   				Value: jsii.String("value"),
+//   			},
+//   		},
+//   		RoleArn: jsii.String("roleArn"),
+//   		TemplateName: jsii.String("templateName"),
+//   		TemplateUrl: jsii.String("templateUrl"),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-project-templateproviderdetail.html
 //

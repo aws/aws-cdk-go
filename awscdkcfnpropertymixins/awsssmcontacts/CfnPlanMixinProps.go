@@ -6,24 +6,31 @@ package awsssmcontacts
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_ssmcontacts as ssmcontacts } from '@aws-cdk/cfn-property-mixins';
-//   const cfnPlanMixinProps: ssmcontacts.CfnPlanMixinProps = {
-//     contactId: 'contactId',
-//     rotationIds: ['rotationIds'],
-//     stages: [{
-//       durationInMinutes: 123,
-//       targets: [{
-//         channelTargetInfo: {
-//           channelId: 'channelId',
-//           retryIntervalInMinutes: 123,
-//         },
-//         contactTargetInfo: {
-//           contactId: 'contactId',
-//           isEssential: false,
-//         },
-//       }],
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnPlanMixinProps := &CfnPlanMixinProps{
+//   	ContactId: jsii.String("contactId"),
+//   	RotationIds: &[]*string{
+//   		jsii.String("rotationIds"),
+//   	},
+//   	Stages: &[]interface{}{
+//   		&StageProperty{
+//   			DurationInMinutes: jsii.Number(123),
+//   			Targets: &[]interface{}{
+//   				&TargetsProperty{
+//   					ChannelTargetInfo: &ChannelTargetInfoProperty{
+//   						ChannelId: jsii.String("channelId"),
+//   						RetryIntervalInMinutes: jsii.Number(123),
+//   					},
+//   					ContactTargetInfo: &ContactTargetInfoProperty{
+//   						ContactId: jsii.String("contactId"),
+//   						IsEssential: jsii.Boolean(false),
+//   					},
+//   				},
+//   			},
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ssmcontacts-plan.html
 //

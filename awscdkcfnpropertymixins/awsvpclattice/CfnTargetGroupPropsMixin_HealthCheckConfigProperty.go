@@ -8,21 +8,22 @@ package awsvpclattice
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_vpclattice as vpclattice } from '@aws-cdk/cfn-property-mixins';
-//   const healthCheckConfigProperty: vpclattice.CfnTargetGroupPropsMixin.HealthCheckConfigProperty = {
-//     enabled: false,
-//     healthCheckIntervalSeconds: 123,
-//     healthCheckTimeoutSeconds: 123,
-//     healthyThresholdCount: 123,
-//     matcher: {
-//       httpCode: 'httpCode',
-//     },
-//     path: 'path',
-//     port: 123,
-//     protocol: 'protocol',
-//     protocolVersion: 'protocolVersion',
-//     unhealthyThresholdCount: 123,
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   healthCheckConfigProperty := &HealthCheckConfigProperty{
+//   	Enabled: jsii.Boolean(false),
+//   	HealthCheckIntervalSeconds: jsii.Number(123),
+//   	HealthCheckTimeoutSeconds: jsii.Number(123),
+//   	HealthyThresholdCount: jsii.Number(123),
+//   	Matcher: &MatcherProperty{
+//   		HttpCode: jsii.String("httpCode"),
+//   	},
+//   	Path: jsii.String("path"),
+//   	Port: jsii.Number(123),
+//   	Protocol: jsii.String("protocol"),
+//   	ProtocolVersion: jsii.String("protocolVersion"),
+//   	UnhealthyThresholdCount: jsii.Number(123),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-vpclattice-targetgroup-healthcheckconfig.html
 //

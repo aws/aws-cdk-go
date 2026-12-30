@@ -15,24 +15,27 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_wisdom as wisdom } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnAssistantPropsMixin = new wisdom.CfnAssistantPropsMixin({
-//     description: 'description',
-//     name: 'name',
-//     serverSideEncryptionConfiguration: {
-//       kmsKeyId: 'kmsKeyId',
-//     },
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//     type: 'type',
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnAssistantPropsMixin := awscdkcfnpropertymixins.Aws_wisdom.NewCfnAssistantPropsMixin(&CfnAssistantMixinProps{
+//   	Description: jsii.String("description"),
+//   	Name: jsii.String("name"),
+//   	ServerSideEncryptionConfiguration: &ServerSideEncryptionConfigurationProperty{
+//   		KmsKeyId: jsii.String("kmsKeyId"),
+//   	},
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	Type: jsii.String("type"),
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-wisdom-assistant.html
 //

@@ -8,28 +8,33 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
-//   const categoryFilterConfigurationProperty: quicksight.CfnDashboardPropsMixin.CategoryFilterConfigurationProperty = {
-//     customFilterConfiguration: {
-//       categoryValue: 'categoryValue',
-//       matchOperator: 'matchOperator',
-//       nullOption: 'nullOption',
-//       parameterName: 'parameterName',
-//       selectAllOptions: 'selectAllOptions',
-//     },
-//     customFilterListConfiguration: {
-//       categoryValues: ['categoryValues'],
-//       matchOperator: 'matchOperator',
-//       nullOption: 'nullOption',
-//       selectAllOptions: 'selectAllOptions',
-//     },
-//     filterListConfiguration: {
-//       categoryValues: ['categoryValues'],
-//       matchOperator: 'matchOperator',
-//       nullOption: 'nullOption',
-//       selectAllOptions: 'selectAllOptions',
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   categoryFilterConfigurationProperty := &CategoryFilterConfigurationProperty{
+//   	CustomFilterConfiguration: &CustomFilterConfigurationProperty{
+//   		CategoryValue: jsii.String("categoryValue"),
+//   		MatchOperator: jsii.String("matchOperator"),
+//   		NullOption: jsii.String("nullOption"),
+//   		ParameterName: jsii.String("parameterName"),
+//   		SelectAllOptions: jsii.String("selectAllOptions"),
+//   	},
+//   	CustomFilterListConfiguration: &CustomFilterListConfigurationProperty{
+//   		CategoryValues: &[]*string{
+//   			jsii.String("categoryValues"),
+//   		},
+//   		MatchOperator: jsii.String("matchOperator"),
+//   		NullOption: jsii.String("nullOption"),
+//   		SelectAllOptions: jsii.String("selectAllOptions"),
+//   	},
+//   	FilterListConfiguration: &FilterListConfigurationProperty{
+//   		CategoryValues: &[]*string{
+//   			jsii.String("categoryValues"),
+//   		},
+//   		MatchOperator: jsii.String("matchOperator"),
+//   		NullOption: jsii.String("nullOption"),
+//   		SelectAllOptions: jsii.String("selectAllOptions"),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-dashboard-categoryfilterconfiguration.html
 //

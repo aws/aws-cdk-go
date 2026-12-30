@@ -9,18 +9,21 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_route53resolver as route53resolver } from '@aws-cdk/cfn-property-mixins';
-//   const cfnFirewallRuleGroupAssociationMixinProps: route53resolver.CfnFirewallRuleGroupAssociationMixinProps = {
-//     firewallRuleGroupId: 'firewallRuleGroupId',
-//     mutationProtection: 'mutationProtection',
-//     name: 'name',
-//     priority: 123,
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//     vpcId: 'vpcId',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnFirewallRuleGroupAssociationMixinProps := &CfnFirewallRuleGroupAssociationMixinProps{
+//   	FirewallRuleGroupId: jsii.String("firewallRuleGroupId"),
+//   	MutationProtection: jsii.String("mutationProtection"),
+//   	Name: jsii.String("name"),
+//   	Priority: jsii.Number(123),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	VpcId: jsii.String("vpcId"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-route53resolver-firewallrulegroupassociation.html
 //

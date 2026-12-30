@@ -9,22 +9,45 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as managedblockchain_events } from '@aws-cdk/mixins-preview/aws-managedblockchain';
-//   const managedBlockchainProposalStatusChangeProps: managedblockchain_events.ManagedBlockchainProposalStatusChange.ManagedBlockchainProposalStatusChangeProps = {
-//     description: ['description'],
-//     eventMetadata: {
-//       region: ['region'],
-//       resources: ['resources'],
-//       version: ['version'],
-//     },
-//     expirationDate: ['expirationDate'],
-//     message: ['message'],
-//     networkId: ['networkId'],
-//     proposalId: ['proposalId'],
-//     proposedByMemberId: ['proposedByMemberId'],
-//     proposedByMemberName: ['proposedByMemberName'],
-//     status: ['status'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   managedBlockchainProposalStatusChangeProps := &ManagedBlockchainProposalStatusChangeProps{
+//   	Description: &[]*string{
+//   		jsii.String("description"),
+//   	},
+//   	EventMetadata: &AWSEventMetadataProps{
+//   		Region: &[]*string{
+//   			jsii.String("region"),
+//   		},
+//   		Resources: &[]*string{
+//   			jsii.String("resources"),
+//   		},
+//   		Version: &[]*string{
+//   			jsii.String("version"),
+//   		},
+//   	},
+//   	ExpirationDate: &[]*string{
+//   		jsii.String("expirationDate"),
+//   	},
+//   	Message: &[]*string{
+//   		jsii.String("message"),
+//   	},
+//   	NetworkId: &[]*string{
+//   		jsii.String("networkId"),
+//   	},
+//   	ProposalId: &[]*string{
+//   		jsii.String("proposalId"),
+//   	},
+//   	ProposedByMemberId: &[]*string{
+//   		jsii.String("proposedByMemberId"),
+//   	},
+//   	ProposedByMemberName: &[]*string{
+//   		jsii.String("proposedByMemberName"),
+//   	},
+//   	Status: &[]*string{
+//   		jsii.String("status"),
+//   	},
+//   }
 //
 // Experimental.
 type ManagedBlockchainProposalStatusChange_ManagedBlockchainProposalStatusChangeProps struct {

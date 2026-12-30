@@ -14,8 +14,9 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { mixins as elasticloadbalancingv2_mixins } from '@aws-cdk/mixins-preview/aws-elasticloadbalancingv2';
-//   const cfnLoadBalancerNlbAccessLogs = new elasticloadbalancingv2_mixins.CfnLoadBalancerNlbAccessLogs();
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   cfnLoadBalancerNlbAccessLogs := awscdkmixinspreview.Mixins.NewCfnLoadBalancerNlbAccessLogs()
 //
 type CfnLoadBalancerNlbAccessLogs interface {
 	// Delivers logs to a pre-created delivery destination.

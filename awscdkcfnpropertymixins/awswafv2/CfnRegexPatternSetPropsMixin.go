@@ -21,22 +21,27 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_wafv2 as wafv2 } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnRegexPatternSetPropsMixin = new wafv2.CfnRegexPatternSetPropsMixin({
-//     description: 'description',
-//     name: 'name',
-//     regularExpressionList: ['regularExpressionList'],
-//     scope: 'scope',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnRegexPatternSetPropsMixin := awscdkcfnpropertymixins.Aws_wafv2.NewCfnRegexPatternSetPropsMixin(&CfnRegexPatternSetMixinProps{
+//   	Description: jsii.String("description"),
+//   	Name: jsii.String("name"),
+//   	RegularExpressionList: &[]*string{
+//   		jsii.String("regularExpressionList"),
+//   	},
+//   	Scope: jsii.String("scope"),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-wafv2-regexpatternset.html
 //

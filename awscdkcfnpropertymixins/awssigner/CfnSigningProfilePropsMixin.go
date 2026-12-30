@@ -17,24 +17,27 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_signer as signer } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnSigningProfilePropsMixin = new signer.CfnSigningProfilePropsMixin({
-//     platformId: 'platformId',
-//     profileName: 'profileName',
-//     signatureValidityPeriod: {
-//       type: 'type',
-//       value: 123,
-//     },
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnSigningProfilePropsMixin := awscdkcfnpropertymixins.Aws_signer.NewCfnSigningProfilePropsMixin(&CfnSigningProfileMixinProps{
+//   	PlatformId: jsii.String("platformId"),
+//   	ProfileName: jsii.String("profileName"),
+//   	SignatureValidityPeriod: &SignatureValidityPeriodProperty{
+//   		Type: jsii.String("type"),
+//   		Value: jsii.Number(123),
+//   	},
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-signer-signingprofile.html
 //

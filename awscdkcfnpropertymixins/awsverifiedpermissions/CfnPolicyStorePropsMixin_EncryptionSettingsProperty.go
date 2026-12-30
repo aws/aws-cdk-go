@@ -4,18 +4,19 @@ package awsverifiedpermissions
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_verifiedpermissions as verifiedpermissions } from '@aws-cdk/cfn-property-mixins';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
-//   declare const default_: any;
-//   const encryptionSettingsProperty: verifiedpermissions.CfnPolicyStorePropsMixin.EncryptionSettingsProperty = {
-//     default: default_,
-//     kmsEncryptionSettings: {
-//       encryptionContext: {
-//         encryptionContextKey: 'encryptionContext',
-//       },
-//       key: 'key',
-//     },
-//   };
+//   var default_ interface{}
+//
+//   encryptionSettingsProperty := &EncryptionSettingsProperty{
+//   	Default: default_,
+//   	KmsEncryptionSettings: &KmsEncryptionSettingsProperty{
+//   		EncryptionContext: map[string]*string{
+//   			"encryptionContextKey": jsii.String("encryptionContext"),
+//   		},
+//   		Key: jsii.String("key"),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-verifiedpermissions-policystore-encryptionsettings.html
 //

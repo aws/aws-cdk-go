@@ -10,76 +10,91 @@ package awswafv2
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_wafv2 as wafv2 } from '@aws-cdk/cfn-property-mixins';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
-//   declare const all: any;
-//   declare const allQueryArguments: any;
-//   declare const method: any;
-//   declare const queryString: any;
-//   declare const singleHeader: any;
-//   declare const singleQueryArgument: any;
-//   declare const uriPath: any;
-//   const regexPatternSetReferenceStatementProperty: wafv2.CfnWebACLPropsMixin.RegexPatternSetReferenceStatementProperty = {
-//     arn: 'arn',
-//     fieldToMatch: {
-//       allQueryArguments: allQueryArguments,
-//       body: {
-//         oversizeHandling: 'oversizeHandling',
-//       },
-//       cookies: {
-//         matchPattern: {
-//           all: all,
-//           excludedCookies: ['excludedCookies'],
-//           includedCookies: ['includedCookies'],
-//         },
-//         matchScope: 'matchScope',
-//         oversizeHandling: 'oversizeHandling',
-//       },
-//       headerOrder: {
-//         oversizeHandling: 'oversizeHandling',
-//       },
-//       headers: {
-//         matchPattern: {
-//           all: all,
-//           excludedHeaders: ['excludedHeaders'],
-//           includedHeaders: ['includedHeaders'],
-//         },
-//         matchScope: 'matchScope',
-//         oversizeHandling: 'oversizeHandling',
-//       },
-//       ja3Fingerprint: {
-//         fallbackBehavior: 'fallbackBehavior',
-//       },
-//       ja4Fingerprint: {
-//         fallbackBehavior: 'fallbackBehavior',
-//       },
-//       jsonBody: {
-//         invalidFallbackBehavior: 'invalidFallbackBehavior',
-//         matchPattern: {
-//           all: all,
-//           includedPaths: ['includedPaths'],
-//         },
-//         matchScope: 'matchScope',
-//         oversizeHandling: 'oversizeHandling',
-//       },
-//       method: method,
-//       queryString: queryString,
-//       singleHeader: singleHeader,
-//       singleQueryArgument: singleQueryArgument,
-//       uriFragment: {
-//         fallbackBehavior: 'fallbackBehavior',
-//       },
-//       uriPath: uriPath,
-//     },
-//     preParseTextTransformations: [{
-//       priority: 123,
-//       type: 'type',
-//     }],
-//     textTransformations: [{
-//       priority: 123,
-//       type: 'type',
-//     }],
-//   };
+//   var all interface{}
+//   var allQueryArguments interface{}
+//   var method interface{}
+//   var queryString interface{}
+//   var singleHeader interface{}
+//   var singleQueryArgument interface{}
+//   var uriPath interface{}
+//
+//   regexPatternSetReferenceStatementProperty := &RegexPatternSetReferenceStatementProperty{
+//   	Arn: jsii.String("arn"),
+//   	FieldToMatch: &FieldToMatchProperty{
+//   		AllQueryArguments: allQueryArguments,
+//   		Body: &BodyProperty{
+//   			OversizeHandling: jsii.String("oversizeHandling"),
+//   		},
+//   		Cookies: &CookiesProperty{
+//   			MatchPattern: &CookieMatchPatternProperty{
+//   				All: all,
+//   				ExcludedCookies: &[]*string{
+//   					jsii.String("excludedCookies"),
+//   				},
+//   				IncludedCookies: &[]*string{
+//   					jsii.String("includedCookies"),
+//   				},
+//   			},
+//   			MatchScope: jsii.String("matchScope"),
+//   			OversizeHandling: jsii.String("oversizeHandling"),
+//   		},
+//   		HeaderOrder: &HeaderOrderProperty{
+//   			OversizeHandling: jsii.String("oversizeHandling"),
+//   		},
+//   		Headers: &HeadersProperty{
+//   			MatchPattern: &HeaderMatchPatternProperty{
+//   				All: all,
+//   				ExcludedHeaders: &[]*string{
+//   					jsii.String("excludedHeaders"),
+//   				},
+//   				IncludedHeaders: &[]*string{
+//   					jsii.String("includedHeaders"),
+//   				},
+//   			},
+//   			MatchScope: jsii.String("matchScope"),
+//   			OversizeHandling: jsii.String("oversizeHandling"),
+//   		},
+//   		Ja3Fingerprint: &JA3FingerprintProperty{
+//   			FallbackBehavior: jsii.String("fallbackBehavior"),
+//   		},
+//   		Ja4Fingerprint: &JA4FingerprintProperty{
+//   			FallbackBehavior: jsii.String("fallbackBehavior"),
+//   		},
+//   		JsonBody: &JsonBodyProperty{
+//   			InvalidFallbackBehavior: jsii.String("invalidFallbackBehavior"),
+//   			MatchPattern: &JsonMatchPatternProperty{
+//   				All: all,
+//   				IncludedPaths: &[]*string{
+//   					jsii.String("includedPaths"),
+//   				},
+//   			},
+//   			MatchScope: jsii.String("matchScope"),
+//   			OversizeHandling: jsii.String("oversizeHandling"),
+//   		},
+//   		Method: method,
+//   		QueryString: queryString,
+//   		SingleHeader: singleHeader,
+//   		SingleQueryArgument: singleQueryArgument,
+//   		UriFragment: &UriFragmentProperty{
+//   			FallbackBehavior: jsii.String("fallbackBehavior"),
+//   		},
+//   		UriPath: uriPath,
+//   	},
+//   	PreParseTextTransformations: &[]interface{}{
+//   		&PreParseTextTransformationProperty{
+//   			Priority: jsii.Number(123),
+//   			Type: jsii.String("type"),
+//   		},
+//   	},
+//   	TextTransformations: &[]interface{}{
+//   		&TextTransformationProperty{
+//   			Priority: jsii.Number(123),
+//   			Type: jsii.String("type"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-wafv2-webacl-regexpatternsetreferencestatement.html
 //

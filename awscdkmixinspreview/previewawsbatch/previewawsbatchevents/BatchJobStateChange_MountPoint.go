@@ -6,12 +6,19 @@ package previewawsbatchevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as batch_events } from '@aws-cdk/mixins-preview/aws-batch';
-//   const mountPoint: batch_events.BatchJobStateChange.MountPoint = {
-//     containerPath: ['containerPath'],
-//     readOnly: ['readOnly'],
-//     sourceVolume: ['sourceVolume'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   mountPoint := &MountPoint{
+//   	ContainerPath: &[]*string{
+//   		jsii.String("containerPath"),
+//   	},
+//   	ReadOnly: &[]*string{
+//   		jsii.String("readOnly"),
+//   	},
+//   	SourceVolume: &[]*string{
+//   		jsii.String("sourceVolume"),
+//   	},
+//   }
 //
 // Experimental.
 type BatchJobStateChange_MountPoint struct {

@@ -6,12 +6,13 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
-//   const pivotTableFieldOptionProperty: quicksight.CfnTemplatePropsMixin.PivotTableFieldOptionProperty = {
-//     customLabel: 'customLabel',
-//     fieldId: 'fieldId',
-//     visibility: 'visibility',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   pivotTableFieldOptionProperty := &PivotTableFieldOptionProperty{
+//   	CustomLabel: jsii.String("customLabel"),
+//   	FieldId: jsii.String("fieldId"),
+//   	Visibility: jsii.String("visibility"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-template-pivottablefieldoption.html
 //

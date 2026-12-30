@@ -6,10 +6,11 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
-//   const templateSourceTemplateProperty: quicksight.CfnTemplatePropsMixin.TemplateSourceTemplateProperty = {
-//     arn: 'arn',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   templateSourceTemplateProperty := &TemplateSourceTemplateProperty{
+//   	Arn: jsii.String("arn"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-template-templatesourcetemplate.html
 //

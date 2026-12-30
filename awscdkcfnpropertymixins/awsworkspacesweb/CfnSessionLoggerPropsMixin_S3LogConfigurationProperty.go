@@ -6,14 +6,15 @@ package awsworkspacesweb
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_workspacesweb as workspacesweb } from '@aws-cdk/cfn-property-mixins';
-//   const s3LogConfigurationProperty: workspacesweb.CfnSessionLoggerPropsMixin.S3LogConfigurationProperty = {
-//     bucket: 'bucket',
-//     bucketOwner: 'bucketOwner',
-//     folderStructure: 'folderStructure',
-//     keyPrefix: 'keyPrefix',
-//     logFileFormat: 'logFileFormat',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   s3LogConfigurationProperty := &S3LogConfigurationProperty{
+//   	Bucket: jsii.String("bucket"),
+//   	BucketOwner: jsii.String("bucketOwner"),
+//   	FolderStructure: jsii.String("folderStructure"),
+//   	KeyPrefix: jsii.String("keyPrefix"),
+//   	LogFileFormat: jsii.String("logFileFormat"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-workspacesweb-sessionlogger-s3logconfiguration.html
 //

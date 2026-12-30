@@ -22,22 +22,25 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_wafregional as wafregional } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnXssMatchSetPropsMixin = new wafregional.CfnXssMatchSetPropsMixin({
-//     name: 'name',
-//     xssMatchTuples: [{
-//       fieldToMatch: {
-//         data: 'data',
-//         type: 'type',
-//       },
-//       textTransformation: 'textTransformation',
-//     }],
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnXssMatchSetPropsMixin := awscdkcfnpropertymixins.Aws_wafregional.NewCfnXssMatchSetPropsMixin(&CfnXssMatchSetMixinProps{
+//   	Name: jsii.String("name"),
+//   	XssMatchTuples: &[]interface{}{
+//   		&XssMatchTupleProperty{
+//   			FieldToMatch: &FieldToMatchProperty{
+//   				Data: jsii.String("data"),
+//   				Type: jsii.String("type"),
+//   			},
+//   			TextTransformation: jsii.String("textTransformation"),
+//   		},
+//   	},
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-wafregional-xssmatchset.html
 //

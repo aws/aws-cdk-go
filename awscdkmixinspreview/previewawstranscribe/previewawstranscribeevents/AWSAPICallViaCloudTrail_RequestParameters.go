@@ -6,21 +6,38 @@ package previewawstranscribeevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as transcribe_events } from '@aws-cdk/mixins-preview/aws-transcribe';
-//   const requestParameters: transcribe_events.AWSAPICallViaCloudTrail.RequestParameters = {
-//     languageCode: ['languageCode'],
-//     media: {
-//       mediaFileUri: ['mediaFileUri'],
-//     },
-//     mediaFormat: ['mediaFormat'],
-//     mediaSampleRateHertz: ['mediaSampleRateHertz'],
-//     settings: {
-//       channelIdentification: ['channelIdentification'],
-//       vocabularyName: ['vocabularyName'],
-//     },
-//     transcriptionJobName: ['transcriptionJobName'],
-//     vocabularyName: ['vocabularyName'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   requestParameters := &RequestParameters{
+//   	LanguageCode: &[]*string{
+//   		jsii.String("languageCode"),
+//   	},
+//   	Media: &Media{
+//   		MediaFileUri: &[]*string{
+//   			jsii.String("mediaFileUri"),
+//   		},
+//   	},
+//   	MediaFormat: &[]*string{
+//   		jsii.String("mediaFormat"),
+//   	},
+//   	MediaSampleRateHertz: &[]*string{
+//   		jsii.String("mediaSampleRateHertz"),
+//   	},
+//   	Settings: &Settings{
+//   		ChannelIdentification: &[]*string{
+//   			jsii.String("channelIdentification"),
+//   		},
+//   		VocabularyName: &[]*string{
+//   			jsii.String("vocabularyName"),
+//   		},
+//   	},
+//   	TranscriptionJobName: &[]*string{
+//   		jsii.String("transcriptionJobName"),
+//   	},
+//   	VocabularyName: &[]*string{
+//   		jsii.String("vocabularyName"),
+//   	},
+//   }
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_RequestParameters struct {

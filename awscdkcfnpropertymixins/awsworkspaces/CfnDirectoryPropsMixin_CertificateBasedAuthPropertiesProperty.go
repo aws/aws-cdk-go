@@ -6,11 +6,12 @@ package awsworkspaces
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_workspaces as workspaces } from '@aws-cdk/cfn-property-mixins';
-//   const certificateBasedAuthPropertiesProperty: workspaces.CfnDirectoryPropsMixin.CertificateBasedAuthPropertiesProperty = {
-//     certificateAuthorityArn: 'certificateAuthorityArn',
-//     status: 'status',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   certificateBasedAuthPropertiesProperty := &CertificateBasedAuthPropertiesProperty{
+//   	CertificateAuthorityArn: jsii.String("certificateAuthorityArn"),
+//   	Status: jsii.String("status"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-workspaces-directory-certificatebasedauthproperties.html
 //

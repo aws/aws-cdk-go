@@ -9,29 +9,58 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as s3_events } from '@aws-cdk/mixins-preview/aws-s3';
-//   const objectDeletedProps: s3_events.ObjectDeleted.ObjectDeletedProps = {
-//     bucket: {
-//       name: ['name'],
-//     },
-//     deletionType: ['deletionType'],
-//     eventMetadata: {
-//       region: ['region'],
-//       resources: ['resources'],
-//       version: ['version'],
-//     },
-//     object: {
-//       etag: ['etag'],
-//       key: ['key'],
-//       sequencer: ['sequencer'],
-//       versionId: ['versionId'],
-//     },
-//     reason: ['reason'],
-//     requester: ['requester'],
-//     requestId: ['requestId'],
-//     sourceIpAddress: ['sourceIpAddress'],
-//     version: ['version'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   objectDeletedProps := &ObjectDeletedProps{
+//   	Bucket: &Bucket{
+//   		Name: &[]*string{
+//   			jsii.String("name"),
+//   		},
+//   	},
+//   	DeletionType: &[]*string{
+//   		jsii.String("deletionType"),
+//   	},
+//   	EventMetadata: &AWSEventMetadataProps{
+//   		Region: &[]*string{
+//   			jsii.String("region"),
+//   		},
+//   		Resources: &[]*string{
+//   			jsii.String("resources"),
+//   		},
+//   		Version: &[]*string{
+//   			jsii.String("version"),
+//   		},
+//   	},
+//   	Object: &ObjectType{
+//   		Etag: &[]*string{
+//   			jsii.String("etag"),
+//   		},
+//   		Key: &[]*string{
+//   			jsii.String("key"),
+//   		},
+//   		Sequencer: &[]*string{
+//   			jsii.String("sequencer"),
+//   		},
+//   		VersionId: &[]*string{
+//   			jsii.String("versionId"),
+//   		},
+//   	},
+//   	Reason: &[]*string{
+//   		jsii.String("reason"),
+//   	},
+//   	Requester: &[]*string{
+//   		jsii.String("requester"),
+//   	},
+//   	RequestId: &[]*string{
+//   		jsii.String("requestId"),
+//   	},
+//   	SourceIpAddress: &[]*string{
+//   		jsii.String("sourceIpAddress"),
+//   	},
+//   	Version: &[]*string{
+//   		jsii.String("version"),
+//   	},
+//   }
 //
 // Experimental.
 type ObjectDeleted_ObjectDeletedProps struct {

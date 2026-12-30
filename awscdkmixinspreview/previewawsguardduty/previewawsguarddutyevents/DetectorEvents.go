@@ -13,11 +13,12 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as guardduty_events } from '@aws-cdk/mixins-preview/aws-guardduty';
-//   import { aws_guardduty as interfaces_guardduty } from 'aws-cdk-lib/interfaces';
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//   import "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const detectorRef: interfaces_guardduty.IDetectorRef;
-//   const detectorEvents = guardduty_events.DetectorEvents.fromDetector(detectorRef);
+//   var detectorRef IDetectorRef
+//
+//   detectorEvents := awscdkmixinspreview.Events.DetectorEvents_FromDetector(detectorRef)
 //
 // Experimental.
 type DetectorEvents interface {

@@ -6,25 +6,42 @@ package previewawsvoiceidevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as voiceid_events } from '@aws-cdk/mixins-preview/aws-voiceid';
-//   const data: voiceid_events.VoiceIdBatchSpeakerEnrollmentAction.Data = {
-//     dataAccessRoleArn: ['dataAccessRoleArn'],
-//     enrollmentConfig: {
-//       existingEnrollmentAction: ['existingEnrollmentAction'],
-//       fraudDetectionConfig: {
-//         fraudDetectionAction: ['fraudDetectionAction'],
-//         fraudDetectionThreshold: ['fraudDetectionThreshold'],
-//         watchlistIds: ['watchlistIds'],
-//       },
-//     },
-//     inputDataConfig: {
-//       s3Uri: ['s3Uri'],
-//     },
-//     outputDataConfig: {
-//       kmsKeyId: ['kmsKeyId'],
-//       s3Uri: ['s3Uri'],
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   data := &Data{
+//   	DataAccessRoleArn: &[]*string{
+//   		jsii.String("dataAccessRoleArn"),
+//   	},
+//   	EnrollmentConfig: &EnrollmentConfig{
+//   		ExistingEnrollmentAction: &[]*string{
+//   			jsii.String("existingEnrollmentAction"),
+//   		},
+//   		FraudDetectionConfig: &FraudDetectionConfig{
+//   			FraudDetectionAction: &[]*string{
+//   				jsii.String("fraudDetectionAction"),
+//   			},
+//   			FraudDetectionThreshold: &[]*string{
+//   				jsii.String("fraudDetectionThreshold"),
+//   			},
+//   			WatchlistIds: &[]*string{
+//   				jsii.String("watchlistIds"),
+//   			},
+//   		},
+//   	},
+//   	InputDataConfig: &InputDataConfig{
+//   		S3Uri: &[]*string{
+//   			jsii.String("s3Uri"),
+//   		},
+//   	},
+//   	OutputDataConfig: &OutputDataConfig{
+//   		KmsKeyId: &[]*string{
+//   			jsii.String("kmsKeyId"),
+//   		},
+//   		S3Uri: &[]*string{
+//   			jsii.String("s3Uri"),
+//   		},
+//   	},
+//   }
 //
 // Experimental.
 type VoiceIdBatchSpeakerEnrollmentAction_Data struct {

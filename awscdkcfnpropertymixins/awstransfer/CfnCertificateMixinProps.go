@@ -9,20 +9,23 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_transfer as transfer } from '@aws-cdk/cfn-property-mixins';
-//   const cfnCertificateMixinProps: transfer.CfnCertificateMixinProps = {
-//     activeDate: 'activeDate',
-//     certificate: 'certificate',
-//     certificateChain: 'certificateChain',
-//     description: 'description',
-//     inactiveDate: 'inactiveDate',
-//     privateKey: 'privateKey',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//     usage: 'usage',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnCertificateMixinProps := &CfnCertificateMixinProps{
+//   	ActiveDate: jsii.String("activeDate"),
+//   	Certificate: jsii.String("certificate"),
+//   	CertificateChain: jsii.String("certificateChain"),
+//   	Description: jsii.String("description"),
+//   	InactiveDate: jsii.String("inactiveDate"),
+//   	PrivateKey: jsii.String("privateKey"),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	Usage: jsii.String("usage"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-transfer-certificate.html
 //

@@ -12,8 +12,9 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { mixins as bedrockagentcore_mixins } from '@aws-cdk/mixins-preview/aws-bedrockagentcore';
-//   const cfnGatewayTraces = new bedrockagentcore_mixins.CfnGatewayTraces();
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   cfnGatewayTraces := awscdkmixinspreview.Mixins.NewCfnGatewayTraces()
 //
 type CfnGatewayTraces interface {
 	// Delivers logs to a pre-created delivery destination.

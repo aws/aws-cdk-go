@@ -17,24 +17,31 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_rds as rds } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnEventSubscriptionPropsMixin = new rds.CfnEventSubscriptionPropsMixin({
-//     enabled: false,
-//     eventCategories: ['eventCategories'],
-//     snsTopicArn: 'snsTopicArn',
-//     sourceIds: ['sourceIds'],
-//     sourceType: 'sourceType',
-//     subscriptionName: 'subscriptionName',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnEventSubscriptionPropsMixin := awscdkcfnpropertymixins.Aws_rds.NewCfnEventSubscriptionPropsMixin(&CfnEventSubscriptionMixinProps{
+//   	Enabled: jsii.Boolean(false),
+//   	EventCategories: &[]*string{
+//   		jsii.String("eventCategories"),
+//   	},
+//   	SnsTopicArn: jsii.String("snsTopicArn"),
+//   	SourceIds: &[]interface{}{
+//   		jsii.String("sourceIds"),
+//   	},
+//   	SourceType: jsii.String("sourceType"),
+//   	SubscriptionName: jsii.String("subscriptionName"),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-rds-eventsubscription.html
 //

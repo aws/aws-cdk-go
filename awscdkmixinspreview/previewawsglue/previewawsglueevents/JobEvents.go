@@ -13,11 +13,12 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as glue_events } from '@aws-cdk/mixins-preview/aws-glue';
-//   import { aws_glue as interfaces_glue } from 'aws-cdk-lib/interfaces';
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//   import "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const jobRef: interfaces_glue.IJobRef;
-//   const jobEvents = glue_events.JobEvents.fromJob(jobRef);
+//   var jobRef IJobRef
+//
+//   jobEvents := awscdkmixinspreview.Events.JobEvents_FromJob(jobRef)
 //
 // Experimental.
 type JobEvents interface {

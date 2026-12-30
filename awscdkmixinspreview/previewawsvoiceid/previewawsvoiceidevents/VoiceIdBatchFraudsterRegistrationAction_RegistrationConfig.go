@@ -6,12 +6,19 @@ package previewawsvoiceidevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as voiceid_events } from '@aws-cdk/mixins-preview/aws-voiceid';
-//   const registrationConfig: voiceid_events.VoiceIdBatchFraudsterRegistrationAction.RegistrationConfig = {
-//     duplicateRegistrationAction: ['duplicateRegistrationAction'],
-//     fraudsterSimilarityThreshold: ['fraudsterSimilarityThreshold'],
-//     watchlistIds: ['watchlistIds'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   registrationConfig := &RegistrationConfig{
+//   	DuplicateRegistrationAction: &[]*string{
+//   		jsii.String("duplicateRegistrationAction"),
+//   	},
+//   	FraudsterSimilarityThreshold: &[]*string{
+//   		jsii.String("fraudsterSimilarityThreshold"),
+//   	},
+//   	WatchlistIds: &[]*string{
+//   		jsii.String("watchlistIds"),
+//   	},
+//   }
 //
 // Experimental.
 type VoiceIdBatchFraudsterRegistrationAction_RegistrationConfig struct {

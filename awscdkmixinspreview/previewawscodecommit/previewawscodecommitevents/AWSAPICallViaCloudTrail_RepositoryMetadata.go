@@ -6,18 +6,37 @@ package previewawscodecommitevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as codecommit_events } from '@aws-cdk/mixins-preview/aws-codecommit';
-//   const repositoryMetadata: codecommit_events.AWSAPICallViaCloudTrail.RepositoryMetadata = {
-//     accountId: ['accountId'],
-//     arn: ['arn'],
-//     cloneUrlHttp: ['cloneUrlHttp'],
-//     cloneUrlSsh: ['cloneUrlSsh'],
-//     creationDate: ['creationDate'],
-//     lastModifiedDate: ['lastModifiedDate'],
-//     repositoryDescription: ['repositoryDescription'],
-//     repositoryId: ['repositoryId'],
-//     repositoryName: ['repositoryName'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   repositoryMetadata := &RepositoryMetadata{
+//   	AccountId: &[]*string{
+//   		jsii.String("accountId"),
+//   	},
+//   	Arn: &[]*string{
+//   		jsii.String("arn"),
+//   	},
+//   	CloneUrlHttp: &[]*string{
+//   		jsii.String("cloneUrlHttp"),
+//   	},
+//   	CloneUrlSsh: &[]*string{
+//   		jsii.String("cloneUrlSsh"),
+//   	},
+//   	CreationDate: &[]*string{
+//   		jsii.String("creationDate"),
+//   	},
+//   	LastModifiedDate: &[]*string{
+//   		jsii.String("lastModifiedDate"),
+//   	},
+//   	RepositoryDescription: &[]*string{
+//   		jsii.String("repositoryDescription"),
+//   	},
+//   	RepositoryId: &[]*string{
+//   		jsii.String("repositoryId"),
+//   	},
+//   	RepositoryName: &[]*string{
+//   		jsii.String("repositoryName"),
+//   	},
+//   }
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_RepositoryMetadata struct {

@@ -9,19 +9,22 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_redshift as redshift } from '@aws-cdk/cfn-property-mixins';
-//   const cfnUsageLimitMixinProps: redshift.CfnUsageLimitMixinProps = {
-//     amount: 123,
-//     breachAction: 'breachAction',
-//     clusterIdentifier: 'clusterIdentifier',
-//     featureType: 'featureType',
-//     limitType: 'limitType',
-//     period: 'period',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnUsageLimitMixinProps := &CfnUsageLimitMixinProps{
+//   	Amount: jsii.Number(123),
+//   	BreachAction: jsii.String("breachAction"),
+//   	ClusterIdentifier: jsii.String("clusterIdentifier"),
+//   	FeatureType: jsii.String("featureType"),
+//   	LimitType: jsii.String("limitType"),
+//   	Period: jsii.String("period"),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-redshift-usagelimit.html
 //

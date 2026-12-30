@@ -13,11 +13,12 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as route53recoveryreadiness_events } from '@aws-cdk/mixins-preview/aws-route53recoveryreadiness';
-//   import { aws_route53recoveryreadiness as interfaces_route53recoveryreadiness } from 'aws-cdk-lib/interfaces';
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//   import "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const cellRef: interfaces_route53recoveryreadiness.ICellRef;
-//   const cellEvents = route53recoveryreadiness_events.CellEvents.fromCell(cellRef);
+//   var cellRef ICellRef
+//
+//   cellEvents := awscdkmixinspreview.Events.CellEvents_FromCell(cellRef)
 //
 // Experimental.
 type CellEvents interface {

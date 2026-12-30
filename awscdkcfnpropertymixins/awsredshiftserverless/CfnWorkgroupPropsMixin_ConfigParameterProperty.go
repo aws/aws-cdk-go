@@ -6,11 +6,12 @@ package awsredshiftserverless
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_redshiftserverless as redshiftserverless } from '@aws-cdk/cfn-property-mixins';
-//   const configParameterProperty: redshiftserverless.CfnWorkgroupPropsMixin.ConfigParameterProperty = {
-//     parameterKey: 'parameterKey',
-//     parameterValue: 'parameterValue',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   configParameterProperty := &ConfigParameterProperty{
+//   	ParameterKey: jsii.String("parameterKey"),
+//   	ParameterValue: jsii.String("parameterValue"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-redshiftserverless-workgroup-configparameter.html
 //

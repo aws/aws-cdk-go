@@ -6,14 +6,15 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
-//   const routingConfigProperty: sagemaker.CfnEndpointConfigPropsMixin.RoutingConfigProperty = {
-//     prefixAwareRoutingConfig: {
-//       concurrencyThreshold: 123,
-//       prefixLength: 123,
-//     },
-//     routingStrategy: 'routingStrategy',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   routingConfigProperty := &RoutingConfigProperty{
+//   	PrefixAwareRoutingConfig: &PrefixAwareRoutingConfigProperty{
+//   		ConcurrencyThreshold: jsii.Number(123),
+//   		PrefixLength: jsii.Number(123),
+//   	},
+//   	RoutingStrategy: jsii.String("routingStrategy"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-endpointconfig-routingconfig.html
 //

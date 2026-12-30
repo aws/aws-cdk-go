@@ -9,21 +9,42 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as workspaces_events } from '@aws-cdk/mixins-preview/aws-workspaces';
-//   const workSpacesAccessProps: workspaces_events.WorkSpacesAccess.WorkSpacesAccessProps = {
-//     actionType: ['actionType'],
-//     clientIpAddress: ['clientIpAddress'],
-//     clientPlatform: ['clientPlatform'],
-//     directoryId: ['directoryId'],
-//     eventMetadata: {
-//       region: ['region'],
-//       resources: ['resources'],
-//       version: ['version'],
-//     },
-//     loginTime: ['loginTime'],
-//     workspaceId: ['workspaceId'],
-//     workspacesClientProductName: ['workspacesClientProductName'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   workSpacesAccessProps := &WorkSpacesAccessProps{
+//   	ActionType: &[]*string{
+//   		jsii.String("actionType"),
+//   	},
+//   	ClientIpAddress: &[]*string{
+//   		jsii.String("clientIpAddress"),
+//   	},
+//   	ClientPlatform: &[]*string{
+//   		jsii.String("clientPlatform"),
+//   	},
+//   	DirectoryId: &[]*string{
+//   		jsii.String("directoryId"),
+//   	},
+//   	EventMetadata: &AWSEventMetadataProps{
+//   		Region: &[]*string{
+//   			jsii.String("region"),
+//   		},
+//   		Resources: &[]*string{
+//   			jsii.String("resources"),
+//   		},
+//   		Version: &[]*string{
+//   			jsii.String("version"),
+//   		},
+//   	},
+//   	LoginTime: &[]*string{
+//   		jsii.String("loginTime"),
+//   	},
+//   	WorkspaceId: &[]*string{
+//   		jsii.String("workspaceId"),
+//   	},
+//   	WorkspacesClientProductName: &[]*string{
+//   		jsii.String("workspacesClientProductName"),
+//   	},
+//   }
 //
 // Experimental.
 type WorkSpacesAccess_WorkSpacesAccessProps struct {

@@ -9,15 +9,18 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
-//   const cfnCustomizationMixinProps: quicksight.CfnCustomizationMixinProps = {
-//     defaultTheme: 'defaultTheme',
-//     namespace: 'namespace',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnCustomizationMixinProps := &CfnCustomizationMixinProps{
+//   	DefaultTheme: jsii.String("defaultTheme"),
+//   	Namespace: jsii.String("namespace"),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-quicksight-customization.html
 //

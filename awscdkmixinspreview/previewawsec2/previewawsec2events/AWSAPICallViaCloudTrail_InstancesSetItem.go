@@ -6,108 +6,237 @@ package previewawsec2events
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as ec2_events } from '@aws-cdk/mixins-preview/aws-ec2';
-//   const instancesSetItem: ec2_events.AWSAPICallViaCloudTrail.InstancesSetItem = {
-//     amiLaunchIndex: ['amiLaunchIndex'],
-//     architecture: ['architecture'],
-//     blockDeviceMapping: ['blockDeviceMapping'],
-//     capacityReservationSpecification: {
-//       capacityReservationPreference: ['capacityReservationPreference'],
-//     },
-//     clientToken: ['clientToken'],
-//     cpuOptions: {
-//       coreCount: ['coreCount'],
-//       threadsPerCore: ['threadsPerCore'],
-//     },
-//     currentState: {
-//       code: ['code'],
-//       name: ['name'],
-//     },
-//     ebsOptimized: ['ebsOptimized'],
-//     enclaveOptions: {
-//       enabled: ['enabled'],
-//     },
-//     groupSet: {
-//       items: [{
-//         groupId: ['groupId'],
-//         groupName: ['groupName'],
-//       }],
-//     },
-//     hypervisor: ['hypervisor'],
-//     imageId: ['imageId'],
-//     instanceId: ['instanceId'],
-//     instanceLifecycle: ['instanceLifecycle'],
-//     instanceState: {
-//       code: ['code'],
-//       name: ['name'],
-//     },
-//     instanceType: ['instanceType'],
-//     launchTime: ['launchTime'],
-//     monitoring: {
-//       state: ['state'],
-//     },
-//     networkInterfaceSet: {
-//       items: [{
-//         attachment: {
-//           attachmentId: ['attachmentId'],
-//           attachTime: ['attachTime'],
-//           deleteOnTermination: ['deleteOnTermination'],
-//           deviceIndex: ['deviceIndex'],
-//           status: ['status'],
-//         },
-//         groupSet: {
-//           items: [{
-//             groupId: ['groupId'],
-//             groupName: ['groupName'],
-//           }],
-//         },
-//         interfaceType: ['interfaceType'],
-//         ipv6AddressesSet: ['ipv6AddressesSet'],
-//         macAddress: ['macAddress'],
-//         networkInterfaceId: ['networkInterfaceId'],
-//         ownerId: ['ownerId'],
-//         privateIpAddress: ['privateIpAddress'],
-//         privateIpAddressesSet: {
-//           item: [{
-//             primary: ['primary'],
-//             privateIpAddress: ['privateIpAddress'],
-//           }],
-//         },
-//         sourceDestCheck: ['sourceDestCheck'],
-//         status: ['status'],
-//         subnetId: ['subnetId'],
-//         tagSet: ['tagSet'],
-//         vpcId: ['vpcId'],
-//       }],
-//     },
-//     placement: {
-//       availabilityZone: ['availabilityZone'],
-//       tenancy: ['tenancy'],
-//     },
-//     previousState: {
-//       code: ['code'],
-//       name: ['name'],
-//     },
-//     privateIpAddress: ['privateIpAddress'],
-//     productCodes: ['productCodes'],
-//     rootDeviceName: ['rootDeviceName'],
-//     rootDeviceType: ['rootDeviceType'],
-//     sourceDestCheck: ['sourceDestCheck'],
-//     spotInstanceRequestId: ['spotInstanceRequestId'],
-//     stateReason: {
-//       code: ['code'],
-//       message: ['message'],
-//     },
-//     subnetId: ['subnetId'],
-//     tagSet: {
-//       items: [{
-//         key: ['key'],
-//         value: ['value'],
-//       }],
-//     },
-//     virtualizationType: ['virtualizationType'],
-//     vpcId: ['vpcId'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   instancesSetItem := &InstancesSetItem{
+//   	AmiLaunchIndex: &[]*string{
+//   		jsii.String("amiLaunchIndex"),
+//   	},
+//   	Architecture: &[]*string{
+//   		jsii.String("architecture"),
+//   	},
+//   	BlockDeviceMapping: &[]*string{
+//   		jsii.String("blockDeviceMapping"),
+//   	},
+//   	CapacityReservationSpecification: &CapacityReservationSpecification{
+//   		CapacityReservationPreference: &[]*string{
+//   			jsii.String("capacityReservationPreference"),
+//   		},
+//   	},
+//   	ClientToken: &[]*string{
+//   		jsii.String("clientToken"),
+//   	},
+//   	CpuOptions: &CpuOptions{
+//   		CoreCount: &[]*string{
+//   			jsii.String("coreCount"),
+//   		},
+//   		ThreadsPerCore: &[]*string{
+//   			jsii.String("threadsPerCore"),
+//   		},
+//   	},
+//   	CurrentState: &InstanceState{
+//   		Code: &[]*string{
+//   			jsii.String("code"),
+//   		},
+//   		Name: &[]*string{
+//   			jsii.String("name"),
+//   		},
+//   	},
+//   	EbsOptimized: &[]*string{
+//   		jsii.String("ebsOptimized"),
+//   	},
+//   	EnclaveOptions: &EnclaveOptions{
+//   		Enabled: &[]*string{
+//   			jsii.String("enabled"),
+//   		},
+//   	},
+//   	GroupSet: &GroupSet2{
+//   		Items: &[]GroupSet2Item{
+//   			&GroupSet2Item{
+//   				GroupId: &[]*string{
+//   					jsii.String("groupId"),
+//   				},
+//   				GroupName: &[]*string{
+//   					jsii.String("groupName"),
+//   				},
+//   			},
+//   		},
+//   	},
+//   	Hypervisor: &[]*string{
+//   		jsii.String("hypervisor"),
+//   	},
+//   	ImageId: &[]*string{
+//   		jsii.String("imageId"),
+//   	},
+//   	InstanceId: &[]*string{
+//   		jsii.String("instanceId"),
+//   	},
+//   	InstanceLifecycle: &[]*string{
+//   		jsii.String("instanceLifecycle"),
+//   	},
+//   	InstanceState: &InstanceState{
+//   		Code: &[]*string{
+//   			jsii.String("code"),
+//   		},
+//   		Name: &[]*string{
+//   			jsii.String("name"),
+//   		},
+//   	},
+//   	InstanceType: &[]*string{
+//   		jsii.String("instanceType"),
+//   	},
+//   	LaunchTime: &[]*string{
+//   		jsii.String("launchTime"),
+//   	},
+//   	Monitoring: &Monitoring1{
+//   		State: &[]*string{
+//   			jsii.String("state"),
+//   		},
+//   	},
+//   	NetworkInterfaceSet: &NetworkInterfaceSet1{
+//   		Items: &[]NetworkInterfaceSet1Item{
+//   			&NetworkInterfaceSet1Item{
+//   				Attachment: &Attachment{
+//   					AttachmentId: &[]*string{
+//   						jsii.String("attachmentId"),
+//   					},
+//   					AttachTime: &[]*string{
+//   						jsii.String("attachTime"),
+//   					},
+//   					DeleteOnTermination: &[]*string{
+//   						jsii.String("deleteOnTermination"),
+//   					},
+//   					DeviceIndex: &[]*string{
+//   						jsii.String("deviceIndex"),
+//   					},
+//   					Status: &[]*string{
+//   						jsii.String("status"),
+//   					},
+//   				},
+//   				GroupSet: &GroupSet3{
+//   					Items: &[]GroupSet2Item{
+//   						&GroupSet2Item{
+//   							GroupId: &[]*string{
+//   								jsii.String("groupId"),
+//   							},
+//   							GroupName: &[]*string{
+//   								jsii.String("groupName"),
+//   							},
+//   						},
+//   					},
+//   				},
+//   				InterfaceType: &[]*string{
+//   					jsii.String("interfaceType"),
+//   				},
+//   				Ipv6AddressesSet: &[]*string{
+//   					jsii.String("ipv6AddressesSet"),
+//   				},
+//   				MacAddress: &[]*string{
+//   					jsii.String("macAddress"),
+//   				},
+//   				NetworkInterfaceId: &[]*string{
+//   					jsii.String("networkInterfaceId"),
+//   				},
+//   				OwnerId: &[]*string{
+//   					jsii.String("ownerId"),
+//   				},
+//   				PrivateIpAddress: &[]*string{
+//   					jsii.String("privateIpAddress"),
+//   				},
+//   				PrivateIpAddressesSet: &PrivateIpAddressesSet2{
+//   					Item: &[]PrivateIpAddressesSet1Item{
+//   						&PrivateIpAddressesSet1Item{
+//   							Primary: &[]*string{
+//   								jsii.String("primary"),
+//   							},
+//   							PrivateIpAddress: &[]*string{
+//   								jsii.String("privateIpAddress"),
+//   							},
+//   						},
+//   					},
+//   				},
+//   				SourceDestCheck: &[]*string{
+//   					jsii.String("sourceDestCheck"),
+//   				},
+//   				Status: &[]*string{
+//   					jsii.String("status"),
+//   				},
+//   				SubnetId: &[]*string{
+//   					jsii.String("subnetId"),
+//   				},
+//   				TagSet: &[]*string{
+//   					jsii.String("tagSet"),
+//   				},
+//   				VpcId: &[]*string{
+//   					jsii.String("vpcId"),
+//   				},
+//   			},
+//   		},
+//   	},
+//   	Placement: &Placement{
+//   		AvailabilityZone: &[]*string{
+//   			jsii.String("availabilityZone"),
+//   		},
+//   		Tenancy: &[]*string{
+//   			jsii.String("tenancy"),
+//   		},
+//   	},
+//   	PreviousState: &InstanceState{
+//   		Code: &[]*string{
+//   			jsii.String("code"),
+//   		},
+//   		Name: &[]*string{
+//   			jsii.String("name"),
+//   		},
+//   	},
+//   	PrivateIpAddress: &[]*string{
+//   		jsii.String("privateIpAddress"),
+//   	},
+//   	ProductCodes: &[]*string{
+//   		jsii.String("productCodes"),
+//   	},
+//   	RootDeviceName: &[]*string{
+//   		jsii.String("rootDeviceName"),
+//   	},
+//   	RootDeviceType: &[]*string{
+//   		jsii.String("rootDeviceType"),
+//   	},
+//   	SourceDestCheck: &[]*string{
+//   		jsii.String("sourceDestCheck"),
+//   	},
+//   	SpotInstanceRequestId: &[]*string{
+//   		jsii.String("spotInstanceRequestId"),
+//   	},
+//   	StateReason: &StateReason{
+//   		Code: &[]*string{
+//   			jsii.String("code"),
+//   		},
+//   		Message: &[]*string{
+//   			jsii.String("message"),
+//   		},
+//   	},
+//   	SubnetId: &[]*string{
+//   		jsii.String("subnetId"),
+//   	},
+//   	TagSet: &TagSet{
+//   		Items: &[]TagSpecificationSetItemItem{
+//   			&TagSpecificationSetItemItem{
+//   				Key: &[]*string{
+//   					jsii.String("key"),
+//   				},
+//   				Value: &[]*string{
+//   					jsii.String("value"),
+//   				},
+//   			},
+//   		},
+//   	},
+//   	VirtualizationType: &[]*string{
+//   		jsii.String("virtualizationType"),
+//   	},
+//   	VpcId: &[]*string{
+//   		jsii.String("vpcId"),
+//   	},
+//   }
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_InstancesSetItem struct {

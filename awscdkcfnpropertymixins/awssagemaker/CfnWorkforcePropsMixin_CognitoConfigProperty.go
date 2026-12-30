@@ -8,11 +8,12 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
-//   const cognitoConfigProperty: sagemaker.CfnWorkforcePropsMixin.CognitoConfigProperty = {
-//     clientId: 'clientId',
-//     userPool: 'userPool',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cognitoConfigProperty := &CognitoConfigProperty{
+//   	ClientId: jsii.String("clientId"),
+//   	UserPool: jsii.String("userPool"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-workforce-cognitoconfig.html
 //

@@ -17,29 +17,30 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sns as sns } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const deliveryPolicy: any;
-//   declare const filterPolicy: any;
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   declare const redrivePolicy: any;
-//   declare const replayPolicy: any;
-//   const cfnSubscriptionPropsMixin = new sns.CfnSubscriptionPropsMixin({
-//     deliveryPolicy: deliveryPolicy,
-//     endpoint: 'endpoint',
-//     filterPolicy: filterPolicy,
-//     filterPolicyScope: 'filterPolicyScope',
-//     protocol: 'protocol',
-//     rawMessageDelivery: false,
-//     redrivePolicy: redrivePolicy,
-//     region: 'region',
-//     replayPolicy: replayPolicy,
-//     subscriptionRoleArn: 'subscriptionRoleArn',
-//     topicArn: 'topicArn',
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var deliveryPolicy interface{}
+//   var filterPolicy interface{}
+//   var mergeStrategy IMergeStrategy
+//   var redrivePolicy interface{}
+//   var replayPolicy interface{}
+//
+//   cfnSubscriptionPropsMixin := awscdkcfnpropertymixins.Aws_sns.NewCfnSubscriptionPropsMixin(&CfnSubscriptionMixinProps{
+//   	DeliveryPolicy: deliveryPolicy,
+//   	Endpoint: jsii.String("endpoint"),
+//   	FilterPolicy: filterPolicy,
+//   	FilterPolicyScope: jsii.String("filterPolicyScope"),
+//   	Protocol: jsii.String("protocol"),
+//   	RawMessageDelivery: jsii.Boolean(false),
+//   	RedrivePolicy: redrivePolicy,
+//   	Region: jsii.String("region"),
+//   	ReplayPolicy: replayPolicy,
+//   	SubscriptionRoleArn: jsii.String("subscriptionRoleArn"),
+//   	TopicArn: jsii.String("topicArn"),
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-sns-subscription.html
 //

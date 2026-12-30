@@ -6,20 +6,27 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
-//   const dataCaptureConfigProperty: sagemaker.CfnEndpointConfigPropsMixin.DataCaptureConfigProperty = {
-//     captureContentTypeHeader: {
-//       csvContentTypes: ['csvContentTypes'],
-//       jsonContentTypes: ['jsonContentTypes'],
-//     },
-//     captureOptions: [{
-//       captureMode: 'captureMode',
-//     }],
-//     destinationS3Uri: 'destinationS3Uri',
-//     enableCapture: false,
-//     initialSamplingPercentage: 123,
-//     kmsKeyId: 'kmsKeyId',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   dataCaptureConfigProperty := &DataCaptureConfigProperty{
+//   	CaptureContentTypeHeader: &CaptureContentTypeHeaderProperty{
+//   		CsvContentTypes: &[]*string{
+//   			jsii.String("csvContentTypes"),
+//   		},
+//   		JsonContentTypes: &[]*string{
+//   			jsii.String("jsonContentTypes"),
+//   		},
+//   	},
+//   	CaptureOptions: &[]interface{}{
+//   		&CaptureOptionProperty{
+//   			CaptureMode: jsii.String("captureMode"),
+//   		},
+//   	},
+//   	DestinationS3Uri: jsii.String("destinationS3Uri"),
+//   	EnableCapture: jsii.Boolean(false),
+//   	InitialSamplingPercentage: jsii.Number(123),
+//   	KmsKeyId: jsii.String("kmsKeyId"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-endpointconfig-datacaptureconfig.html
 //

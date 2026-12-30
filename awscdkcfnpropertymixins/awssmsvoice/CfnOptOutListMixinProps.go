@@ -9,14 +9,17 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_smsvoice as smsvoice } from '@aws-cdk/cfn-property-mixins';
-//   const cfnOptOutListMixinProps: smsvoice.CfnOptOutListMixinProps = {
-//     optOutListName: 'optOutListName',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnOptOutListMixinProps := &CfnOptOutListMixinProps{
+//   	OptOutListName: jsii.String("optOutListName"),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-smsvoice-optoutlist.html
 //

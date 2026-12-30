@@ -6,13 +6,14 @@ package awss3express
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_s3express as s3express } from '@aws-cdk/cfn-property-mixins';
-//   const destinationProperty: s3express.CfnDirectoryBucketPropsMixin.DestinationProperty = {
-//     bucketAccountId: 'bucketAccountId',
-//     bucketArn: 'bucketArn',
-//     format: 'format',
-//     prefix: 'prefix',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   destinationProperty := &DestinationProperty{
+//   	BucketAccountId: jsii.String("bucketAccountId"),
+//   	BucketArn: jsii.String("bucketArn"),
+//   	Format: jsii.String("format"),
+//   	Prefix: jsii.String("prefix"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-s3express-directorybucket-destination.html
 //

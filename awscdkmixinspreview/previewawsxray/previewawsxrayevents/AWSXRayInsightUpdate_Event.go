@@ -6,31 +6,58 @@ package previewawsxrayevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as xray_events } from '@aws-cdk/mixins-preview/aws-xray';
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
-//   declare const names: any;
-//   const event: xray_events.AWSXRayInsightUpdate.Event = {
-//     clientRequestImpactStatistics: {
-//       faultCount: ['faultCount'],
-//       okCount: ['okCount'],
-//       totalCount: ['totalCount'],
-//     },
-//     eventTime: ['eventTime'],
-//     rootCauseServiceRequestImpactStatistics: {
-//       faultCount: ['faultCount'],
-//       okCount: ['okCount'],
-//       totalCount: ['totalCount'],
-//     },
-//     summary: ['summary'],
-//     topAnomalousServices: [{
-//       serviceId: {
-//         accountId: ['accountId'],
-//         name: ['name'],
-//         names: [names],
-//         type: ['type'],
-//       },
-//     }],
-//   };
+//   var names interface{}
+//
+//   event := &Event{
+//   	ClientRequestImpactStatistics: &ClientRequestImpactStatistics{
+//   		FaultCount: &[]*string{
+//   			jsii.String("faultCount"),
+//   		},
+//   		OkCount: &[]*string{
+//   			jsii.String("okCount"),
+//   		},
+//   		TotalCount: &[]*string{
+//   			jsii.String("totalCount"),
+//   		},
+//   	},
+//   	EventTime: &[]*string{
+//   		jsii.String("eventTime"),
+//   	},
+//   	RootCauseServiceRequestImpactStatistics: &ClientRequestImpactStatistics{
+//   		FaultCount: &[]*string{
+//   			jsii.String("faultCount"),
+//   		},
+//   		OkCount: &[]*string{
+//   			jsii.String("okCount"),
+//   		},
+//   		TotalCount: &[]*string{
+//   			jsii.String("totalCount"),
+//   		},
+//   	},
+//   	Summary: &[]*string{
+//   		jsii.String("summary"),
+//   	},
+//   	TopAnomalousServices: &[]AwsxRayInsightUpdateItem{
+//   		&AwsxRayInsightUpdateItem{
+//   			ServiceId: &ServiceId{
+//   				AccountId: &[]*string{
+//   					jsii.String("accountId"),
+//   				},
+//   				Name: &[]*string{
+//   					jsii.String("name"),
+//   				},
+//   				Names: &[]interface{}{
+//   					names,
+//   				},
+//   				Type: &[]*string{
+//   					jsii.String("type"),
+//   				},
+//   			},
+//   		},
+//   	},
+//   }
 //
 // Experimental.
 type AWSXRayInsightUpdate_Event struct {

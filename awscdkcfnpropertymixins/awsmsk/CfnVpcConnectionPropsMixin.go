@@ -15,22 +15,27 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_msk as msk } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnVpcConnectionPropsMixin = new msk.CfnVpcConnectionPropsMixin({
-//     authentication: 'authentication',
-//     clientSubnets: ['clientSubnets'],
-//     securityGroups: ['securityGroups'],
-//     tags: {
-//       tagsKey: 'tags',
-//     },
-//     targetClusterArn: 'targetClusterArn',
-//     vpcId: 'vpcId',
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnVpcConnectionPropsMixin := awscdkcfnpropertymixins.Aws_msk.NewCfnVpcConnectionPropsMixin(&CfnVpcConnectionMixinProps{
+//   	Authentication: jsii.String("authentication"),
+//   	ClientSubnets: &[]*string{
+//   		jsii.String("clientSubnets"),
+//   	},
+//   	SecurityGroups: &[]*string{
+//   		jsii.String("securityGroups"),
+//   	},
+//   	Tags: map[string]*string{
+//   		"tagsKey": jsii.String("tags"),
+//   	},
+//   	TargetClusterArn: jsii.String("targetClusterArn"),
+//   	VpcId: jsii.String("vpcId"),
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-msk-vpcconnection.html
 //

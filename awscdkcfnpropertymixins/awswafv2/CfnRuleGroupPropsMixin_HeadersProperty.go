@@ -14,18 +14,23 @@ package awswafv2
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_wafv2 as wafv2 } from '@aws-cdk/cfn-property-mixins';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
-//   declare const all: any;
-//   const headersProperty: wafv2.CfnRuleGroupPropsMixin.HeadersProperty = {
-//     matchPattern: {
-//       all: all,
-//       excludedHeaders: ['excludedHeaders'],
-//       includedHeaders: ['includedHeaders'],
-//     },
-//     matchScope: 'matchScope',
-//     oversizeHandling: 'oversizeHandling',
-//   };
+//   var all interface{}
+//
+//   headersProperty := &HeadersProperty{
+//   	MatchPattern: &HeaderMatchPatternProperty{
+//   		All: all,
+//   		ExcludedHeaders: &[]*string{
+//   			jsii.String("excludedHeaders"),
+//   		},
+//   		IncludedHeaders: &[]*string{
+//   			jsii.String("includedHeaders"),
+//   		},
+//   	},
+//   	MatchScope: jsii.String("matchScope"),
+//   	OversizeHandling: jsii.String("oversizeHandling"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-wafv2-rulegroup-headers.html
 //

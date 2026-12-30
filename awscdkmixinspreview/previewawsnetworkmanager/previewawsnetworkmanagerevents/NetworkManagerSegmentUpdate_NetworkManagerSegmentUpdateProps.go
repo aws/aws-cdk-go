@@ -9,25 +9,54 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as networkmanager_events } from '@aws-cdk/mixins-preview/aws-networkmanager';
-//   const networkManagerSegmentUpdateProps: networkmanager_events.NetworkManagerSegmentUpdate.NetworkManagerSegmentUpdateProps = {
-//     attachmentArn: ['attachmentArn'],
-//     changeDescription: ['changeDescription'],
-//     changeType: ['changeType'],
-//     coreNetworkArn: ['coreNetworkArn'],
-//     edgeLocation: ['edgeLocation'],
-//     eventMetadata: {
-//       region: ['region'],
-//       resources: ['resources'],
-//       version: ['version'],
-//     },
-//     networkFunctionGroupName: ['networkFunctionGroupName'],
-//     newNetworkFunctionGroupName: ['newNetworkFunctionGroupName'],
-//     newSegmentName: ['newSegmentName'],
-//     previousNetworkFunctionGroupName: ['previousNetworkFunctionGroupName'],
-//     previousSegmentName: ['previousSegmentName'],
-//     segmentName: ['segmentName'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   networkManagerSegmentUpdateProps := &NetworkManagerSegmentUpdateProps{
+//   	AttachmentArn: &[]*string{
+//   		jsii.String("attachmentArn"),
+//   	},
+//   	ChangeDescription: &[]*string{
+//   		jsii.String("changeDescription"),
+//   	},
+//   	ChangeType: &[]*string{
+//   		jsii.String("changeType"),
+//   	},
+//   	CoreNetworkArn: &[]*string{
+//   		jsii.String("coreNetworkArn"),
+//   	},
+//   	EdgeLocation: &[]*string{
+//   		jsii.String("edgeLocation"),
+//   	},
+//   	EventMetadata: &AWSEventMetadataProps{
+//   		Region: &[]*string{
+//   			jsii.String("region"),
+//   		},
+//   		Resources: &[]*string{
+//   			jsii.String("resources"),
+//   		},
+//   		Version: &[]*string{
+//   			jsii.String("version"),
+//   		},
+//   	},
+//   	NetworkFunctionGroupName: &[]*string{
+//   		jsii.String("networkFunctionGroupName"),
+//   	},
+//   	NewNetworkFunctionGroupName: &[]*string{
+//   		jsii.String("newNetworkFunctionGroupName"),
+//   	},
+//   	NewSegmentName: &[]*string{
+//   		jsii.String("newSegmentName"),
+//   	},
+//   	PreviousNetworkFunctionGroupName: &[]*string{
+//   		jsii.String("previousNetworkFunctionGroupName"),
+//   	},
+//   	PreviousSegmentName: &[]*string{
+//   		jsii.String("previousSegmentName"),
+//   	},
+//   	SegmentName: &[]*string{
+//   		jsii.String("segmentName"),
+//   	},
+//   }
 //
 // Experimental.
 type NetworkManagerSegmentUpdate_NetworkManagerSegmentUpdateProps struct {

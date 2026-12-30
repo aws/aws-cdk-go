@@ -6,28 +6,37 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
-//   const dashboardVersionProperty: quicksight.CfnDashboardPropsMixin.DashboardVersionProperty = {
-//     arn: 'arn',
-//     createdTime: 'createdTime',
-//     dataSetArns: ['dataSetArns'],
-//     description: 'description',
-//     errors: [{
-//       message: 'message',
-//       type: 'type',
-//       violatedEntities: [{
-//         path: 'path',
-//       }],
-//     }],
-//     sheets: [{
-//       name: 'name',
-//       sheetId: 'sheetId',
-//     }],
-//     sourceEntityArn: 'sourceEntityArn',
-//     status: 'status',
-//     themeArn: 'themeArn',
-//     versionNumber: 123,
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   dashboardVersionProperty := &DashboardVersionProperty{
+//   	Arn: jsii.String("arn"),
+//   	CreatedTime: jsii.String("createdTime"),
+//   	DataSetArns: &[]*string{
+//   		jsii.String("dataSetArns"),
+//   	},
+//   	Description: jsii.String("description"),
+//   	Errors: &[]interface{}{
+//   		&DashboardErrorProperty{
+//   			Message: jsii.String("message"),
+//   			Type: jsii.String("type"),
+//   			ViolatedEntities: &[]interface{}{
+//   				&EntityProperty{
+//   					Path: jsii.String("path"),
+//   				},
+//   			},
+//   		},
+//   	},
+//   	Sheets: &[]interface{}{
+//   		&SheetProperty{
+//   			Name: jsii.String("name"),
+//   			SheetId: jsii.String("sheetId"),
+//   		},
+//   	},
+//   	SourceEntityArn: jsii.String("sourceEntityArn"),
+//   	Status: jsii.String("status"),
+//   	ThemeArn: jsii.String("themeArn"),
+//   	VersionNumber: jsii.Number(123),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-dashboard-dashboardversion.html
 //

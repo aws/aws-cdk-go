@@ -6,13 +6,22 @@ package previewawsguarddutyevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as guardduty_events } from '@aws-cdk/mixins-preview/aws-guardduty';
-//   const additionalInfoItem: guardduty_events.GuardDutyFinding.AdditionalInfoItem = {
-//     count: ['count'],
-//     firstSeen: ['firstSeen'],
-//     lastSeen: ['lastSeen'],
-//     name: ['name'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   additionalInfoItem := &AdditionalInfoItem{
+//   	Count: &[]*string{
+//   		jsii.String("count"),
+//   	},
+//   	FirstSeen: &[]*string{
+//   		jsii.String("firstSeen"),
+//   	},
+//   	LastSeen: &[]*string{
+//   		jsii.String("lastSeen"),
+//   	},
+//   	Name: &[]*string{
+//   		jsii.String("name"),
+//   	},
+//   }
 //
 // Experimental.
 type GuardDutyFinding_AdditionalInfoItem struct {

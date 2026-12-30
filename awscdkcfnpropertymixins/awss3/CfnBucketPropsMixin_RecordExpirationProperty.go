@@ -6,11 +6,12 @@ package awss3
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_s3 as s3 } from '@aws-cdk/cfn-property-mixins';
-//   const recordExpirationProperty: s3.CfnBucketPropsMixin.RecordExpirationProperty = {
-//     days: 123,
-//     expiration: 'expiration',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   recordExpirationProperty := &RecordExpirationProperty{
+//   	Days: jsii.Number(123),
+//   	Expiration: jsii.String("expiration"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-s3-bucket-recordexpiration.html
 //

@@ -9,26 +9,57 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as transfer_events } from '@aws-cdk/mixins-preview/aws-transfer';
-//   const sFTPServerFileDownloadFailedProps: transfer_events.SFTPServerFileDownloadFailed.SFTPServerFileDownloadFailedProps = {
-//     bytes: ['bytes'],
-//     clientIp: ['clientIp'],
-//     endTimestamp: ['endTimestamp'],
-//     eventMetadata: {
-//       region: ['region'],
-//       resources: ['resources'],
-//       version: ['version'],
-//     },
-//     failureCode: ['failureCode'],
-//     failureMessage: ['failureMessage'],
-//     filePath: ['filePath'],
-//     protocol: ['protocol'],
-//     serverId: ['serverId'],
-//     sessionId: ['sessionId'],
-//     startTimestamp: ['startTimestamp'],
-//     statusCode: ['statusCode'],
-//     username: ['username'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   sFTPServerFileDownloadFailedProps := &SFTPServerFileDownloadFailedProps{
+//   	Bytes: &[]*string{
+//   		jsii.String("bytes"),
+//   	},
+//   	ClientIp: &[]*string{
+//   		jsii.String("clientIp"),
+//   	},
+//   	EndTimestamp: &[]*string{
+//   		jsii.String("endTimestamp"),
+//   	},
+//   	EventMetadata: &AWSEventMetadataProps{
+//   		Region: &[]*string{
+//   			jsii.String("region"),
+//   		},
+//   		Resources: &[]*string{
+//   			jsii.String("resources"),
+//   		},
+//   		Version: &[]*string{
+//   			jsii.String("version"),
+//   		},
+//   	},
+//   	FailureCode: &[]*string{
+//   		jsii.String("failureCode"),
+//   	},
+//   	FailureMessage: &[]*string{
+//   		jsii.String("failureMessage"),
+//   	},
+//   	FilePath: &[]*string{
+//   		jsii.String("filePath"),
+//   	},
+//   	Protocol: &[]*string{
+//   		jsii.String("protocol"),
+//   	},
+//   	ServerId: &[]*string{
+//   		jsii.String("serverId"),
+//   	},
+//   	SessionId: &[]*string{
+//   		jsii.String("sessionId"),
+//   	},
+//   	StartTimestamp: &[]*string{
+//   		jsii.String("startTimestamp"),
+//   	},
+//   	StatusCode: &[]*string{
+//   		jsii.String("statusCode"),
+//   	},
+//   	Username: &[]*string{
+//   		jsii.String("username"),
+//   	},
+//   }
 //
 // Experimental.
 type SFTPServerFileDownloadFailed_SFTPServerFileDownloadFailedProps struct {

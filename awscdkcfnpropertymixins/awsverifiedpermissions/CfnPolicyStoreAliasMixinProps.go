@@ -6,11 +6,12 @@ package awsverifiedpermissions
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_verifiedpermissions as verifiedpermissions } from '@aws-cdk/cfn-property-mixins';
-//   const cfnPolicyStoreAliasMixinProps: verifiedpermissions.CfnPolicyStoreAliasMixinProps = {
-//     aliasName: 'aliasName',
-//     policyStoreId: 'policyStoreId',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnPolicyStoreAliasMixinProps := &CfnPolicyStoreAliasMixinProps{
+//   	AliasName: jsii.String("aliasName"),
+//   	PolicyStoreId: jsii.String("policyStoreId"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-verifiedpermissions-policystorealias.html
 //

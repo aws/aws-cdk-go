@@ -12,12 +12,13 @@ package awsssm
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_ssm as ssm } from '@aws-cdk/cfn-property-mixins';
-//   const loggingInfoProperty: ssm.CfnMaintenanceWindowTaskPropsMixin.LoggingInfoProperty = {
-//     region: 'region',
-//     s3Bucket: 's3Bucket',
-//     s3Prefix: 's3Prefix',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   loggingInfoProperty := &LoggingInfoProperty{
+//   	Region: jsii.String("region"),
+//   	S3Bucket: jsii.String("s3Bucket"),
+//   	S3Prefix: jsii.String("s3Prefix"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ssm-maintenancewindowtask-logginginfo.html
 //

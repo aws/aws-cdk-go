@@ -6,13 +6,22 @@ package previewawsappmeshevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as appmesh_events } from '@aws-cdk/mixins-preview/aws-appmesh';
-//   const serviceEventDetails: appmesh_events.AWSServiceEventViaCloudTrail.ServiceEventDetails = {
-//     connectionId: ['connectionId'],
-//     eventStatus: ['eventStatus'],
-//     failureReason: ['failureReason'],
-//     nodeArn: ['nodeArn'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   serviceEventDetails := &ServiceEventDetails{
+//   	ConnectionId: &[]*string{
+//   		jsii.String("connectionId"),
+//   	},
+//   	EventStatus: &[]*string{
+//   		jsii.String("eventStatus"),
+//   	},
+//   	FailureReason: &[]*string{
+//   		jsii.String("failureReason"),
+//   	},
+//   	NodeArn: &[]*string{
+//   		jsii.String("nodeArn"),
+//   	},
+//   }
 //
 // Experimental.
 type AWSServiceEventViaCloudTrail_ServiceEventDetails struct {

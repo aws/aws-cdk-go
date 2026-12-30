@@ -12,8 +12,9 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as ecr_events } from '@aws-cdk/mixins-preview/aws-ecr';
-//   const eCRReplicationAction = new ecr_events.ECRReplicationAction();
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   eCRReplicationAction := awscdkmixinspreview.Events.NewECRReplicationAction()
 //
 // Experimental.
 type ECRReplicationAction interface {

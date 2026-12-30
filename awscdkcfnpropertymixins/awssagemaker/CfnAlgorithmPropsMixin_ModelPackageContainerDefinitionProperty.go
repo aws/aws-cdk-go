@@ -4,22 +4,23 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
-//   const modelPackageContainerDefinitionProperty: sagemaker.CfnAlgorithmPropsMixin.ModelPackageContainerDefinitionProperty = {
-//     containerHostname: 'containerHostname',
-//     environment: {
-//       environmentKey: 'environment',
-//     },
-//     framework: 'framework',
-//     frameworkVersion: 'frameworkVersion',
-//     image: 'image',
-//     imageDigest: 'imageDigest',
-//     isCheckpoint: false,
-//     modelInput: {
-//       dataInputConfig: 'dataInputConfig',
-//     },
-//     nearestModelName: 'nearestModelName',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   modelPackageContainerDefinitionProperty := &ModelPackageContainerDefinitionProperty{
+//   	ContainerHostname: jsii.String("containerHostname"),
+//   	Environment: map[string]*string{
+//   		"environmentKey": jsii.String("environment"),
+//   	},
+//   	Framework: jsii.String("framework"),
+//   	FrameworkVersion: jsii.String("frameworkVersion"),
+//   	Image: jsii.String("image"),
+//   	ImageDigest: jsii.String("imageDigest"),
+//   	IsCheckpoint: jsii.Boolean(false),
+//   	ModelInput: &ModelInputProperty{
+//   		DataInputConfig: jsii.String("dataInputConfig"),
+//   	},
+//   	NearestModelName: jsii.String("nearestModelName"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-algorithm-modelpackagecontainerdefinition.html
 //

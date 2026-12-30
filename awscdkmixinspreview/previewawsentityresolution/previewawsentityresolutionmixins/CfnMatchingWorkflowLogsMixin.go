@@ -19,11 +19,12 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_logs as logs } from '@aws-cdk/mixins-preview';
-//   import { mixins as entityresolution_mixins } from '@aws-cdk/mixins-preview/aws-entityresolution';
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
-//   declare const logsDelivery: logs.ILogsDelivery;
-//   const cfnMatchingWorkflowLogsMixin = new entityresolution_mixins.CfnMatchingWorkflowLogsMixin('logType', logsDelivery);
+//   var logsDelivery ILogsDelivery
+//
+//   cfnMatchingWorkflowLogsMixin := awscdkmixinspreview.Mixins.NewCfnMatchingWorkflowLogsMixin(jsii.String("logType"), logsDelivery)
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-entityresolution-matchingworkflow.html
 //

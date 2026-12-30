@@ -15,25 +15,30 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnHubPropsMixin = new sagemaker.CfnHubPropsMixin({
-//     hubDescription: 'hubDescription',
-//     hubDisplayName: 'hubDisplayName',
-//     hubName: 'hubName',
-//     hubSearchKeywords: ['hubSearchKeywords'],
-//     s3StorageConfig: {
-//       s3OutputPath: 's3OutputPath',
-//     },
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnHubPropsMixin := awscdkcfnpropertymixins.Aws_sagemaker.NewCfnHubPropsMixin(&CfnHubMixinProps{
+//   	HubDescription: jsii.String("hubDescription"),
+//   	HubDisplayName: jsii.String("hubDisplayName"),
+//   	HubName: jsii.String("hubName"),
+//   	HubSearchKeywords: &[]*string{
+//   		jsii.String("hubSearchKeywords"),
+//   	},
+//   	S3StorageConfig: &S3StorageConfigProperty{
+//   		S3OutputPath: jsii.String("s3OutputPath"),
+//   	},
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-sagemaker-hub.html
 //

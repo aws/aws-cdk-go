@@ -6,32 +6,37 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
-//   const filledMapConditionalFormattingProperty: quicksight.CfnTemplatePropsMixin.FilledMapConditionalFormattingProperty = {
-//     conditionalFormattingOptions: [{
-//       shape: {
-//         fieldId: 'fieldId',
-//         format: {
-//           backgroundColor: {
-//             gradient: {
-//               color: {
-//                 stops: [{
-//                   color: 'color',
-//                   dataValue: 123,
-//                   gradientOffset: 123,
-//                 }],
-//               },
-//               expression: 'expression',
-//             },
-//             solid: {
-//               color: 'color',
-//               expression: 'expression',
-//             },
-//           },
-//         },
-//       },
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   filledMapConditionalFormattingProperty := &FilledMapConditionalFormattingProperty{
+//   	ConditionalFormattingOptions: &[]interface{}{
+//   		&FilledMapConditionalFormattingOptionProperty{
+//   			Shape: &FilledMapShapeConditionalFormattingProperty{
+//   				FieldId: jsii.String("fieldId"),
+//   				Format: &ShapeConditionalFormatProperty{
+//   					BackgroundColor: &ConditionalFormattingColorProperty{
+//   						Gradient: &ConditionalFormattingGradientColorProperty{
+//   							Color: &GradientColorProperty{
+//   								Stops: &[]interface{}{
+//   									&GradientStopProperty{
+//   										Color: jsii.String("color"),
+//   										DataValue: jsii.Number(123),
+//   										GradientOffset: jsii.Number(123),
+//   									},
+//   								},
+//   							},
+//   							Expression: jsii.String("expression"),
+//   						},
+//   						Solid: &ConditionalFormattingSolidColorProperty{
+//   							Color: jsii.String("color"),
+//   							Expression: jsii.String("expression"),
+//   						},
+//   					},
+//   				},
+//   			},
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-template-filledmapconditionalformatting.html
 //

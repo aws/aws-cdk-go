@@ -6,10 +6,13 @@ package previewawsglueevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as glue_events } from '@aws-cdk/mixins-preview/aws-glue';
-//   const notificationCondition: glue_events.GlueJobRunStatus.NotificationCondition = {
-//     notifyDelayAfter: ['notifyDelayAfter'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   notificationCondition := &NotificationCondition{
+//   	NotifyDelayAfter: &[]*string{
+//   		jsii.String("notifyDelayAfter"),
+//   	},
+//   }
 //
 // Experimental.
 type GlueJobRunStatus_NotificationCondition struct {

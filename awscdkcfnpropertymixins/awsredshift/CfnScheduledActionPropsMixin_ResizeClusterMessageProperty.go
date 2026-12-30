@@ -8,14 +8,15 @@ package awsredshift
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_redshift as redshift } from '@aws-cdk/cfn-property-mixins';
-//   const resizeClusterMessageProperty: redshift.CfnScheduledActionPropsMixin.ResizeClusterMessageProperty = {
-//     classic: false,
-//     clusterIdentifier: 'clusterIdentifier',
-//     clusterType: 'clusterType',
-//     nodeType: 'nodeType',
-//     numberOfNodes: 123,
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   resizeClusterMessageProperty := &ResizeClusterMessageProperty{
+//   	Classic: jsii.Boolean(false),
+//   	ClusterIdentifier: jsii.String("clusterIdentifier"),
+//   	ClusterType: jsii.String("clusterType"),
+//   	NodeType: jsii.String("nodeType"),
+//   	NumberOfNodes: jsii.Number(123),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-redshift-scheduledaction-resizeclustermessage.html
 //

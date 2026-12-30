@@ -9,35 +9,68 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as voiceid_events } from '@aws-cdk/mixins-preview/aws-voiceid';
-//   const voiceIdUpdateSessionActionProps: voiceid_events.VoiceIdUpdateSessionAction.VoiceIdUpdateSessionActionProps = {
-//     action: ['action'],
-//     domainId: ['domainId'],
-//     errorInfo: {
-//       errorCode: ['errorCode'],
-//       errorMessage: ['errorMessage'],
-//       errorType: ['errorType'],
-//     },
-//     eventMetadata: {
-//       region: ['region'],
-//       resources: ['resources'],
-//       version: ['version'],
-//     },
-//     session: {
-//       authenticationConfiguration: {
-//         acceptanceThreshold: ['acceptanceThreshold'],
-//       },
-//       fraudDetectionConfiguration: {
-//         riskThreshold: ['riskThreshold'],
-//         watchlistId: ['watchlistId'],
-//       },
-//       generatedSpeakerId: ['generatedSpeakerId'],
-//       sessionId: ['sessionId'],
-//       sessionName: ['sessionName'],
-//     },
-//     sourceId: ['sourceId'],
-//     status: ['status'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   voiceIdUpdateSessionActionProps := &VoiceIdUpdateSessionActionProps{
+//   	Action: &[]*string{
+//   		jsii.String("action"),
+//   	},
+//   	DomainId: &[]*string{
+//   		jsii.String("domainId"),
+//   	},
+//   	ErrorInfo: &ErrorInfo{
+//   		ErrorCode: &[]*string{
+//   			jsii.String("errorCode"),
+//   		},
+//   		ErrorMessage: &[]*string{
+//   			jsii.String("errorMessage"),
+//   		},
+//   		ErrorType: &[]*string{
+//   			jsii.String("errorType"),
+//   		},
+//   	},
+//   	EventMetadata: &AWSEventMetadataProps{
+//   		Region: &[]*string{
+//   			jsii.String("region"),
+//   		},
+//   		Resources: &[]*string{
+//   			jsii.String("resources"),
+//   		},
+//   		Version: &[]*string{
+//   			jsii.String("version"),
+//   		},
+//   	},
+//   	Session: &Session{
+//   		AuthenticationConfiguration: &AuthenticationConfiguration{
+//   			AcceptanceThreshold: &[]*string{
+//   				jsii.String("acceptanceThreshold"),
+//   			},
+//   		},
+//   		FraudDetectionConfiguration: &FraudDetectionConfiguration{
+//   			RiskThreshold: &[]*string{
+//   				jsii.String("riskThreshold"),
+//   			},
+//   			WatchlistId: &[]*string{
+//   				jsii.String("watchlistId"),
+//   			},
+//   		},
+//   		GeneratedSpeakerId: &[]*string{
+//   			jsii.String("generatedSpeakerId"),
+//   		},
+//   		SessionId: &[]*string{
+//   			jsii.String("sessionId"),
+//   		},
+//   		SessionName: &[]*string{
+//   			jsii.String("sessionName"),
+//   		},
+//   	},
+//   	SourceId: &[]*string{
+//   		jsii.String("sourceId"),
+//   	},
+//   	Status: &[]*string{
+//   		jsii.String("status"),
+//   	},
+//   }
 //
 // Experimental.
 type VoiceIdUpdateSessionAction_VoiceIdUpdateSessionActionProps struct {

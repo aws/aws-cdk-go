@@ -14,8 +14,9 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { mixins as pcs_mixins } from '@aws-cdk/mixins-preview/aws-pcs';
-//   const cfnClusterPcsJobcompLogs = new pcs_mixins.CfnClusterPcsJobcompLogs();
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   cfnClusterPcsJobcompLogs := awscdkmixinspreview.Mixins.NewCfnClusterPcsJobcompLogs()
 //
 type CfnClusterPcsJobcompLogs interface {
 	// Delivers logs to a pre-created delivery destination.

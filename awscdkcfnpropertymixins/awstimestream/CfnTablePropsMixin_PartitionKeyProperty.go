@@ -8,12 +8,13 @@ package awstimestream
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_timestream as timestream } from '@aws-cdk/cfn-property-mixins';
-//   const partitionKeyProperty: timestream.CfnTablePropsMixin.PartitionKeyProperty = {
-//     enforcementInRecord: 'enforcementInRecord',
-//     name: 'name',
-//     type: 'type',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   partitionKeyProperty := &PartitionKeyProperty{
+//   	EnforcementInRecord: jsii.String("enforcementInRecord"),
+//   	Name: jsii.String("name"),
+//   	Type: jsii.String("type"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-timestream-table-partitionkey.html
 //

@@ -6,12 +6,13 @@ package awsroute53resolver
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_route53resolver as route53resolver } from '@aws-cdk/cfn-property-mixins';
-//   const cfnResolverRuleAssociationMixinProps: route53resolver.CfnResolverRuleAssociationMixinProps = {
-//     name: 'name',
-//     resolverRuleId: 'resolverRuleId',
-//     vpcId: 'vpcId',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnResolverRuleAssociationMixinProps := &CfnResolverRuleAssociationMixinProps{
+//   	Name: jsii.String("name"),
+//   	ResolverRuleId: jsii.String("resolverRuleId"),
+//   	VpcId: jsii.String("vpcId"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-route53resolver-resolverruleassociation.html
 //

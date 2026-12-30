@@ -15,11 +15,14 @@ package awsresourcegroups
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_resourcegroups as resourcegroups } from '@aws-cdk/cfn-property-mixins';
-//   const tagFilterProperty: resourcegroups.CfnGroupPropsMixin.TagFilterProperty = {
-//     key: 'key',
-//     values: ['values'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   tagFilterProperty := &TagFilterProperty{
+//   	Key: jsii.String("key"),
+//   	Values: &[]*string{
+//   		jsii.String("values"),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-resourcegroups-group-tagfilter.html
 //

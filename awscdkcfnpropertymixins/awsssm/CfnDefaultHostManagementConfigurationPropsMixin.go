@@ -17,16 +17,17 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_ssm as ssm } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnDefaultHostManagementConfigurationPropsMixin = new ssm.CfnDefaultHostManagementConfigurationPropsMixin({
-//     customerManagedRoleArn: 'customerManagedRoleArn',
-//     permissionModel: 'permissionModel',
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnDefaultHostManagementConfigurationPropsMixin := awscdkcfnpropertymixins.Aws_ssm.NewCfnDefaultHostManagementConfigurationPropsMixin(&CfnDefaultHostManagementConfigurationMixinProps{
+//   	CustomerManagedRoleArn: jsii.String("customerManagedRoleArn"),
+//   	PermissionModel: jsii.String("permissionModel"),
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ssm-defaulthostmanagementconfiguration.html
 //

@@ -6,15 +6,20 @@ package awswisdom
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_wisdom as wisdom } from '@aws-cdk/cfn-property-mixins';
-//   const aIGuardrailWordPolicyConfigProperty: wisdom.CfnAIGuardrailPropsMixin.AIGuardrailWordPolicyConfigProperty = {
-//     managedWordListsConfig: [{
-//       type: 'type',
-//     }],
-//     wordsConfig: [{
-//       text: 'text',
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   aIGuardrailWordPolicyConfigProperty := &AIGuardrailWordPolicyConfigProperty{
+//   	ManagedWordListsConfig: &[]interface{}{
+//   		&GuardrailManagedWordsConfigProperty{
+//   			Type: jsii.String("type"),
+//   		},
+//   	},
+//   	WordsConfig: &[]interface{}{
+//   		&GuardrailWordConfigProperty{
+//   			Text: jsii.String("text"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-wisdom-aiguardrail-aiguardrailwordpolicyconfig.html
 //

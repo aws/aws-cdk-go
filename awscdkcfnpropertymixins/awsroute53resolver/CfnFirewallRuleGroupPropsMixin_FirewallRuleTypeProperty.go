@@ -8,23 +8,24 @@ package awsroute53resolver
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_route53resolver as route53resolver } from '@aws-cdk/cfn-property-mixins';
-//   const firewallRuleTypeProperty: route53resolver.CfnFirewallRuleGroupPropsMixin.FirewallRuleTypeProperty = {
-//     autoAllowlist: {
-//       autoAllowlistFirewallDomainListId: 'autoAllowlistFirewallDomainListId',
-//       importFromFirewallDomainListId: 'importFromFirewallDomainListId',
-//       initialDataTimeframeHours: 123,
-//     },
-//     firewallAdvancedContentCategory: {
-//       category: 'category',
-//     },
-//     firewallAdvancedThreatCategory: {
-//       category: 'category',
-//     },
-//     partnerThreatProtection: {
-//       partner: 'partner',
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   firewallRuleTypeProperty := &FirewallRuleTypeProperty{
+//   	AutoAllowlist: &AutoAllowlistConfigProperty{
+//   		AutoAllowlistFirewallDomainListId: jsii.String("autoAllowlistFirewallDomainListId"),
+//   		ImportFromFirewallDomainListId: jsii.String("importFromFirewallDomainListId"),
+//   		InitialDataTimeframeHours: jsii.Number(123),
+//   	},
+//   	FirewallAdvancedContentCategory: &FirewallAdvancedContentCategoryConfigProperty{
+//   		Category: jsii.String("category"),
+//   	},
+//   	FirewallAdvancedThreatCategory: &FirewallAdvancedThreatCategoryConfigProperty{
+//   		Category: jsii.String("category"),
+//   	},
+//   	PartnerThreatProtection: &PartnerThreatProtectionConfigProperty{
+//   		Partner: jsii.String("partner"),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-route53resolver-firewallrulegroup-firewallruletype.html
 //

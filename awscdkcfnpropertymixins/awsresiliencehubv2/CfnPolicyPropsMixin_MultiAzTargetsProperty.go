@@ -4,12 +4,13 @@ package awsresiliencehubv2
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_resiliencehubv2 as resiliencehubv2 } from '@aws-cdk/cfn-property-mixins';
-//   const multiAzTargetsProperty: resiliencehubv2.CfnPolicyPropsMixin.MultiAzTargetsProperty = {
-//     disasterRecoveryApproach: 'disasterRecoveryApproach',
-//     rpoInMinutes: 123,
-//     rtoInMinutes: 123,
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   multiAzTargetsProperty := &MultiAzTargetsProperty{
+//   	DisasterRecoveryApproach: jsii.String("disasterRecoveryApproach"),
+//   	RpoInMinutes: jsii.Number(123),
+//   	RtoInMinutes: jsii.Number(123),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-resiliencehubv2-policy-multiaztargets.html
 //

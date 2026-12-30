@@ -15,24 +15,29 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_workspaces as workspaces } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnWorkspaceIpGroupPropsMixin = new workspaces.CfnWorkspaceIpGroupPropsMixin({
-//     groupDesc: 'groupDesc',
-//     groupName: 'groupName',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//     userRules: [{
-//       ipRule: 'ipRule',
-//       ruleDesc: 'ruleDesc',
-//     }],
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnWorkspaceIpGroupPropsMixin := awscdkcfnpropertymixins.Aws_workspaces.NewCfnWorkspaceIpGroupPropsMixin(&CfnWorkspaceIpGroupMixinProps{
+//   	GroupDesc: jsii.String("groupDesc"),
+//   	GroupName: jsii.String("groupName"),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	UserRules: &[]interface{}{
+//   		&IpRuleItemProperty{
+//   			IpRule: jsii.String("ipRule"),
+//   			RuleDesc: jsii.String("ruleDesc"),
+//   		},
+//   	},
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-workspaces-workspaceipgroup.html
 //

@@ -8,11 +8,12 @@ package awsredshiftserverless
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_redshiftserverless as redshiftserverless } from '@aws-cdk/cfn-property-mixins';
-//   const endpointProperty: redshiftserverless.CfnExpressConfigurationPropsMixin.EndpointProperty = {
-//     address: 'address',
-//     port: 123,
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   endpointProperty := &EndpointProperty{
+//   	Address: jsii.String("address"),
+//   	Port: jsii.Number(123),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-redshiftserverless-expressconfiguration-endpoint.html
 //

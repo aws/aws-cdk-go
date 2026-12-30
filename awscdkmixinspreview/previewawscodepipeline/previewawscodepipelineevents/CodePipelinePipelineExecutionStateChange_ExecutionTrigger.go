@@ -6,11 +6,16 @@ package previewawscodepipelineevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as codepipeline_events } from '@aws-cdk/mixins-preview/aws-codepipeline';
-//   const executionTrigger: codepipeline_events.CodePipelinePipelineExecutionStateChange.ExecutionTrigger = {
-//     triggerDetail: ['triggerDetail'],
-//     triggerType: ['triggerType'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   executionTrigger := &ExecutionTrigger{
+//   	TriggerDetail: &[]*string{
+//   		jsii.String("triggerDetail"),
+//   	},
+//   	TriggerType: &[]*string{
+//   		jsii.String("triggerType"),
+//   	},
+//   }
 //
 // Experimental.
 type CodePipelinePipelineExecutionStateChange_ExecutionTrigger struct {

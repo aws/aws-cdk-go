@@ -9,19 +9,22 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_vpclattice as vpclattice } from '@aws-cdk/cfn-property-mixins';
-//   const cfnServiceNetworkServiceAssociationMixinProps: vpclattice.CfnServiceNetworkServiceAssociationMixinProps = {
-//     dnsEntry: {
-//       domainName: 'domainName',
-//       hostedZoneId: 'hostedZoneId',
-//     },
-//     serviceIdentifier: 'serviceIdentifier',
-//     serviceNetworkIdentifier: 'serviceNetworkIdentifier',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnServiceNetworkServiceAssociationMixinProps := &CfnServiceNetworkServiceAssociationMixinProps{
+//   	DnsEntry: &DnsEntryProperty{
+//   		DomainName: jsii.String("domainName"),
+//   		HostedZoneId: jsii.String("hostedZoneId"),
+//   	},
+//   	ServiceIdentifier: jsii.String("serviceIdentifier"),
+//   	ServiceNetworkIdentifier: jsii.String("serviceNetworkIdentifier"),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-vpclattice-servicenetworkserviceassociation.html
 //

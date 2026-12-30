@@ -13,14 +13,19 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_logs as logs } from '@aws-cdk/mixins-preview';
-//   import { aws_logs as interfaces_logs } from 'aws-cdk-lib/interfaces';
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//   import "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const deliveryDestinationRef: interfaces_logs.IDeliveryDestinationRef;
-//   const destinationLogsDelivery = new logs.DestinationLogsDelivery(deliveryDestinationRef, /* all optional props */ {
-//     mandatoryFields: ['mandatoryFields'],
-//     providedFields: ['providedFields'],
-//   });
+//   var deliveryDestinationRef IDeliveryDestinationRef
+//
+//   destinationLogsDelivery := awscdkmixinspreview.Aws_logs.NewDestinationLogsDelivery(deliveryDestinationRef, &RecordFieldDeliveryProps{
+//   	MandatoryFields: &[]*string{
+//   		jsii.String("mandatoryFields"),
+//   	},
+//   	ProvidedFields: &[]*string{
+//   		jsii.String("providedFields"),
+//   	},
+//   })
 //
 // Experimental.
 type DestinationLogsDelivery interface {

@@ -6,12 +6,19 @@ package previewawsguarddutyevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as guardduty_events } from '@aws-cdk/mixins-preview/aws-guardduty';
-//   const highestSeverityThreatDetails: guardduty_events.GuardDutyFinding.HighestSeverityThreatDetails = {
-//     count: ['count'],
-//     severity: ['severity'],
-//     threatName: ['threatName'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   highestSeverityThreatDetails := &HighestSeverityThreatDetails{
+//   	Count: &[]*string{
+//   		jsii.String("count"),
+//   	},
+//   	Severity: &[]*string{
+//   		jsii.String("severity"),
+//   	},
+//   	ThreatName: &[]*string{
+//   		jsii.String("threatName"),
+//   	},
+//   }
 //
 // Experimental.
 type GuardDutyFinding_HighestSeverityThreatDetails struct {

@@ -6,38 +6,47 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
-//   const joinOperationProperty: quicksight.CfnDataSetPropsMixin.JoinOperationProperty = {
-//     alias: 'alias',
-//     leftOperand: {
-//       columnIdMappings: [{
-//         sourceColumnId: 'sourceColumnId',
-//         targetColumnId: 'targetColumnId',
-//       }],
-//       transformOperationId: 'transformOperationId',
-//     },
-//     leftOperandProperties: {
-//       outputColumnNameOverrides: [{
-//         outputColumnName: 'outputColumnName',
-//         sourceColumnName: 'sourceColumnName',
-//       }],
-//     },
-//     onClause: 'onClause',
-//     rightOperand: {
-//       columnIdMappings: [{
-//         sourceColumnId: 'sourceColumnId',
-//         targetColumnId: 'targetColumnId',
-//       }],
-//       transformOperationId: 'transformOperationId',
-//     },
-//     rightOperandProperties: {
-//       outputColumnNameOverrides: [{
-//         outputColumnName: 'outputColumnName',
-//         sourceColumnName: 'sourceColumnName',
-//       }],
-//     },
-//     type: 'type',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   joinOperationProperty := &JoinOperationProperty{
+//   	Alias: jsii.String("alias"),
+//   	LeftOperand: &TransformOperationSourceProperty{
+//   		ColumnIdMappings: &[]interface{}{
+//   			&DataSetColumnIdMappingProperty{
+//   				SourceColumnId: jsii.String("sourceColumnId"),
+//   				TargetColumnId: jsii.String("targetColumnId"),
+//   			},
+//   		},
+//   		TransformOperationId: jsii.String("transformOperationId"),
+//   	},
+//   	LeftOperandProperties: &JoinOperandPropertiesProperty{
+//   		OutputColumnNameOverrides: &[]interface{}{
+//   			&OutputColumnNameOverrideProperty{
+//   				OutputColumnName: jsii.String("outputColumnName"),
+//   				SourceColumnName: jsii.String("sourceColumnName"),
+//   			},
+//   		},
+//   	},
+//   	OnClause: jsii.String("onClause"),
+//   	RightOperand: &TransformOperationSourceProperty{
+//   		ColumnIdMappings: &[]interface{}{
+//   			&DataSetColumnIdMappingProperty{
+//   				SourceColumnId: jsii.String("sourceColumnId"),
+//   				TargetColumnId: jsii.String("targetColumnId"),
+//   			},
+//   		},
+//   		TransformOperationId: jsii.String("transformOperationId"),
+//   	},
+//   	RightOperandProperties: &JoinOperandPropertiesProperty{
+//   		OutputColumnNameOverrides: &[]interface{}{
+//   			&OutputColumnNameOverrideProperty{
+//   				OutputColumnName: jsii.String("outputColumnName"),
+//   				SourceColumnName: jsii.String("sourceColumnName"),
+//   			},
+//   		},
+//   	},
+//   	Type: jsii.String("type"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-dataset-joinoperation.html
 //

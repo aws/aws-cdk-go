@@ -9,32 +9,39 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_s3express as s3express } from '@aws-cdk/cfn-property-mixins';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
-//   declare const policy: any;
-//   const cfnAccessPointMixinProps: s3express.CfnAccessPointMixinProps = {
-//     bucket: 'bucket',
-//     bucketAccountId: 'bucketAccountId',
-//     name: 'name',
-//     policy: policy,
-//     publicAccessBlockConfiguration: {
-//       blockPublicAcls: false,
-//       blockPublicPolicy: false,
-//       ignorePublicAcls: false,
-//       restrictPublicBuckets: false,
-//     },
-//     scope: {
-//       permissions: ['permissions'],
-//       prefixes: ['prefixes'],
-//     },
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//     vpcConfiguration: {
-//       vpcId: 'vpcId',
-//     },
-//   };
+//   var policy interface{}
+//
+//   cfnAccessPointMixinProps := &CfnAccessPointMixinProps{
+//   	Bucket: jsii.String("bucket"),
+//   	BucketAccountId: jsii.String("bucketAccountId"),
+//   	Name: jsii.String("name"),
+//   	Policy: policy,
+//   	PublicAccessBlockConfiguration: &PublicAccessBlockConfigurationProperty{
+//   		BlockPublicAcls: jsii.Boolean(false),
+//   		BlockPublicPolicy: jsii.Boolean(false),
+//   		IgnorePublicAcls: jsii.Boolean(false),
+//   		RestrictPublicBuckets: jsii.Boolean(false),
+//   	},
+//   	Scope: &ScopeProperty{
+//   		Permissions: &[]*string{
+//   			jsii.String("permissions"),
+//   		},
+//   		Prefixes: &[]*string{
+//   			jsii.String("prefixes"),
+//   		},
+//   	},
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	VpcConfiguration: &VpcConfigurationProperty{
+//   		VpcId: jsii.String("vpcId"),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-s3express-accesspoint.html
 //

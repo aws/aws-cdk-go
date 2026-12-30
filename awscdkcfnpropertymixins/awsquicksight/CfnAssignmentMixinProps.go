@@ -6,16 +6,19 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
-//   const cfnAssignmentMixinProps: quicksight.CfnAssignmentMixinProps = {
-//     assignmentName: 'assignmentName',
-//     assignmentStatus: 'assignmentStatus',
-//     identities: {
-//       identitiesKey: ['identities'],
-//     },
-//     namespace: 'namespace',
-//     policyArn: 'policyArn',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnAssignmentMixinProps := &CfnAssignmentMixinProps{
+//   	AssignmentName: jsii.String("assignmentName"),
+//   	AssignmentStatus: jsii.String("assignmentStatus"),
+//   	Identities: map[string][]*string{
+//   		"identitiesKey": []*string{
+//   			jsii.String("identities"),
+//   		},
+//   	},
+//   	Namespace: jsii.String("namespace"),
+//   	PolicyArn: jsii.String("policyArn"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-quicksight-assignment.html
 //

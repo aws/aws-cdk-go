@@ -19,28 +19,31 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_ssm as ssm } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnMaintenanceWindowPropsMixin = new ssm.CfnMaintenanceWindowPropsMixin({
-//     allowUnassociatedTargets: false,
-//     cutoff: 123,
-//     description: 'description',
-//     duration: 123,
-//     endDate: 'endDate',
-//     name: 'name',
-//     schedule: 'schedule',
-//     scheduleOffset: 123,
-//     scheduleTimezone: 'scheduleTimezone',
-//     startDate: 'startDate',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnMaintenanceWindowPropsMixin := awscdkcfnpropertymixins.Aws_ssm.NewCfnMaintenanceWindowPropsMixin(&CfnMaintenanceWindowMixinProps{
+//   	AllowUnassociatedTargets: jsii.Boolean(false),
+//   	Cutoff: jsii.Number(123),
+//   	Description: jsii.String("description"),
+//   	Duration: jsii.Number(123),
+//   	EndDate: jsii.String("endDate"),
+//   	Name: jsii.String("name"),
+//   	Schedule: jsii.String("schedule"),
+//   	ScheduleOffset: jsii.Number(123),
+//   	ScheduleTimezone: jsii.String("scheduleTimezone"),
+//   	StartDate: jsii.String("startDate"),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ssm-maintenancewindow.html
 //

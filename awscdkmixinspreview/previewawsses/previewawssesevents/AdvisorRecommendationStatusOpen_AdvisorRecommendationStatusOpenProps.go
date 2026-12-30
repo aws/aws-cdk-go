@@ -9,16 +9,27 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as ses_events } from '@aws-cdk/mixins-preview/aws-ses';
-//   const advisorRecommendationStatusOpenProps: ses_events.AdvisorRecommendationStatusOpen.AdvisorRecommendationStatusOpenProps = {
-//     data: ['data'],
-//     eventMetadata: {
-//       region: ['region'],
-//       resources: ['resources'],
-//       version: ['version'],
-//     },
-//     version: ['version'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   advisorRecommendationStatusOpenProps := &AdvisorRecommendationStatusOpenProps{
+//   	Data: &[]*string{
+//   		jsii.String("data"),
+//   	},
+//   	EventMetadata: &AWSEventMetadataProps{
+//   		Region: &[]*string{
+//   			jsii.String("region"),
+//   		},
+//   		Resources: &[]*string{
+//   			jsii.String("resources"),
+//   		},
+//   		Version: &[]*string{
+//   			jsii.String("version"),
+//   		},
+//   	},
+//   	Version: &[]*string{
+//   		jsii.String("version"),
+//   	},
+//   }
 //
 // Experimental.
 type AdvisorRecommendationStatusOpen_AdvisorRecommendationStatusOpenProps struct {

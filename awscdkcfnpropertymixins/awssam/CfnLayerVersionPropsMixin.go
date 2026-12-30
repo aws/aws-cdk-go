@@ -15,20 +15,23 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sam as sam } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnLayerVersionPropsMixin = new sam.CfnLayerVersionPropsMixin({
-//     compatibleRuntimes: ['compatibleRuntimes'],
-//     contentUri: 'contentUri',
-//     description: 'description',
-//     layerName: 'layerName',
-//     licenseInfo: 'licenseInfo',
-//     retentionPolicy: 'retentionPolicy',
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnLayerVersionPropsMixin := awscdkcfnpropertymixins.Aws_sam.NewCfnLayerVersionPropsMixin(&CfnLayerVersionMixinProps{
+//   	CompatibleRuntimes: &[]*string{
+//   		jsii.String("compatibleRuntimes"),
+//   	},
+//   	ContentUri: jsii.String("contentUri"),
+//   	Description: jsii.String("description"),
+//   	LayerName: jsii.String("layerName"),
+//   	LicenseInfo: jsii.String("licenseInfo"),
+//   	RetentionPolicy: jsii.String("retentionPolicy"),
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-serverless-layerversion.html
 //

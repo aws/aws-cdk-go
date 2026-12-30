@@ -6,13 +6,14 @@ package awsservicecatalog
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_servicecatalog as servicecatalog } from '@aws-cdk/cfn-property-mixins';
-//   const cfnPortfolioProductAssociationMixinProps: servicecatalog.CfnPortfolioProductAssociationMixinProps = {
-//     acceptLanguage: 'acceptLanguage',
-//     portfolioId: 'portfolioId',
-//     productId: 'productId',
-//     sourcePortfolioId: 'sourcePortfolioId',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnPortfolioProductAssociationMixinProps := &CfnPortfolioProductAssociationMixinProps{
+//   	AcceptLanguage: jsii.String("acceptLanguage"),
+//   	PortfolioId: jsii.String("portfolioId"),
+//   	ProductId: jsii.String("productId"),
+//   	SourcePortfolioId: jsii.String("sourcePortfolioId"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-servicecatalog-portfolioproductassociation.html
 //

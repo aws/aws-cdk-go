@@ -9,24 +9,27 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_s3 as s3 } from '@aws-cdk/cfn-property-mixins';
-//   const cfnAccessGrantMixinProps: s3.CfnAccessGrantMixinProps = {
-//     accessGrantsLocationConfiguration: {
-//       s3SubPrefix: 's3SubPrefix',
-//     },
-//     accessGrantsLocationId: 'accessGrantsLocationId',
-//     applicationArn: 'applicationArn',
-//     grantee: {
-//       granteeIdentifier: 'granteeIdentifier',
-//       granteeType: 'granteeType',
-//     },
-//     permission: 'permission',
-//     s3PrefixType: 's3PrefixType',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnAccessGrantMixinProps := &CfnAccessGrantMixinProps{
+//   	AccessGrantsLocationConfiguration: &AccessGrantsLocationConfigurationProperty{
+//   		S3SubPrefix: jsii.String("s3SubPrefix"),
+//   	},
+//   	AccessGrantsLocationId: jsii.String("accessGrantsLocationId"),
+//   	ApplicationArn: jsii.String("applicationArn"),
+//   	Grantee: &GranteeProperty{
+//   		GranteeIdentifier: jsii.String("granteeIdentifier"),
+//   		GranteeType: jsii.String("granteeType"),
+//   	},
+//   	Permission: jsii.String("permission"),
+//   	S3PrefixType: jsii.String("s3PrefixType"),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-s3-accessgrant.html
 //

@@ -8,16 +8,17 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
-//   declare const dataDriven: any;
-//   const axisDisplayRangeProperty: quicksight.CfnDashboardPropsMixin.AxisDisplayRangeProperty = {
-//     dataDriven: dataDriven,
-//     minMax: {
-//       maximum: 123,
-//       minimum: 123,
-//     },
-//   };
+//   var dataDriven interface{}
+//
+//   axisDisplayRangeProperty := &AxisDisplayRangeProperty{
+//   	DataDriven: dataDriven,
+//   	MinMax: &AxisDisplayMinMaxRangeProperty{
+//   		Maximum: jsii.Number(123),
+//   		Minimum: jsii.Number(123),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-dashboard-axisdisplayrange.html
 //

@@ -6,11 +6,16 @@ package previewawsgameliftevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as gamelift_events } from '@aws-cdk/mixins-preview/aws-gamelift';
-//   const gameSessionInfoItem: gamelift_events.GameLiftMatchmakingEvent.GameSessionInfoItem = {
-//     playerId: ['playerId'],
-//     team: ['team'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   gameSessionInfoItem := &GameSessionInfoItem{
+//   	PlayerId: &[]*string{
+//   		jsii.String("playerId"),
+//   	},
+//   	Team: &[]*string{
+//   		jsii.String("team"),
+//   	},
+//   }
 //
 // Experimental.
 type GameLiftMatchmakingEvent_GameSessionInfoItem struct {

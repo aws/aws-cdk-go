@@ -9,21 +9,42 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as connect_events } from '@aws-cdk/mixins-preview/aws-connect';
-//   const contactLensRealtimeRulesMatchedProps: connect_events.ContactLensRealtimeRulesMatched.ContactLensRealtimeRulesMatchedProps = {
-//     actionName: ['actionName'],
-//     agentArn: ['agentArn'],
-//     contactArn: ['contactArn'],
-//     eventMetadata: {
-//       region: ['region'],
-//       resources: ['resources'],
-//       version: ['version'],
-//     },
-//     instanceArn: ['instanceArn'],
-//     queueArn: ['queueArn'],
-//     ruleName: ['ruleName'],
-//     version: ['version'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   contactLensRealtimeRulesMatchedProps := &ContactLensRealtimeRulesMatchedProps{
+//   	ActionName: &[]*string{
+//   		jsii.String("actionName"),
+//   	},
+//   	AgentArn: &[]*string{
+//   		jsii.String("agentArn"),
+//   	},
+//   	ContactArn: &[]*string{
+//   		jsii.String("contactArn"),
+//   	},
+//   	EventMetadata: &AWSEventMetadataProps{
+//   		Region: &[]*string{
+//   			jsii.String("region"),
+//   		},
+//   		Resources: &[]*string{
+//   			jsii.String("resources"),
+//   		},
+//   		Version: &[]*string{
+//   			jsii.String("version"),
+//   		},
+//   	},
+//   	InstanceArn: &[]*string{
+//   		jsii.String("instanceArn"),
+//   	},
+//   	QueueArn: &[]*string{
+//   		jsii.String("queueArn"),
+//   	},
+//   	RuleName: &[]*string{
+//   		jsii.String("ruleName"),
+//   	},
+//   	Version: &[]*string{
+//   		jsii.String("version"),
+//   	},
+//   }
 //
 // Experimental.
 type ContactLensRealtimeRulesMatched_ContactLensRealtimeRulesMatchedProps struct {

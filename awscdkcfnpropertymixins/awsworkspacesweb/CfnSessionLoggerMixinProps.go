@@ -9,33 +9,38 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_workspacesweb as workspacesweb } from '@aws-cdk/cfn-property-mixins';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
-//   declare const all: any;
-//   const cfnSessionLoggerMixinProps: workspacesweb.CfnSessionLoggerMixinProps = {
-//     additionalEncryptionContext: {
-//       additionalEncryptionContextKey: 'additionalEncryptionContext',
-//     },
-//     customerManagedKey: 'customerManagedKey',
-//     displayName: 'displayName',
-//     eventFilter: {
-//       all: all,
-//       include: ['include'],
-//     },
-//     logConfiguration: {
-//       s3: {
-//         bucket: 'bucket',
-//         bucketOwner: 'bucketOwner',
-//         folderStructure: 'folderStructure',
-//         keyPrefix: 'keyPrefix',
-//         logFileFormat: 'logFileFormat',
-//       },
-//     },
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   };
+//   var all interface{}
+//
+//   cfnSessionLoggerMixinProps := &CfnSessionLoggerMixinProps{
+//   	AdditionalEncryptionContext: map[string]*string{
+//   		"additionalEncryptionContextKey": jsii.String("additionalEncryptionContext"),
+//   	},
+//   	CustomerManagedKey: jsii.String("customerManagedKey"),
+//   	DisplayName: jsii.String("displayName"),
+//   	EventFilter: &EventFilterProperty{
+//   		All: all,
+//   		Include: &[]*string{
+//   			jsii.String("include"),
+//   		},
+//   	},
+//   	LogConfiguration: &LogConfigurationProperty{
+//   		S3: &S3LogConfigurationProperty{
+//   			Bucket: jsii.String("bucket"),
+//   			BucketOwner: jsii.String("bucketOwner"),
+//   			FolderStructure: jsii.String("folderStructure"),
+//   			KeyPrefix: jsii.String("keyPrefix"),
+//   			LogFileFormat: jsii.String("logFileFormat"),
+//   		},
+//   	},
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-workspacesweb-sessionlogger.html
 //

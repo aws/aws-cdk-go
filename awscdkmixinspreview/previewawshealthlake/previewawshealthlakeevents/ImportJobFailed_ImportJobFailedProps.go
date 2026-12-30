@@ -9,20 +9,35 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as healthlake_events } from '@aws-cdk/mixins-preview/aws-healthlake';
-//   const importJobFailedProps: healthlake_events.ImportJobFailed.ImportJobFailedProps = {
-//     datastoreId: ['datastoreId'],
-//     eventMetadata: {
-//       region: ['region'],
-//       resources: ['resources'],
-//       version: ['version'],
-//     },
-//     inputDataConfig: {
-//       s3Uri: ['s3Uri'],
-//     },
-//     jobId: ['jobId'],
-//     submitTime: ['submitTime'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   importJobFailedProps := &ImportJobFailedProps{
+//   	DatastoreId: &[]*string{
+//   		jsii.String("datastoreId"),
+//   	},
+//   	EventMetadata: &AWSEventMetadataProps{
+//   		Region: &[]*string{
+//   			jsii.String("region"),
+//   		},
+//   		Resources: &[]*string{
+//   			jsii.String("resources"),
+//   		},
+//   		Version: &[]*string{
+//   			jsii.String("version"),
+//   		},
+//   	},
+//   	InputDataConfig: &InputDataConfig{
+//   		S3Uri: &[]*string{
+//   			jsii.String("s3Uri"),
+//   		},
+//   	},
+//   	JobId: &[]*string{
+//   		jsii.String("jobId"),
+//   	},
+//   	SubmitTime: &[]*string{
+//   		jsii.String("submitTime"),
+//   	},
+//   }
 //
 // Experimental.
 type ImportJobFailed_ImportJobFailedProps struct {

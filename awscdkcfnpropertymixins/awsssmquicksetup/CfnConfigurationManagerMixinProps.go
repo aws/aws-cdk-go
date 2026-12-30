@@ -6,24 +6,27 @@ package awsssmquicksetup
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_ssmquicksetup as ssmquicksetup } from '@aws-cdk/cfn-property-mixins';
-//   const cfnConfigurationManagerMixinProps: ssmquicksetup.CfnConfigurationManagerMixinProps = {
-//     configurationDefinitions: [{
-//       id: 'id',
-//       localDeploymentAdministrationRoleArn: 'localDeploymentAdministrationRoleArn',
-//       localDeploymentExecutionRoleName: 'localDeploymentExecutionRoleName',
-//       parameters: {
-//         parametersKey: 'parameters',
-//       },
-//       type: 'type',
-//       typeVersion: 'typeVersion',
-//     }],
-//     description: 'description',
-//     name: 'name',
-//     tags: {
-//       tagsKey: 'tags',
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnConfigurationManagerMixinProps := &CfnConfigurationManagerMixinProps{
+//   	ConfigurationDefinitions: &[]interface{}{
+//   		&ConfigurationDefinitionProperty{
+//   			Id: jsii.String("id"),
+//   			LocalDeploymentAdministrationRoleArn: jsii.String("localDeploymentAdministrationRoleArn"),
+//   			LocalDeploymentExecutionRoleName: jsii.String("localDeploymentExecutionRoleName"),
+//   			Parameters: map[string]*string{
+//   				"parametersKey": jsii.String("parameters"),
+//   			},
+//   			Type: jsii.String("type"),
+//   			TypeVersion: jsii.String("typeVersion"),
+//   		},
+//   	},
+//   	Description: jsii.String("description"),
+//   	Name: jsii.String("name"),
+//   	Tags: map[string]*string{
+//   		"tagsKey": jsii.String("tags"),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ssmquicksetup-configurationmanager.html
 //

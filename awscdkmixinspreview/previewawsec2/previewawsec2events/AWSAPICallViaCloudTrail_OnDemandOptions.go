@@ -6,13 +6,22 @@ package previewawsec2events
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as ec2_events } from '@aws-cdk/mixins-preview/aws-ec2';
-//   const onDemandOptions: ec2_events.AWSAPICallViaCloudTrail.OnDemandOptions = {
-//     allocationStrategy: ['allocationStrategy'],
-//     instancePoolConstraintFilterDisabled: ['instancePoolConstraintFilterDisabled'],
-//     maxInstanceCount: ['maxInstanceCount'],
-//     maxTargetCapacity: ['maxTargetCapacity'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   onDemandOptions := &OnDemandOptions{
+//   	AllocationStrategy: &[]*string{
+//   		jsii.String("allocationStrategy"),
+//   	},
+//   	InstancePoolConstraintFilterDisabled: &[]*string{
+//   		jsii.String("instancePoolConstraintFilterDisabled"),
+//   	},
+//   	MaxInstanceCount: &[]*string{
+//   		jsii.String("maxInstanceCount"),
+//   	},
+//   	MaxTargetCapacity: &[]*string{
+//   		jsii.String("maxTargetCapacity"),
+//   	},
+//   }
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_OnDemandOptions struct {

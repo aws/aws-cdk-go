@@ -6,12 +6,15 @@ package awswellarchitected
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_wellarchitected as wellarchitected } from '@aws-cdk/cfn-property-mixins';
-//   const aggregationConfigurationProperty: wellarchitected.CfnAgentProfilePropsMixin.AggregationConfigurationProperty = {
-//     accessRoleArn: 'accessRoleArn',
-//     accountId: 'accountId',
-//     regions: ['regions'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   aggregationConfigurationProperty := &AggregationConfigurationProperty{
+//   	AccessRoleArn: jsii.String("accessRoleArn"),
+//   	AccountId: jsii.String("accountId"),
+//   	Regions: &[]*string{
+//   		jsii.String("regions"),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-wellarchitected-agentprofile-aggregationconfiguration.html
 //

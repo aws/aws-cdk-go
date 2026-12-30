@@ -6,14 +6,25 @@ package previewawssagemakerevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as sagemaker_events } from '@aws-cdk/mixins-preview/aws-sagemaker';
-//   const requestParametersItem: sagemaker_events.AWSAPICallViaCloudTrail.RequestParametersItem = {
-//     initialInstanceCount: ['initialInstanceCount'],
-//     initialVariantWeight: ['initialVariantWeight'],
-//     instanceType: ['instanceType'],
-//     modelName: ['modelName'],
-//     variantName: ['variantName'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   requestParametersItem := &RequestParametersItem{
+//   	InitialInstanceCount: &[]*string{
+//   		jsii.String("initialInstanceCount"),
+//   	},
+//   	InitialVariantWeight: &[]*string{
+//   		jsii.String("initialVariantWeight"),
+//   	},
+//   	InstanceType: &[]*string{
+//   		jsii.String("instanceType"),
+//   	},
+//   	ModelName: &[]*string{
+//   		jsii.String("modelName"),
+//   	},
+//   	VariantName: &[]*string{
+//   		jsii.String("variantName"),
+//   	},
+//   }
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_RequestParametersItem struct {

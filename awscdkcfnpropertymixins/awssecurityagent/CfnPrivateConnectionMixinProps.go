@@ -9,30 +9,39 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_securityagent as securityagent } from '@aws-cdk/cfn-property-mixins';
-//   const cfnPrivateConnectionMixinProps: securityagent.CfnPrivateConnectionMixinProps = {
-//     certificate: 'certificate',
-//     mode: {
-//       selfManaged: {
-//         resourceConfigurationId: 'resourceConfigurationId',
-//       },
-//       serviceManaged: {
-//         dnsResolution: 'dnsResolution',
-//         hostAddress: 'hostAddress',
-//         ipAddressType: 'ipAddressType',
-//         ipv4AddressesPerEni: 123,
-//         portRanges: ['portRanges'],
-//         securityGroupIds: ['securityGroupIds'],
-//         subnetIds: ['subnetIds'],
-//         vpcId: 'vpcId',
-//       },
-//     },
-//     privateConnectionName: 'privateConnectionName',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnPrivateConnectionMixinProps := &CfnPrivateConnectionMixinProps{
+//   	Certificate: jsii.String("certificate"),
+//   	Mode: &ModeProperty{
+//   		SelfManaged: &SelfManagedProperty{
+//   			ResourceConfigurationId: jsii.String("resourceConfigurationId"),
+//   		},
+//   		ServiceManaged: &ServiceManagedProperty{
+//   			DnsResolution: jsii.String("dnsResolution"),
+//   			HostAddress: jsii.String("hostAddress"),
+//   			IpAddressType: jsii.String("ipAddressType"),
+//   			Ipv4AddressesPerEni: jsii.Number(123),
+//   			PortRanges: &[]*string{
+//   				jsii.String("portRanges"),
+//   			},
+//   			SecurityGroupIds: &[]*string{
+//   				jsii.String("securityGroupIds"),
+//   			},
+//   			SubnetIds: &[]*string{
+//   				jsii.String("subnetIds"),
+//   			},
+//   			VpcId: jsii.String("vpcId"),
+//   		},
+//   	},
+//   	PrivateConnectionName: jsii.String("privateConnectionName"),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-securityagent-privateconnection.html
 //

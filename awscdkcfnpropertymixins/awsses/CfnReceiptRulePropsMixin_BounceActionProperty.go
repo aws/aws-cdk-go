@@ -8,14 +8,15 @@ package awsses
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_ses as ses } from '@aws-cdk/cfn-property-mixins';
-//   const bounceActionProperty: ses.CfnReceiptRulePropsMixin.BounceActionProperty = {
-//     message: 'message',
-//     sender: 'sender',
-//     smtpReplyCode: 'smtpReplyCode',
-//     statusCode: 'statusCode',
-//     topicArn: 'topicArn',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   bounceActionProperty := &BounceActionProperty{
+//   	Message: jsii.String("message"),
+//   	Sender: jsii.String("sender"),
+//   	SmtpReplyCode: jsii.String("smtpReplyCode"),
+//   	StatusCode: jsii.String("statusCode"),
+//   	TopicArn: jsii.String("topicArn"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ses-receiptrule-bounceaction.html
 //

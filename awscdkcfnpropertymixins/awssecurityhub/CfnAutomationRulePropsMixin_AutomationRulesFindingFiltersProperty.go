@@ -6,174 +6,245 @@ package awssecurityhub
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_securityhub as securityhub } from '@aws-cdk/cfn-property-mixins';
-//   const automationRulesFindingFiltersProperty: securityhub.CfnAutomationRulePropsMixin.AutomationRulesFindingFiltersProperty = {
-//     awsAccountId: [{
-//       comparison: 'comparison',
-//       value: 'value',
-//     }],
-//     companyName: [{
-//       comparison: 'comparison',
-//       value: 'value',
-//     }],
-//     complianceAssociatedStandardsId: [{
-//       comparison: 'comparison',
-//       value: 'value',
-//     }],
-//     complianceSecurityControlId: [{
-//       comparison: 'comparison',
-//       value: 'value',
-//     }],
-//     complianceStatus: [{
-//       comparison: 'comparison',
-//       value: 'value',
-//     }],
-//     confidence: [{
-//       eq: 123,
-//       gte: 123,
-//       lte: 123,
-//     }],
-//     createdAt: [{
-//       dateRange: {
-//         unit: 'unit',
-//         value: 123,
-//       },
-//       end: 'end',
-//       start: 'start',
-//     }],
-//     criticality: [{
-//       eq: 123,
-//       gte: 123,
-//       lte: 123,
-//     }],
-//     description: [{
-//       comparison: 'comparison',
-//       value: 'value',
-//     }],
-//     firstObservedAt: [{
-//       dateRange: {
-//         unit: 'unit',
-//         value: 123,
-//       },
-//       end: 'end',
-//       start: 'start',
-//     }],
-//     generatorId: [{
-//       comparison: 'comparison',
-//       value: 'value',
-//     }],
-//     id: [{
-//       comparison: 'comparison',
-//       value: 'value',
-//     }],
-//     lastObservedAt: [{
-//       dateRange: {
-//         unit: 'unit',
-//         value: 123,
-//       },
-//       end: 'end',
-//       start: 'start',
-//     }],
-//     noteText: [{
-//       comparison: 'comparison',
-//       value: 'value',
-//     }],
-//     noteUpdatedAt: [{
-//       dateRange: {
-//         unit: 'unit',
-//         value: 123,
-//       },
-//       end: 'end',
-//       start: 'start',
-//     }],
-//     noteUpdatedBy: [{
-//       comparison: 'comparison',
-//       value: 'value',
-//     }],
-//     productArn: [{
-//       comparison: 'comparison',
-//       value: 'value',
-//     }],
-//     productName: [{
-//       comparison: 'comparison',
-//       value: 'value',
-//     }],
-//     recordState: [{
-//       comparison: 'comparison',
-//       value: 'value',
-//     }],
-//     relatedFindingsId: [{
-//       comparison: 'comparison',
-//       value: 'value',
-//     }],
-//     relatedFindingsProductArn: [{
-//       comparison: 'comparison',
-//       value: 'value',
-//     }],
-//     resourceDetailsOther: [{
-//       comparison: 'comparison',
-//       key: 'key',
-//       value: 'value',
-//     }],
-//     resourceId: [{
-//       comparison: 'comparison',
-//       value: 'value',
-//     }],
-//     resourcePartition: [{
-//       comparison: 'comparison',
-//       value: 'value',
-//     }],
-//     resourceRegion: [{
-//       comparison: 'comparison',
-//       value: 'value',
-//     }],
-//     resourceTags: [{
-//       comparison: 'comparison',
-//       key: 'key',
-//       value: 'value',
-//     }],
-//     resourceType: [{
-//       comparison: 'comparison',
-//       value: 'value',
-//     }],
-//     severityLabel: [{
-//       comparison: 'comparison',
-//       value: 'value',
-//     }],
-//     sourceUrl: [{
-//       comparison: 'comparison',
-//       value: 'value',
-//     }],
-//     title: [{
-//       comparison: 'comparison',
-//       value: 'value',
-//     }],
-//     type: [{
-//       comparison: 'comparison',
-//       value: 'value',
-//     }],
-//     updatedAt: [{
-//       dateRange: {
-//         unit: 'unit',
-//         value: 123,
-//       },
-//       end: 'end',
-//       start: 'start',
-//     }],
-//     userDefinedFields: [{
-//       comparison: 'comparison',
-//       key: 'key',
-//       value: 'value',
-//     }],
-//     verificationState: [{
-//       comparison: 'comparison',
-//       value: 'value',
-//     }],
-//     workflowStatus: [{
-//       comparison: 'comparison',
-//       value: 'value',
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   automationRulesFindingFiltersProperty := &AutomationRulesFindingFiltersProperty{
+//   	AwsAccountId: &[]interface{}{
+//   		&StringFilterProperty{
+//   			Comparison: jsii.String("comparison"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	CompanyName: &[]interface{}{
+//   		&StringFilterProperty{
+//   			Comparison: jsii.String("comparison"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	ComplianceAssociatedStandardsId: &[]interface{}{
+//   		&StringFilterProperty{
+//   			Comparison: jsii.String("comparison"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	ComplianceSecurityControlId: &[]interface{}{
+//   		&StringFilterProperty{
+//   			Comparison: jsii.String("comparison"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	ComplianceStatus: &[]interface{}{
+//   		&StringFilterProperty{
+//   			Comparison: jsii.String("comparison"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	Confidence: &[]interface{}{
+//   		&NumberFilterProperty{
+//   			Eq: jsii.Number(123),
+//   			Gte: jsii.Number(123),
+//   			Lte: jsii.Number(123),
+//   		},
+//   	},
+//   	CreatedAt: &[]interface{}{
+//   		&DateFilterProperty{
+//   			DateRange: &DateRangeProperty{
+//   				Unit: jsii.String("unit"),
+//   				Value: jsii.Number(123),
+//   			},
+//   			End: jsii.String("end"),
+//   			Start: jsii.String("start"),
+//   		},
+//   	},
+//   	Criticality: &[]interface{}{
+//   		&NumberFilterProperty{
+//   			Eq: jsii.Number(123),
+//   			Gte: jsii.Number(123),
+//   			Lte: jsii.Number(123),
+//   		},
+//   	},
+//   	Description: &[]interface{}{
+//   		&StringFilterProperty{
+//   			Comparison: jsii.String("comparison"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	FirstObservedAt: &[]interface{}{
+//   		&DateFilterProperty{
+//   			DateRange: &DateRangeProperty{
+//   				Unit: jsii.String("unit"),
+//   				Value: jsii.Number(123),
+//   			},
+//   			End: jsii.String("end"),
+//   			Start: jsii.String("start"),
+//   		},
+//   	},
+//   	GeneratorId: &[]interface{}{
+//   		&StringFilterProperty{
+//   			Comparison: jsii.String("comparison"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	Id: &[]interface{}{
+//   		&StringFilterProperty{
+//   			Comparison: jsii.String("comparison"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	LastObservedAt: &[]interface{}{
+//   		&DateFilterProperty{
+//   			DateRange: &DateRangeProperty{
+//   				Unit: jsii.String("unit"),
+//   				Value: jsii.Number(123),
+//   			},
+//   			End: jsii.String("end"),
+//   			Start: jsii.String("start"),
+//   		},
+//   	},
+//   	NoteText: &[]interface{}{
+//   		&StringFilterProperty{
+//   			Comparison: jsii.String("comparison"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	NoteUpdatedAt: &[]interface{}{
+//   		&DateFilterProperty{
+//   			DateRange: &DateRangeProperty{
+//   				Unit: jsii.String("unit"),
+//   				Value: jsii.Number(123),
+//   			},
+//   			End: jsii.String("end"),
+//   			Start: jsii.String("start"),
+//   		},
+//   	},
+//   	NoteUpdatedBy: &[]interface{}{
+//   		&StringFilterProperty{
+//   			Comparison: jsii.String("comparison"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	ProductArn: &[]interface{}{
+//   		&StringFilterProperty{
+//   			Comparison: jsii.String("comparison"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	ProductName: &[]interface{}{
+//   		&StringFilterProperty{
+//   			Comparison: jsii.String("comparison"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	RecordState: &[]interface{}{
+//   		&StringFilterProperty{
+//   			Comparison: jsii.String("comparison"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	RelatedFindingsId: &[]interface{}{
+//   		&StringFilterProperty{
+//   			Comparison: jsii.String("comparison"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	RelatedFindingsProductArn: &[]interface{}{
+//   		&StringFilterProperty{
+//   			Comparison: jsii.String("comparison"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	ResourceDetailsOther: &[]interface{}{
+//   		&MapFilterProperty{
+//   			Comparison: jsii.String("comparison"),
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	ResourceId: &[]interface{}{
+//   		&StringFilterProperty{
+//   			Comparison: jsii.String("comparison"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	ResourcePartition: &[]interface{}{
+//   		&StringFilterProperty{
+//   			Comparison: jsii.String("comparison"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	ResourceRegion: &[]interface{}{
+//   		&StringFilterProperty{
+//   			Comparison: jsii.String("comparison"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	ResourceTags: &[]interface{}{
+//   		&MapFilterProperty{
+//   			Comparison: jsii.String("comparison"),
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	ResourceType: &[]interface{}{
+//   		&StringFilterProperty{
+//   			Comparison: jsii.String("comparison"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	SeverityLabel: &[]interface{}{
+//   		&StringFilterProperty{
+//   			Comparison: jsii.String("comparison"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	SourceUrl: &[]interface{}{
+//   		&StringFilterProperty{
+//   			Comparison: jsii.String("comparison"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	Title: &[]interface{}{
+//   		&StringFilterProperty{
+//   			Comparison: jsii.String("comparison"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	Type: &[]interface{}{
+//   		&StringFilterProperty{
+//   			Comparison: jsii.String("comparison"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	UpdatedAt: &[]interface{}{
+//   		&DateFilterProperty{
+//   			DateRange: &DateRangeProperty{
+//   				Unit: jsii.String("unit"),
+//   				Value: jsii.Number(123),
+//   			},
+//   			End: jsii.String("end"),
+//   			Start: jsii.String("start"),
+//   		},
+//   	},
+//   	UserDefinedFields: &[]interface{}{
+//   		&MapFilterProperty{
+//   			Comparison: jsii.String("comparison"),
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	VerificationState: &[]interface{}{
+//   		&StringFilterProperty{
+//   			Comparison: jsii.String("comparison"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	WorkflowStatus: &[]interface{}{
+//   		&StringFilterProperty{
+//   			Comparison: jsii.String("comparison"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-securityhub-automationrule-automationrulesfindingfilters.html
 //

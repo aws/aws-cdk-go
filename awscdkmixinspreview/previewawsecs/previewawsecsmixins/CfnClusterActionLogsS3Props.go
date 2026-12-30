@@ -7,15 +7,18 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { mixins as ecs_mixins } from '@aws-cdk/mixins-preview/aws-ecs';
-//   import { aws_kms as interfaces_kms } from 'aws-cdk-lib/interfaces';
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//   import "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const keyRef: interfaces_kms.IKeyRef;
-//   const cfnClusterActionLogsS3Props: ecs_mixins.CfnClusterActionLogsS3Props = {
-//     encryptionKey: keyRef,
-//     outputFormat: ecs_mixins.CfnClusterActionLogsOutputFormat.S3.JSON,
-//     recordFields: [ecs_mixins.CfnClusterActionLogsRecordFields.TIMESTAMP],
-//   };
+//   var keyRef IKeyRef
+//
+//   cfnClusterActionLogsS3Props := &CfnClusterActionLogsS3Props{
+//   	EncryptionKey: keyRef,
+//   	OutputFormat: awscdkmixinspreview.Mixins.CfnClusterActionLogsOutputFormat.S3_JSON,
+//   	RecordFields: &[]CfnClusterActionLogsRecordFields{
+//   		awscdkmixinspreview.*Mixins.CfnClusterActionLogsRecordFields_TIMESTAMP,
+//   	},
+//   }
 //
 // Experimental.
 type CfnClusterActionLogsS3Props struct {

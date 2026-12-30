@@ -17,25 +17,32 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnNotebookInstanceLifecycleConfigPropsMixin = new sagemaker.CfnNotebookInstanceLifecycleConfigPropsMixin({
-//     notebookInstanceLifecycleConfigName: 'notebookInstanceLifecycleConfigName',
-//     onCreate: [{
-//       content: 'content',
-//     }],
-//     onStart: [{
-//       content: 'content',
-//     }],
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnNotebookInstanceLifecycleConfigPropsMixin := awscdkcfnpropertymixins.Aws_sagemaker.NewCfnNotebookInstanceLifecycleConfigPropsMixin(&CfnNotebookInstanceLifecycleConfigMixinProps{
+//   	NotebookInstanceLifecycleConfigName: jsii.String("notebookInstanceLifecycleConfigName"),
+//   	OnCreate: &[]interface{}{
+//   		&NotebookInstanceLifecycleHookProperty{
+//   			Content: jsii.String("content"),
+//   		},
+//   	},
+//   	OnStart: &[]interface{}{
+//   		&NotebookInstanceLifecycleHookProperty{
+//   			Content: jsii.String("content"),
+//   		},
+//   	},
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-sagemaker-notebookinstancelifecycleconfig.html
 //

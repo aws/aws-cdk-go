@@ -6,15 +6,28 @@ package previewawstransferevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as transfer_events } from '@aws-cdk/mixins-preview/aws-transfer';
-//   const s3Attributes: transfer_events.AS2MDNSendFailed.S3Attributes = {
-//     fileBucket: ['fileBucket'],
-//     fileKey: ['fileKey'],
-//     jsonBucket: ['jsonBucket'],
-//     jsonKey: ['jsonKey'],
-//     mdnBucket: ['mdnBucket'],
-//     mdnKey: ['mdnKey'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   s3Attributes := &S3Attributes{
+//   	FileBucket: &[]*string{
+//   		jsii.String("fileBucket"),
+//   	},
+//   	FileKey: &[]*string{
+//   		jsii.String("fileKey"),
+//   	},
+//   	JsonBucket: &[]*string{
+//   		jsii.String("jsonBucket"),
+//   	},
+//   	JsonKey: &[]*string{
+//   		jsii.String("jsonKey"),
+//   	},
+//   	MdnBucket: &[]*string{
+//   		jsii.String("mdnBucket"),
+//   	},
+//   	MdnKey: &[]*string{
+//   		jsii.String("mdnKey"),
+//   	},
+//   }
 //
 // Experimental.
 type AS2MDNSendFailed_S3Attributes struct {

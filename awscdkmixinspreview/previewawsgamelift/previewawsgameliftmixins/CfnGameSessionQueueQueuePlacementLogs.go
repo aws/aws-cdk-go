@@ -14,8 +14,9 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { mixins as gamelift_mixins } from '@aws-cdk/mixins-preview/aws-gamelift';
-//   const cfnGameSessionQueueQueuePlacementLogs = new gamelift_mixins.CfnGameSessionQueueQueuePlacementLogs();
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   cfnGameSessionQueueQueuePlacementLogs := awscdkmixinspreview.Mixins.NewCfnGameSessionQueueQueuePlacementLogs()
 //
 type CfnGameSessionQueueQueuePlacementLogs interface {
 	// Delivers logs to a pre-created delivery destination.

@@ -14,23 +14,24 @@ package awstransfer
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_transfer as transfer } from '@aws-cdk/cfn-property-mixins';
-//   const decryptStepDetailsProperty: transfer.CfnWorkflowPropsMixin.DecryptStepDetailsProperty = {
-//     destinationFileLocation: {
-//       efsFileLocation: {
-//         fileSystemId: 'fileSystemId',
-//         path: 'path',
-//       },
-//       s3FileLocation: {
-//         bucket: 'bucket',
-//         key: 'key',
-//       },
-//     },
-//     name: 'name',
-//     overwriteExisting: 'overwriteExisting',
-//     sourceFileLocation: 'sourceFileLocation',
-//     type: 'type',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   decryptStepDetailsProperty := &DecryptStepDetailsProperty{
+//   	DestinationFileLocation: &InputFileLocationProperty{
+//   		EfsFileLocation: &EfsInputFileLocationProperty{
+//   			FileSystemId: jsii.String("fileSystemId"),
+//   			Path: jsii.String("path"),
+//   		},
+//   		S3FileLocation: &S3InputFileLocationProperty{
+//   			Bucket: jsii.String("bucket"),
+//   			Key: jsii.String("key"),
+//   		},
+//   	},
+//   	Name: jsii.String("name"),
+//   	OverwriteExisting: jsii.String("overwriteExisting"),
+//   	SourceFileLocation: jsii.String("sourceFileLocation"),
+//   	Type: jsii.String("type"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-transfer-workflow-decryptstepdetails.html
 //

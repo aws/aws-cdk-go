@@ -14,10 +14,11 @@ package awswafv2
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_wafv2 as wafv2 } from '@aws-cdk/cfn-property-mixins';
-//   const jA4FingerprintProperty: wafv2.CfnWebACLPropsMixin.JA4FingerprintProperty = {
-//     fallbackBehavior: 'fallbackBehavior',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   jA4FingerprintProperty := &JA4FingerprintProperty{
+//   	FallbackBehavior: jsii.String("fallbackBehavior"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-wafv2-webacl-ja4fingerprint.html
 //

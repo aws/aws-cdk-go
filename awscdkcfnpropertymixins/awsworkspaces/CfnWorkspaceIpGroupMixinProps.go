@@ -9,19 +9,24 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_workspaces as workspaces } from '@aws-cdk/cfn-property-mixins';
-//   const cfnWorkspaceIpGroupMixinProps: workspaces.CfnWorkspaceIpGroupMixinProps = {
-//     groupDesc: 'groupDesc',
-//     groupName: 'groupName',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//     userRules: [{
-//       ipRule: 'ipRule',
-//       ruleDesc: 'ruleDesc',
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnWorkspaceIpGroupMixinProps := &CfnWorkspaceIpGroupMixinProps{
+//   	GroupDesc: jsii.String("groupDesc"),
+//   	GroupName: jsii.String("groupName"),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	UserRules: &[]interface{}{
+//   		&IpRuleItemProperty{
+//   			IpRule: jsii.String("ipRule"),
+//   			RuleDesc: jsii.String("ruleDesc"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-workspaces-workspaceipgroup.html
 //

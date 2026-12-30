@@ -6,33 +6,70 @@ package previewawsdevopsguruevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as devopsguru_events } from '@aws-cdk/mixins-preview/aws-devopsguru';
-//   const recommendation: devopsguru_events.DevOpsGuruNewRecommendationCreated.Recommendation = {
-//     description: ['description'],
-//     link: ['link'],
-//     name: ['name'],
-//     reason: ['reason'],
-//     relatedAnomalies: [{
-//       associatedResourceArns: ['associatedResourceArns'],
-//       resources: [{
-//         name: ['name'],
-//         type: ['type'],
-//       }],
-//       sourceDetails: [{
-//         cloudWatchMetrics: [{
-//           metricName: ['metricName'],
-//           namespace: ['namespace'],
-//         }],
-//       }],
-//     }],
-//     relatedEvents: [{
-//       name: ['name'],
-//       resources: [{
-//         name: ['name'],
-//         type: ['type'],
-//       }],
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   recommendation := &Recommendation{
+//   	Description: &[]*string{
+//   		jsii.String("description"),
+//   	},
+//   	Link: &[]*string{
+//   		jsii.String("link"),
+//   	},
+//   	Name: &[]*string{
+//   		jsii.String("name"),
+//   	},
+//   	Reason: &[]*string{
+//   		jsii.String("reason"),
+//   	},
+//   	RelatedAnomalies: &[]RelatedAnomaly{
+//   		&RelatedAnomaly{
+//   			AssociatedResourceArns: &[]*string{
+//   				jsii.String("associatedResourceArns"),
+//   			},
+//   			Resources: &[]AnomalyResource{
+//   				&AnomalyResource{
+//   					Name: &[]*string{
+//   						jsii.String("name"),
+//   					},
+//   					Type: &[]*string{
+//   						jsii.String("type"),
+//   					},
+//   				},
+//   			},
+//   			SourceDetails: &[]RelatedAnomalySourceDetail{
+//   				&RelatedAnomalySourceDetail{
+//   					CloudWatchMetrics: &[]CloudWatchDimension{
+//   						&CloudWatchDimension{
+//   							MetricName: &[]*string{
+//   								jsii.String("metricName"),
+//   							},
+//   							Namespace: &[]*string{
+//   								jsii.String("namespace"),
+//   							},
+//   						},
+//   					},
+//   				},
+//   			},
+//   		},
+//   	},
+//   	RelatedEvents: &[]RelatedEvent{
+//   		&RelatedEvent{
+//   			Name: &[]*string{
+//   				jsii.String("name"),
+//   			},
+//   			Resources: &[]EventResource{
+//   				&EventResource{
+//   					Name: &[]*string{
+//   						jsii.String("name"),
+//   					},
+//   					Type: &[]*string{
+//   						jsii.String("type"),
+//   					},
+//   				},
+//   			},
+//   		},
+//   	},
+//   }
 //
 // Experimental.
 type DevOpsGuruNewRecommendationCreated_Recommendation struct {

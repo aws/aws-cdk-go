@@ -9,31 +9,68 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as transfer_events } from '@aws-cdk/mixins-preview/aws-transfer';
-//   const aS2PayloadSendFailedProps: transfer_events.AS2PayloadSendFailed.AS2PayloadSendFailedProps = {
-//     as2From: ['as2From'],
-//     as2MessageId: ['as2MessageId'],
-//     as2To: ['as2To'],
-//     bytes: ['bytes'],
-//     connectorId: ['connectorId'],
-//     eventMetadata: {
-//       region: ['region'],
-//       resources: ['resources'],
-//       version: ['version'],
-//     },
-//     failureCode: ['failureCode'],
-//     failureMessage: ['failureMessage'],
-//     messageSubject: ['messageSubject'],
-//     requesterFileName: ['requesterFileName'],
-//     s3Attributes: {
-//       fileBucket: ['fileBucket'],
-//       fileKey: ['fileKey'],
-//       jsonBucket: ['jsonBucket'],
-//       jsonKey: ['jsonKey'],
-//     },
-//     statusCode: ['statusCode'],
-//     transferId: ['transferId'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   aS2PayloadSendFailedProps := &AS2PayloadSendFailedProps{
+//   	As2From: &[]*string{
+//   		jsii.String("as2From"),
+//   	},
+//   	As2MessageId: &[]*string{
+//   		jsii.String("as2MessageId"),
+//   	},
+//   	As2To: &[]*string{
+//   		jsii.String("as2To"),
+//   	},
+//   	Bytes: &[]*string{
+//   		jsii.String("bytes"),
+//   	},
+//   	ConnectorId: &[]*string{
+//   		jsii.String("connectorId"),
+//   	},
+//   	EventMetadata: &AWSEventMetadataProps{
+//   		Region: &[]*string{
+//   			jsii.String("region"),
+//   		},
+//   		Resources: &[]*string{
+//   			jsii.String("resources"),
+//   		},
+//   		Version: &[]*string{
+//   			jsii.String("version"),
+//   		},
+//   	},
+//   	FailureCode: &[]*string{
+//   		jsii.String("failureCode"),
+//   	},
+//   	FailureMessage: &[]*string{
+//   		jsii.String("failureMessage"),
+//   	},
+//   	MessageSubject: &[]*string{
+//   		jsii.String("messageSubject"),
+//   	},
+//   	RequesterFileName: &[]*string{
+//   		jsii.String("requesterFileName"),
+//   	},
+//   	S3Attributes: &S3Attributes{
+//   		FileBucket: &[]*string{
+//   			jsii.String("fileBucket"),
+//   		},
+//   		FileKey: &[]*string{
+//   			jsii.String("fileKey"),
+//   		},
+//   		JsonBucket: &[]*string{
+//   			jsii.String("jsonBucket"),
+//   		},
+//   		JsonKey: &[]*string{
+//   			jsii.String("jsonKey"),
+//   		},
+//   	},
+//   	StatusCode: &[]*string{
+//   		jsii.String("statusCode"),
+//   	},
+//   	TransferId: &[]*string{
+//   		jsii.String("transferId"),
+//   	},
+//   }
 //
 // Experimental.
 type AS2PayloadSendFailed_AS2PayloadSendFailedProps struct {

@@ -6,13 +6,14 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
-//   const oracleParametersProperty: quicksight.CfnDataSourcePropsMixin.OracleParametersProperty = {
-//     database: 'database',
-//     host: 'host',
-//     port: 123,
-//     useServiceName: false,
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   oracleParametersProperty := &OracleParametersProperty{
+//   	Database: jsii.String("database"),
+//   	Host: jsii.String("host"),
+//   	Port: jsii.Number(123),
+//   	UseServiceName: jsii.Boolean(false),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-datasource-oracleparameters.html
 //

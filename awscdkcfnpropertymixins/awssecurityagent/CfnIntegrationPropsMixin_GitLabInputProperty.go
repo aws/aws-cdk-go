@@ -6,13 +6,14 @@ package awssecurityagent
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_securityagent as securityagent } from '@aws-cdk/cfn-property-mixins';
-//   const gitLabInputProperty: securityagent.CfnIntegrationPropsMixin.GitLabInputProperty = {
-//     accessToken: 'accessToken',
-//     groupId: 'groupId',
-//     targetUrl: 'targetUrl',
-//     tokenType: 'tokenType',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   gitLabInputProperty := &GitLabInputProperty{
+//   	AccessToken: jsii.String("accessToken"),
+//   	GroupId: jsii.String("groupId"),
+//   	TargetUrl: jsii.String("targetUrl"),
+//   	TokenType: jsii.String("tokenType"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-securityagent-integration-gitlabinput.html
 //

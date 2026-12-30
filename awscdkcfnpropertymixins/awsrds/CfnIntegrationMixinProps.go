@@ -9,23 +9,26 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_rds as rds } from '@aws-cdk/cfn-property-mixins';
-//   const cfnIntegrationMixinProps: rds.CfnIntegrationMixinProps = {
-//     additionalEncryptionContext: {
-//       additionalEncryptionContextKey: 'additionalEncryptionContext',
-//     },
-//     dataFilter: 'dataFilter',
-//     dataRules: 'dataRules',
-//     description: 'description',
-//     integrationName: 'integrationName',
-//     kmsKeyId: 'kmsKeyId',
-//     sourceArn: 'sourceArn',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//     targetArn: 'targetArn',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnIntegrationMixinProps := &CfnIntegrationMixinProps{
+//   	AdditionalEncryptionContext: map[string]*string{
+//   		"additionalEncryptionContextKey": jsii.String("additionalEncryptionContext"),
+//   	},
+//   	DataFilter: jsii.String("dataFilter"),
+//   	DataRules: jsii.String("dataRules"),
+//   	Description: jsii.String("description"),
+//   	IntegrationName: jsii.String("integrationName"),
+//   	KmsKeyId: jsii.String("kmsKeyId"),
+//   	SourceArn: jsii.String("sourceArn"),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	TargetArn: jsii.String("targetArn"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-rds-integration.html
 //

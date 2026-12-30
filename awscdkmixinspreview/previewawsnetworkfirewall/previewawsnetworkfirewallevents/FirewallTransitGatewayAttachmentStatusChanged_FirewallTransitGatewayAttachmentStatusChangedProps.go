@@ -9,23 +9,40 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as networkfirewall_events } from '@aws-cdk/mixins-preview/aws-networkfirewall';
-//   const firewallTransitGatewayAttachmentStatusChangedProps: networkfirewall_events.FirewallTransitGatewayAttachmentStatusChanged.FirewallTransitGatewayAttachmentStatusChangedProps = {
-//     data: {
-//       attachmentId: ['attachmentId'],
-//       currentTransitGatewayAttachmentStatus: ['currentTransitGatewayAttachmentStatus'],
-//       previousTransitGatewayAttachmentStatus: ['previousTransitGatewayAttachmentStatus'],
-//     },
-//     eventMetadata: {
-//       region: ['region'],
-//       resources: ['resources'],
-//       version: ['version'],
-//     },
-//     metadata: {
-//       stateChangeId: ['stateChangeId'],
-//     },
-//     version: ['version'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   firewallTransitGatewayAttachmentStatusChangedProps := &FirewallTransitGatewayAttachmentStatusChangedProps{
+//   	Data: &Data{
+//   		AttachmentId: &[]*string{
+//   			jsii.String("attachmentId"),
+//   		},
+//   		CurrentTransitGatewayAttachmentStatus: &[]*string{
+//   			jsii.String("currentTransitGatewayAttachmentStatus"),
+//   		},
+//   		PreviousTransitGatewayAttachmentStatus: &[]*string{
+//   			jsii.String("previousTransitGatewayAttachmentStatus"),
+//   		},
+//   	},
+//   	EventMetadata: &AWSEventMetadataProps{
+//   		Region: &[]*string{
+//   			jsii.String("region"),
+//   		},
+//   		Resources: &[]*string{
+//   			jsii.String("resources"),
+//   		},
+//   		Version: &[]*string{
+//   			jsii.String("version"),
+//   		},
+//   	},
+//   	Metadata: &Metadata{
+//   		StateChangeId: &[]*string{
+//   			jsii.String("stateChangeId"),
+//   		},
+//   	},
+//   	Version: &[]*string{
+//   		jsii.String("version"),
+//   	},
+//   }
 //
 // Experimental.
 type FirewallTransitGatewayAttachmentStatusChanged_FirewallTransitGatewayAttachmentStatusChangedProps struct {

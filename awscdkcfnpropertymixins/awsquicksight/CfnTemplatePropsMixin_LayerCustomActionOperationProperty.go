@@ -4,59 +4,76 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
-//   const layerCustomActionOperationProperty: quicksight.CfnTemplatePropsMixin.LayerCustomActionOperationProperty = {
-//     filterOperation: {
-//       selectedFieldsConfiguration: {
-//         selectedColumns: [{
-//           columnName: 'columnName',
-//           dataSetIdentifier: 'dataSetIdentifier',
-//           topicIdentifier: 'topicIdentifier',
-//         }],
-//         selectedFieldOptions: 'selectedFieldOptions',
-//         selectedFields: ['selectedFields'],
-//       },
-//       targetVisualsConfiguration: {
-//         sameSheetTargetVisualConfiguration: {
-//           targetVisualOptions: 'targetVisualOptions',
-//           targetVisuals: ['targetVisuals'],
-//         },
-//       },
-//     },
-//     navigationOperation: {
-//       localNavigationConfiguration: {
-//         targetSheetId: 'targetSheetId',
-//       },
-//     },
-//     setParametersOperation: {
-//       parameterValueConfigurations: [{
-//         destinationParameterName: 'destinationParameterName',
-//         value: {
-//           customValuesConfiguration: {
-//             customValues: {
-//               dateTimeValues: ['dateTimeValues'],
-//               decimalValues: [123],
-//               integerValues: [123],
-//               stringValues: ['stringValues'],
-//             },
-//             includeNullValue: false,
-//           },
-//           selectAllValueOptions: 'selectAllValueOptions',
-//           sourceColumn: {
-//             columnName: 'columnName',
-//             dataSetIdentifier: 'dataSetIdentifier',
-//             topicIdentifier: 'topicIdentifier',
-//           },
-//           sourceField: 'sourceField',
-//           sourceParameterName: 'sourceParameterName',
-//         },
-//       }],
-//     },
-//     urlOperation: {
-//       urlTarget: 'urlTarget',
-//       urlTemplate: 'urlTemplate',
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   layerCustomActionOperationProperty := &LayerCustomActionOperationProperty{
+//   	FilterOperation: &CustomActionFilterOperationProperty{
+//   		SelectedFieldsConfiguration: &FilterOperationSelectedFieldsConfigurationProperty{
+//   			SelectedColumns: &[]interface{}{
+//   				&ColumnIdentifierProperty{
+//   					ColumnName: jsii.String("columnName"),
+//   					DataSetIdentifier: jsii.String("dataSetIdentifier"),
+//   					TopicIdentifier: jsii.String("topicIdentifier"),
+//   				},
+//   			},
+//   			SelectedFieldOptions: jsii.String("selectedFieldOptions"),
+//   			SelectedFields: &[]*string{
+//   				jsii.String("selectedFields"),
+//   			},
+//   		},
+//   		TargetVisualsConfiguration: &FilterOperationTargetVisualsConfigurationProperty{
+//   			SameSheetTargetVisualConfiguration: &SameSheetTargetVisualConfigurationProperty{
+//   				TargetVisualOptions: jsii.String("targetVisualOptions"),
+//   				TargetVisuals: &[]*string{
+//   					jsii.String("targetVisuals"),
+//   				},
+//   			},
+//   		},
+//   	},
+//   	NavigationOperation: &CustomActionNavigationOperationProperty{
+//   		LocalNavigationConfiguration: &LocalNavigationConfigurationProperty{
+//   			TargetSheetId: jsii.String("targetSheetId"),
+//   		},
+//   	},
+//   	SetParametersOperation: &CustomActionSetParametersOperationProperty{
+//   		ParameterValueConfigurations: &[]interface{}{
+//   			&SetParameterValueConfigurationProperty{
+//   				DestinationParameterName: jsii.String("destinationParameterName"),
+//   				Value: &DestinationParameterValueConfigurationProperty{
+//   					CustomValuesConfiguration: &CustomValuesConfigurationProperty{
+//   						CustomValues: &CustomParameterValuesProperty{
+//   							DateTimeValues: &[]*string{
+//   								jsii.String("dateTimeValues"),
+//   							},
+//   							DecimalValues: &[]interface{}{
+//   								jsii.Number(123),
+//   							},
+//   							IntegerValues: &[]interface{}{
+//   								jsii.Number(123),
+//   							},
+//   							StringValues: &[]*string{
+//   								jsii.String("stringValues"),
+//   							},
+//   						},
+//   						IncludeNullValue: jsii.Boolean(false),
+//   					},
+//   					SelectAllValueOptions: jsii.String("selectAllValueOptions"),
+//   					SourceColumn: &ColumnIdentifierProperty{
+//   						ColumnName: jsii.String("columnName"),
+//   						DataSetIdentifier: jsii.String("dataSetIdentifier"),
+//   						TopicIdentifier: jsii.String("topicIdentifier"),
+//   					},
+//   					SourceField: jsii.String("sourceField"),
+//   					SourceParameterName: jsii.String("sourceParameterName"),
+//   				},
+//   			},
+//   		},
+//   	},
+//   	UrlOperation: &CustomActionURLOperationProperty{
+//   		UrlTarget: jsii.String("urlTarget"),
+//   		UrlTemplate: jsii.String("urlTemplate"),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-template-layercustomactionoperation.html
 //

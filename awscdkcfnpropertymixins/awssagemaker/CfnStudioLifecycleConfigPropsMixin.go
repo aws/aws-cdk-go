@@ -15,21 +15,24 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnStudioLifecycleConfigPropsMixin = new sagemaker.CfnStudioLifecycleConfigPropsMixin({
-//     studioLifecycleConfigAppType: 'studioLifecycleConfigAppType',
-//     studioLifecycleConfigContent: 'studioLifecycleConfigContent',
-//     studioLifecycleConfigName: 'studioLifecycleConfigName',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnStudioLifecycleConfigPropsMixin := awscdkcfnpropertymixins.Aws_sagemaker.NewCfnStudioLifecycleConfigPropsMixin(&CfnStudioLifecycleConfigMixinProps{
+//   	StudioLifecycleConfigAppType: jsii.String("studioLifecycleConfigAppType"),
+//   	StudioLifecycleConfigContent: jsii.String("studioLifecycleConfigContent"),
+//   	StudioLifecycleConfigName: jsii.String("studioLifecycleConfigName"),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-sagemaker-studiolifecycleconfig.html
 //

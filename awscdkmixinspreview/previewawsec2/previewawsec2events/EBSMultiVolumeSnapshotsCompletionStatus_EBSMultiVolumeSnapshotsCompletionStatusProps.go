@@ -9,25 +9,52 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as ec2_events } from '@aws-cdk/mixins-preview/aws-ec2';
-//   const eBSMultiVolumeSnapshotsCompletionStatusProps: ec2_events.EBSMultiVolumeSnapshotsCompletionStatus.EBSMultiVolumeSnapshotsCompletionStatusProps = {
-//     cause: ['cause'],
-//     endTime: ['endTime'],
-//     event: ['event'],
-//     eventMetadata: {
-//       region: ['region'],
-//       resources: ['resources'],
-//       version: ['version'],
-//     },
-//     requestId: ['requestId'],
-//     result: ['result'],
-//     snapshots: [{
-//       snapshotId: ['snapshotId'],
-//       source: ['source'],
-//       status: ['status'],
-//     }],
-//     startTime: ['startTime'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   eBSMultiVolumeSnapshotsCompletionStatusProps := &EBSMultiVolumeSnapshotsCompletionStatusProps{
+//   	Cause: &[]*string{
+//   		jsii.String("cause"),
+//   	},
+//   	EndTime: &[]*string{
+//   		jsii.String("endTime"),
+//   	},
+//   	Event: &[]*string{
+//   		jsii.String("event"),
+//   	},
+//   	EventMetadata: &AWSEventMetadataProps{
+//   		Region: &[]*string{
+//   			jsii.String("region"),
+//   		},
+//   		Resources: &[]*string{
+//   			jsii.String("resources"),
+//   		},
+//   		Version: &[]*string{
+//   			jsii.String("version"),
+//   		},
+//   	},
+//   	RequestId: &[]*string{
+//   		jsii.String("requestId"),
+//   	},
+//   	Result: &[]*string{
+//   		jsii.String("result"),
+//   	},
+//   	Snapshots: &[]Snapshot{
+//   		&Snapshot{
+//   			SnapshotId: &[]*string{
+//   				jsii.String("snapshotId"),
+//   			},
+//   			Source: &[]*string{
+//   				jsii.String("source"),
+//   			},
+//   			Status: &[]*string{
+//   				jsii.String("status"),
+//   			},
+//   		},
+//   	},
+//   	StartTime: &[]*string{
+//   		jsii.String("startTime"),
+//   	},
+//   }
 //
 // Experimental.
 type EBSMultiVolumeSnapshotsCompletionStatus_EBSMultiVolumeSnapshotsCompletionStatusProps struct {

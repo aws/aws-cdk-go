@@ -8,15 +8,16 @@ package awss3
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_s3 as s3 } from '@aws-cdk/cfn-property-mixins';
-//   const sourceSelectionCriteriaProperty: s3.CfnBucketPropsMixin.SourceSelectionCriteriaProperty = {
-//     replicaModifications: {
-//       status: 'status',
-//     },
-//     sseKmsEncryptedObjects: {
-//       status: 'status',
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   sourceSelectionCriteriaProperty := &SourceSelectionCriteriaProperty{
+//   	ReplicaModifications: &ReplicaModificationsProperty{
+//   		Status: jsii.String("status"),
+//   	},
+//   	SseKmsEncryptedObjects: &SseKmsEncryptedObjectsProperty{
+//   		Status: jsii.String("status"),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-s3-bucket-sourceselectioncriteria.html
 //

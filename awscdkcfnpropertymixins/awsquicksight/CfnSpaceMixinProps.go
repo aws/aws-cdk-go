@@ -9,25 +9,34 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
-//   const cfnSpaceMixinProps: quicksight.CfnSpaceMixinProps = {
-//     awsAccountId: 'awsAccountId',
-//     description: 'description',
-//     name: 'name',
-//     permissions: [{
-//       actions: ['actions'],
-//       principal: 'principal',
-//     }],
-//     resources: [{
-//       resourceArn: 'resourceArn',
-//       resourceType: 'resourceType',
-//     }],
-//     spaceId: 'spaceId',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnSpaceMixinProps := &CfnSpaceMixinProps{
+//   	AwsAccountId: jsii.String("awsAccountId"),
+//   	Description: jsii.String("description"),
+//   	Name: jsii.String("name"),
+//   	Permissions: &[]interface{}{
+//   		&ResourcePermissionProperty{
+//   			Actions: &[]*string{
+//   				jsii.String("actions"),
+//   			},
+//   			Principal: jsii.String("principal"),
+//   		},
+//   	},
+//   	Resources: &[]interface{}{
+//   		&SpaceResourceProperty{
+//   			ResourceArn: jsii.String("resourceArn"),
+//   			ResourceType: jsii.String("resourceType"),
+//   		},
+//   	},
+//   	SpaceId: jsii.String("spaceId"),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-quicksight-space.html
 //

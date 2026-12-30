@@ -6,24 +6,29 @@ package awsworkspacesinstances
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_workspacesinstances as workspacesinstances } from '@aws-cdk/cfn-property-mixins';
-//   const cfnVolumeMixinProps: workspacesinstances.CfnVolumeMixinProps = {
-//     availabilityZone: 'availabilityZone',
-//     encrypted: false,
-//     iops: 123,
-//     kmsKeyId: 'kmsKeyId',
-//     sizeInGb: 123,
-//     snapshotId: 'snapshotId',
-//     tagSpecifications: [{
-//       resourceType: 'resourceType',
-//       tags: [{
-//         key: 'key',
-//         value: 'value',
-//       }],
-//     }],
-//     throughput: 123,
-//     volumeType: 'volumeType',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnVolumeMixinProps := &CfnVolumeMixinProps{
+//   	AvailabilityZone: jsii.String("availabilityZone"),
+//   	Encrypted: jsii.Boolean(false),
+//   	Iops: jsii.Number(123),
+//   	KmsKeyId: jsii.String("kmsKeyId"),
+//   	SizeInGb: jsii.Number(123),
+//   	SnapshotId: jsii.String("snapshotId"),
+//   	TagSpecifications: &[]interface{}{
+//   		&TagSpecificationProperty{
+//   			ResourceType: jsii.String("resourceType"),
+//   			Tags: &[]CfnTag{
+//   				&CfnTag{
+//   					Key: jsii.String("key"),
+//   					Value: jsii.String("value"),
+//   				},
+//   			},
+//   		},
+//   	},
+//   	Throughput: jsii.Number(123),
+//   	VolumeType: jsii.String("volumeType"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-workspacesinstances-volume.html
 //

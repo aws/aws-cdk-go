@@ -13,11 +13,12 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as athena_events } from '@aws-cdk/mixins-preview/aws-athena';
-//   import { aws_athena as interfaces_athena } from 'aws-cdk-lib/interfaces';
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//   import "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const workGroupRef: interfaces_athena.IWorkGroupRef;
-//   const workGroupEvents = athena_events.WorkGroupEvents.fromWorkGroup(workGroupRef);
+//   var workGroupRef IWorkGroupRef
+//
+//   workGroupEvents := awscdkmixinspreview.Events.WorkGroupEvents_FromWorkGroup(workGroupRef)
 //
 // Experimental.
 type WorkGroupEvents interface {

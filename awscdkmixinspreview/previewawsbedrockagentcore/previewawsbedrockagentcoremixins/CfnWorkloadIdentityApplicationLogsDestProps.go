@@ -4,10 +4,13 @@ package previewawsbedrockagentcoremixins
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { mixins as bedrockagentcore_mixins } from '@aws-cdk/mixins-preview/aws-bedrockagentcore';
-//   const cfnWorkloadIdentityApplicationLogsDestProps: bedrockagentcore_mixins.CfnWorkloadIdentityApplicationLogsDestProps = {
-//     recordFields: [bedrockagentcore_mixins.CfnWorkloadIdentityApplicationLogsRecordFields.TIMESTAMP],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   cfnWorkloadIdentityApplicationLogsDestProps := &CfnWorkloadIdentityApplicationLogsDestProps{
+//   	RecordFields: &[]CfnWorkloadIdentityApplicationLogsRecordFields{
+//   		awscdkmixinspreview.Mixins.CfnWorkloadIdentityApplicationLogsRecordFields_TIMESTAMP,
+//   	},
+//   }
 //
 // Experimental.
 type CfnWorkloadIdentityApplicationLogsDestProps struct {

@@ -8,98 +8,119 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
-//   const customContentVisualProperty: quicksight.CfnTemplatePropsMixin.CustomContentVisualProperty = {
-//     actions: [{
-//       actionOperations: [{
-//         filterOperation: {
-//           selectedFieldsConfiguration: {
-//             selectedColumns: [{
-//               columnName: 'columnName',
-//               dataSetIdentifier: 'dataSetIdentifier',
-//               topicIdentifier: 'topicIdentifier',
-//             }],
-//             selectedFieldOptions: 'selectedFieldOptions',
-//             selectedFields: ['selectedFields'],
-//           },
-//           targetVisualsConfiguration: {
-//             sameSheetTargetVisualConfiguration: {
-//               targetVisualOptions: 'targetVisualOptions',
-//               targetVisuals: ['targetVisuals'],
-//             },
-//           },
-//         },
-//         navigationOperation: {
-//           localNavigationConfiguration: {
-//             targetSheetId: 'targetSheetId',
-//           },
-//         },
-//         setParametersOperation: {
-//           parameterValueConfigurations: [{
-//             destinationParameterName: 'destinationParameterName',
-//             value: {
-//               customValuesConfiguration: {
-//                 customValues: {
-//                   dateTimeValues: ['dateTimeValues'],
-//                   decimalValues: [123],
-//                   integerValues: [123],
-//                   stringValues: ['stringValues'],
-//                 },
-//                 includeNullValue: false,
-//               },
-//               selectAllValueOptions: 'selectAllValueOptions',
-//               sourceColumn: {
-//                 columnName: 'columnName',
-//                 dataSetIdentifier: 'dataSetIdentifier',
-//                 topicIdentifier: 'topicIdentifier',
-//               },
-//               sourceField: 'sourceField',
-//               sourceParameterName: 'sourceParameterName',
-//             },
-//           }],
-//         },
-//         urlOperation: {
-//           urlTarget: 'urlTarget',
-//           urlTemplate: 'urlTemplate',
-//         },
-//       }],
-//       customActionId: 'customActionId',
-//       name: 'name',
-//       status: 'status',
-//       trigger: 'trigger',
-//     }],
-//     chartConfiguration: {
-//       contentType: 'contentType',
-//       contentUrl: 'contentUrl',
-//       imageScaling: 'imageScaling',
-//       interactions: {
-//         contextMenuOption: {
-//           availabilityStatus: 'availabilityStatus',
-//         },
-//         visualMenuOption: {
-//           availabilityStatus: 'availabilityStatus',
-//         },
-//       },
-//     },
-//     dataSetIdentifier: 'dataSetIdentifier',
-//     subtitle: {
-//       formatText: {
-//         plainText: 'plainText',
-//         richText: 'richText',
-//       },
-//       visibility: 'visibility',
-//     },
-//     title: {
-//       formatText: {
-//         plainText: 'plainText',
-//         richText: 'richText',
-//       },
-//       visibility: 'visibility',
-//     },
-//     topicIdentifier: 'topicIdentifier',
-//     visualContentAltText: 'visualContentAltText',
-//     visualId: 'visualId',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   customContentVisualProperty := &CustomContentVisualProperty{
+//   	Actions: &[]interface{}{
+//   		&VisualCustomActionProperty{
+//   			ActionOperations: &[]interface{}{
+//   				&VisualCustomActionOperationProperty{
+//   					FilterOperation: &CustomActionFilterOperationProperty{
+//   						SelectedFieldsConfiguration: &FilterOperationSelectedFieldsConfigurationProperty{
+//   							SelectedColumns: &[]interface{}{
+//   								&ColumnIdentifierProperty{
+//   									ColumnName: jsii.String("columnName"),
+//   									DataSetIdentifier: jsii.String("dataSetIdentifier"),
+//   									TopicIdentifier: jsii.String("topicIdentifier"),
+//   								},
+//   							},
+//   							SelectedFieldOptions: jsii.String("selectedFieldOptions"),
+//   							SelectedFields: &[]*string{
+//   								jsii.String("selectedFields"),
+//   							},
+//   						},
+//   						TargetVisualsConfiguration: &FilterOperationTargetVisualsConfigurationProperty{
+//   							SameSheetTargetVisualConfiguration: &SameSheetTargetVisualConfigurationProperty{
+//   								TargetVisualOptions: jsii.String("targetVisualOptions"),
+//   								TargetVisuals: &[]*string{
+//   									jsii.String("targetVisuals"),
+//   								},
+//   							},
+//   						},
+//   					},
+//   					NavigationOperation: &CustomActionNavigationOperationProperty{
+//   						LocalNavigationConfiguration: &LocalNavigationConfigurationProperty{
+//   							TargetSheetId: jsii.String("targetSheetId"),
+//   						},
+//   					},
+//   					SetParametersOperation: &CustomActionSetParametersOperationProperty{
+//   						ParameterValueConfigurations: &[]interface{}{
+//   							&SetParameterValueConfigurationProperty{
+//   								DestinationParameterName: jsii.String("destinationParameterName"),
+//   								Value: &DestinationParameterValueConfigurationProperty{
+//   									CustomValuesConfiguration: &CustomValuesConfigurationProperty{
+//   										CustomValues: &CustomParameterValuesProperty{
+//   											DateTimeValues: &[]*string{
+//   												jsii.String("dateTimeValues"),
+//   											},
+//   											DecimalValues: &[]interface{}{
+//   												jsii.Number(123),
+//   											},
+//   											IntegerValues: &[]interface{}{
+//   												jsii.Number(123),
+//   											},
+//   											StringValues: &[]*string{
+//   												jsii.String("stringValues"),
+//   											},
+//   										},
+//   										IncludeNullValue: jsii.Boolean(false),
+//   									},
+//   									SelectAllValueOptions: jsii.String("selectAllValueOptions"),
+//   									SourceColumn: &ColumnIdentifierProperty{
+//   										ColumnName: jsii.String("columnName"),
+//   										DataSetIdentifier: jsii.String("dataSetIdentifier"),
+//   										TopicIdentifier: jsii.String("topicIdentifier"),
+//   									},
+//   									SourceField: jsii.String("sourceField"),
+//   									SourceParameterName: jsii.String("sourceParameterName"),
+//   								},
+//   							},
+//   						},
+//   					},
+//   					UrlOperation: &CustomActionURLOperationProperty{
+//   						UrlTarget: jsii.String("urlTarget"),
+//   						UrlTemplate: jsii.String("urlTemplate"),
+//   					},
+//   				},
+//   			},
+//   			CustomActionId: jsii.String("customActionId"),
+//   			Name: jsii.String("name"),
+//   			Status: jsii.String("status"),
+//   			Trigger: jsii.String("trigger"),
+//   		},
+//   	},
+//   	ChartConfiguration: &CustomContentConfigurationProperty{
+//   		ContentType: jsii.String("contentType"),
+//   		ContentUrl: jsii.String("contentUrl"),
+//   		ImageScaling: jsii.String("imageScaling"),
+//   		Interactions: &VisualInteractionOptionsProperty{
+//   			ContextMenuOption: &ContextMenuOptionProperty{
+//   				AvailabilityStatus: jsii.String("availabilityStatus"),
+//   			},
+//   			VisualMenuOption: &VisualMenuOptionProperty{
+//   				AvailabilityStatus: jsii.String("availabilityStatus"),
+//   			},
+//   		},
+//   	},
+//   	DataSetIdentifier: jsii.String("dataSetIdentifier"),
+//   	Subtitle: &VisualSubtitleLabelOptionsProperty{
+//   		FormatText: &LongFormatTextProperty{
+//   			PlainText: jsii.String("plainText"),
+//   			RichText: jsii.String("richText"),
+//   		},
+//   		Visibility: jsii.String("visibility"),
+//   	},
+//   	Title: &VisualTitleLabelOptionsProperty{
+//   		FormatText: &ShortFormatTextProperty{
+//   			PlainText: jsii.String("plainText"),
+//   			RichText: jsii.String("richText"),
+//   		},
+//   		Visibility: jsii.String("visibility"),
+//   	},
+//   	TopicIdentifier: jsii.String("topicIdentifier"),
+//   	VisualContentAltText: jsii.String("visualContentAltText"),
+//   	VisualId: jsii.String("visualId"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-template-customcontentvisual.html
 //

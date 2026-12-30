@@ -6,18 +6,19 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
-//   const transformInputProperty: sagemaker.CfnModelPackagePropsMixin.TransformInputProperty = {
-//     compressionType: 'compressionType',
-//     contentType: 'contentType',
-//     dataSource: {
-//       s3DataSource: {
-//         s3DataType: 's3DataType',
-//         s3Uri: 's3Uri',
-//       },
-//     },
-//     splitType: 'splitType',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   transformInputProperty := &TransformInputProperty{
+//   	CompressionType: jsii.String("compressionType"),
+//   	ContentType: jsii.String("contentType"),
+//   	DataSource: &DataSourceProperty{
+//   		S3DataSource: &S3DataSourceProperty{
+//   			S3DataType: jsii.String("s3DataType"),
+//   			S3Uri: jsii.String("s3Uri"),
+//   		},
+//   	},
+//   	SplitType: jsii.String("splitType"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-modelpackage-transforminput.html
 //

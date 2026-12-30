@@ -8,23 +8,24 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
-//   const clusterInstanceStorageConfigProperty: sagemaker.CfnClusterPropsMixin.ClusterInstanceStorageConfigProperty = {
-//     ebsVolumeConfig: {
-//       rootVolume: false,
-//       volumeKmsKeyId: 'volumeKmsKeyId',
-//       volumeSizeInGb: 123,
-//     },
-//     fsxLustreConfig: {
-//       dnsName: 'dnsName',
-//       mountName: 'mountName',
-//       mountPath: 'mountPath',
-//     },
-//     fsxOpenZfsConfig: {
-//       dnsName: 'dnsName',
-//       mountPath: 'mountPath',
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   clusterInstanceStorageConfigProperty := &ClusterInstanceStorageConfigProperty{
+//   	EbsVolumeConfig: &ClusterEbsVolumeConfigProperty{
+//   		RootVolume: jsii.Boolean(false),
+//   		VolumeKmsKeyId: jsii.String("volumeKmsKeyId"),
+//   		VolumeSizeInGb: jsii.Number(123),
+//   	},
+//   	FsxLustreConfig: &ClusterFsxLustreConfigProperty{
+//   		DnsName: jsii.String("dnsName"),
+//   		MountName: jsii.String("mountName"),
+//   		MountPath: jsii.String("mountPath"),
+//   	},
+//   	FsxOpenZfsConfig: &ClusterFsxOpenZfsConfigProperty{
+//   		DnsName: jsii.String("dnsName"),
+//   		MountPath: jsii.String("mountPath"),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-cluster-clusterinstancestorageconfig.html
 //

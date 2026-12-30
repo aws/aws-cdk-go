@@ -8,12 +8,17 @@ package awswafv2
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_wafv2 as wafv2 } from '@aws-cdk/cfn-property-mixins';
-//   const responseInspectionHeaderProperty: wafv2.CfnWebACLPropsMixin.ResponseInspectionHeaderProperty = {
-//     failureValues: ['failureValues'],
-//     name: 'name',
-//     successValues: ['successValues'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   responseInspectionHeaderProperty := &ResponseInspectionHeaderProperty{
+//   	FailureValues: &[]*string{
+//   		jsii.String("failureValues"),
+//   	},
+//   	Name: jsii.String("name"),
+//   	SuccessValues: &[]*string{
+//   		jsii.String("successValues"),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-wafv2-webacl-responseinspectionheader.html
 //

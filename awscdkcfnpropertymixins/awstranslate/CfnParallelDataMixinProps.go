@@ -6,23 +6,26 @@ package awstranslate
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_translate as translate } from '@aws-cdk/cfn-property-mixins';
-//   const cfnParallelDataMixinProps: translate.CfnParallelDataMixinProps = {
-//     description: 'description',
-//     encryptionKey: {
-//       id: 'id',
-//       type: 'type',
-//     },
-//     name: 'name',
-//     parallelDataConfig: {
-//       format: 'format',
-//       s3Uri: 's3Uri',
-//     },
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnParallelDataMixinProps := &CfnParallelDataMixinProps{
+//   	Description: jsii.String("description"),
+//   	EncryptionKey: &EncryptionKeyProperty{
+//   		Id: jsii.String("id"),
+//   		Type: jsii.String("type"),
+//   	},
+//   	Name: jsii.String("name"),
+//   	ParallelDataConfig: &ParallelDataConfigProperty{
+//   		Format: jsii.String("format"),
+//   		S3Uri: jsii.String("s3Uri"),
+//   	},
+//   	Tags: &[]TagsItemsProperty{
+//   		&TagsItemsProperty{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-translate-paralleldata.html
 //

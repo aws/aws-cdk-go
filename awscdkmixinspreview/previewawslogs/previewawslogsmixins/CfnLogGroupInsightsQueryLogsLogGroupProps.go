@@ -4,11 +4,14 @@ package previewawslogsmixins
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { mixins as logs_mixins } from '@aws-cdk/mixins-preview/aws-logs';
-//   const cfnLogGroupInsightsQueryLogsLogGroupProps: logs_mixins.CfnLogGroupInsightsQueryLogsLogGroupProps = {
-//     outputFormat: logs_mixins.CfnLogGroupInsightsQueryLogsOutputFormat.LogGroup.PLAIN,
-//     recordFields: [logs_mixins.CfnLogGroupInsightsQueryLogsRecordFields.TIMESTAMP],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   cfnLogGroupInsightsQueryLogsLogGroupProps := &CfnLogGroupInsightsQueryLogsLogGroupProps{
+//   	OutputFormat: awscdkmixinspreview.Mixins.CfnLogGroupInsightsQueryLogsOutputFormat.LogGroup_PLAIN,
+//   	RecordFields: &[]CfnLogGroupInsightsQueryLogsRecordFields{
+//   		awscdkmixinspreview.*Mixins.CfnLogGroupInsightsQueryLogsRecordFields_TIMESTAMP,
+//   	},
+//   }
 //
 // Experimental.
 type CfnLogGroupInsightsQueryLogsLogGroupProps struct {

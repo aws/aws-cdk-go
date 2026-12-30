@@ -6,14 +6,15 @@ package awsworkspaces
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_workspaces as workspaces } from '@aws-cdk/cfn-property-mixins';
-//   const selfservicePermissionsProperty: workspaces.CfnDirectoryPropsMixin.SelfservicePermissionsProperty = {
-//     changeComputeType: 'changeComputeType',
-//     increaseVolumeSize: 'increaseVolumeSize',
-//     rebuildWorkspace: 'rebuildWorkspace',
-//     restartWorkspace: 'restartWorkspace',
-//     switchRunningMode: 'switchRunningMode',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   selfservicePermissionsProperty := &SelfservicePermissionsProperty{
+//   	ChangeComputeType: jsii.String("changeComputeType"),
+//   	IncreaseVolumeSize: jsii.String("increaseVolumeSize"),
+//   	RebuildWorkspace: jsii.String("rebuildWorkspace"),
+//   	RestartWorkspace: jsii.String("restartWorkspace"),
+//   	SwitchRunningMode: jsii.String("switchRunningMode"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-workspaces-directory-selfservicepermissions.html
 //

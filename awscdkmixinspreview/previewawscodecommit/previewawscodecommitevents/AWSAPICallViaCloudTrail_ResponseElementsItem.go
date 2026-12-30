@@ -6,12 +6,19 @@ package previewawscodecommitevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as codecommit_events } from '@aws-cdk/mixins-preview/aws-codecommit';
-//   const responseElementsItem: codecommit_events.AWSAPICallViaCloudTrail.ResponseElementsItem = {
-//     absolutePath: ['absolutePath'],
-//     blobId: ['blobId'],
-//     fileMode: ['fileMode'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   responseElementsItem := &ResponseElementsItem{
+//   	AbsolutePath: &[]*string{
+//   		jsii.String("absolutePath"),
+//   	},
+//   	BlobId: &[]*string{
+//   		jsii.String("blobId"),
+//   	},
+//   	FileMode: &[]*string{
+//   		jsii.String("fileMode"),
+//   	},
+//   }
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_ResponseElementsItem struct {

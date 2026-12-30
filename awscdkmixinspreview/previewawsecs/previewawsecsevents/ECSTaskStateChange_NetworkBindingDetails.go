@@ -6,13 +6,22 @@ package previewawsecsevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as ecs_events } from '@aws-cdk/mixins-preview/aws-ecs';
-//   const networkBindingDetails: ecs_events.ECSTaskStateChange.NetworkBindingDetails = {
-//     bindIp: ['bindIp'],
-//     containerPort: ['containerPort'],
-//     hostPort: ['hostPort'],
-//     protocol: ['protocol'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   networkBindingDetails := &NetworkBindingDetails{
+//   	BindIp: &[]*string{
+//   		jsii.String("bindIp"),
+//   	},
+//   	ContainerPort: &[]*string{
+//   		jsii.String("containerPort"),
+//   	},
+//   	HostPort: &[]*string{
+//   		jsii.String("hostPort"),
+//   	},
+//   	Protocol: &[]*string{
+//   		jsii.String("protocol"),
+//   	},
+//   }
 //
 // Experimental.
 type ECSTaskStateChange_NetworkBindingDetails struct {

@@ -6,22 +6,23 @@ package awsresiliencehub
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_resiliencehub as resiliencehub } from '@aws-cdk/cfn-property-mixins';
-//   const cfnResiliencyPolicyMixinProps: resiliencehub.CfnResiliencyPolicyMixinProps = {
-//     dataLocationConstraint: 'dataLocationConstraint',
-//     policy: {
-//       policyKey: {
-//         rpoInSecs: 123,
-//         rtoInSecs: 123,
-//       },
-//     },
-//     policyDescription: 'policyDescription',
-//     policyName: 'policyName',
-//     tags: {
-//       tagsKey: 'tags',
-//     },
-//     tier: 'tier',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnResiliencyPolicyMixinProps := &CfnResiliencyPolicyMixinProps{
+//   	DataLocationConstraint: jsii.String("dataLocationConstraint"),
+//   	Policy: map[string]interface{}{
+//   		"policyKey": &FailurePolicyProperty{
+//   			RpoInSecs: jsii.Number(123),
+//   			RtoInSecs: jsii.Number(123),
+//   		},
+//   	},
+//   	PolicyDescription: jsii.String("policyDescription"),
+//   	PolicyName: jsii.String("policyName"),
+//   	Tags: map[string]*string{
+//   		"tagsKey": jsii.String("tags"),
+//   	},
+//   	Tier: jsii.String("tier"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-resiliencehub-resiliencypolicy.html
 //

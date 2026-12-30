@@ -4,10 +4,13 @@ package previewawssecurityhubmixins
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { mixins as securityhub_mixins } from '@aws-cdk/mixins-preview/aws-securityhub';
-//   const cfnHubSecurityFindingLogsDestProps: securityhub_mixins.CfnHubSecurityFindingLogsDestProps = {
-//     recordFields: [securityhub_mixins.CfnHubSecurityFindingLogsRecordFields.EVENT],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   cfnHubSecurityFindingLogsDestProps := &CfnHubSecurityFindingLogsDestProps{
+//   	RecordFields: &[]eVENT{
+//   		awscdkmixinspreview.Mixins.CfnHubSecurityFindingLogsRecordFields_*eVENT,
+//   	},
+//   }
 //
 // Experimental.
 type CfnHubSecurityFindingLogsDestProps struct {

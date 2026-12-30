@@ -4,11 +4,14 @@ package previewawsbedrockagentcoremixins
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { mixins as bedrockagentcore_mixins } from '@aws-cdk/mixins-preview/aws-bedrockagentcore';
-//   const cfnCodeInterpreterCustomUsageLogsFirehoseProps: bedrockagentcore_mixins.CfnCodeInterpreterCustomUsageLogsFirehoseProps = {
-//     outputFormat: bedrockagentcore_mixins.CfnCodeInterpreterCustomUsageLogsOutputFormat.Firehose.PLAIN,
-//     recordFields: [bedrockagentcore_mixins.CfnCodeInterpreterCustomUsageLogsRecordFields.TIMESTAMP],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   cfnCodeInterpreterCustomUsageLogsFirehoseProps := &CfnCodeInterpreterCustomUsageLogsFirehoseProps{
+//   	OutputFormat: awscdkmixinspreview.Mixins.CfnCodeInterpreterCustomUsageLogsOutputFormat.Firehose_PLAIN,
+//   	RecordFields: &[]CfnCodeInterpreterCustomUsageLogsRecordFields{
+//   		awscdkmixinspreview.*Mixins.CfnCodeInterpreterCustomUsageLogsRecordFields_TIMESTAMP,
+//   	},
+//   }
 //
 // Experimental.
 type CfnCodeInterpreterCustomUsageLogsFirehoseProps struct {

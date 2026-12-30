@@ -6,16 +6,31 @@ package previewawscodecommitevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as codecommit_events } from '@aws-cdk/mixins-preview/aws-codecommit';
-//   const additionalEventData: codecommit_events.AWSAPICallViaCloudTrail.AdditionalEventData = {
-//     capabilities: ['capabilities'],
-//     clone: ['clone'],
-//     dataTransferred: ['dataTransferred'],
-//     protocol: ['protocol'],
-//     repositoryId: ['repositoryId'],
-//     repositoryName: ['repositoryName'],
-//     shallow: ['shallow'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   additionalEventData := &AdditionalEventData{
+//   	Capabilities: &[]*string{
+//   		jsii.String("capabilities"),
+//   	},
+//   	Clone: &[]*string{
+//   		jsii.String("clone"),
+//   	},
+//   	DataTransferred: &[]*string{
+//   		jsii.String("dataTransferred"),
+//   	},
+//   	Protocol: &[]*string{
+//   		jsii.String("protocol"),
+//   	},
+//   	RepositoryId: &[]*string{
+//   		jsii.String("repositoryId"),
+//   	},
+//   	RepositoryName: &[]*string{
+//   		jsii.String("repositoryName"),
+//   	},
+//   	Shallow: &[]*string{
+//   		jsii.String("shallow"),
+//   	},
+//   }
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_AdditionalEventData struct {

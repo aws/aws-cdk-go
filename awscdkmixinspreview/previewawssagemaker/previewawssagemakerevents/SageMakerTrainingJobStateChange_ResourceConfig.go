@@ -6,12 +6,19 @@ package previewawssagemakerevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as sagemaker_events } from '@aws-cdk/mixins-preview/aws-sagemaker';
-//   const resourceConfig: sagemaker_events.SageMakerTrainingJobStateChange.ResourceConfig = {
-//     instanceCount: ['instanceCount'],
-//     instanceType: ['instanceType'],
-//     volumeSizeInGb: ['volumeSizeInGb'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   resourceConfig := &ResourceConfig{
+//   	InstanceCount: &[]*string{
+//   		jsii.String("instanceCount"),
+//   	},
+//   	InstanceType: &[]*string{
+//   		jsii.String("instanceType"),
+//   	},
+//   	VolumeSizeInGb: &[]*string{
+//   		jsii.String("volumeSizeInGb"),
+//   	},
+//   }
 //
 // Experimental.
 type SageMakerTrainingJobStateChange_ResourceConfig struct {

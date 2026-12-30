@@ -23,37 +23,40 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_ses as ses } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnEmailIdentityPropsMixin = new ses.CfnEmailIdentityPropsMixin({
-//     configurationSetAttributes: {
-//       configurationSetName: 'configurationSetName',
-//     },
-//     dkimAttributes: {
-//       signingEnabled: false,
-//     },
-//     dkimSigningAttributes: {
-//       domainSigningPrivateKey: 'domainSigningPrivateKey',
-//       domainSigningSelector: 'domainSigningSelector',
-//       nextSigningKeyLength: 'nextSigningKeyLength',
-//     },
-//     emailIdentity: 'emailIdentity',
-//     feedbackAttributes: {
-//       emailForwardingEnabled: false,
-//     },
-//     mailFromAttributes: {
-//       behaviorOnMxFailure: 'behaviorOnMxFailure',
-//       mailFromDomain: 'mailFromDomain',
-//     },
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnEmailIdentityPropsMixin := awscdkcfnpropertymixins.Aws_ses.NewCfnEmailIdentityPropsMixin(&CfnEmailIdentityMixinProps{
+//   	ConfigurationSetAttributes: &ConfigurationSetAttributesProperty{
+//   		ConfigurationSetName: jsii.String("configurationSetName"),
+//   	},
+//   	DkimAttributes: &DkimAttributesProperty{
+//   		SigningEnabled: jsii.Boolean(false),
+//   	},
+//   	DkimSigningAttributes: &DkimSigningAttributesProperty{
+//   		DomainSigningPrivateKey: jsii.String("domainSigningPrivateKey"),
+//   		DomainSigningSelector: jsii.String("domainSigningSelector"),
+//   		NextSigningKeyLength: jsii.String("nextSigningKeyLength"),
+//   	},
+//   	EmailIdentity: jsii.String("emailIdentity"),
+//   	FeedbackAttributes: &FeedbackAttributesProperty{
+//   		EmailForwardingEnabled: jsii.Boolean(false),
+//   	},
+//   	MailFromAttributes: &MailFromAttributesProperty{
+//   		BehaviorOnMxFailure: jsii.String("behaviorOnMxFailure"),
+//   		MailFromDomain: jsii.String("mailFromDomain"),
+//   	},
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ses-emailidentity.html
 //

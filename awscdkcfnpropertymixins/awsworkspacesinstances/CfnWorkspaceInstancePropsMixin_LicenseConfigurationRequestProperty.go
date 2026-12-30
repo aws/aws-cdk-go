@@ -4,10 +4,11 @@ package awsworkspacesinstances
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_workspacesinstances as workspacesinstances } from '@aws-cdk/cfn-property-mixins';
-//   const licenseConfigurationRequestProperty: workspacesinstances.CfnWorkspaceInstancePropsMixin.LicenseConfigurationRequestProperty = {
-//     licenseConfigurationArn: 'licenseConfigurationArn',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   licenseConfigurationRequestProperty := &LicenseConfigurationRequestProperty{
+//   	LicenseConfigurationArn: jsii.String("licenseConfigurationArn"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-workspacesinstances-workspaceinstance-licenseconfigurationrequest.html
 //

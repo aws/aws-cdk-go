@@ -6,19 +6,24 @@ package awsworkspacesweb
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_workspacesweb as workspacesweb } from '@aws-cdk/cfn-property-mixins';
-//   const cookieSynchronizationConfigurationProperty: workspacesweb.CfnUserSettingsPropsMixin.CookieSynchronizationConfigurationProperty = {
-//     allowlist: [{
-//       domain: 'domain',
-//       name: 'name',
-//       path: 'path',
-//     }],
-//     blocklist: [{
-//       domain: 'domain',
-//       name: 'name',
-//       path: 'path',
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cookieSynchronizationConfigurationProperty := &CookieSynchronizationConfigurationProperty{
+//   	Allowlist: &[]interface{}{
+//   		&CookieSpecificationProperty{
+//   			Domain: jsii.String("domain"),
+//   			Name: jsii.String("name"),
+//   			Path: jsii.String("path"),
+//   		},
+//   	},
+//   	Blocklist: &[]interface{}{
+//   		&CookieSpecificationProperty{
+//   			Domain: jsii.String("domain"),
+//   			Name: jsii.String("name"),
+//   			Path: jsii.String("path"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-workspacesweb-usersettings-cookiesynchronizationconfiguration.html
 //

@@ -12,8 +12,9 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as kms_events } from '@aws-cdk/mixins-preview/aws-kms';
-//   const kMSImportedKeyMaterialExpiration = new kms_events.KMSImportedKeyMaterialExpiration();
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   kMSImportedKeyMaterialExpiration := awscdkmixinspreview.Events.NewKMSImportedKeyMaterialExpiration()
 //
 // Experimental.
 type KMSImportedKeyMaterialExpiration interface {

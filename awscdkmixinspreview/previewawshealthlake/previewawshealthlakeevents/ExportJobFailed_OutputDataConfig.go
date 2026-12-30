@@ -6,10 +6,13 @@ package previewawshealthlakeevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as healthlake_events } from '@aws-cdk/mixins-preview/aws-healthlake';
-//   const outputDataConfig: healthlake_events.ExportJobFailed.OutputDataConfig = {
-//     s3Uri: ['s3Uri'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   outputDataConfig := &OutputDataConfig{
+//   	S3Uri: &[]*string{
+//   		jsii.String("s3Uri"),
+//   	},
+//   }
 //
 // Experimental.
 type ExportJobFailed_OutputDataConfig struct {

@@ -6,15 +6,16 @@ package awsservicecatalog
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_servicecatalog as servicecatalog } from '@aws-cdk/cfn-property-mixins';
-//   const connectionParametersProperty: servicecatalog.CfnCloudFormationProductPropsMixin.ConnectionParametersProperty = {
-//     codeStar: {
-//       artifactPath: 'artifactPath',
-//       branch: 'branch',
-//       connectionArn: 'connectionArn',
-//       repository: 'repository',
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   connectionParametersProperty := &ConnectionParametersProperty{
+//   	CodeStar: &CodeStarParametersProperty{
+//   		ArtifactPath: jsii.String("artifactPath"),
+//   		Branch: jsii.String("branch"),
+//   		ConnectionArn: jsii.String("connectionArn"),
+//   		Repository: jsii.String("repository"),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-servicecatalog-cloudformationproduct-connectionparameters.html
 //

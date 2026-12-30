@@ -6,77 +6,82 @@ package awsmwaa
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_mwaa as mwaa } from '@aws-cdk/cfn-property-mixins';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
-//   declare const airflowConfigurationOptions: any;
-//   declare const tags: any;
-//   const cfnEnvironmentMixinProps: mwaa.CfnEnvironmentMixinProps = {
-//     airflowConfigurationOptions: airflowConfigurationOptions,
-//     airflowVersion: 'airflowVersion',
-//     dagS3Path: 'dagS3Path',
-//     endpointManagement: 'endpointManagement',
-//     environmentClass: 'environmentClass',
-//     executionRoleArn: 'executionRoleArn',
-//     identityCenterConfiguration: {
-//       identityStoreId: 'identityStoreId',
-//       startUrl: 'startUrl',
-//     },
-//     kmsKey: 'kmsKey',
-//     loggingConfiguration: {
-//       dagProcessingLogs: {
-//         cloudWatchLogGroupArn: 'cloudWatchLogGroupArn',
-//         enabled: false,
-//         logLevel: 'logLevel',
-//       },
-//       schedulerLogs: {
-//         cloudWatchLogGroupArn: 'cloudWatchLogGroupArn',
-//         enabled: false,
-//         logLevel: 'logLevel',
-//       },
-//       taskLogs: {
-//         cloudWatchLogGroupArn: 'cloudWatchLogGroupArn',
-//         enabled: false,
-//         logLevel: 'logLevel',
-//       },
-//       webserverLogs: {
-//         cloudWatchLogGroupArn: 'cloudWatchLogGroupArn',
-//         enabled: false,
-//         logLevel: 'logLevel',
-//       },
-//       workerLogs: {
-//         cloudWatchLogGroupArn: 'cloudWatchLogGroupArn',
-//         enabled: false,
-//         logLevel: 'logLevel',
-//       },
-//     },
-//     maxWebservers: 123,
-//     maxWorkers: 123,
-//     minWebservers: 123,
-//     minWorkers: 123,
-//     name: 'name',
-//     networkConfiguration: {
-//       securityGroupIds: ['securityGroupIds'],
-//       subnetIds: ['subnetIds'],
-//     },
-//     pluginsS3ObjectVersion: 'pluginsS3ObjectVersion',
-//     pluginsS3Path: 'pluginsS3Path',
-//     requirementsS3ObjectVersion: 'requirementsS3ObjectVersion',
-//     requirementsS3Path: 'requirementsS3Path',
-//     schedulers: 123,
-//     sourceBucketArn: 'sourceBucketArn',
-//     startupScriptS3ObjectVersion: 'startupScriptS3ObjectVersion',
-//     startupScriptS3Path: 'startupScriptS3Path',
-//     tags: tags,
-//     teams: {
-//       teamsKey: {
-//         dagS3Path: 'dagS3Path',
-//         sourceBucketArn: 'sourceBucketArn',
-//       },
-//     },
-//     webserverAccessMode: 'webserverAccessMode',
-//     weeklyMaintenanceWindowStart: 'weeklyMaintenanceWindowStart',
-//     workerReplacementStrategy: 'workerReplacementStrategy',
-//   };
+//   var airflowConfigurationOptions interface{}
+//   var tags interface{}
+//
+//   cfnEnvironmentMixinProps := &CfnEnvironmentMixinProps{
+//   	AirflowConfigurationOptions: airflowConfigurationOptions,
+//   	AirflowVersion: jsii.String("airflowVersion"),
+//   	DagS3Path: jsii.String("dagS3Path"),
+//   	EndpointManagement: jsii.String("endpointManagement"),
+//   	EnvironmentClass: jsii.String("environmentClass"),
+//   	ExecutionRoleArn: jsii.String("executionRoleArn"),
+//   	IdentityCenterConfiguration: &IdentityCenterConfigurationProperty{
+//   		IdentityStoreId: jsii.String("identityStoreId"),
+//   		StartUrl: jsii.String("startUrl"),
+//   	},
+//   	KmsKey: jsii.String("kmsKey"),
+//   	LoggingConfiguration: &LoggingConfigurationProperty{
+//   		DagProcessingLogs: &ModuleLoggingConfigurationProperty{
+//   			CloudWatchLogGroupArn: jsii.String("cloudWatchLogGroupArn"),
+//   			Enabled: jsii.Boolean(false),
+//   			LogLevel: jsii.String("logLevel"),
+//   		},
+//   		SchedulerLogs: &ModuleLoggingConfigurationProperty{
+//   			CloudWatchLogGroupArn: jsii.String("cloudWatchLogGroupArn"),
+//   			Enabled: jsii.Boolean(false),
+//   			LogLevel: jsii.String("logLevel"),
+//   		},
+//   		TaskLogs: &ModuleLoggingConfigurationProperty{
+//   			CloudWatchLogGroupArn: jsii.String("cloudWatchLogGroupArn"),
+//   			Enabled: jsii.Boolean(false),
+//   			LogLevel: jsii.String("logLevel"),
+//   		},
+//   		WebserverLogs: &ModuleLoggingConfigurationProperty{
+//   			CloudWatchLogGroupArn: jsii.String("cloudWatchLogGroupArn"),
+//   			Enabled: jsii.Boolean(false),
+//   			LogLevel: jsii.String("logLevel"),
+//   		},
+//   		WorkerLogs: &ModuleLoggingConfigurationProperty{
+//   			CloudWatchLogGroupArn: jsii.String("cloudWatchLogGroupArn"),
+//   			Enabled: jsii.Boolean(false),
+//   			LogLevel: jsii.String("logLevel"),
+//   		},
+//   	},
+//   	MaxWebservers: jsii.Number(123),
+//   	MaxWorkers: jsii.Number(123),
+//   	MinWebservers: jsii.Number(123),
+//   	MinWorkers: jsii.Number(123),
+//   	Name: jsii.String("name"),
+//   	NetworkConfiguration: &NetworkConfigurationProperty{
+//   		SecurityGroupIds: &[]interface{}{
+//   			jsii.String("securityGroupIds"),
+//   		},
+//   		SubnetIds: &[]interface{}{
+//   			jsii.String("subnetIds"),
+//   		},
+//   	},
+//   	PluginsS3ObjectVersion: jsii.String("pluginsS3ObjectVersion"),
+//   	PluginsS3Path: jsii.String("pluginsS3Path"),
+//   	RequirementsS3ObjectVersion: jsii.String("requirementsS3ObjectVersion"),
+//   	RequirementsS3Path: jsii.String("requirementsS3Path"),
+//   	Schedulers: jsii.Number(123),
+//   	SourceBucketArn: jsii.String("sourceBucketArn"),
+//   	StartupScriptS3ObjectVersion: jsii.String("startupScriptS3ObjectVersion"),
+//   	StartupScriptS3Path: jsii.String("startupScriptS3Path"),
+//   	Tags: tags,
+//   	Teams: map[string]interface{}{
+//   		"teamsKey": &TeamConfigProperty{
+//   			DagS3Path: jsii.String("dagS3Path"),
+//   			SourceBucketArn: jsii.String("sourceBucketArn"),
+//   		},
+//   	},
+//   	WebserverAccessMode: jsii.String("webserverAccessMode"),
+//   	WeeklyMaintenanceWindowStart: jsii.String("weeklyMaintenanceWindowStart"),
+//   	WorkerReplacementStrategy: jsii.String("workerReplacementStrategy"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-mwaa-environment.html
 //

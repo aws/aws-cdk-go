@@ -7,15 +7,18 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { mixins as pcs_mixins } from '@aws-cdk/mixins-preview/aws-pcs';
-//   import { aws_kms as interfaces_kms } from 'aws-cdk-lib/interfaces';
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//   import "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const keyRef: interfaces_kms.IKeyRef;
-//   const cfnClusterPcsJobcompLogsS3Props: pcs_mixins.CfnClusterPcsJobcompLogsS3Props = {
-//     encryptionKey: keyRef,
-//     outputFormat: pcs_mixins.CfnClusterPcsJobcompLogsOutputFormat.S3.PLAIN,
-//     recordFields: [pcs_mixins.CfnClusterPcsJobcompLogsRecordFields.TIMESTAMP],
-//   };
+//   var keyRef IKeyRef
+//
+//   cfnClusterPcsJobcompLogsS3Props := &CfnClusterPcsJobcompLogsS3Props{
+//   	EncryptionKey: keyRef,
+//   	OutputFormat: awscdkmixinspreview.Mixins.CfnClusterPcsJobcompLogsOutputFormat.S3_PLAIN,
+//   	RecordFields: &[]CfnClusterPcsJobcompLogsRecordFields{
+//   		awscdkmixinspreview.*Mixins.CfnClusterPcsJobcompLogsRecordFields_TIMESTAMP,
+//   	},
+//   }
 //
 // Experimental.
 type CfnClusterPcsJobcompLogsS3Props struct {

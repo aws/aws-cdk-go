@@ -7,15 +7,18 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { mixins as mediatailor_mixins } from '@aws-cdk/mixins-preview/aws-mediatailor';
-//   import { aws_kms as interfaces_kms } from 'aws-cdk-lib/interfaces';
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//   import "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const keyRef: interfaces_kms.IKeyRef;
-//   const cfnPlaybackConfigurationTranscodeLogsS3Props: mediatailor_mixins.CfnPlaybackConfigurationTranscodeLogsS3Props = {
-//     encryptionKey: keyRef,
-//     outputFormat: mediatailor_mixins.CfnPlaybackConfigurationTranscodeLogsOutputFormat.S3.PLAIN,
-//     recordFields: [mediatailor_mixins.CfnPlaybackConfigurationTranscodeLogsRecordFields.TIMESTAMP],
-//   };
+//   var keyRef IKeyRef
+//
+//   cfnPlaybackConfigurationTranscodeLogsS3Props := &CfnPlaybackConfigurationTranscodeLogsS3Props{
+//   	EncryptionKey: keyRef,
+//   	OutputFormat: awscdkmixinspreview.Mixins.CfnPlaybackConfigurationTranscodeLogsOutputFormat.S3_PLAIN,
+//   	RecordFields: &[]CfnPlaybackConfigurationTranscodeLogsRecordFields{
+//   		awscdkmixinspreview.*Mixins.CfnPlaybackConfigurationTranscodeLogsRecordFields_TIMESTAMP,
+//   	},
+//   }
 //
 // Experimental.
 type CfnPlaybackConfigurationTranscodeLogsS3Props struct {

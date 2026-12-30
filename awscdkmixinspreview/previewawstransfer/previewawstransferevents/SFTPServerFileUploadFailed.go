@@ -12,8 +12,9 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as transfer_events } from '@aws-cdk/mixins-preview/aws-transfer';
-//   const sFTPServerFileUploadFailed = new transfer_events.SFTPServerFileUploadFailed();
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   sFTPServerFileUploadFailed := awscdkmixinspreview.Events.NewSFTPServerFileUploadFailed()
 //
 // Experimental.
 type SFTPServerFileUploadFailed interface {

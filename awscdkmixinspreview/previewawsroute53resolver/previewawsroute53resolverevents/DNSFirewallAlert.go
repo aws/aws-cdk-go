@@ -12,8 +12,9 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as route53resolver_events } from '@aws-cdk/mixins-preview/aws-route53resolver';
-//   const dNSFirewallAlert = new route53resolver_events.DNSFirewallAlert();
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   dNSFirewallAlert := awscdkmixinspreview.Events.NewDNSFirewallAlert()
 //
 // Experimental.
 type DNSFirewallAlert interface {

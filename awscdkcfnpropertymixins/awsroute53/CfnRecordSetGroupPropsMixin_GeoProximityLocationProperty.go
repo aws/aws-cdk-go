@@ -10,16 +10,17 @@ package awsroute53
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_route53 as route53 } from '@aws-cdk/cfn-property-mixins';
-//   const geoProximityLocationProperty: route53.CfnRecordSetGroupPropsMixin.GeoProximityLocationProperty = {
-//     awsRegion: 'awsRegion',
-//     bias: 123,
-//     coordinates: {
-//       latitude: 'latitude',
-//       longitude: 'longitude',
-//     },
-//     localZoneGroup: 'localZoneGroup',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   geoProximityLocationProperty := &GeoProximityLocationProperty{
+//   	AwsRegion: jsii.String("awsRegion"),
+//   	Bias: jsii.Number(123),
+//   	Coordinates: &CoordinatesProperty{
+//   		Latitude: jsii.String("latitude"),
+//   		Longitude: jsii.String("longitude"),
+//   	},
+//   	LocalZoneGroup: jsii.String("localZoneGroup"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-route53-recordsetgroup-geoproximitylocation.html
 //

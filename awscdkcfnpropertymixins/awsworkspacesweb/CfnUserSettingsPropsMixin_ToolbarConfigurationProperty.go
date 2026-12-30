@@ -8,13 +8,16 @@ package awsworkspacesweb
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_workspacesweb as workspacesweb } from '@aws-cdk/cfn-property-mixins';
-//   const toolbarConfigurationProperty: workspacesweb.CfnUserSettingsPropsMixin.ToolbarConfigurationProperty = {
-//     hiddenToolbarItems: ['hiddenToolbarItems'],
-//     maxDisplayResolution: 'maxDisplayResolution',
-//     toolbarType: 'toolbarType',
-//     visualMode: 'visualMode',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   toolbarConfigurationProperty := &ToolbarConfigurationProperty{
+//   	HiddenToolbarItems: &[]*string{
+//   		jsii.String("hiddenToolbarItems"),
+//   	},
+//   	MaxDisplayResolution: jsii.String("maxDisplayResolution"),
+//   	ToolbarType: jsii.String("toolbarType"),
+//   	VisualMode: jsii.String("visualMode"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-workspacesweb-usersettings-toolbarconfiguration.html
 //

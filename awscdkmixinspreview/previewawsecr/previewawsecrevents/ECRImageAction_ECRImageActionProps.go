@@ -9,23 +9,48 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as ecr_events } from '@aws-cdk/mixins-preview/aws-ecr';
-//   const eCRImageActionProps: ecr_events.ECRImageAction.ECRImageActionProps = {
-//     actionType: ['actionType'],
-//     artifactMediaType: ['artifactMediaType'],
-//     eventMetadata: {
-//       region: ['region'],
-//       resources: ['resources'],
-//       version: ['version'],
-//     },
-//     imageDigest: ['imageDigest'],
-//     imageTag: ['imageTag'],
-//     lastActivatedAt: ['lastActivatedAt'],
-//     manifestMediaType: ['manifestMediaType'],
-//     repositoryName: ['repositoryName'],
-//     result: ['result'],
-//     targetStorageClass: ['targetStorageClass'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   eCRImageActionProps := &ECRImageActionProps{
+//   	ActionType: &[]*string{
+//   		jsii.String("actionType"),
+//   	},
+//   	ArtifactMediaType: &[]*string{
+//   		jsii.String("artifactMediaType"),
+//   	},
+//   	EventMetadata: &AWSEventMetadataProps{
+//   		Region: &[]*string{
+//   			jsii.String("region"),
+//   		},
+//   		Resources: &[]*string{
+//   			jsii.String("resources"),
+//   		},
+//   		Version: &[]*string{
+//   			jsii.String("version"),
+//   		},
+//   	},
+//   	ImageDigest: &[]*string{
+//   		jsii.String("imageDigest"),
+//   	},
+//   	ImageTag: &[]*string{
+//   		jsii.String("imageTag"),
+//   	},
+//   	LastActivatedAt: &[]*string{
+//   		jsii.String("lastActivatedAt"),
+//   	},
+//   	ManifestMediaType: &[]*string{
+//   		jsii.String("manifestMediaType"),
+//   	},
+//   	RepositoryName: &[]*string{
+//   		jsii.String("repositoryName"),
+//   	},
+//   	Result: &[]*string{
+//   		jsii.String("result"),
+//   	},
+//   	TargetStorageClass: &[]*string{
+//   		jsii.String("targetStorageClass"),
+//   	},
+//   }
 //
 // Experimental.
 type ECRImageAction_ECRImageActionProps struct {

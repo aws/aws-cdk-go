@@ -9,19 +9,22 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_securityagent as securityagent } from '@aws-cdk/cfn-property-mixins';
-//   const cfnApplicationMixinProps: securityagent.CfnApplicationMixinProps = {
-//     defaultKmsKeyId: 'defaultKmsKeyId',
-//     idCConfiguration: {
-//       idCApplicationArn: 'idCApplicationArn',
-//       idCInstanceArn: 'idCInstanceArn',
-//     },
-//     roleArn: 'roleArn',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnApplicationMixinProps := &CfnApplicationMixinProps{
+//   	DefaultKmsKeyId: jsii.String("defaultKmsKeyId"),
+//   	IdCConfiguration: &IdCConfigurationProperty{
+//   		IdCApplicationArn: jsii.String("idCApplicationArn"),
+//   		IdCInstanceArn: jsii.String("idCInstanceArn"),
+//   	},
+//   	RoleArn: jsii.String("roleArn"),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-securityagent-application.html
 //

@@ -9,15 +9,24 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as kms_events } from '@aws-cdk/mixins-preview/aws-kms';
-//   const kMSImportedKeyMaterialExpirationProps: kms_events.KMSImportedKeyMaterialExpiration.KMSImportedKeyMaterialExpirationProps = {
-//     eventMetadata: {
-//       region: ['region'],
-//       resources: ['resources'],
-//       version: ['version'],
-//     },
-//     keyId: ['keyId'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   kMSImportedKeyMaterialExpirationProps := &KMSImportedKeyMaterialExpirationProps{
+//   	EventMetadata: &AWSEventMetadataProps{
+//   		Region: &[]*string{
+//   			jsii.String("region"),
+//   		},
+//   		Resources: &[]*string{
+//   			jsii.String("resources"),
+//   		},
+//   		Version: &[]*string{
+//   			jsii.String("version"),
+//   		},
+//   	},
+//   	KeyId: &[]*string{
+//   		jsii.String("keyId"),
+//   	},
+//   }
 //
 // Experimental.
 type KMSImportedKeyMaterialExpiration_KMSImportedKeyMaterialExpirationProps struct {

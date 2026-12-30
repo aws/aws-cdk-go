@@ -6,25 +6,42 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
-//   const parametersProperty: quicksight.CfnAnalysisPropsMixin.ParametersProperty = {
-//     dateTimeParameters: [{
-//       name: 'name',
-//       values: ['values'],
-//     }],
-//     decimalParameters: [{
-//       name: 'name',
-//       values: [123],
-//     }],
-//     integerParameters: [{
-//       name: 'name',
-//       values: [123],
-//     }],
-//     stringParameters: [{
-//       name: 'name',
-//       values: ['values'],
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   parametersProperty := &ParametersProperty{
+//   	DateTimeParameters: &[]interface{}{
+//   		&DateTimeParameterProperty{
+//   			Name: jsii.String("name"),
+//   			Values: &[]*string{
+//   				jsii.String("values"),
+//   			},
+//   		},
+//   	},
+//   	DecimalParameters: &[]interface{}{
+//   		&DecimalParameterProperty{
+//   			Name: jsii.String("name"),
+//   			Values: &[]interface{}{
+//   				jsii.Number(123),
+//   			},
+//   		},
+//   	},
+//   	IntegerParameters: &[]interface{}{
+//   		&IntegerParameterProperty{
+//   			Name: jsii.String("name"),
+//   			Values: &[]interface{}{
+//   				jsii.Number(123),
+//   			},
+//   		},
+//   	},
+//   	StringParameters: &[]interface{}{
+//   		&StringParameterProperty{
+//   			Name: jsii.String("name"),
+//   			Values: &[]*string{
+//   				jsii.String("values"),
+//   			},
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-analysis-parameters.html
 //

@@ -8,20 +8,25 @@ package awss3
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_s3 as s3 } from '@aws-cdk/cfn-property-mixins';
-//   const intelligentTieringConfigurationProperty: s3.CfnBucketPropsMixin.IntelligentTieringConfigurationProperty = {
-//     id: 'id',
-//     prefix: 'prefix',
-//     status: 'status',
-//     tagFilters: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//     tierings: [{
-//       accessTier: 'accessTier',
-//       days: 123,
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   intelligentTieringConfigurationProperty := &IntelligentTieringConfigurationProperty{
+//   	Id: jsii.String("id"),
+//   	Prefix: jsii.String("prefix"),
+//   	Status: jsii.String("status"),
+//   	TagFilters: &[]interface{}{
+//   		&TagFilterProperty{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	Tierings: &[]interface{}{
+//   		&TieringProperty{
+//   			AccessTier: jsii.String("accessTier"),
+//   			Days: jsii.Number(123),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-s3-bucket-intelligenttieringconfiguration.html
 //

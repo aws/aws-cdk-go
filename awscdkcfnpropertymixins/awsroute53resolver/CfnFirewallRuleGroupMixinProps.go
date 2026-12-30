@@ -9,45 +9,50 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_route53resolver as route53resolver } from '@aws-cdk/cfn-property-mixins';
-//   const cfnFirewallRuleGroupMixinProps: route53resolver.CfnFirewallRuleGroupMixinProps = {
-//     firewallRules: [{
-//       action: 'action',
-//       blockOverrideDnsType: 'blockOverrideDnsType',
-//       blockOverrideDomain: 'blockOverrideDomain',
-//       blockOverrideTtl: 123,
-//       blockResponse: 'blockResponse',
-//       confidenceThreshold: 'confidenceThreshold',
-//       dnsThreatProtection: 'dnsThreatProtection',
-//       firewallDomainListId: 'firewallDomainListId',
-//       firewallDomainRedirectionAction: 'firewallDomainRedirectionAction',
-//       firewallRuleType: {
-//         autoAllowlist: {
-//           autoAllowlistFirewallDomainListId: 'autoAllowlistFirewallDomainListId',
-//           importFromFirewallDomainListId: 'importFromFirewallDomainListId',
-//           initialDataTimeframeHours: 123,
-//         },
-//         firewallAdvancedContentCategory: {
-//           category: 'category',
-//         },
-//         firewallAdvancedThreatCategory: {
-//           category: 'category',
-//         },
-//         partnerThreatProtection: {
-//           partner: 'partner',
-//         },
-//       },
-//       firewallThreatProtectionId: 'firewallThreatProtectionId',
-//       priority: 123,
-//       qtype: 'qtype',
-//       status: 'status',
-//     }],
-//     name: 'name',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnFirewallRuleGroupMixinProps := &CfnFirewallRuleGroupMixinProps{
+//   	FirewallRules: &[]interface{}{
+//   		&FirewallRuleProperty{
+//   			Action: jsii.String("action"),
+//   			BlockOverrideDnsType: jsii.String("blockOverrideDnsType"),
+//   			BlockOverrideDomain: jsii.String("blockOverrideDomain"),
+//   			BlockOverrideTtl: jsii.Number(123),
+//   			BlockResponse: jsii.String("blockResponse"),
+//   			ConfidenceThreshold: jsii.String("confidenceThreshold"),
+//   			DnsThreatProtection: jsii.String("dnsThreatProtection"),
+//   			FirewallDomainListId: jsii.String("firewallDomainListId"),
+//   			FirewallDomainRedirectionAction: jsii.String("firewallDomainRedirectionAction"),
+//   			FirewallRuleType: &FirewallRuleTypeProperty{
+//   				AutoAllowlist: &AutoAllowlistConfigProperty{
+//   					AutoAllowlistFirewallDomainListId: jsii.String("autoAllowlistFirewallDomainListId"),
+//   					ImportFromFirewallDomainListId: jsii.String("importFromFirewallDomainListId"),
+//   					InitialDataTimeframeHours: jsii.Number(123),
+//   				},
+//   				FirewallAdvancedContentCategory: &FirewallAdvancedContentCategoryConfigProperty{
+//   					Category: jsii.String("category"),
+//   				},
+//   				FirewallAdvancedThreatCategory: &FirewallAdvancedThreatCategoryConfigProperty{
+//   					Category: jsii.String("category"),
+//   				},
+//   				PartnerThreatProtection: &PartnerThreatProtectionConfigProperty{
+//   					Partner: jsii.String("partner"),
+//   				},
+//   			},
+//   			FirewallThreatProtectionId: jsii.String("firewallThreatProtectionId"),
+//   			Priority: jsii.Number(123),
+//   			Qtype: jsii.String("qtype"),
+//   			Status: jsii.String("status"),
+//   		},
+//   	},
+//   	Name: jsii.String("name"),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-route53resolver-firewallrulegroup.html
 //

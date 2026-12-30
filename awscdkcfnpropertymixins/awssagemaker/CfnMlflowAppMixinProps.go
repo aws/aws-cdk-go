@@ -9,18 +9,21 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
-//   const cfnMlflowAppMixinProps: sagemaker.CfnMlflowAppMixinProps = {
-//     artifactStoreUri: 'artifactStoreUri',
-//     modelRegistrationMode: 'modelRegistrationMode',
-//     name: 'name',
-//     roleArn: 'roleArn',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//     weeklyMaintenanceWindowStart: 'weeklyMaintenanceWindowStart',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnMlflowAppMixinProps := &CfnMlflowAppMixinProps{
+//   	ArtifactStoreUri: jsii.String("artifactStoreUri"),
+//   	ModelRegistrationMode: jsii.String("modelRegistrationMode"),
+//   	Name: jsii.String("name"),
+//   	RoleArn: jsii.String("roleArn"),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	WeeklyMaintenanceWindowStart: jsii.String("weeklyMaintenanceWindowStart"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-sagemaker-mlflowapp.html
 //

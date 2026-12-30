@@ -6,23 +6,48 @@ package previewawsguarddutyevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as guardduty_events } from '@aws-cdk/mixins-preview/aws-guardduty';
-//   const threatDetectedByName: guardduty_events.GuardDutyFinding.ThreatDetectedByName = {
-//     itemCount: ['itemCount'],
-//     shortened: ['shortened'],
-//     threatNames: [{
-//       filePaths: [{
-//         fileName: ['fileName'],
-//         filePath: ['filePath'],
-//         hash: ['hash'],
-//         volumeArn: ['volumeArn'],
-//       }],
-//       itemCount: ['itemCount'],
-//       name: ['name'],
-//       severity: ['severity'],
-//     }],
-//     uniqueThreatNameCount: ['uniqueThreatNameCount'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   threatDetectedByName := &ThreatDetectedByName{
+//   	ItemCount: &[]*string{
+//   		jsii.String("itemCount"),
+//   	},
+//   	Shortened: &[]*string{
+//   		jsii.String("shortened"),
+//   	},
+//   	ThreatNames: &[]ThreatDetectedByNameItem{
+//   		&ThreatDetectedByNameItem{
+//   			FilePaths: &[]ThreatDetectedByNameItemItem{
+//   				&ThreatDetectedByNameItemItem{
+//   					FileName: &[]*string{
+//   						jsii.String("fileName"),
+//   					},
+//   					FilePath: &[]*string{
+//   						jsii.String("filePath"),
+//   					},
+//   					Hash: &[]*string{
+//   						jsii.String("hash"),
+//   					},
+//   					VolumeArn: &[]*string{
+//   						jsii.String("volumeArn"),
+//   					},
+//   				},
+//   			},
+//   			ItemCount: &[]*string{
+//   				jsii.String("itemCount"),
+//   			},
+//   			Name: &[]*string{
+//   				jsii.String("name"),
+//   			},
+//   			Severity: &[]*string{
+//   				jsii.String("severity"),
+//   			},
+//   		},
+//   	},
+//   	UniqueThreatNameCount: &[]*string{
+//   		jsii.String("uniqueThreatNameCount"),
+//   	},
+//   }
 //
 // Experimental.
 type GuardDutyFinding_ThreatDetectedByName struct {

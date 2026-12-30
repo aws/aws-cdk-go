@@ -4,15 +4,16 @@ package awss3files
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_s3files as s3files } from '@aws-cdk/cfn-property-mixins';
-//   const rootDirectoryProperty: s3files.CfnAccessPointPropsMixin.RootDirectoryProperty = {
-//     creationPermissions: {
-//       ownerGid: 'ownerGid',
-//       ownerUid: 'ownerUid',
-//       permissions: 'permissions',
-//     },
-//     path: 'path',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   rootDirectoryProperty := &RootDirectoryProperty{
+//   	CreationPermissions: &CreationPermissionsProperty{
+//   		OwnerGid: jsii.String("ownerGid"),
+//   		OwnerUid: jsii.String("ownerUid"),
+//   		Permissions: jsii.String("permissions"),
+//   	},
+//   	Path: jsii.String("path"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-s3files-accesspoint-rootdirectory.html
 //

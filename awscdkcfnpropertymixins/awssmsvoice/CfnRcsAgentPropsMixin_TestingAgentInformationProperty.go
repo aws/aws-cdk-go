@@ -8,12 +8,13 @@ package awssmsvoice
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_smsvoice as smsvoice } from '@aws-cdk/cfn-property-mixins';
-//   const testingAgentInformationProperty: smsvoice.CfnRcsAgentPropsMixin.TestingAgentInformationProperty = {
-//     registrationId: 'registrationId',
-//     testingAgentId: 'testingAgentId',
-//     testingAgentStatus: 'testingAgentStatus',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   testingAgentInformationProperty := &TestingAgentInformationProperty{
+//   	RegistrationId: jsii.String("registrationId"),
+//   	TestingAgentId: jsii.String("testingAgentId"),
+//   	TestingAgentStatus: jsii.String("testingAgentStatus"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-smsvoice-rcsagent-testingagentinformation.html
 //

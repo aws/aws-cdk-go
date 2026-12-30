@@ -15,79 +15,86 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sam as sam } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const authorizers: any;
-//   declare const definitionBody: any;
-//   declare const gatewayResponses: any;
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   declare const methodSettings: any;
-//   declare const models: any;
-//   const cfnApiPropsMixin = new sam.CfnApiPropsMixin({
-//     accessLogSetting: {
-//       destinationArn: 'destinationArn',
-//       format: 'format',
-//     },
-//     alwaysDeploy: false,
-//     auth: {
-//       addDefaultAuthorizerToCorsPreflight: false,
-//       authorizers: authorizers,
-//       defaultAuthorizer: 'defaultAuthorizer',
-//     },
-//     binaryMediaTypes: ['binaryMediaTypes'],
-//     cacheClusterEnabled: false,
-//     cacheClusterSize: 'cacheClusterSize',
-//     canarySetting: {
-//       deploymentId: 'deploymentId',
-//       percentTraffic: 123,
-//       stageVariableOverrides: {
-//         stageVariableOverridesKey: 'stageVariableOverrides',
-//       },
-//       useStageCache: false,
-//     },
-//     cors: 'cors',
-//     definitionBody: definitionBody,
-//     definitionUri: 'definitionUri',
-//     description: 'description',
-//     disableExecuteApiEndpoint: false,
-//     domain: {
-//       basePath: ['basePath'],
-//       certificateArn: 'certificateArn',
-//       domainName: 'domainName',
-//       endpointConfiguration: 'endpointConfiguration',
-//       mutualTlsAuthentication: {
-//         truststoreUri: 'truststoreUri',
-//         truststoreVersion: 'truststoreVersion',
-//       },
-//       ownershipVerificationCertificateArn: 'ownershipVerificationCertificateArn',
-//       route53: {
-//         distributedDomainName: 'distributedDomainName',
-//         evaluateTargetHealth: false,
-//         hostedZoneId: 'hostedZoneId',
-//         hostedZoneName: 'hostedZoneName',
-//         ipV6: false,
-//       },
-//       securityPolicy: 'securityPolicy',
-//     },
-//     endpointConfiguration: 'endpointConfiguration',
-//     gatewayResponses: gatewayResponses,
-//     methodSettings: [methodSettings],
-//     minimumCompressionSize: 123,
-//     models: models,
-//     name: 'name',
-//     openApiVersion: 'openApiVersion',
-//     stageName: 'stageName',
-//     tags: {
-//       tagsKey: 'tags',
-//     },
-//     tracingEnabled: false,
-//     variables: {
-//       variablesKey: 'variables',
-//     },
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var authorizers interface{}
+//   var definitionBody interface{}
+//   var gatewayResponses interface{}
+//   var mergeStrategy IMergeStrategy
+//   var methodSettings interface{}
+//   var models interface{}
+//
+//   cfnApiPropsMixin := awscdkcfnpropertymixins.Aws_sam.NewCfnApiPropsMixin(&CfnApiMixinProps{
+//   	AccessLogSetting: &AccessLogSettingProperty{
+//   		DestinationArn: jsii.String("destinationArn"),
+//   		Format: jsii.String("format"),
+//   	},
+//   	AlwaysDeploy: jsii.Boolean(false),
+//   	Auth: &AuthProperty{
+//   		AddDefaultAuthorizerToCorsPreflight: jsii.Boolean(false),
+//   		Authorizers: authorizers,
+//   		DefaultAuthorizer: jsii.String("defaultAuthorizer"),
+//   	},
+//   	BinaryMediaTypes: &[]*string{
+//   		jsii.String("binaryMediaTypes"),
+//   	},
+//   	CacheClusterEnabled: jsii.Boolean(false),
+//   	CacheClusterSize: jsii.String("cacheClusterSize"),
+//   	CanarySetting: &CanarySettingProperty{
+//   		DeploymentId: jsii.String("deploymentId"),
+//   		PercentTraffic: jsii.Number(123),
+//   		StageVariableOverrides: map[string]*string{
+//   			"stageVariableOverridesKey": jsii.String("stageVariableOverrides"),
+//   		},
+//   		UseStageCache: jsii.Boolean(false),
+//   	},
+//   	Cors: jsii.String("cors"),
+//   	DefinitionBody: definitionBody,
+//   	DefinitionUri: jsii.String("definitionUri"),
+//   	Description: jsii.String("description"),
+//   	DisableExecuteApiEndpoint: jsii.Boolean(false),
+//   	Domain: &DomainConfigurationProperty{
+//   		BasePath: &[]*string{
+//   			jsii.String("basePath"),
+//   		},
+//   		CertificateArn: jsii.String("certificateArn"),
+//   		DomainName: jsii.String("domainName"),
+//   		EndpointConfiguration: jsii.String("endpointConfiguration"),
+//   		MutualTlsAuthentication: &MutualTlsAuthenticationProperty{
+//   			TruststoreUri: jsii.String("truststoreUri"),
+//   			TruststoreVersion: jsii.String("truststoreVersion"),
+//   		},
+//   		OwnershipVerificationCertificateArn: jsii.String("ownershipVerificationCertificateArn"),
+//   		Route53: &Route53ConfigurationProperty{
+//   			DistributedDomainName: jsii.String("distributedDomainName"),
+//   			EvaluateTargetHealth: jsii.Boolean(false),
+//   			HostedZoneId: jsii.String("hostedZoneId"),
+//   			HostedZoneName: jsii.String("hostedZoneName"),
+//   			IpV6: jsii.Boolean(false),
+//   		},
+//   		SecurityPolicy: jsii.String("securityPolicy"),
+//   	},
+//   	EndpointConfiguration: jsii.String("endpointConfiguration"),
+//   	GatewayResponses: gatewayResponses,
+//   	MethodSettings: &[]interface{}{
+//   		methodSettings,
+//   	},
+//   	MinimumCompressionSize: jsii.Number(123),
+//   	Models: models,
+//   	Name: jsii.String("name"),
+//   	OpenApiVersion: jsii.String("openApiVersion"),
+//   	StageName: jsii.String("stageName"),
+//   	Tags: map[string]*string{
+//   		"tagsKey": jsii.String("tags"),
+//   	},
+//   	TracingEnabled: jsii.Boolean(false),
+//   	Variables: map[string]*string{
+//   		"variablesKey": jsii.String("variables"),
+//   	},
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-serverless-api.html
 //

@@ -6,16 +6,27 @@ package previewawsdevopsguruevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as devopsguru_events } from '@aws-cdk/mixins-preview/aws-devopsguru';
-//   const alarmCondition: devopsguru_events.DevOpsGuruInsightClosed.AlarmCondition = {
-//     detectionBand: ['detectionBand'],
-//     referenceValue: {
-//       comparisonOperator: ['comparisonOperator'],
-//       datapointsToAlarm: ['datapointsToAlarm'],
-//       evaluationPeriod: ['evaluationPeriod'],
-//       threshold: ['threshold'],
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   alarmCondition := &AlarmCondition{
+//   	DetectionBand: &[]*string{
+//   		jsii.String("detectionBand"),
+//   	},
+//   	ReferenceValue: &ReferenceValue{
+//   		ComparisonOperator: &[]*string{
+//   			jsii.String("comparisonOperator"),
+//   		},
+//   		DatapointsToAlarm: &[]*string{
+//   			jsii.String("datapointsToAlarm"),
+//   		},
+//   		EvaluationPeriod: &[]*string{
+//   			jsii.String("evaluationPeriod"),
+//   		},
+//   		Threshold: &[]*string{
+//   			jsii.String("threshold"),
+//   		},
+//   	},
+//   }
 //
 // Experimental.
 type DevOpsGuruInsightClosed_AlarmCondition struct {

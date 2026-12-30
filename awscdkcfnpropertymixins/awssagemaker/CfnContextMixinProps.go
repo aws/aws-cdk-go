@@ -6,24 +6,27 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
-//   const cfnContextMixinProps: sagemaker.CfnContextMixinProps = {
-//     contextName: 'contextName',
-//     contextType: 'contextType',
-//     description: 'description',
-//     properties: {
-//       propertiesKey: 'properties',
-//     },
-//     source: {
-//       sourceId: 'sourceId',
-//       sourceType: 'sourceType',
-//       sourceUri: 'sourceUri',
-//     },
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnContextMixinProps := &CfnContextMixinProps{
+//   	ContextName: jsii.String("contextName"),
+//   	ContextType: jsii.String("contextType"),
+//   	Description: jsii.String("description"),
+//   	Properties: map[string]*string{
+//   		"propertiesKey": jsii.String("properties"),
+//   	},
+//   	Source: &SourceProperty{
+//   		SourceId: jsii.String("sourceId"),
+//   		SourceType: jsii.String("sourceType"),
+//   		SourceUri: jsii.String("sourceUri"),
+//   	},
+//   	Tags: &[]TagsItemsProperty{
+//   		&TagsItemsProperty{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-sagemaker-context.html
 //

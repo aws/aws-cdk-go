@@ -6,11 +6,16 @@ package previewawsdlmevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as dlm_events } from '@aws-cdk/mixins-preview/aws-dlm';
-//   const fastRestoreRule: dlm_events.AWSAPICallViaCloudTrail.FastRestoreRule = {
-//     availabilityZones: ['availabilityZones'],
-//     count: ['count'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   fastRestoreRule := &FastRestoreRule{
+//   	AvailabilityZones: &[]*string{
+//   		jsii.String("availabilityZones"),
+//   	},
+//   	Count: &[]*string{
+//   		jsii.String("count"),
+//   	},
+//   }
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_FastRestoreRule struct {

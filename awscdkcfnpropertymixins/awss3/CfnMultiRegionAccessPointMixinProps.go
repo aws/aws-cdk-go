@@ -6,20 +6,23 @@ package awss3
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_s3 as s3 } from '@aws-cdk/cfn-property-mixins';
-//   const cfnMultiRegionAccessPointMixinProps: s3.CfnMultiRegionAccessPointMixinProps = {
-//     name: 'name',
-//     publicAccessBlockConfiguration: {
-//       blockPublicAcls: false,
-//       blockPublicPolicy: false,
-//       ignorePublicAcls: false,
-//       restrictPublicBuckets: false,
-//     },
-//     regions: [{
-//       bucket: 'bucket',
-//       bucketAccountId: 'bucketAccountId',
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnMultiRegionAccessPointMixinProps := &CfnMultiRegionAccessPointMixinProps{
+//   	Name: jsii.String("name"),
+//   	PublicAccessBlockConfiguration: &PublicAccessBlockConfigurationProperty{
+//   		BlockPublicAcls: jsii.Boolean(false),
+//   		BlockPublicPolicy: jsii.Boolean(false),
+//   		IgnorePublicAcls: jsii.Boolean(false),
+//   		RestrictPublicBuckets: jsii.Boolean(false),
+//   	},
+//   	Regions: &[]interface{}{
+//   		&RegionProperty{
+//   			Bucket: jsii.String("bucket"),
+//   			BucketAccountId: jsii.String("bucketAccountId"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-s3-multiregionaccesspoint.html
 //

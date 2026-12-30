@@ -6,10 +6,11 @@ package awsroute53recoveryreadiness
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_route53recoveryreadiness as route53recoveryreadiness } from '@aws-cdk/cfn-property-mixins';
-//   const nLBResourceProperty: route53recoveryreadiness.CfnResourceSetPropsMixin.NLBResourceProperty = {
-//     arn: 'arn',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   nLBResourceProperty := &NLBResourceProperty{
+//   	Arn: jsii.String("arn"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-route53recoveryreadiness-resourceset-nlbresource.html
 //

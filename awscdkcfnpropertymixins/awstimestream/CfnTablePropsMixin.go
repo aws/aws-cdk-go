@@ -17,31 +17,36 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_timestream as timestream } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const magneticStoreWriteProperties: any;
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   declare const retentionProperties: any;
-//   const cfnTablePropsMixin = new timestream.CfnTablePropsMixin({
-//     databaseName: 'databaseName',
-//     magneticStoreWriteProperties: magneticStoreWriteProperties,
-//     retentionProperties: retentionProperties,
-//     schema: {
-//       compositePartitionKey: [{
-//         enforcementInRecord: 'enforcementInRecord',
-//         name: 'name',
-//         type: 'type',
-//       }],
-//     },
-//     tableName: 'tableName',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var magneticStoreWriteProperties interface{}
+//   var mergeStrategy IMergeStrategy
+//   var retentionProperties interface{}
+//
+//   cfnTablePropsMixin := awscdkcfnpropertymixins.Aws_timestream.NewCfnTablePropsMixin(&CfnTableMixinProps{
+//   	DatabaseName: jsii.String("databaseName"),
+//   	MagneticStoreWriteProperties: magneticStoreWriteProperties,
+//   	RetentionProperties: retentionProperties,
+//   	Schema: &SchemaProperty{
+//   		CompositePartitionKey: &[]interface{}{
+//   			&PartitionKeyProperty{
+//   				EnforcementInRecord: jsii.String("enforcementInRecord"),
+//   				Name: jsii.String("name"),
+//   				Type: jsii.String("type"),
+//   			},
+//   		},
+//   	},
+//   	TableName: jsii.String("tableName"),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-timestream-table.html
 //

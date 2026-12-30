@@ -6,43 +6,56 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
-//   const trainingDetailsProperty: sagemaker.CfnModelCardPropsMixin.TrainingDetailsProperty = {
-//     objectiveFunction: {
-//       function: {
-//         condition: 'condition',
-//         facet: 'facet',
-//         function: 'function',
-//       },
-//       notes: 'notes',
-//     },
-//     trainingJobDetails: {
-//       hyperParameters: [{
-//         name: 'name',
-//         value: 'value',
-//       }],
-//       trainingArn: 'trainingArn',
-//       trainingDatasets: ['trainingDatasets'],
-//       trainingEnvironment: {
-//         containerImage: ['containerImage'],
-//       },
-//       trainingMetrics: [{
-//         name: 'name',
-//         notes: 'notes',
-//         value: 123,
-//       }],
-//       userProvidedHyperParameters: [{
-//         name: 'name',
-//         value: 'value',
-//       }],
-//       userProvidedTrainingMetrics: [{
-//         name: 'name',
-//         notes: 'notes',
-//         value: 123,
-//       }],
-//     },
-//     trainingObservations: 'trainingObservations',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   trainingDetailsProperty := &TrainingDetailsProperty{
+//   	ObjectiveFunction: &ObjectiveFunctionProperty{
+//   		Function: &FunctionProperty{
+//   			Condition: jsii.String("condition"),
+//   			Facet: jsii.String("facet"),
+//   			Function: jsii.String("function"),
+//   		},
+//   		Notes: jsii.String("notes"),
+//   	},
+//   	TrainingJobDetails: &TrainingJobDetailsProperty{
+//   		HyperParameters: &[]interface{}{
+//   			&TrainingHyperParameterProperty{
+//   				Name: jsii.String("name"),
+//   				Value: jsii.String("value"),
+//   			},
+//   		},
+//   		TrainingArn: jsii.String("trainingArn"),
+//   		TrainingDatasets: &[]*string{
+//   			jsii.String("trainingDatasets"),
+//   		},
+//   		TrainingEnvironment: &TrainingEnvironmentProperty{
+//   			ContainerImage: &[]*string{
+//   				jsii.String("containerImage"),
+//   			},
+//   		},
+//   		TrainingMetrics: &[]interface{}{
+//   			&TrainingMetricProperty{
+//   				Name: jsii.String("name"),
+//   				Notes: jsii.String("notes"),
+//   				Value: jsii.Number(123),
+//   			},
+//   		},
+//   		UserProvidedHyperParameters: &[]interface{}{
+//   			&TrainingHyperParameterProperty{
+//   				Name: jsii.String("name"),
+//   				Value: jsii.String("value"),
+//   			},
+//   		},
+//   		UserProvidedTrainingMetrics: &[]interface{}{
+//   			&TrainingMetricProperty{
+//   				Name: jsii.String("name"),
+//   				Notes: jsii.String("notes"),
+//   				Value: jsii.Number(123),
+//   			},
+//   		},
+//   	},
+//   	TrainingObservations: jsii.String("trainingObservations"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-modelcard-trainingdetails.html
 //

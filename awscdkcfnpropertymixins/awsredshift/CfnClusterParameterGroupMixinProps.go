@@ -9,20 +9,25 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_redshift as redshift } from '@aws-cdk/cfn-property-mixins';
-//   const cfnClusterParameterGroupMixinProps: redshift.CfnClusterParameterGroupMixinProps = {
-//     description: 'description',
-//     parameterGroupFamily: 'parameterGroupFamily',
-//     parameterGroupName: 'parameterGroupName',
-//     parameters: [{
-//       parameterName: 'parameterName',
-//       parameterValue: 'parameterValue',
-//     }],
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnClusterParameterGroupMixinProps := &CfnClusterParameterGroupMixinProps{
+//   	Description: jsii.String("description"),
+//   	ParameterGroupFamily: jsii.String("parameterGroupFamily"),
+//   	ParameterGroupName: jsii.String("parameterGroupName"),
+//   	Parameters: &[]interface{}{
+//   		&ParameterProperty{
+//   			ParameterName: jsii.String("parameterName"),
+//   			ParameterValue: jsii.String("parameterValue"),
+//   		},
+//   	},
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-redshift-clusterparametergroup.html
 //

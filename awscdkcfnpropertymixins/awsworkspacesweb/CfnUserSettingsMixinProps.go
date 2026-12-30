@@ -9,78 +9,87 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_workspacesweb as workspacesweb } from '@aws-cdk/cfn-property-mixins';
-//   const cfnUserSettingsMixinProps: workspacesweb.CfnUserSettingsMixinProps = {
-//     additionalEncryptionContext: {
-//       additionalEncryptionContextKey: 'additionalEncryptionContext',
-//     },
-//     brandingConfiguration: {
-//       colorTheme: 'colorTheme',
-//       favicon: 'favicon',
-//       faviconMetadata: {
-//         fileExtension: 'fileExtension',
-//         lastUploadTimestamp: 'lastUploadTimestamp',
-//         mimeType: 'mimeType',
-//       },
-//       localizedStrings: {
-//         localizedStringsKey: {
-//           browserTabTitle: 'browserTabTitle',
-//           contactButtonText: 'contactButtonText',
-//           contactLink: 'contactLink',
-//           loadingText: 'loadingText',
-//           loginButtonText: 'loginButtonText',
-//           loginDescription: 'loginDescription',
-//           loginTitle: 'loginTitle',
-//           welcomeText: 'welcomeText',
-//         },
-//       },
-//       logo: 'logo',
-//       logoMetadata: {
-//         fileExtension: 'fileExtension',
-//         lastUploadTimestamp: 'lastUploadTimestamp',
-//         mimeType: 'mimeType',
-//       },
-//       termsOfService: 'termsOfService',
-//       wallpaper: 'wallpaper',
-//       wallpaperMetadata: {
-//         fileExtension: 'fileExtension',
-//         lastUploadTimestamp: 'lastUploadTimestamp',
-//         mimeType: 'mimeType',
-//       },
-//     },
-//     cookieSynchronizationConfiguration: {
-//       allowlist: [{
-//         domain: 'domain',
-//         name: 'name',
-//         path: 'path',
-//       }],
-//       blocklist: [{
-//         domain: 'domain',
-//         name: 'name',
-//         path: 'path',
-//       }],
-//     },
-//     copyAllowed: 'copyAllowed',
-//     customerManagedKey: 'customerManagedKey',
-//     deepLinkAllowed: 'deepLinkAllowed',
-//     disconnectTimeoutInMinutes: 123,
-//     downloadAllowed: 'downloadAllowed',
-//     idleDisconnectTimeoutInMinutes: 123,
-//     pasteAllowed: 'pasteAllowed',
-//     printAllowed: 'printAllowed',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//     toolbarConfiguration: {
-//       hiddenToolbarItems: ['hiddenToolbarItems'],
-//       maxDisplayResolution: 'maxDisplayResolution',
-//       toolbarType: 'toolbarType',
-//       visualMode: 'visualMode',
-//     },
-//     uploadAllowed: 'uploadAllowed',
-//     webAuthnAllowed: 'webAuthnAllowed',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnUserSettingsMixinProps := &CfnUserSettingsMixinProps{
+//   	AdditionalEncryptionContext: map[string]*string{
+//   		"additionalEncryptionContextKey": jsii.String("additionalEncryptionContext"),
+//   	},
+//   	BrandingConfiguration: &BrandingConfigurationProperty{
+//   		ColorTheme: jsii.String("colorTheme"),
+//   		Favicon: jsii.String("favicon"),
+//   		FaviconMetadata: &ImageMetadataProperty{
+//   			FileExtension: jsii.String("fileExtension"),
+//   			LastUploadTimestamp: jsii.String("lastUploadTimestamp"),
+//   			MimeType: jsii.String("mimeType"),
+//   		},
+//   		LocalizedStrings: map[string]interface{}{
+//   			"localizedStringsKey": &LocalizedBrandingStringsProperty{
+//   				BrowserTabTitle: jsii.String("browserTabTitle"),
+//   				ContactButtonText: jsii.String("contactButtonText"),
+//   				ContactLink: jsii.String("contactLink"),
+//   				LoadingText: jsii.String("loadingText"),
+//   				LoginButtonText: jsii.String("loginButtonText"),
+//   				LoginDescription: jsii.String("loginDescription"),
+//   				LoginTitle: jsii.String("loginTitle"),
+//   				WelcomeText: jsii.String("welcomeText"),
+//   			},
+//   		},
+//   		Logo: jsii.String("logo"),
+//   		LogoMetadata: &ImageMetadataProperty{
+//   			FileExtension: jsii.String("fileExtension"),
+//   			LastUploadTimestamp: jsii.String("lastUploadTimestamp"),
+//   			MimeType: jsii.String("mimeType"),
+//   		},
+//   		TermsOfService: jsii.String("termsOfService"),
+//   		Wallpaper: jsii.String("wallpaper"),
+//   		WallpaperMetadata: &ImageMetadataProperty{
+//   			FileExtension: jsii.String("fileExtension"),
+//   			LastUploadTimestamp: jsii.String("lastUploadTimestamp"),
+//   			MimeType: jsii.String("mimeType"),
+//   		},
+//   	},
+//   	CookieSynchronizationConfiguration: &CookieSynchronizationConfigurationProperty{
+//   		Allowlist: &[]interface{}{
+//   			&CookieSpecificationProperty{
+//   				Domain: jsii.String("domain"),
+//   				Name: jsii.String("name"),
+//   				Path: jsii.String("path"),
+//   			},
+//   		},
+//   		Blocklist: &[]interface{}{
+//   			&CookieSpecificationProperty{
+//   				Domain: jsii.String("domain"),
+//   				Name: jsii.String("name"),
+//   				Path: jsii.String("path"),
+//   			},
+//   		},
+//   	},
+//   	CopyAllowed: jsii.String("copyAllowed"),
+//   	CustomerManagedKey: jsii.String("customerManagedKey"),
+//   	DeepLinkAllowed: jsii.String("deepLinkAllowed"),
+//   	DisconnectTimeoutInMinutes: jsii.Number(123),
+//   	DownloadAllowed: jsii.String("downloadAllowed"),
+//   	IdleDisconnectTimeoutInMinutes: jsii.Number(123),
+//   	PasteAllowed: jsii.String("pasteAllowed"),
+//   	PrintAllowed: jsii.String("printAllowed"),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	ToolbarConfiguration: &ToolbarConfigurationProperty{
+//   		HiddenToolbarItems: &[]*string{
+//   			jsii.String("hiddenToolbarItems"),
+//   		},
+//   		MaxDisplayResolution: jsii.String("maxDisplayResolution"),
+//   		ToolbarType: jsii.String("toolbarType"),
+//   		VisualMode: jsii.String("visualMode"),
+//   	},
+//   	UploadAllowed: jsii.String("uploadAllowed"),
+//   	WebAuthnAllowed: jsii.String("webAuthnAllowed"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-workspacesweb-usersettings.html
 //

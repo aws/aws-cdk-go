@@ -6,94 +6,229 @@ package previewawscodecommitevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as codecommit_events } from '@aws-cdk/mixins-preview/aws-codecommit';
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
-//   declare const approvalRules: any;
-//   const responseElements: codecommit_events.AWSAPICallViaCloudTrail.ResponseElements = {
-//     afterBlobId: ['afterBlobId'],
-//     afterCommitId: ['afterCommitId'],
-//     beforeBlobId: ['beforeBlobId'],
-//     beforeCommitId: ['beforeCommitId'],
-//     blobId: ['blobId'],
-//     comment: {
-//       authorArn: ['authorArn'],
-//       clientRequestToken: ['clientRequestToken'],
-//       commentId: ['commentId'],
-//       content: ['content'],
-//       creationDate: ['creationDate'],
-//       deleted: ['deleted'],
-//       inReplyTo: ['inReplyTo'],
-//       lastModifiedDate: ['lastModifiedDate'],
-//     },
-//     commitId: ['commitId'],
-//     deletedBranch: {
-//       branchName: ['branchName'],
-//       commitId: ['commitId'],
-//     },
-//     filePath: ['filePath'],
-//     filesAdded: [{
-//       absolutePath: ['absolutePath'],
-//       blobId: ['blobId'],
-//       fileMode: ['fileMode'],
-//     }],
-//     filesDeleted: [{
-//       absolutePath: ['absolutePath'],
-//       blobId: ['blobId'],
-//       fileMode: ['fileMode'],
-//     }],
-//     filesUpdated: [{
-//       absolutePath: ['absolutePath'],
-//       blobId: ['blobId'],
-//       fileMode: ['fileMode'],
-//     }],
-//     location: {
-//       filePath: ['filePath'],
-//       filePosition: ['filePosition'],
-//       relativeFileVersion: ['relativeFileVersion'],
-//     },
-//     pullRequest: {
-//       approvalRules: [approvalRules],
-//       authorArn: ['authorArn'],
-//       clientRequestToken: ['clientRequestToken'],
-//       creationDate: ['creationDate'],
-//       description: ['description'],
-//       lastActivityDate: ['lastActivityDate'],
-//       pullRequestId: ['pullRequestId'],
-//       pullRequestStatus: ['pullRequestStatus'],
-//       pullRequestTargets: [{
-//         destinationCommit: ['destinationCommit'],
-//         destinationReference: ['destinationReference'],
-//         mergeBase: ['mergeBase'],
-//         mergeMetadata: {
-//           isMerged: ['isMerged'],
-//           mergeCommitId: ['mergeCommitId'],
-//           mergedBy: ['mergedBy'],
-//           mergeOption: ['mergeOption'],
-//         },
-//         repositoryName: ['repositoryName'],
-//         sourceCommit: ['sourceCommit'],
-//         sourceReference: ['sourceReference'],
-//       }],
-//       revisionId: ['revisionId'],
-//       title: ['title'],
-//     },
-//     pullRequestId: ['pullRequestId'],
-//     repositoryId: ['repositoryId'],
-//     repositoryMetadata: {
-//       accountId: ['accountId'],
-//       arn: ['arn'],
-//       cloneUrlHttp: ['cloneUrlHttp'],
-//       cloneUrlSsh: ['cloneUrlSsh'],
-//       creationDate: ['creationDate'],
-//       lastModifiedDate: ['lastModifiedDate'],
-//       repositoryDescription: ['repositoryDescription'],
-//       repositoryId: ['repositoryId'],
-//       repositoryName: ['repositoryName'],
-//     },
-//     repositoryName: ['repositoryName'],
-//     treeId: ['treeId'],
-//     uploadId: ['uploadId'],
-//   };
+//   var approvalRules interface{}
+//
+//   responseElements := &ResponseElements{
+//   	AfterBlobId: &[]*string{
+//   		jsii.String("afterBlobId"),
+//   	},
+//   	AfterCommitId: &[]*string{
+//   		jsii.String("afterCommitId"),
+//   	},
+//   	BeforeBlobId: &[]*string{
+//   		jsii.String("beforeBlobId"),
+//   	},
+//   	BeforeCommitId: &[]*string{
+//   		jsii.String("beforeCommitId"),
+//   	},
+//   	BlobId: &[]*string{
+//   		jsii.String("blobId"),
+//   	},
+//   	Comment: &Comment{
+//   		AuthorArn: &[]*string{
+//   			jsii.String("authorArn"),
+//   		},
+//   		ClientRequestToken: &[]*string{
+//   			jsii.String("clientRequestToken"),
+//   		},
+//   		CommentId: &[]*string{
+//   			jsii.String("commentId"),
+//   		},
+//   		Content: &[]*string{
+//   			jsii.String("content"),
+//   		},
+//   		CreationDate: &[]*string{
+//   			jsii.String("creationDate"),
+//   		},
+//   		Deleted: &[]*string{
+//   			jsii.String("deleted"),
+//   		},
+//   		InReplyTo: &[]*string{
+//   			jsii.String("inReplyTo"),
+//   		},
+//   		LastModifiedDate: &[]*string{
+//   			jsii.String("lastModifiedDate"),
+//   		},
+//   	},
+//   	CommitId: &[]*string{
+//   		jsii.String("commitId"),
+//   	},
+//   	DeletedBranch: &DeletedBranch{
+//   		BranchName: &[]*string{
+//   			jsii.String("branchName"),
+//   		},
+//   		CommitId: &[]*string{
+//   			jsii.String("commitId"),
+//   		},
+//   	},
+//   	FilePath: &[]*string{
+//   		jsii.String("filePath"),
+//   	},
+//   	FilesAdded: &[]ResponseElementsItem{
+//   		&ResponseElementsItem{
+//   			AbsolutePath: &[]*string{
+//   				jsii.String("absolutePath"),
+//   			},
+//   			BlobId: &[]*string{
+//   				jsii.String("blobId"),
+//   			},
+//   			FileMode: &[]*string{
+//   				jsii.String("fileMode"),
+//   			},
+//   		},
+//   	},
+//   	FilesDeleted: &[]ResponseElementsItem{
+//   		&ResponseElementsItem{
+//   			AbsolutePath: &[]*string{
+//   				jsii.String("absolutePath"),
+//   			},
+//   			BlobId: &[]*string{
+//   				jsii.String("blobId"),
+//   			},
+//   			FileMode: &[]*string{
+//   				jsii.String("fileMode"),
+//   			},
+//   		},
+//   	},
+//   	FilesUpdated: &[]ResponseElementsItem{
+//   		&ResponseElementsItem{
+//   			AbsolutePath: &[]*string{
+//   				jsii.String("absolutePath"),
+//   			},
+//   			BlobId: &[]*string{
+//   				jsii.String("blobId"),
+//   			},
+//   			FileMode: &[]*string{
+//   				jsii.String("fileMode"),
+//   			},
+//   		},
+//   	},
+//   	Location: &Location{
+//   		FilePath: &[]*string{
+//   			jsii.String("filePath"),
+//   		},
+//   		FilePosition: &[]*string{
+//   			jsii.String("filePosition"),
+//   		},
+//   		RelativeFileVersion: &[]*string{
+//   			jsii.String("relativeFileVersion"),
+//   		},
+//   	},
+//   	PullRequest: &PullRequest{
+//   		ApprovalRules: &[]interface{}{
+//   			approvalRules,
+//   		},
+//   		AuthorArn: &[]*string{
+//   			jsii.String("authorArn"),
+//   		},
+//   		ClientRequestToken: &[]*string{
+//   			jsii.String("clientRequestToken"),
+//   		},
+//   		CreationDate: &[]*string{
+//   			jsii.String("creationDate"),
+//   		},
+//   		Description: &[]*string{
+//   			jsii.String("description"),
+//   		},
+//   		LastActivityDate: &[]*string{
+//   			jsii.String("lastActivityDate"),
+//   		},
+//   		PullRequestId: &[]*string{
+//   			jsii.String("pullRequestId"),
+//   		},
+//   		PullRequestStatus: &[]*string{
+//   			jsii.String("pullRequestStatus"),
+//   		},
+//   		PullRequestTargets: &[]PullRequestItem{
+//   			&PullRequestItem{
+//   				DestinationCommit: &[]*string{
+//   					jsii.String("destinationCommit"),
+//   				},
+//   				DestinationReference: &[]*string{
+//   					jsii.String("destinationReference"),
+//   				},
+//   				MergeBase: &[]*string{
+//   					jsii.String("mergeBase"),
+//   				},
+//   				MergeMetadata: &MergeMetadata{
+//   					IsMerged: &[]*string{
+//   						jsii.String("isMerged"),
+//   					},
+//   					MergeCommitId: &[]*string{
+//   						jsii.String("mergeCommitId"),
+//   					},
+//   					MergedBy: &[]*string{
+//   						jsii.String("mergedBy"),
+//   					},
+//   					MergeOption: &[]*string{
+//   						jsii.String("mergeOption"),
+//   					},
+//   				},
+//   				RepositoryName: &[]*string{
+//   					jsii.String("repositoryName"),
+//   				},
+//   				SourceCommit: &[]*string{
+//   					jsii.String("sourceCommit"),
+//   				},
+//   				SourceReference: &[]*string{
+//   					jsii.String("sourceReference"),
+//   				},
+//   			},
+//   		},
+//   		RevisionId: &[]*string{
+//   			jsii.String("revisionId"),
+//   		},
+//   		Title: &[]*string{
+//   			jsii.String("title"),
+//   		},
+//   	},
+//   	PullRequestId: &[]*string{
+//   		jsii.String("pullRequestId"),
+//   	},
+//   	RepositoryId: &[]*string{
+//   		jsii.String("repositoryId"),
+//   	},
+//   	RepositoryMetadata: &RepositoryMetadata{
+//   		AccountId: &[]*string{
+//   			jsii.String("accountId"),
+//   		},
+//   		Arn: &[]*string{
+//   			jsii.String("arn"),
+//   		},
+//   		CloneUrlHttp: &[]*string{
+//   			jsii.String("cloneUrlHttp"),
+//   		},
+//   		CloneUrlSsh: &[]*string{
+//   			jsii.String("cloneUrlSsh"),
+//   		},
+//   		CreationDate: &[]*string{
+//   			jsii.String("creationDate"),
+//   		},
+//   		LastModifiedDate: &[]*string{
+//   			jsii.String("lastModifiedDate"),
+//   		},
+//   		RepositoryDescription: &[]*string{
+//   			jsii.String("repositoryDescription"),
+//   		},
+//   		RepositoryId: &[]*string{
+//   			jsii.String("repositoryId"),
+//   		},
+//   		RepositoryName: &[]*string{
+//   			jsii.String("repositoryName"),
+//   		},
+//   	},
+//   	RepositoryName: &[]*string{
+//   		jsii.String("repositoryName"),
+//   	},
+//   	TreeId: &[]*string{
+//   		jsii.String("treeId"),
+//   	},
+//   	UploadId: &[]*string{
+//   		jsii.String("uploadId"),
+//   	},
+//   }
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_ResponseElements struct {

@@ -6,13 +6,22 @@ package previewawswellarchitectedevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as wellarchitected_events } from '@aws-cdk/mixins-preview/aws-wellarchitected';
-//   const requestParameters: wellarchitected_events.AWSAPICallViaCloudTrail.RequestParameters = {
-//     clientRequestToken: ['clientRequestToken'],
-//     isMajorVersion: ['isMajorVersion'],
-//     lensAlias: ['lensAlias'],
-//     lensVersion: ['lensVersion'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   requestParameters := &RequestParameters{
+//   	ClientRequestToken: &[]*string{
+//   		jsii.String("clientRequestToken"),
+//   	},
+//   	IsMajorVersion: &[]*string{
+//   		jsii.String("isMajorVersion"),
+//   	},
+//   	LensAlias: &[]*string{
+//   		jsii.String("lensAlias"),
+//   	},
+//   	LensVersion: &[]*string{
+//   		jsii.String("lensVersion"),
+//   	},
+//   }
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_RequestParameters struct {

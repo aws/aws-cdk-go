@@ -4,11 +4,12 @@ package awsresiliencehubv2
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_resiliencehubv2 as resiliencehubv2 } from '@aws-cdk/cfn-property-mixins';
-//   const disasterRecoverySourceProperty: resiliencehubv2.CfnServicePropsMixin.DisasterRecoverySourceProperty = {
-//     policyName: 'policyName',
-//     value: 'value',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   disasterRecoverySourceProperty := &DisasterRecoverySourceProperty{
+//   	PolicyName: jsii.String("policyName"),
+//   	Value: jsii.String("value"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-resiliencehubv2-service-disasterrecoverysource.html
 //

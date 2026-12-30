@@ -19,24 +19,31 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_rds as rds } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnDBProxyEndpointPropsMixin = new rds.CfnDBProxyEndpointPropsMixin({
-//     dbProxyEndpointName: 'dbProxyEndpointName',
-//     dbProxyName: 'dbProxyName',
-//     endpointNetworkType: 'endpointNetworkType',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//     targetRole: 'targetRole',
-//     vpcSecurityGroupIds: ['vpcSecurityGroupIds'],
-//     vpcSubnetIds: ['vpcSubnetIds'],
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnDBProxyEndpointPropsMixin := awscdkcfnpropertymixins.Aws_rds.NewCfnDBProxyEndpointPropsMixin(&CfnDBProxyEndpointMixinProps{
+//   	DbProxyEndpointName: jsii.String("dbProxyEndpointName"),
+//   	DbProxyName: jsii.String("dbProxyName"),
+//   	EndpointNetworkType: jsii.String("endpointNetworkType"),
+//   	Tags: &[]TagFormatProperty{
+//   		&TagFormatProperty{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	TargetRole: jsii.String("targetRole"),
+//   	VpcSecurityGroupIds: &[]interface{}{
+//   		jsii.String("vpcSecurityGroupIds"),
+//   	},
+//   	VpcSubnetIds: &[]interface{}{
+//   		jsii.String("vpcSubnetIds"),
+//   	},
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-rds-dbproxyendpoint.html
 //

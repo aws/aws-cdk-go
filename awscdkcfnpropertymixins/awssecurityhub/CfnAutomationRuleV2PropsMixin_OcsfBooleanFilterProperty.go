@@ -6,13 +6,14 @@ package awssecurityhub
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_securityhub as securityhub } from '@aws-cdk/cfn-property-mixins';
-//   const ocsfBooleanFilterProperty: securityhub.CfnAutomationRuleV2PropsMixin.OcsfBooleanFilterProperty = {
-//     fieldName: 'fieldName',
-//     filter: {
-//       value: false,
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   ocsfBooleanFilterProperty := &OcsfBooleanFilterProperty{
+//   	FieldName: jsii.String("fieldName"),
+//   	Filter: &BooleanFilterProperty{
+//   		Value: jsii.Boolean(false),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-securityhub-automationrulev2-ocsfbooleanfilter.html
 //

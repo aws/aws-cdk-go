@@ -6,13 +6,14 @@ package awsroute53profiles
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_route53profiles as route53profiles } from '@aws-cdk/cfn-property-mixins';
-//   const cfnProfileResourceAssociationMixinProps: route53profiles.CfnProfileResourceAssociationMixinProps = {
-//     name: 'name',
-//     profileId: 'profileId',
-//     resourceArn: 'resourceArn',
-//     resourceProperties: 'resourceProperties',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnProfileResourceAssociationMixinProps := &CfnProfileResourceAssociationMixinProps{
+//   	Name: jsii.String("name"),
+//   	ProfileId: jsii.String("profileId"),
+//   	ResourceArn: jsii.String("resourceArn"),
+//   	ResourceProperties: jsii.String("resourceProperties"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-route53profiles-profileresourceassociation.html
 //

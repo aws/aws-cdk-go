@@ -9,34 +9,81 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as codecommit_events } from '@aws-cdk/mixins-preview/aws-codecommit';
-//   const codeCommitPullRequestStateChangeProps: codecommit_events.CodeCommitPullRequestStateChange.CodeCommitPullRequestStateChangeProps = {
-//     approvalStatus: ['approvalStatus'],
-//     author: ['author'],
-//     callerUserArn: ['callerUserArn'],
-//     creationDate: ['creationDate'],
-//     description: ['description'],
-//     destinationCommit: ['destinationCommit'],
-//     destinationReference: ['destinationReference'],
-//     event: ['event'],
-//     eventMetadata: {
-//       region: ['region'],
-//       resources: ['resources'],
-//       version: ['version'],
-//     },
-//     isMerged: ['isMerged'],
-//     lastModifiedDate: ['lastModifiedDate'],
-//     mergeOption: ['mergeOption'],
-//     notificationBody: ['notificationBody'],
-//     overrideStatus: ['overrideStatus'],
-//     pullRequestId: ['pullRequestId'],
-//     pullRequestStatus: ['pullRequestStatus'],
-//     repositoryNames: ['repositoryNames'],
-//     revisionId: ['revisionId'],
-//     sourceCommit: ['sourceCommit'],
-//     sourceReference: ['sourceReference'],
-//     title: ['title'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   codeCommitPullRequestStateChangeProps := &CodeCommitPullRequestStateChangeProps{
+//   	ApprovalStatus: &[]*string{
+//   		jsii.String("approvalStatus"),
+//   	},
+//   	Author: &[]*string{
+//   		jsii.String("author"),
+//   	},
+//   	CallerUserArn: &[]*string{
+//   		jsii.String("callerUserArn"),
+//   	},
+//   	CreationDate: &[]*string{
+//   		jsii.String("creationDate"),
+//   	},
+//   	Description: &[]*string{
+//   		jsii.String("description"),
+//   	},
+//   	DestinationCommit: &[]*string{
+//   		jsii.String("destinationCommit"),
+//   	},
+//   	DestinationReference: &[]*string{
+//   		jsii.String("destinationReference"),
+//   	},
+//   	Event: &[]*string{
+//   		jsii.String("event"),
+//   	},
+//   	EventMetadata: &AWSEventMetadataProps{
+//   		Region: &[]*string{
+//   			jsii.String("region"),
+//   		},
+//   		Resources: &[]*string{
+//   			jsii.String("resources"),
+//   		},
+//   		Version: &[]*string{
+//   			jsii.String("version"),
+//   		},
+//   	},
+//   	IsMerged: &[]*string{
+//   		jsii.String("isMerged"),
+//   	},
+//   	LastModifiedDate: &[]*string{
+//   		jsii.String("lastModifiedDate"),
+//   	},
+//   	MergeOption: &[]*string{
+//   		jsii.String("mergeOption"),
+//   	},
+//   	NotificationBody: &[]*string{
+//   		jsii.String("notificationBody"),
+//   	},
+//   	OverrideStatus: &[]*string{
+//   		jsii.String("overrideStatus"),
+//   	},
+//   	PullRequestId: &[]*string{
+//   		jsii.String("pullRequestId"),
+//   	},
+//   	PullRequestStatus: &[]*string{
+//   		jsii.String("pullRequestStatus"),
+//   	},
+//   	RepositoryNames: &[]*string{
+//   		jsii.String("repositoryNames"),
+//   	},
+//   	RevisionId: &[]*string{
+//   		jsii.String("revisionId"),
+//   	},
+//   	SourceCommit: &[]*string{
+//   		jsii.String("sourceCommit"),
+//   	},
+//   	SourceReference: &[]*string{
+//   		jsii.String("sourceReference"),
+//   	},
+//   	Title: &[]*string{
+//   		jsii.String("title"),
+//   	},
+//   }
 //
 // Experimental.
 type CodeCommitPullRequestStateChange_CodeCommitPullRequestStateChangeProps struct {

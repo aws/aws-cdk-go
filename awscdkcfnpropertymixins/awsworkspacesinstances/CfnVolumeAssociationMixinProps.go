@@ -6,13 +6,14 @@ package awsworkspacesinstances
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_workspacesinstances as workspacesinstances } from '@aws-cdk/cfn-property-mixins';
-//   const cfnVolumeAssociationMixinProps: workspacesinstances.CfnVolumeAssociationMixinProps = {
-//     device: 'device',
-//     disassociateMode: 'disassociateMode',
-//     volumeId: 'volumeId',
-//     workspaceInstanceId: 'workspaceInstanceId',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnVolumeAssociationMixinProps := &CfnVolumeAssociationMixinProps{
+//   	Device: jsii.String("device"),
+//   	DisassociateMode: jsii.String("disassociateMode"),
+//   	VolumeId: jsii.String("volumeId"),
+//   	WorkspaceInstanceId: jsii.String("workspaceInstanceId"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-workspacesinstances-volumeassociation.html
 //

@@ -13,16 +13,17 @@ package awswaf
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_waf as waf } from '@aws-cdk/cfn-property-mixins';
-//   const sizeConstraintProperty: waf.CfnSizeConstraintSetPropsMixin.SizeConstraintProperty = {
-//     comparisonOperator: 'comparisonOperator',
-//     fieldToMatch: {
-//       data: 'data',
-//       type: 'type',
-//     },
-//     size: 123,
-//     textTransformation: 'textTransformation',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   sizeConstraintProperty := &SizeConstraintProperty{
+//   	ComparisonOperator: jsii.String("comparisonOperator"),
+//   	FieldToMatch: &FieldToMatchProperty{
+//   		Data: jsii.String("data"),
+//   		Type: jsii.String("type"),
+//   	},
+//   	Size: jsii.Number(123),
+//   	TextTransformation: jsii.String("textTransformation"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-waf-sizeconstraintset-sizeconstraint.html
 //

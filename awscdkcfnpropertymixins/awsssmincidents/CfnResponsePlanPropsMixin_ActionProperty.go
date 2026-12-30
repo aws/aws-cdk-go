@@ -6,25 +6,32 @@ package awsssmincidents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_ssmincidents as ssmincidents } from '@aws-cdk/cfn-property-mixins';
-//   const actionProperty: ssmincidents.CfnResponsePlanPropsMixin.ActionProperty = {
-//     ssmAutomation: {
-//       documentName: 'documentName',
-//       documentVersion: 'documentVersion',
-//       dynamicParameters: [{
-//         key: 'key',
-//         value: {
-//           variable: 'variable',
-//         },
-//       }],
-//       parameters: [{
-//         key: 'key',
-//         values: ['values'],
-//       }],
-//       roleArn: 'roleArn',
-//       targetAccount: 'targetAccount',
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   actionProperty := &ActionProperty{
+//   	SsmAutomation: &SsmAutomationProperty{
+//   		DocumentName: jsii.String("documentName"),
+//   		DocumentVersion: jsii.String("documentVersion"),
+//   		DynamicParameters: &[]interface{}{
+//   			&DynamicSsmParameterProperty{
+//   				Key: jsii.String("key"),
+//   				Value: &DynamicSsmParameterValueProperty{
+//   					Variable: jsii.String("variable"),
+//   				},
+//   			},
+//   		},
+//   		Parameters: &[]interface{}{
+//   			&SsmParameterProperty{
+//   				Key: jsii.String("key"),
+//   				Values: &[]*string{
+//   					jsii.String("values"),
+//   				},
+//   			},
+//   		},
+//   		RoleArn: jsii.String("roleArn"),
+//   		TargetAccount: jsii.String("targetAccount"),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ssmincidents-responseplan-action.html
 //

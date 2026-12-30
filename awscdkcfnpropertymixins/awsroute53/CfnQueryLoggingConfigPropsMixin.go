@@ -17,16 +17,17 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_route53 as route53 } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnQueryLoggingConfigPropsMixin = new route53.CfnQueryLoggingConfigPropsMixin({
-//     cloudWatchLogsLogGroupArn: 'cloudWatchLogsLogGroupArn',
-//     hostedZoneId: 'hostedZoneId',
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnQueryLoggingConfigPropsMixin := awscdkcfnpropertymixins.Aws_route53.NewCfnQueryLoggingConfigPropsMixin(&CfnQueryLoggingConfigMixinProps{
+//   	CloudWatchLogsLogGroupArn: jsii.String("cloudWatchLogsLogGroupArn"),
+//   	HostedZoneId: jsii.String("hostedZoneId"),
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-route53-queryloggingconfig.html
 //

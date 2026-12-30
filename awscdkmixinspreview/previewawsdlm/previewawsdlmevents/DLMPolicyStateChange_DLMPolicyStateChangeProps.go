@@ -9,17 +9,30 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as dlm_events } from '@aws-cdk/mixins-preview/aws-dlm';
-//   const dLMPolicyStateChangeProps: dlm_events.DLMPolicyStateChange.DLMPolicyStateChangeProps = {
-//     cause: ['cause'],
-//     eventMetadata: {
-//       region: ['region'],
-//       resources: ['resources'],
-//       version: ['version'],
-//     },
-//     policyId: ['policyId'],
-//     state: ['state'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   dLMPolicyStateChangeProps := &DLMPolicyStateChangeProps{
+//   	Cause: &[]*string{
+//   		jsii.String("cause"),
+//   	},
+//   	EventMetadata: &AWSEventMetadataProps{
+//   		Region: &[]*string{
+//   			jsii.String("region"),
+//   		},
+//   		Resources: &[]*string{
+//   			jsii.String("resources"),
+//   		},
+//   		Version: &[]*string{
+//   			jsii.String("version"),
+//   		},
+//   	},
+//   	PolicyId: &[]*string{
+//   		jsii.String("policyId"),
+//   	},
+//   	State: &[]*string{
+//   		jsii.String("state"),
+//   	},
+//   }
 //
 // Experimental.
 type DLMPolicyStateChange_DLMPolicyStateChangeProps struct {

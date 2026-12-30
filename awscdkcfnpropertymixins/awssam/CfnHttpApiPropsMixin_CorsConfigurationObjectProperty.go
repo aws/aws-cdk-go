@@ -4,15 +4,24 @@ package awssam
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sam as sam } from '@aws-cdk/cfn-property-mixins';
-//   const corsConfigurationObjectProperty: sam.CfnHttpApiPropsMixin.CorsConfigurationObjectProperty = {
-//     allowCredentials: false,
-//     allowHeaders: ['allowHeaders'],
-//     allowMethods: ['allowMethods'],
-//     allowOrigins: ['allowOrigins'],
-//     exposeHeaders: ['exposeHeaders'],
-//     maxAge: 123,
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   corsConfigurationObjectProperty := &CorsConfigurationObjectProperty{
+//   	AllowCredentials: jsii.Boolean(false),
+//   	AllowHeaders: &[]*string{
+//   		jsii.String("allowHeaders"),
+//   	},
+//   	AllowMethods: &[]*string{
+//   		jsii.String("allowMethods"),
+//   	},
+//   	AllowOrigins: &[]*string{
+//   		jsii.String("allowOrigins"),
+//   	},
+//   	ExposeHeaders: &[]*string{
+//   		jsii.String("exposeHeaders"),
+//   	},
+//   	MaxAge: jsii.Number(123),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-serverless-httpapi-corsconfigurationobject.html
 //

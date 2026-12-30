@@ -4,13 +4,14 @@ package awstranscribe
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_transcribe as transcribe } from '@aws-cdk/cfn-property-mixins';
-//   const relativeTimeRangeProperty: transcribe.CfnCallAnalyticsCategoryPropsMixin.RelativeTimeRangeProperty = {
-//     endPercentage: 123,
-//     first: 123,
-//     last: 123,
-//     startPercentage: 123,
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   relativeTimeRangeProperty := &RelativeTimeRangeProperty{
+//   	EndPercentage: jsii.Number(123),
+//   	First: jsii.Number(123),
+//   	Last: jsii.Number(123),
+//   	StartPercentage: jsii.Number(123),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-transcribe-callanalyticscategory-relativetimerange.html
 //

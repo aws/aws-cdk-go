@@ -6,17 +6,30 @@ package previewawsorganizationsevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as organizations_events } from '@aws-cdk/mixins-preview/aws-organizations';
-//   const serviceEventDetails: organizations_events.AWSServiceEventViaCloudTrail.ServiceEventDetails = {
-//     createAccountStatus: {
-//       accountId: ['accountId'],
-//       accountName: ['accountName'],
-//       completedTimestamp: ['completedTimestamp'],
-//       id: ['id'],
-//       requestedTimestamp: ['requestedTimestamp'],
-//       state: ['state'],
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   serviceEventDetails := &ServiceEventDetails{
+//   	CreateAccountStatus: &CreateAccountStatus{
+//   		AccountId: &[]*string{
+//   			jsii.String("accountId"),
+//   		},
+//   		AccountName: &[]*string{
+//   			jsii.String("accountName"),
+//   		},
+//   		CompletedTimestamp: &[]*string{
+//   			jsii.String("completedTimestamp"),
+//   		},
+//   		Id: &[]*string{
+//   			jsii.String("id"),
+//   		},
+//   		RequestedTimestamp: &[]*string{
+//   			jsii.String("requestedTimestamp"),
+//   		},
+//   		State: &[]*string{
+//   			jsii.String("state"),
+//   		},
+//   	},
+//   }
 //
 // Experimental.
 type AWSServiceEventViaCloudTrail_ServiceEventDetails struct {

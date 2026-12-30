@@ -23,18 +23,19 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_redshift as redshift } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnClusterSecurityGroupIngressPropsMixin = new redshift.CfnClusterSecurityGroupIngressPropsMixin({
-//     cidrip: 'cidrip',
-//     clusterSecurityGroupName: 'clusterSecurityGroupName',
-//     ec2SecurityGroupName: 'ec2SecurityGroupName',
-//     ec2SecurityGroupOwnerId: 'ec2SecurityGroupOwnerId',
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnClusterSecurityGroupIngressPropsMixin := awscdkcfnpropertymixins.Aws_redshift.NewCfnClusterSecurityGroupIngressPropsMixin(&CfnClusterSecurityGroupIngressMixinProps{
+//   	Cidrip: jsii.String("cidrip"),
+//   	ClusterSecurityGroupName: jsii.String("clusterSecurityGroupName"),
+//   	Ec2SecurityGroupName: jsii.String("ec2SecurityGroupName"),
+//   	Ec2SecurityGroupOwnerId: jsii.String("ec2SecurityGroupOwnerId"),
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-redshift-clustersecuritygroupingress.html
 //

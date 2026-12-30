@@ -12,8 +12,9 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as mediapackage_events } from '@aws-cdk/mixins-preview/aws-mediapackage';
-//   const mediaPackageKeyProviderNotification = new mediapackage_events.MediaPackageKeyProviderNotification();
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   mediaPackageKeyProviderNotification := awscdkmixinspreview.Events.NewMediaPackageKeyProviderNotification()
 //
 // Experimental.
 type MediaPackageKeyProviderNotification interface {

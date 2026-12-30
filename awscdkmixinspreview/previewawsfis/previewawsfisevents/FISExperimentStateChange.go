@@ -12,8 +12,9 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as fis_events } from '@aws-cdk/mixins-preview/aws-fis';
-//   const fISExperimentStateChange = new fis_events.FISExperimentStateChange();
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   fISExperimentStateChange := awscdkmixinspreview.Events.NewFISExperimentStateChange()
 //
 // Experimental.
 type FISExperimentStateChange interface {

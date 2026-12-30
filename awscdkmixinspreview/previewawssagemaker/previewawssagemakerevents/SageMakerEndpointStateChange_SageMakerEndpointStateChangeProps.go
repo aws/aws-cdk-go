@@ -9,24 +9,49 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as sagemaker_events } from '@aws-cdk/mixins-preview/aws-sagemaker';
-//   const sageMakerEndpointStateChangeProps: sagemaker_events.SageMakerEndpointStateChange.SageMakerEndpointStateChangeProps = {
-//     creationTime: ['creationTime'],
-//     endpointArn: ['endpointArn'],
-//     endpointConfigName: ['endpointConfigName'],
-//     endpointName: ['endpointName'],
-//     endpointStatus: ['endpointStatus'],
-//     eventMetadata: {
-//       region: ['region'],
-//       resources: ['resources'],
-//       version: ['version'],
-//     },
-//     lastModifiedTime: ['lastModifiedTime'],
-//     tags: [{
-//       key: ['key'],
-//       value: ['value'],
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   sageMakerEndpointStateChangeProps := &SageMakerEndpointStateChangeProps{
+//   	CreationTime: &[]*string{
+//   		jsii.String("creationTime"),
+//   	},
+//   	EndpointArn: &[]*string{
+//   		jsii.String("endpointArn"),
+//   	},
+//   	EndpointConfigName: &[]*string{
+//   		jsii.String("endpointConfigName"),
+//   	},
+//   	EndpointName: &[]*string{
+//   		jsii.String("endpointName"),
+//   	},
+//   	EndpointStatus: &[]*string{
+//   		jsii.String("endpointStatus"),
+//   	},
+//   	EventMetadata: &AWSEventMetadataProps{
+//   		Region: &[]*string{
+//   			jsii.String("region"),
+//   		},
+//   		Resources: &[]*string{
+//   			jsii.String("resources"),
+//   		},
+//   		Version: &[]*string{
+//   			jsii.String("version"),
+//   		},
+//   	},
+//   	LastModifiedTime: &[]*string{
+//   		jsii.String("lastModifiedTime"),
+//   	},
+//   	Tags: &[]Tags{
+//   		&Tags{
+//   			Key: &[]*string{
+//   				jsii.String("key"),
+//   			},
+//   			Value: &[]*string{
+//   				jsii.String("value"),
+//   			},
+//   		},
+//   	},
+//   }
 //
 // Experimental.
 type SageMakerEndpointStateChange_SageMakerEndpointStateChangeProps struct {

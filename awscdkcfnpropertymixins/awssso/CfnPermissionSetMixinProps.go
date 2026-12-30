@@ -9,33 +9,40 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sso as sso } from '@aws-cdk/cfn-property-mixins';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
-//   declare const inlinePolicy: any;
-//   const cfnPermissionSetMixinProps: sso.CfnPermissionSetMixinProps = {
-//     customerManagedPolicyReferences: [{
-//       name: 'name',
-//       path: 'path',
-//     }],
-//     description: 'description',
-//     inlinePolicy: inlinePolicy,
-//     instanceArn: 'instanceArn',
-//     managedPolicies: ['managedPolicies'],
-//     name: 'name',
-//     permissionsBoundary: {
-//       customerManagedPolicyReference: {
-//         name: 'name',
-//         path: 'path',
-//       },
-//       managedPolicyArn: 'managedPolicyArn',
-//     },
-//     relayStateType: 'relayStateType',
-//     sessionDuration: 'sessionDuration',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   };
+//   var inlinePolicy interface{}
+//
+//   cfnPermissionSetMixinProps := &CfnPermissionSetMixinProps{
+//   	CustomerManagedPolicyReferences: &[]interface{}{
+//   		&CustomerManagedPolicyReferenceProperty{
+//   			Name: jsii.String("name"),
+//   			Path: jsii.String("path"),
+//   		},
+//   	},
+//   	Description: jsii.String("description"),
+//   	InlinePolicy: inlinePolicy,
+//   	InstanceArn: jsii.String("instanceArn"),
+//   	ManagedPolicies: &[]*string{
+//   		jsii.String("managedPolicies"),
+//   	},
+//   	Name: jsii.String("name"),
+//   	PermissionsBoundary: &PermissionsBoundaryProperty{
+//   		CustomerManagedPolicyReference: &CustomerManagedPolicyReferenceProperty{
+//   			Name: jsii.String("name"),
+//   			Path: jsii.String("path"),
+//   		},
+//   		ManagedPolicyArn: jsii.String("managedPolicyArn"),
+//   	},
+//   	RelayStateType: jsii.String("relayStateType"),
+//   	SessionDuration: jsii.String("sessionDuration"),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-sso-permissionset.html
 //

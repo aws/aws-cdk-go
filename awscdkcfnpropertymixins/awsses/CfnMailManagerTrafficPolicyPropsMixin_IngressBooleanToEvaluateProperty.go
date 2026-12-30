@@ -6,17 +6,20 @@ package awsses
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_ses as ses } from '@aws-cdk/cfn-property-mixins';
-//   const ingressBooleanToEvaluateProperty: ses.CfnMailManagerTrafficPolicyPropsMixin.IngressBooleanToEvaluateProperty = {
-//     analysis: {
-//       analyzer: 'analyzer',
-//       resultField: 'resultField',
-//     },
-//     isInAddressList: {
-//       addressLists: ['addressLists'],
-//       attribute: 'attribute',
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   ingressBooleanToEvaluateProperty := &IngressBooleanToEvaluateProperty{
+//   	Analysis: &IngressAnalysisProperty{
+//   		Analyzer: jsii.String("analyzer"),
+//   		ResultField: jsii.String("resultField"),
+//   	},
+//   	IsInAddressList: &IngressIsInAddressListProperty{
+//   		AddressLists: &[]*string{
+//   			jsii.String("addressLists"),
+//   		},
+//   		Attribute: jsii.String("attribute"),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ses-mailmanagertrafficpolicy-ingressbooleantoevaluate.html
 //

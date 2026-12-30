@@ -6,28 +6,53 @@ package previewawsguarddutyevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as guardduty_events } from '@aws-cdk/mixins-preview/aws-guardduty';
-//   const kubernetesDetails: guardduty_events.GuardDutyFinding.KubernetesDetails = {
-//     kubernetesUserDetails: {
-//       groups: ['groups'],
-//       uid: ['uid'],
-//       username: ['username'],
-//     },
-//     kubernetesWorkloadDetails: {
-//       containers: [{
-//         image: ['image'],
-//         imagePrefix: ['imagePrefix'],
-//         name: ['name'],
-//         securityContext: {
-//           privileged: ['privileged'],
-//         },
-//       }],
-//       name: ['name'],
-//       namespace: ['namespace'],
-//       type: ['type'],
-//       uid: ['uid'],
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   kubernetesDetails := &KubernetesDetails{
+//   	KubernetesUserDetails: &KubernetesUserDetails{
+//   		Groups: &[]*string{
+//   			jsii.String("groups"),
+//   		},
+//   		Uid: &[]*string{
+//   			jsii.String("uid"),
+//   		},
+//   		Username: &[]*string{
+//   			jsii.String("username"),
+//   		},
+//   	},
+//   	KubernetesWorkloadDetails: &KubernetesWorkloadDetails{
+//   		Containers: &[]KubernetesWorkloadDetailsItem{
+//   			&KubernetesWorkloadDetailsItem{
+//   				Image: &[]*string{
+//   					jsii.String("image"),
+//   				},
+//   				ImagePrefix: &[]*string{
+//   					jsii.String("imagePrefix"),
+//   				},
+//   				Name: &[]*string{
+//   					jsii.String("name"),
+//   				},
+//   				SecurityContext: &SecurityContext{
+//   					Privileged: &[]*string{
+//   						jsii.String("privileged"),
+//   					},
+//   				},
+//   			},
+//   		},
+//   		Name: &[]*string{
+//   			jsii.String("name"),
+//   		},
+//   		Namespace: &[]*string{
+//   			jsii.String("namespace"),
+//   		},
+//   		Type: &[]*string{
+//   			jsii.String("type"),
+//   		},
+//   		Uid: &[]*string{
+//   			jsii.String("uid"),
+//   		},
+//   	},
+//   }
 //
 // Experimental.
 type GuardDutyFinding_KubernetesDetails struct {

@@ -9,16 +9,17 @@ package awss3
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_s3 as s3 } from '@aws-cdk/cfn-property-mixins';
-//   const defaultRetentionProperty: s3.CfnBucketPropsMixin.DefaultRetentionProperty = {
-//     days: 123,
-//     defaultEventHold: {
-//       days: 123,
-//       years: 123,
-//     },
-//     mode: 'mode',
-//     years: 123,
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   defaultRetentionProperty := &DefaultRetentionProperty{
+//   	Days: jsii.Number(123),
+//   	DefaultEventHold: &DefaultEventHoldProperty{
+//   		Days: jsii.Number(123),
+//   		Years: jsii.Number(123),
+//   	},
+//   	Mode: jsii.String("mode"),
+//   	Years: jsii.Number(123),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-s3-bucket-defaultretention.html
 //

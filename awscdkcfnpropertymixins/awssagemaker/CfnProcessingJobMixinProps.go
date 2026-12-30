@@ -9,101 +9,116 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
-//   const cfnProcessingJobMixinProps: sagemaker.CfnProcessingJobMixinProps = {
-//     appSpecification: {
-//       containerArguments: ['containerArguments'],
-//       containerEntrypoint: ['containerEntrypoint'],
-//       imageUri: 'imageUri',
-//     },
-//     environment: {
-//       environmentKey: 'environment',
-//     },
-//     experimentConfig: {
-//       experimentName: 'experimentName',
-//       runName: 'runName',
-//       trialComponentDisplayName: 'trialComponentDisplayName',
-//       trialName: 'trialName',
-//     },
-//     networkConfig: {
-//       enableInterContainerTrafficEncryption: false,
-//       enableNetworkIsolation: false,
-//       vpcConfig: {
-//         securityGroupIds: ['securityGroupIds'],
-//         subnets: ['subnets'],
-//       },
-//     },
-//     processingInputs: [{
-//       appManaged: false,
-//       datasetDefinition: {
-//         athenaDatasetDefinition: {
-//           catalog: 'catalog',
-//           database: 'database',
-//           kmsKeyId: 'kmsKeyId',
-//           outputCompression: 'outputCompression',
-//           outputFormat: 'outputFormat',
-//           outputS3Uri: 'outputS3Uri',
-//           queryString: 'queryString',
-//           workGroup: 'workGroup',
-//         },
-//         dataDistributionType: 'dataDistributionType',
-//         inputMode: 'inputMode',
-//         localPath: 'localPath',
-//         redshiftDatasetDefinition: {
-//           clusterId: 'clusterId',
-//           clusterRoleArn: 'clusterRoleArn',
-//           database: 'database',
-//           dbUser: 'dbUser',
-//           kmsKeyId: 'kmsKeyId',
-//           outputCompression: 'outputCompression',
-//           outputFormat: 'outputFormat',
-//           outputS3Uri: 'outputS3Uri',
-//           queryString: 'queryString',
-//         },
-//       },
-//       inputName: 'inputName',
-//       s3Input: {
-//         localPath: 'localPath',
-//         s3CompressionType: 's3CompressionType',
-//         s3DataDistributionType: 's3DataDistributionType',
-//         s3DataType: 's3DataType',
-//         s3InputMode: 's3InputMode',
-//         s3Uri: 's3Uri',
-//       },
-//     }],
-//     processingJobName: 'processingJobName',
-//     processingOutputConfig: {
-//       kmsKeyId: 'kmsKeyId',
-//       outputs: [{
-//         appManaged: false,
-//         featureStoreOutput: {
-//           featureGroupName: 'featureGroupName',
-//         },
-//         outputName: 'outputName',
-//         s3Output: {
-//           localPath: 'localPath',
-//           s3UploadMode: 's3UploadMode',
-//           s3Uri: 's3Uri',
-//         },
-//       }],
-//     },
-//     processingResources: {
-//       clusterConfig: {
-//         instanceCount: 123,
-//         instanceType: 'instanceType',
-//         volumeKmsKeyId: 'volumeKmsKeyId',
-//         volumeSizeInGb: 123,
-//       },
-//     },
-//     roleArn: 'roleArn',
-//     stoppingCondition: {
-//       maxRuntimeInSeconds: 123,
-//     },
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnProcessingJobMixinProps := &CfnProcessingJobMixinProps{
+//   	AppSpecification: &AppSpecificationProperty{
+//   		ContainerArguments: &[]*string{
+//   			jsii.String("containerArguments"),
+//   		},
+//   		ContainerEntrypoint: &[]*string{
+//   			jsii.String("containerEntrypoint"),
+//   		},
+//   		ImageUri: jsii.String("imageUri"),
+//   	},
+//   	Environment: map[string]*string{
+//   		"environmentKey": jsii.String("environment"),
+//   	},
+//   	ExperimentConfig: &ExperimentConfigProperty{
+//   		ExperimentName: jsii.String("experimentName"),
+//   		RunName: jsii.String("runName"),
+//   		TrialComponentDisplayName: jsii.String("trialComponentDisplayName"),
+//   		TrialName: jsii.String("trialName"),
+//   	},
+//   	NetworkConfig: &NetworkConfigProperty{
+//   		EnableInterContainerTrafficEncryption: jsii.Boolean(false),
+//   		EnableNetworkIsolation: jsii.Boolean(false),
+//   		VpcConfig: &VpcConfigProperty{
+//   			SecurityGroupIds: &[]*string{
+//   				jsii.String("securityGroupIds"),
+//   			},
+//   			Subnets: &[]*string{
+//   				jsii.String("subnets"),
+//   			},
+//   		},
+//   	},
+//   	ProcessingInputs: &[]interface{}{
+//   		&ProcessingInputsObjectProperty{
+//   			AppManaged: jsii.Boolean(false),
+//   			DatasetDefinition: &DatasetDefinitionProperty{
+//   				AthenaDatasetDefinition: &AthenaDatasetDefinitionProperty{
+//   					Catalog: jsii.String("catalog"),
+//   					Database: jsii.String("database"),
+//   					KmsKeyId: jsii.String("kmsKeyId"),
+//   					OutputCompression: jsii.String("outputCompression"),
+//   					OutputFormat: jsii.String("outputFormat"),
+//   					OutputS3Uri: jsii.String("outputS3Uri"),
+//   					QueryString: jsii.String("queryString"),
+//   					WorkGroup: jsii.String("workGroup"),
+//   				},
+//   				DataDistributionType: jsii.String("dataDistributionType"),
+//   				InputMode: jsii.String("inputMode"),
+//   				LocalPath: jsii.String("localPath"),
+//   				RedshiftDatasetDefinition: &RedshiftDatasetDefinitionProperty{
+//   					ClusterId: jsii.String("clusterId"),
+//   					ClusterRoleArn: jsii.String("clusterRoleArn"),
+//   					Database: jsii.String("database"),
+//   					DbUser: jsii.String("dbUser"),
+//   					KmsKeyId: jsii.String("kmsKeyId"),
+//   					OutputCompression: jsii.String("outputCompression"),
+//   					OutputFormat: jsii.String("outputFormat"),
+//   					OutputS3Uri: jsii.String("outputS3Uri"),
+//   					QueryString: jsii.String("queryString"),
+//   				},
+//   			},
+//   			InputName: jsii.String("inputName"),
+//   			S3Input: &S3InputProperty{
+//   				LocalPath: jsii.String("localPath"),
+//   				S3CompressionType: jsii.String("s3CompressionType"),
+//   				S3DataDistributionType: jsii.String("s3DataDistributionType"),
+//   				S3DataType: jsii.String("s3DataType"),
+//   				S3InputMode: jsii.String("s3InputMode"),
+//   				S3Uri: jsii.String("s3Uri"),
+//   			},
+//   		},
+//   	},
+//   	ProcessingJobName: jsii.String("processingJobName"),
+//   	ProcessingOutputConfig: &ProcessingOutputConfigProperty{
+//   		KmsKeyId: jsii.String("kmsKeyId"),
+//   		Outputs: &[]interface{}{
+//   			&ProcessingOutputsObjectProperty{
+//   				AppManaged: jsii.Boolean(false),
+//   				FeatureStoreOutput: &FeatureStoreOutputProperty{
+//   					FeatureGroupName: jsii.String("featureGroupName"),
+//   				},
+//   				OutputName: jsii.String("outputName"),
+//   				S3Output: &S3OutputProperty{
+//   					LocalPath: jsii.String("localPath"),
+//   					S3UploadMode: jsii.String("s3UploadMode"),
+//   					S3Uri: jsii.String("s3Uri"),
+//   				},
+//   			},
+//   		},
+//   	},
+//   	ProcessingResources: &ProcessingResourcesProperty{
+//   		ClusterConfig: &ClusterConfigProperty{
+//   			InstanceCount: jsii.Number(123),
+//   			InstanceType: jsii.String("instanceType"),
+//   			VolumeKmsKeyId: jsii.String("volumeKmsKeyId"),
+//   			VolumeSizeInGb: jsii.Number(123),
+//   		},
+//   	},
+//   	RoleArn: jsii.String("roleArn"),
+//   	StoppingCondition: &StoppingConditionProperty{
+//   		MaxRuntimeInSeconds: jsii.Number(123),
+//   	},
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-sagemaker-processingjob.html
 //

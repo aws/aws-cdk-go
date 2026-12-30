@@ -6,13 +6,14 @@ package awsredshiftserverless
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_redshiftserverless as redshiftserverless } from '@aws-cdk/cfn-property-mixins';
-//   const networkInterfaceProperty: redshiftserverless.CfnWorkgroupPropsMixin.NetworkInterfaceProperty = {
-//     availabilityZone: 'availabilityZone',
-//     networkInterfaceId: 'networkInterfaceId',
-//     privateIpAddress: 'privateIpAddress',
-//     subnetId: 'subnetId',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   networkInterfaceProperty := &NetworkInterfaceProperty{
+//   	AvailabilityZone: jsii.String("availabilityZone"),
+//   	NetworkInterfaceId: jsii.String("networkInterfaceId"),
+//   	PrivateIpAddress: jsii.String("privateIpAddress"),
+//   	SubnetId: jsii.String("subnetId"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-redshiftserverless-workgroup-networkinterface.html
 //

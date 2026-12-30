@@ -9,19 +9,26 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_rds as rds } from '@aws-cdk/cfn-property-mixins';
-//   const cfnEventSubscriptionMixinProps: rds.CfnEventSubscriptionMixinProps = {
-//     enabled: false,
-//     eventCategories: ['eventCategories'],
-//     snsTopicArn: 'snsTopicArn',
-//     sourceIds: ['sourceIds'],
-//     sourceType: 'sourceType',
-//     subscriptionName: 'subscriptionName',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnEventSubscriptionMixinProps := &CfnEventSubscriptionMixinProps{
+//   	Enabled: jsii.Boolean(false),
+//   	EventCategories: &[]*string{
+//   		jsii.String("eventCategories"),
+//   	},
+//   	SnsTopicArn: jsii.String("snsTopicArn"),
+//   	SourceIds: &[]interface{}{
+//   		jsii.String("sourceIds"),
+//   	},
+//   	SourceType: jsii.String("sourceType"),
+//   	SubscriptionName: jsii.String("subscriptionName"),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-rds-eventsubscription.html
 //

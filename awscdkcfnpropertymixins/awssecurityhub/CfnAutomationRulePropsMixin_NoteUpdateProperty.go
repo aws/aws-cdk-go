@@ -6,11 +6,12 @@ package awssecurityhub
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_securityhub as securityhub } from '@aws-cdk/cfn-property-mixins';
-//   const noteUpdateProperty: securityhub.CfnAutomationRulePropsMixin.NoteUpdateProperty = {
-//     text: 'text',
-//     updatedBy: 'updatedBy',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   noteUpdateProperty := &NoteUpdateProperty{
+//   	Text: jsii.String("text"),
+//   	UpdatedBy: jsii.String("updatedBy"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-securityhub-automationrule-noteupdate.html
 //

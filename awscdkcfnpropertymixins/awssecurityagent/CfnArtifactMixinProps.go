@@ -6,13 +6,14 @@ package awssecurityagent
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_securityagent as securityagent } from '@aws-cdk/cfn-property-mixins';
-//   const cfnArtifactMixinProps: securityagent.CfnArtifactMixinProps = {
-//     agentSpaceId: 'agentSpaceId',
-//     artifactContent: 'artifactContent',
-//     artifactType: 'artifactType',
-//     fileName: 'fileName',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnArtifactMixinProps := &CfnArtifactMixinProps{
+//   	AgentSpaceId: jsii.String("agentSpaceId"),
+//   	ArtifactContent: jsii.String("artifactContent"),
+//   	ArtifactType: jsii.String("artifactType"),
+//   	FileName: jsii.String("fileName"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-securityagent-artifact.html
 //

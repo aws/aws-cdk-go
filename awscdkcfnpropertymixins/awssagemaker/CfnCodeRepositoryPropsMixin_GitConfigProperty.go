@@ -6,12 +6,13 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
-//   const gitConfigProperty: sagemaker.CfnCodeRepositoryPropsMixin.GitConfigProperty = {
-//     branch: 'branch',
-//     repositoryUrl: 'repositoryUrl',
-//     secretArn: 'secretArn',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   gitConfigProperty := &GitConfigProperty{
+//   	Branch: jsii.String("branch"),
+//   	RepositoryUrl: jsii.String("repositoryUrl"),
+//   	SecretArn: jsii.String("secretArn"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-coderepository-gitconfig.html
 //

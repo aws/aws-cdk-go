@@ -8,39 +8,40 @@ package awsmsk
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_msk as msk } from '@aws-cdk/cfn-property-mixins';
-//   const loggingInfoProperty: msk.CfnClusterPropsMixin.LoggingInfoProperty = {
-//     authorizerLogs: {
-//       cloudWatchLogs: {
-//         enabled: false,
-//         logGroup: 'logGroup',
-//       },
-//       firehose: {
-//         deliveryStream: 'deliveryStream',
-//         enabled: false,
-//       },
-//       s3: {
-//         bucket: 'bucket',
-//         enabled: false,
-//         prefix: 'prefix',
-//       },
-//     },
-//     brokerLogs: {
-//       cloudWatchLogs: {
-//         enabled: false,
-//         logGroup: 'logGroup',
-//       },
-//       firehose: {
-//         deliveryStream: 'deliveryStream',
-//         enabled: false,
-//       },
-//       s3: {
-//         bucket: 'bucket',
-//         enabled: false,
-//         prefix: 'prefix',
-//       },
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   loggingInfoProperty := &LoggingInfoProperty{
+//   	AuthorizerLogs: &AuthorizerLogsProperty{
+//   		CloudWatchLogs: &CloudWatchLogsProperty{
+//   			Enabled: jsii.Boolean(false),
+//   			LogGroup: jsii.String("logGroup"),
+//   		},
+//   		Firehose: &FirehoseProperty{
+//   			DeliveryStream: jsii.String("deliveryStream"),
+//   			Enabled: jsii.Boolean(false),
+//   		},
+//   		S3: &S3Property{
+//   			Bucket: jsii.String("bucket"),
+//   			Enabled: jsii.Boolean(false),
+//   			Prefix: jsii.String("prefix"),
+//   		},
+//   	},
+//   	BrokerLogs: &BrokerLogsProperty{
+//   		CloudWatchLogs: &CloudWatchLogsProperty{
+//   			Enabled: jsii.Boolean(false),
+//   			LogGroup: jsii.String("logGroup"),
+//   		},
+//   		Firehose: &FirehoseProperty{
+//   			DeliveryStream: jsii.String("deliveryStream"),
+//   			Enabled: jsii.Boolean(false),
+//   		},
+//   		S3: &S3Property{
+//   			Bucket: jsii.String("bucket"),
+//   			Enabled: jsii.Boolean(false),
+//   			Prefix: jsii.String("prefix"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-msk-cluster-logginginfo.html
 //

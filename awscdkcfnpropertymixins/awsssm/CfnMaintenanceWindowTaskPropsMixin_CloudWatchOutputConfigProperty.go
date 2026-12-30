@@ -6,11 +6,12 @@ package awsssm
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_ssm as ssm } from '@aws-cdk/cfn-property-mixins';
-//   const cloudWatchOutputConfigProperty: ssm.CfnMaintenanceWindowTaskPropsMixin.CloudWatchOutputConfigProperty = {
-//     cloudWatchLogGroupName: 'cloudWatchLogGroupName',
-//     cloudWatchOutputEnabled: false,
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cloudWatchOutputConfigProperty := &CloudWatchOutputConfigProperty{
+//   	CloudWatchLogGroupName: jsii.String("cloudWatchLogGroupName"),
+//   	CloudWatchOutputEnabled: jsii.Boolean(false),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ssm-maintenancewindowtask-cloudwatchoutputconfig.html
 //

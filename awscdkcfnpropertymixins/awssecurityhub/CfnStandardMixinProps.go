@@ -6,14 +6,17 @@ package awssecurityhub
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_securityhub as securityhub } from '@aws-cdk/cfn-property-mixins';
-//   const cfnStandardMixinProps: securityhub.CfnStandardMixinProps = {
-//     disabledStandardsControls: [{
-//       reason: 'reason',
-//       standardsControlArn: 'standardsControlArn',
-//     }],
-//     standardsArn: 'standardsArn',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnStandardMixinProps := &CfnStandardMixinProps{
+//   	DisabledStandardsControls: &[]interface{}{
+//   		&StandardsControlProperty{
+//   			Reason: jsii.String("reason"),
+//   			StandardsControlArn: jsii.String("standardsControlArn"),
+//   		},
+//   	},
+//   	StandardsArn: jsii.String("standardsArn"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-securityhub-standard.html
 //

@@ -10,18 +10,21 @@ package awsvpclattice
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_vpclattice as vpclattice } from '@aws-cdk/cfn-property-mixins';
-//   const resourceConfigurationDefinitionProperty: vpclattice.CfnResourceConfigurationPropsMixin.ResourceConfigurationDefinitionProperty = {
-//     arnResource: 'arnResource',
-//     cidrResource: {
-//       cidrRanges: ['cidrRanges'],
-//     },
-//     dnsResource: {
-//       domainName: 'domainName',
-//       ipAddressType: 'ipAddressType',
-//     },
-//     ipResource: 'ipResource',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   resourceConfigurationDefinitionProperty := &ResourceConfigurationDefinitionProperty{
+//   	ArnResource: jsii.String("arnResource"),
+//   	CidrResource: &CidrResourceProperty{
+//   		CidrRanges: &[]*string{
+//   			jsii.String("cidrRanges"),
+//   		},
+//   	},
+//   	DnsResource: &DnsResourceProperty{
+//   		DomainName: jsii.String("domainName"),
+//   		IpAddressType: jsii.String("ipAddressType"),
+//   	},
+//   	IpResource: jsii.String("ipResource"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-vpclattice-resourceconfiguration-resourceconfigurationdefinition.html
 //

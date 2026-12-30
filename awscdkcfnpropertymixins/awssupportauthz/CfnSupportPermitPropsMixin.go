@@ -17,40 +17,49 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_supportauthz as supportauthz } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const allActions: any;
-//   declare const allResourcesInRegion: any;
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnSupportPermitPropsMixin = new supportauthz.CfnSupportPermitPropsMixin({
-//     description: 'description',
-//     name: 'name',
-//     permit: {
-//       actions: {
-//         actions: ['actions'],
-//         allActions: allActions,
-//       },
-//       conditions: [{
-//         allowAfter: 'allowAfter',
-//         allowBefore: 'allowBefore',
-//       }],
-//       resources: {
-//         allResourcesInRegion: allResourcesInRegion,
-//         resources: ['resources'],
-//       },
-//     },
-//     signingKeyInfo: {
-//       kmsKey: 'kmsKey',
-//     },
-//     supportCaseDisplayId: 'supportCaseDisplayId',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var allActions interface{}
+//   var allResourcesInRegion interface{}
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnSupportPermitPropsMixin := awscdkcfnpropertymixins.Aws_supportauthz.NewCfnSupportPermitPropsMixin(&CfnSupportPermitMixinProps{
+//   	Description: jsii.String("description"),
+//   	Name: jsii.String("name"),
+//   	Permit: &PermitProperty{
+//   		Actions: &ActionSetProperty{
+//   			Actions: &[]*string{
+//   				jsii.String("actions"),
+//   			},
+//   			AllActions: allActions,
+//   		},
+//   		Conditions: &[]interface{}{
+//   			&ConditionProperty{
+//   				AllowAfter: jsii.String("allowAfter"),
+//   				AllowBefore: jsii.String("allowBefore"),
+//   			},
+//   		},
+//   		Resources: &ResourceSetProperty{
+//   			AllResourcesInRegion: allResourcesInRegion,
+//   			Resources: &[]*string{
+//   				jsii.String("resources"),
+//   			},
+//   		},
+//   	},
+//   	SigningKeyInfo: &SigningKeyInfoProperty{
+//   		KmsKey: jsii.String("kmsKey"),
+//   	},
+//   	SupportCaseDisplayId: jsii.String("supportCaseDisplayId"),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-supportauthz-supportpermit.html
 //

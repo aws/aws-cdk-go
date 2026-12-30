@@ -9,17 +9,30 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as glue_events } from '@aws-cdk/mixins-preview/aws-glue';
-//   const glueDataCatalogDatabaseStateChangeProps: glue_events.GlueDataCatalogDatabaseStateChange.GlueDataCatalogDatabaseStateChangeProps = {
-//     changedTables: ['changedTables'],
-//     databaseName: ['databaseName'],
-//     eventMetadata: {
-//       region: ['region'],
-//       resources: ['resources'],
-//       version: ['version'],
-//     },
-//     typeOfChange: ['typeOfChange'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   glueDataCatalogDatabaseStateChangeProps := &GlueDataCatalogDatabaseStateChangeProps{
+//   	ChangedTables: &[]*string{
+//   		jsii.String("changedTables"),
+//   	},
+//   	DatabaseName: &[]*string{
+//   		jsii.String("databaseName"),
+//   	},
+//   	EventMetadata: &AWSEventMetadataProps{
+//   		Region: &[]*string{
+//   			jsii.String("region"),
+//   		},
+//   		Resources: &[]*string{
+//   			jsii.String("resources"),
+//   		},
+//   		Version: &[]*string{
+//   			jsii.String("version"),
+//   		},
+//   	},
+//   	TypeOfChange: &[]*string{
+//   		jsii.String("typeOfChange"),
+//   	},
+//   }
 //
 // Experimental.
 type GlueDataCatalogDatabaseStateChange_GlueDataCatalogDatabaseStateChangeProps struct {

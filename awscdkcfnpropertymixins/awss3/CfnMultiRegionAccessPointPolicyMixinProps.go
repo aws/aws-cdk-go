@@ -6,13 +6,14 @@ package awss3
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_s3 as s3 } from '@aws-cdk/cfn-property-mixins';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
-//   declare const policy: any;
-//   const cfnMultiRegionAccessPointPolicyMixinProps: s3.CfnMultiRegionAccessPointPolicyMixinProps = {
-//     mrapName: 'mrapName',
-//     policy: policy,
-//   };
+//   var policy interface{}
+//
+//   cfnMultiRegionAccessPointPolicyMixinProps := &CfnMultiRegionAccessPointPolicyMixinProps{
+//   	MrapName: jsii.String("mrapName"),
+//   	Policy: policy,
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-s3-multiregionaccesspointpolicy.html
 //

@@ -6,23 +6,28 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
-//   const templateSourceEntityProperty: quicksight.CfnTemplatePropsMixin.TemplateSourceEntityProperty = {
-//     sourceAnalysis: {
-//       arn: 'arn',
-//       dataSetReferences: [{
-//         dataSetArn: 'dataSetArn',
-//         dataSetPlaceholder: 'dataSetPlaceholder',
-//       }],
-//       topicReferences: [{
-//         topicArn: 'topicArn',
-//         topicPlaceholder: 'topicPlaceholder',
-//       }],
-//     },
-//     sourceTemplate: {
-//       arn: 'arn',
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   templateSourceEntityProperty := &TemplateSourceEntityProperty{
+//   	SourceAnalysis: &TemplateSourceAnalysisProperty{
+//   		Arn: jsii.String("arn"),
+//   		DataSetReferences: &[]interface{}{
+//   			&DataSetReferenceProperty{
+//   				DataSetArn: jsii.String("dataSetArn"),
+//   				DataSetPlaceholder: jsii.String("dataSetPlaceholder"),
+//   			},
+//   		},
+//   		TopicReferences: &[]interface{}{
+//   			&TopicReferenceProperty{
+//   				TopicArn: jsii.String("topicArn"),
+//   				TopicPlaceholder: jsii.String("topicPlaceholder"),
+//   			},
+//   		},
+//   	},
+//   	SourceTemplate: &TemplateSourceTemplateProperty{
+//   		Arn: jsii.String("arn"),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-template-templatesourceentity.html
 //

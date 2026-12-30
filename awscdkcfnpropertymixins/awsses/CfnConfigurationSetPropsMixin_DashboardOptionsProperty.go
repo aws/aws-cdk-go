@@ -6,10 +6,11 @@ package awsses
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_ses as ses } from '@aws-cdk/cfn-property-mixins';
-//   const dashboardOptionsProperty: ses.CfnConfigurationSetPropsMixin.DashboardOptionsProperty = {
-//     engagementMetrics: 'engagementMetrics',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   dashboardOptionsProperty := &DashboardOptionsProperty{
+//   	EngagementMetrics: jsii.String("engagementMetrics"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ses-configurationset-dashboardoptions.html
 //

@@ -6,10 +6,11 @@ package awss3outposts
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_s3outposts as s3outposts } from '@aws-cdk/cfn-property-mixins';
-//   const vpcConfigurationProperty: s3outposts.CfnAccessPointPropsMixin.VpcConfigurationProperty = {
-//     vpcId: 'vpcId',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   vpcConfigurationProperty := &VpcConfigurationProperty{
+//   	VpcId: jsii.String("vpcId"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-s3outposts-accesspoint-vpcconfiguration.html
 //

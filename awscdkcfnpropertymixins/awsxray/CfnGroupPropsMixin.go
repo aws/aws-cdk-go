@@ -17,24 +17,27 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_xray as xray } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnGroupPropsMixin = new xray.CfnGroupPropsMixin({
-//     filterExpression: 'filterExpression',
-//     groupName: 'groupName',
-//     insightsConfiguration: {
-//       insightsEnabled: false,
-//       notificationsEnabled: false,
-//     },
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnGroupPropsMixin := awscdkcfnpropertymixins.Aws_xray.NewCfnGroupPropsMixin(&CfnGroupMixinProps{
+//   	FilterExpression: jsii.String("filterExpression"),
+//   	GroupName: jsii.String("groupName"),
+//   	InsightsConfiguration: &InsightsConfigurationProperty{
+//   		InsightsEnabled: jsii.Boolean(false),
+//   		NotificationsEnabled: jsii.Boolean(false),
+//   	},
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-xray-group.html
 //

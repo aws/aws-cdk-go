@@ -17,36 +17,43 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_securitylake as securitylake } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnSubscriberPropsMixin = new securitylake.CfnSubscriberPropsMixin({
-//     accessTypes: ['accessTypes'],
-//     dataLakeArn: 'dataLakeArn',
-//     sources: [{
-//       awsLogSource: {
-//         sourceName: 'sourceName',
-//         sourceVersion: 'sourceVersion',
-//       },
-//       customLogSource: {
-//         sourceName: 'sourceName',
-//         sourceVersion: 'sourceVersion',
-//       },
-//     }],
-//     subscriberDescription: 'subscriberDescription',
-//     subscriberIdentity: {
-//       externalId: 'externalId',
-//       principal: 'principal',
-//     },
-//     subscriberName: 'subscriberName',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnSubscriberPropsMixin := awscdkcfnpropertymixins.Aws_securitylake.NewCfnSubscriberPropsMixin(&CfnSubscriberMixinProps{
+//   	AccessTypes: &[]*string{
+//   		jsii.String("accessTypes"),
+//   	},
+//   	DataLakeArn: jsii.String("dataLakeArn"),
+//   	Sources: &[]interface{}{
+//   		&SourceProperty{
+//   			AwsLogSource: &AwsLogSourceProperty{
+//   				SourceName: jsii.String("sourceName"),
+//   				SourceVersion: jsii.String("sourceVersion"),
+//   			},
+//   			CustomLogSource: &CustomLogSourceProperty{
+//   				SourceName: jsii.String("sourceName"),
+//   				SourceVersion: jsii.String("sourceVersion"),
+//   			},
+//   		},
+//   	},
+//   	SubscriberDescription: jsii.String("subscriberDescription"),
+//   	SubscriberIdentity: &SubscriberIdentityProperty{
+//   		ExternalId: jsii.String("externalId"),
+//   		Principal: jsii.String("principal"),
+//   	},
+//   	SubscriberName: jsii.String("subscriberName"),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-securitylake-subscriber.html
 //

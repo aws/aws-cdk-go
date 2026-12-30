@@ -6,18 +6,33 @@ package previewawsiotanalyticsevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as iotanalytics_events } from '@aws-cdk/mixins-preview/aws-iotanalytics';
-//   const timeseries: iotanalytics_events.AWSAPICallViaCloudTrail.Timeseries = {
-//     dimensionAttributes: [{
-//       attribute: ['attribute'],
-//       name: ['name'],
-//     }],
-//     measureAttributes: [{
-//       attribute: ['attribute'],
-//       name: ['name'],
-//     }],
-//     timestampAttribute: ['timestampAttribute'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   timeseries := &Timeseries{
+//   	DimensionAttributes: &[]TimeseriesItem{
+//   		&TimeseriesItem{
+//   			Attribute: &[]*string{
+//   				jsii.String("attribute"),
+//   			},
+//   			Name: &[]*string{
+//   				jsii.String("name"),
+//   			},
+//   		},
+//   	},
+//   	MeasureAttributes: &[]TimeseriesItem{
+//   		&TimeseriesItem{
+//   			Attribute: &[]*string{
+//   				jsii.String("attribute"),
+//   			},
+//   			Name: &[]*string{
+//   				jsii.String("name"),
+//   			},
+//   		},
+//   	},
+//   	TimestampAttribute: &[]*string{
+//   		jsii.String("timestampAttribute"),
+//   	},
+//   }
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_Timeseries struct {

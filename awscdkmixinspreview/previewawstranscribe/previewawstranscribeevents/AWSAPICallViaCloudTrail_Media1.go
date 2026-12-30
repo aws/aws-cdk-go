@@ -6,10 +6,13 @@ package previewawstranscribeevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as transcribe_events } from '@aws-cdk/mixins-preview/aws-transcribe';
-//   const media1: transcribe_events.AWSAPICallViaCloudTrail.Media1 = {
-//     mediaFileUri: ['mediaFileUri'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   media1 := &Media1{
+//   	MediaFileUri: &[]*string{
+//   		jsii.String("mediaFileUri"),
+//   	},
+//   }
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_Media1 struct {

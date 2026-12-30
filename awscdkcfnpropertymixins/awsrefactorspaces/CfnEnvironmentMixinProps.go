@@ -9,16 +9,19 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_refactorspaces as refactorspaces } from '@aws-cdk/cfn-property-mixins';
-//   const cfnEnvironmentMixinProps: refactorspaces.CfnEnvironmentMixinProps = {
-//     description: 'description',
-//     name: 'name',
-//     networkFabricType: 'networkFabricType',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnEnvironmentMixinProps := &CfnEnvironmentMixinProps{
+//   	Description: jsii.String("description"),
+//   	Name: jsii.String("name"),
+//   	NetworkFabricType: jsii.String("networkFabricType"),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-refactorspaces-environment.html
 //

@@ -6,51 +6,60 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
-//   const freeFormLayoutConfigurationProperty: quicksight.CfnTemplatePropsMixin.FreeFormLayoutConfigurationProperty = {
-//     canvasSizeOptions: {
-//       screenCanvasSizeOptions: {
-//         optimizedViewPortWidth: 'optimizedViewPortWidth',
-//       },
-//     },
-//     elements: [{
-//       backgroundStyle: {
-//         color: 'color',
-//         visibility: 'visibility',
-//       },
-//       borderStyle: {
-//         color: 'color',
-//         visibility: 'visibility',
-//       },
-//       elementId: 'elementId',
-//       elementType: 'elementType',
-//       height: 'height',
-//       loadingAnimation: {
-//         visibility: 'visibility',
-//       },
-//       renderingRules: [{
-//         configurationOverrides: {
-//           visibility: 'visibility',
-//         },
-//         expression: 'expression',
-//       }],
-//       selectedBorderStyle: {
-//         color: 'color',
-//         visibility: 'visibility',
-//       },
-//       visibility: 'visibility',
-//       width: 'width',
-//       xAxisLocation: 'xAxisLocation',
-//       yAxisLocation: 'yAxisLocation',
-//     }],
-//     groups: [{
-//       id: 'id',
-//       members: [{
-//         id: 'id',
-//         type: 'type',
-//       }],
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   freeFormLayoutConfigurationProperty := &FreeFormLayoutConfigurationProperty{
+//   	CanvasSizeOptions: &FreeFormLayoutCanvasSizeOptionsProperty{
+//   		ScreenCanvasSizeOptions: &FreeFormLayoutScreenCanvasSizeOptionsProperty{
+//   			OptimizedViewPortWidth: jsii.String("optimizedViewPortWidth"),
+//   		},
+//   	},
+//   	Elements: &[]interface{}{
+//   		&FreeFormLayoutElementProperty{
+//   			BackgroundStyle: &FreeFormLayoutElementBackgroundStyleProperty{
+//   				Color: jsii.String("color"),
+//   				Visibility: jsii.String("visibility"),
+//   			},
+//   			BorderStyle: &FreeFormLayoutElementBorderStyleProperty{
+//   				Color: jsii.String("color"),
+//   				Visibility: jsii.String("visibility"),
+//   			},
+//   			ElementId: jsii.String("elementId"),
+//   			ElementType: jsii.String("elementType"),
+//   			Height: jsii.String("height"),
+//   			LoadingAnimation: &LoadingAnimationProperty{
+//   				Visibility: jsii.String("visibility"),
+//   			},
+//   			RenderingRules: &[]interface{}{
+//   				&SheetElementRenderingRuleProperty{
+//   					ConfigurationOverrides: &SheetElementConfigurationOverridesProperty{
+//   						Visibility: jsii.String("visibility"),
+//   					},
+//   					Expression: jsii.String("expression"),
+//   				},
+//   			},
+//   			SelectedBorderStyle: &FreeFormLayoutElementBorderStyleProperty{
+//   				Color: jsii.String("color"),
+//   				Visibility: jsii.String("visibility"),
+//   			},
+//   			Visibility: jsii.String("visibility"),
+//   			Width: jsii.String("width"),
+//   			XAxisLocation: jsii.String("xAxisLocation"),
+//   			YAxisLocation: jsii.String("yAxisLocation"),
+//   		},
+//   	},
+//   	Groups: &[]interface{}{
+//   		&SheetLayoutGroupProperty{
+//   			Id: jsii.String("id"),
+//   			Members: &[]interface{}{
+//   				&SheetLayoutGroupMemberProperty{
+//   					Id: jsii.String("id"),
+//   					Type: jsii.String("type"),
+//   				},
+//   			},
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-template-freeformlayoutconfiguration.html
 //

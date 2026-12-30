@@ -6,10 +6,13 @@ package previewawsvoiceidevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as voiceid_events } from '@aws-cdk/mixins-preview/aws-voiceid';
-//   const configurationAuthentication: voiceid_events.VoiceIdEvaluateSessionAction.ConfigurationAuthentication = {
-//     acceptanceThreshold: ['acceptanceThreshold'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   configurationAuthentication := &ConfigurationAuthentication{
+//   	AcceptanceThreshold: &[]*string{
+//   		jsii.String("acceptanceThreshold"),
+//   	},
+//   }
 //
 // Experimental.
 type VoiceIdEvaluateSessionAction_ConfigurationAuthentication struct {

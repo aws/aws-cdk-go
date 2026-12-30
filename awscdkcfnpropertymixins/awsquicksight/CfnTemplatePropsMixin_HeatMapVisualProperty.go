@@ -6,8 +6,7 @@ package awsquicksight
 // For more information, see [Using heat maps](https://docs.aws.amazon.com/quicksight/latest/user/heat-map.html) in the *Amazon Quick Suite User Guide* .
 //
 // Example:
-//   // The generated example for this type would exceed 500 lines,
-//   // and has been elided for readability.
+//
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-template-heatmapvisual.html
 //

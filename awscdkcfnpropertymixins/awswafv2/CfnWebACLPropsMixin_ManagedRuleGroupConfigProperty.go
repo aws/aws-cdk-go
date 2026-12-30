@@ -12,109 +12,148 @@ package awswafv2
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_wafv2 as wafv2 } from '@aws-cdk/cfn-property-mixins';
-//   const managedRuleGroupConfigProperty: wafv2.CfnWebACLPropsMixin.ManagedRuleGroupConfigProperty = {
-//     awsManagedRulesAcfpRuleSet: {
-//       creationPath: 'creationPath',
-//       enableRegexInPath: false,
-//       registrationPagePath: 'registrationPagePath',
-//       requestInspection: {
-//         addressFields: [{
-//           identifier: 'identifier',
-//         }],
-//         emailField: {
-//           identifier: 'identifier',
-//         },
-//         passwordField: {
-//           identifier: 'identifier',
-//         },
-//         payloadType: 'payloadType',
-//         phoneNumberFields: [{
-//           identifier: 'identifier',
-//         }],
-//         usernameField: {
-//           identifier: 'identifier',
-//         },
-//       },
-//       responseInspection: {
-//         bodyContains: {
-//           failureStrings: ['failureStrings'],
-//           successStrings: ['successStrings'],
-//         },
-//         header: {
-//           failureValues: ['failureValues'],
-//           name: 'name',
-//           successValues: ['successValues'],
-//         },
-//         json: {
-//           failureValues: ['failureValues'],
-//           identifier: 'identifier',
-//           successValues: ['successValues'],
-//         },
-//         statusCode: {
-//           failureCodes: [123],
-//           successCodes: [123],
-//         },
-//       },
-//     },
-//     awsManagedRulesAntiDDoSRuleSet: {
-//       clientSideActionConfig: {
-//         challenge: {
-//           exemptUriRegularExpressions: [{
-//             regexString: 'regexString',
-//           }],
-//           sensitivity: 'sensitivity',
-//           usageOfAction: 'usageOfAction',
-//         },
-//       },
-//       sensitivityToBlock: 'sensitivityToBlock',
-//     },
-//     awsManagedRulesAtpRuleSet: {
-//       enableRegexInPath: false,
-//       loginPath: 'loginPath',
-//       requestInspection: {
-//         passwordField: {
-//           identifier: 'identifier',
-//         },
-//         payloadType: 'payloadType',
-//         usernameField: {
-//           identifier: 'identifier',
-//         },
-//       },
-//       responseInspection: {
-//         bodyContains: {
-//           failureStrings: ['failureStrings'],
-//           successStrings: ['successStrings'],
-//         },
-//         header: {
-//           failureValues: ['failureValues'],
-//           name: 'name',
-//           successValues: ['successValues'],
-//         },
-//         json: {
-//           failureValues: ['failureValues'],
-//           identifier: 'identifier',
-//           successValues: ['successValues'],
-//         },
-//         statusCode: {
-//           failureCodes: [123],
-//           successCodes: [123],
-//         },
-//       },
-//     },
-//     awsManagedRulesBotControlRuleSet: {
-//       enableMachineLearning: false,
-//       inspectionLevel: 'inspectionLevel',
-//     },
-//     loginPath: 'loginPath',
-//     passwordField: {
-//       identifier: 'identifier',
-//     },
-//     payloadType: 'payloadType',
-//     usernameField: {
-//       identifier: 'identifier',
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   managedRuleGroupConfigProperty := &ManagedRuleGroupConfigProperty{
+//   	AwsManagedRulesAcfpRuleSet: &AWSManagedRulesACFPRuleSetProperty{
+//   		CreationPath: jsii.String("creationPath"),
+//   		EnableRegexInPath: jsii.Boolean(false),
+//   		RegistrationPagePath: jsii.String("registrationPagePath"),
+//   		RequestInspection: &RequestInspectionACFPProperty{
+//   			AddressFields: &[]interface{}{
+//   				&FieldIdentifierProperty{
+//   					Identifier: jsii.String("identifier"),
+//   				},
+//   			},
+//   			EmailField: &FieldIdentifierProperty{
+//   				Identifier: jsii.String("identifier"),
+//   			},
+//   			PasswordField: &FieldIdentifierProperty{
+//   				Identifier: jsii.String("identifier"),
+//   			},
+//   			PayloadType: jsii.String("payloadType"),
+//   			PhoneNumberFields: &[]interface{}{
+//   				&FieldIdentifierProperty{
+//   					Identifier: jsii.String("identifier"),
+//   				},
+//   			},
+//   			UsernameField: &FieldIdentifierProperty{
+//   				Identifier: jsii.String("identifier"),
+//   			},
+//   		},
+//   		ResponseInspection: &ResponseInspectionProperty{
+//   			BodyContains: &ResponseInspectionBodyContainsProperty{
+//   				FailureStrings: &[]*string{
+//   					jsii.String("failureStrings"),
+//   				},
+//   				SuccessStrings: &[]*string{
+//   					jsii.String("successStrings"),
+//   				},
+//   			},
+//   			Header: &ResponseInspectionHeaderProperty{
+//   				FailureValues: &[]*string{
+//   					jsii.String("failureValues"),
+//   				},
+//   				Name: jsii.String("name"),
+//   				SuccessValues: &[]*string{
+//   					jsii.String("successValues"),
+//   				},
+//   			},
+//   			Json: &ResponseInspectionJsonProperty{
+//   				FailureValues: &[]*string{
+//   					jsii.String("failureValues"),
+//   				},
+//   				Identifier: jsii.String("identifier"),
+//   				SuccessValues: &[]*string{
+//   					jsii.String("successValues"),
+//   				},
+//   			},
+//   			StatusCode: &ResponseInspectionStatusCodeProperty{
+//   				FailureCodes: &[]interface{}{
+//   					jsii.Number(123),
+//   				},
+//   				SuccessCodes: &[]interface{}{
+//   					jsii.Number(123),
+//   				},
+//   			},
+//   		},
+//   	},
+//   	AwsManagedRulesAntiDDoSRuleSet: &AWSManagedRulesAntiDDoSRuleSetProperty{
+//   		ClientSideActionConfig: &ClientSideActionConfigProperty{
+//   			Challenge: &ClientSideActionProperty{
+//   				ExemptUriRegularExpressions: &[]interface{}{
+//   					&RegexProperty{
+//   						RegexString: jsii.String("regexString"),
+//   					},
+//   				},
+//   				Sensitivity: jsii.String("sensitivity"),
+//   				UsageOfAction: jsii.String("usageOfAction"),
+//   			},
+//   		},
+//   		SensitivityToBlock: jsii.String("sensitivityToBlock"),
+//   	},
+//   	AwsManagedRulesAtpRuleSet: &AWSManagedRulesATPRuleSetProperty{
+//   		EnableRegexInPath: jsii.Boolean(false),
+//   		LoginPath: jsii.String("loginPath"),
+//   		RequestInspection: &RequestInspectionProperty{
+//   			PasswordField: &FieldIdentifierProperty{
+//   				Identifier: jsii.String("identifier"),
+//   			},
+//   			PayloadType: jsii.String("payloadType"),
+//   			UsernameField: &FieldIdentifierProperty{
+//   				Identifier: jsii.String("identifier"),
+//   			},
+//   		},
+//   		ResponseInspection: &ResponseInspectionProperty{
+//   			BodyContains: &ResponseInspectionBodyContainsProperty{
+//   				FailureStrings: &[]*string{
+//   					jsii.String("failureStrings"),
+//   				},
+//   				SuccessStrings: &[]*string{
+//   					jsii.String("successStrings"),
+//   				},
+//   			},
+//   			Header: &ResponseInspectionHeaderProperty{
+//   				FailureValues: &[]*string{
+//   					jsii.String("failureValues"),
+//   				},
+//   				Name: jsii.String("name"),
+//   				SuccessValues: &[]*string{
+//   					jsii.String("successValues"),
+//   				},
+//   			},
+//   			Json: &ResponseInspectionJsonProperty{
+//   				FailureValues: &[]*string{
+//   					jsii.String("failureValues"),
+//   				},
+//   				Identifier: jsii.String("identifier"),
+//   				SuccessValues: &[]*string{
+//   					jsii.String("successValues"),
+//   				},
+//   			},
+//   			StatusCode: &ResponseInspectionStatusCodeProperty{
+//   				FailureCodes: &[]interface{}{
+//   					jsii.Number(123),
+//   				},
+//   				SuccessCodes: &[]interface{}{
+//   					jsii.Number(123),
+//   				},
+//   			},
+//   		},
+//   	},
+//   	AwsManagedRulesBotControlRuleSet: &AWSManagedRulesBotControlRuleSetProperty{
+//   		EnableMachineLearning: jsii.Boolean(false),
+//   		InspectionLevel: jsii.String("inspectionLevel"),
+//   	},
+//   	LoginPath: jsii.String("loginPath"),
+//   	PasswordField: &FieldIdentifierProperty{
+//   		Identifier: jsii.String("identifier"),
+//   	},
+//   	PayloadType: jsii.String("payloadType"),
+//   	UsernameField: &FieldIdentifierProperty{
+//   		Identifier: jsii.String("identifier"),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-wafv2-webacl-managedrulegroupconfig.html
 //

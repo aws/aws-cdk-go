@@ -6,13 +6,14 @@ package awsresiliencehubv2
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_resiliencehubv2 as resiliencehubv2 } from '@aws-cdk/cfn-property-mixins';
-//   const cfnServiceFunctionMixinProps: resiliencehubv2.CfnServiceFunctionMixinProps = {
-//     criticality: 'criticality',
-//     description: 'description',
-//     name: 'name',
-//     serviceArn: 'serviceArn',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnServiceFunctionMixinProps := &CfnServiceFunctionMixinProps{
+//   	Criticality: jsii.String("criticality"),
+//   	Description: jsii.String("description"),
+//   	Name: jsii.String("name"),
+//   	ServiceArn: jsii.String("serviceArn"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-resiliencehubv2-servicefunction.html
 //

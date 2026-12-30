@@ -7,15 +7,18 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { mixins as s3_mixins } from '@aws-cdk/mixins-preview/aws-s3';
-//   import { aws_kms as interfaces_kms } from 'aws-cdk-lib/interfaces';
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//   import "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const keyRef: interfaces_kms.IKeyRef;
-//   const cfnBucketS3ServerAccessLogsS3Props: s3_mixins.CfnBucketS3ServerAccessLogsS3Props = {
-//     encryptionKey: keyRef,
-//     outputFormat: s3_mixins.CfnBucketS3ServerAccessLogsOutputFormat.S3.JSON,
-//     recordFields: [s3_mixins.CfnBucketS3ServerAccessLogsRecordFields.SCHEMA_VERSION_ID],
-//   };
+//   var keyRef IKeyRef
+//
+//   cfnBucketS3ServerAccessLogsS3Props := &CfnBucketS3ServerAccessLogsS3Props{
+//   	EncryptionKey: keyRef,
+//   	OutputFormat: awscdkmixinspreview.Mixins.CfnBucketS3ServerAccessLogsOutputFormat.S3_JSON,
+//   	RecordFields: &[]CfnBucketS3ServerAccessLogsRecordFields{
+//   		awscdkmixinspreview.*Mixins.CfnBucketS3ServerAccessLogsRecordFields_SCHEMA_VERSION_ID,
+//   	},
+//   }
 //
 // Experimental.
 type CfnBucketS3ServerAccessLogsS3Props struct {

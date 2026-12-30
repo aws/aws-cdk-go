@@ -6,25 +6,42 @@ package previewawsautoscalingevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as autoscaling_events } from '@aws-cdk/mixins-preview/aws-autoscaling';
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
-//   declare const overrides: any;
-//   const mixedInstancesPolicy: autoscaling_events.AWSAPICallViaCloudTrail.MixedInstancesPolicy = {
-//     instancesDistribution: {
-//       onDemandAllocationStrategy: ['onDemandAllocationStrategy'],
-//       onDemandBaseCapacity: ['onDemandBaseCapacity'],
-//       onDemandPercentageAboveBaseCapacity: ['onDemandPercentageAboveBaseCapacity'],
-//       spotAllocationStrategy: ['spotAllocationStrategy'],
-//       spotInstancePools: ['spotInstancePools'],
-//     },
-//     launchTemplate: {
-//       launchTemplateSpecification: {
-//         launchTemplateName: ['launchTemplateName'],
-//         version: ['version'],
-//       },
-//       overrides: [overrides],
-//     },
-//   };
+//   var overrides interface{}
+//
+//   mixedInstancesPolicy := &MixedInstancesPolicy{
+//   	InstancesDistribution: &InstancesDistribution{
+//   		OnDemandAllocationStrategy: &[]*string{
+//   			jsii.String("onDemandAllocationStrategy"),
+//   		},
+//   		OnDemandBaseCapacity: &[]*string{
+//   			jsii.String("onDemandBaseCapacity"),
+//   		},
+//   		OnDemandPercentageAboveBaseCapacity: &[]*string{
+//   			jsii.String("onDemandPercentageAboveBaseCapacity"),
+//   		},
+//   		SpotAllocationStrategy: &[]*string{
+//   			jsii.String("spotAllocationStrategy"),
+//   		},
+//   		SpotInstancePools: &[]*string{
+//   			jsii.String("spotInstancePools"),
+//   		},
+//   	},
+//   	LaunchTemplate: &LaunchTemplate1{
+//   		LaunchTemplateSpecification: &LaunchTemplateSpecification{
+//   			LaunchTemplateName: &[]*string{
+//   				jsii.String("launchTemplateName"),
+//   			},
+//   			Version: &[]*string{
+//   				jsii.String("version"),
+//   			},
+//   		},
+//   		Overrides: &[]interface{}{
+//   			overrides,
+//   		},
+//   	},
+//   }
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_MixedInstancesPolicy struct {

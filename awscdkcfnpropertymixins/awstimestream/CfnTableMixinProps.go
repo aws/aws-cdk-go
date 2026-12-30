@@ -9,27 +9,32 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_timestream as timestream } from '@aws-cdk/cfn-property-mixins';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
-//   declare const magneticStoreWriteProperties: any;
-//   declare const retentionProperties: any;
-//   const cfnTableMixinProps: timestream.CfnTableMixinProps = {
-//     databaseName: 'databaseName',
-//     magneticStoreWriteProperties: magneticStoreWriteProperties,
-//     retentionProperties: retentionProperties,
-//     schema: {
-//       compositePartitionKey: [{
-//         enforcementInRecord: 'enforcementInRecord',
-//         name: 'name',
-//         type: 'type',
-//       }],
-//     },
-//     tableName: 'tableName',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   };
+//   var magneticStoreWriteProperties interface{}
+//   var retentionProperties interface{}
+//
+//   cfnTableMixinProps := &CfnTableMixinProps{
+//   	DatabaseName: jsii.String("databaseName"),
+//   	MagneticStoreWriteProperties: magneticStoreWriteProperties,
+//   	RetentionProperties: retentionProperties,
+//   	Schema: &SchemaProperty{
+//   		CompositePartitionKey: &[]interface{}{
+//   			&PartitionKeyProperty{
+//   				EnforcementInRecord: jsii.String("enforcementInRecord"),
+//   				Name: jsii.String("name"),
+//   				Type: jsii.String("type"),
+//   			},
+//   		},
+//   	},
+//   	TableName: jsii.String("tableName"),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-timestream-table.html
 //

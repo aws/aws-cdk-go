@@ -13,11 +13,12 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as mediapackage_events } from '@aws-cdk/mixins-preview/aws-mediapackage';
-//   import { aws_mediapackage as interfaces_mediapackage } from 'aws-cdk-lib/interfaces';
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//   import "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const originEndpointRef: interfaces_mediapackage.IOriginEndpointRef;
-//   const originEndpointEvents = mediapackage_events.OriginEndpointEvents.fromOriginEndpoint(originEndpointRef);
+//   var originEndpointRef IOriginEndpointRef
+//
+//   originEndpointEvents := awscdkmixinspreview.Events.OriginEndpointEvents_FromOriginEndpoint(originEndpointRef)
 //
 // Experimental.
 type OriginEndpointEvents interface {

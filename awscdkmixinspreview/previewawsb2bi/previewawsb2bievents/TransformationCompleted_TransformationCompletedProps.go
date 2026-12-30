@@ -9,31 +9,64 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as b2bi_events } from '@aws-cdk/mixins-preview/aws-b2bi';
-//   const transformationCompletedProps: b2bi_events.TransformationCompleted.TransformationCompletedProps = {
-//     ackErrorCodeDetected: ['ackErrorCodeDetected'],
-//     ackGenerationStatus: ['ackGenerationStatus'],
-//     endTimestamp: ['endTimestamp'],
-//     eventMetadata: {
-//       region: ['region'],
-//       resources: ['resources'],
-//       version: ['version'],
-//     },
-//     inputFileS3Attributes: {
-//       bucket: ['bucket'],
-//       objectKey: ['objectKey'],
-//       objectSizeBytes: ['objectSizeBytes'],
-//     },
-//     outputFileS3Attributes: {
-//       bucket: ['bucket'],
-//       objectKey: ['objectKey'],
-//       objectSizeBytes: ['objectSizeBytes'],
-//     },
-//     startTimestamp: ['startTimestamp'],
-//     tradingPartnerId: ['tradingPartnerId'],
-//     x12TransactionSet: ['x12TransactionSet'],
-//     x12Version: ['x12Version'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   transformationCompletedProps := &TransformationCompletedProps{
+//   	AckErrorCodeDetected: &[]*string{
+//   		jsii.String("ackErrorCodeDetected"),
+//   	},
+//   	AckGenerationStatus: &[]*string{
+//   		jsii.String("ackGenerationStatus"),
+//   	},
+//   	EndTimestamp: &[]*string{
+//   		jsii.String("endTimestamp"),
+//   	},
+//   	EventMetadata: &AWSEventMetadataProps{
+//   		Region: &[]*string{
+//   			jsii.String("region"),
+//   		},
+//   		Resources: &[]*string{
+//   			jsii.String("resources"),
+//   		},
+//   		Version: &[]*string{
+//   			jsii.String("version"),
+//   		},
+//   	},
+//   	InputFileS3Attributes: &InputFileS3Attributes{
+//   		Bucket: &[]*string{
+//   			jsii.String("bucket"),
+//   		},
+//   		ObjectKey: &[]*string{
+//   			jsii.String("objectKey"),
+//   		},
+//   		ObjectSizeBytes: &[]*string{
+//   			jsii.String("objectSizeBytes"),
+//   		},
+//   	},
+//   	OutputFileS3Attributes: &OutputFileS3Attributes{
+//   		Bucket: &[]*string{
+//   			jsii.String("bucket"),
+//   		},
+//   		ObjectKey: &[]*string{
+//   			jsii.String("objectKey"),
+//   		},
+//   		ObjectSizeBytes: &[]*string{
+//   			jsii.String("objectSizeBytes"),
+//   		},
+//   	},
+//   	StartTimestamp: &[]*string{
+//   		jsii.String("startTimestamp"),
+//   	},
+//   	TradingPartnerId: &[]*string{
+//   		jsii.String("tradingPartnerId"),
+//   	},
+//   	X12TransactionSet: &[]*string{
+//   		jsii.String("x12TransactionSet"),
+//   	},
+//   	X12Version: &[]*string{
+//   		jsii.String("x12Version"),
+//   	},
+//   }
 //
 // Experimental.
 type TransformationCompleted_TransformationCompletedProps struct {

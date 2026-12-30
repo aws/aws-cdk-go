@@ -4,11 +4,16 @@ package awssam
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sam as sam } from '@aws-cdk/cfn-property-mixins';
-//   const vpcConfigProperty: sam.CfnFunctionPropsMixin.VpcConfigProperty = {
-//     securityGroupIds: ['securityGroupIds'],
-//     subnetIds: ['subnetIds'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   vpcConfigProperty := &VpcConfigProperty{
+//   	SecurityGroupIds: &[]*string{
+//   		jsii.String("securityGroupIds"),
+//   	},
+//   	SubnetIds: &[]*string{
+//   		jsii.String("subnetIds"),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-serverless-function-vpcconfig.html
 //

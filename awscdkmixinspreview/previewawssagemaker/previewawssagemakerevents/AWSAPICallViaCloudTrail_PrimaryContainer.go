@@ -6,12 +6,19 @@ package previewawssagemakerevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as sagemaker_events } from '@aws-cdk/mixins-preview/aws-sagemaker';
-//   const primaryContainer: sagemaker_events.AWSAPICallViaCloudTrail.PrimaryContainer = {
-//     containerHostname: ['containerHostname'],
-//     image: ['image'],
-//     modelDataUrl: ['modelDataUrl'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   primaryContainer := &PrimaryContainer{
+//   	ContainerHostname: &[]*string{
+//   		jsii.String("containerHostname"),
+//   	},
+//   	Image: &[]*string{
+//   		jsii.String("image"),
+//   	},
+//   	ModelDataUrl: &[]*string{
+//   		jsii.String("modelDataUrl"),
+//   	},
+//   }
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_PrimaryContainer struct {

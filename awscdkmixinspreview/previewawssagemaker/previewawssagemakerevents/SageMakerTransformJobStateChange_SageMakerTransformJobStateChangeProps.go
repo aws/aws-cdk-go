@@ -9,44 +9,89 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as sagemaker_events } from '@aws-cdk/mixins-preview/aws-sagemaker';
-//   const sageMakerTransformJobStateChangeProps: sagemaker_events.SageMakerTransformJobStateChange.SageMakerTransformJobStateChangeProps = {
-//     creationTime: ['creationTime'],
-//     eventMetadata: {
-//       region: ['region'],
-//       resources: ['resources'],
-//       version: ['version'],
-//     },
-//     modelName: ['modelName'],
-//     tags: [{
-//       key: ['key'],
-//       value: ['value'],
-//     }],
-//     transformEndTime: ['transformEndTime'],
-//     transformInput: {
-//       compressionType: ['compressionType'],
-//       contentType: ['contentType'],
-//       dataSource: {
-//         s3DataSource: {
-//           s3DataType: ['s3DataType'],
-//           s3Uri: ['s3Uri'],
-//         },
-//       },
-//       splitType: ['splitType'],
-//     },
-//     transformJobArn: ['transformJobArn'],
-//     transformJobName: ['transformJobName'],
-//     transformJobStatus: ['transformJobStatus'],
-//     transformOutput: {
-//       assembleWith: ['assembleWith'],
-//       s3OutputPath: ['s3OutputPath'],
-//     },
-//     transformResources: {
-//       instanceCount: ['instanceCount'],
-//       instanceType: ['instanceType'],
-//     },
-//     transformStartTime: ['transformStartTime'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   sageMakerTransformJobStateChangeProps := &SageMakerTransformJobStateChangeProps{
+//   	CreationTime: &[]*string{
+//   		jsii.String("creationTime"),
+//   	},
+//   	EventMetadata: &AWSEventMetadataProps{
+//   		Region: &[]*string{
+//   			jsii.String("region"),
+//   		},
+//   		Resources: &[]*string{
+//   			jsii.String("resources"),
+//   		},
+//   		Version: &[]*string{
+//   			jsii.String("version"),
+//   		},
+//   	},
+//   	ModelName: &[]*string{
+//   		jsii.String("modelName"),
+//   	},
+//   	Tags: &[]Tags{
+//   		&Tags{
+//   			Key: &[]*string{
+//   				jsii.String("key"),
+//   			},
+//   			Value: &[]*string{
+//   				jsii.String("value"),
+//   			},
+//   		},
+//   	},
+//   	TransformEndTime: &[]*string{
+//   		jsii.String("transformEndTime"),
+//   	},
+//   	TransformInput: &TransformInput{
+//   		CompressionType: &[]*string{
+//   			jsii.String("compressionType"),
+//   		},
+//   		ContentType: &[]*string{
+//   			jsii.String("contentType"),
+//   		},
+//   		DataSource: &DataSource{
+//   			S3DataSource: &S3DataSource{
+//   				S3DataType: &[]*string{
+//   					jsii.String("s3DataType"),
+//   				},
+//   				S3Uri: &[]*string{
+//   					jsii.String("s3Uri"),
+//   				},
+//   			},
+//   		},
+//   		SplitType: &[]*string{
+//   			jsii.String("splitType"),
+//   		},
+//   	},
+//   	TransformJobArn: &[]*string{
+//   		jsii.String("transformJobArn"),
+//   	},
+//   	TransformJobName: &[]*string{
+//   		jsii.String("transformJobName"),
+//   	},
+//   	TransformJobStatus: &[]*string{
+//   		jsii.String("transformJobStatus"),
+//   	},
+//   	TransformOutput: &TransformOutput{
+//   		AssembleWith: &[]*string{
+//   			jsii.String("assembleWith"),
+//   		},
+//   		S3OutputPath: &[]*string{
+//   			jsii.String("s3OutputPath"),
+//   		},
+//   	},
+//   	TransformResources: &TransformResources{
+//   		InstanceCount: &[]*string{
+//   			jsii.String("instanceCount"),
+//   		},
+//   		InstanceType: &[]*string{
+//   			jsii.String("instanceType"),
+//   		},
+//   	},
+//   	TransformStartTime: &[]*string{
+//   		jsii.String("transformStartTime"),
+//   	},
+//   }
 //
 // Experimental.
 type SageMakerTransformJobStateChange_SageMakerTransformJobStateChangeProps struct {

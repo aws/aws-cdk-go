@@ -9,15 +9,24 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as securityhub_events } from '@aws-cdk/mixins-preview/aws-securityhub';
-//   const securityHubFindingsCustomActionProps: securityhub_events.SecurityHubFindingsCustomAction.SecurityHubFindingsCustomActionProps = {
-//     eventMetadata: {
-//       region: ['region'],
-//       resources: ['resources'],
-//       version: ['version'],
-//     },
-//     findings: ['findings'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   securityHubFindingsCustomActionProps := &SecurityHubFindingsCustomActionProps{
+//   	EventMetadata: &AWSEventMetadataProps{
+//   		Region: &[]*string{
+//   			jsii.String("region"),
+//   		},
+//   		Resources: &[]*string{
+//   			jsii.String("resources"),
+//   		},
+//   		Version: &[]*string{
+//   			jsii.String("version"),
+//   		},
+//   	},
+//   	Findings: &[]*string{
+//   		jsii.String("findings"),
+//   	},
+//   }
 //
 // Experimental.
 type SecurityHubFindingsCustomAction_SecurityHubFindingsCustomActionProps struct {

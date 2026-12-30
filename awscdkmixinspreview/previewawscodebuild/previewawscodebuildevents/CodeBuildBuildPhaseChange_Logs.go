@@ -6,12 +6,19 @@ package previewawscodebuildevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as codebuild_events } from '@aws-cdk/mixins-preview/aws-codebuild';
-//   const logs: codebuild_events.CodeBuildBuildPhaseChange.Logs = {
-//     deepLink: ['deepLink'],
-//     groupName: ['groupName'],
-//     streamName: ['streamName'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   logs := &Logs{
+//   	DeepLink: &[]*string{
+//   		jsii.String("deepLink"),
+//   	},
+//   	GroupName: &[]*string{
+//   		jsii.String("groupName"),
+//   	},
+//   	StreamName: &[]*string{
+//   		jsii.String("streamName"),
+//   	},
+//   }
 //
 // Experimental.
 type CodeBuildBuildPhaseChange_Logs struct {

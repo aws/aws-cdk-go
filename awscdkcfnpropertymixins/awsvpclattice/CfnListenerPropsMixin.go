@@ -17,33 +17,38 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_vpclattice as vpclattice } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnListenerPropsMixin = new vpclattice.CfnListenerPropsMixin({
-//     defaultAction: {
-//       fixedResponse: {
-//         statusCode: 123,
-//       },
-//       forward: {
-//         targetGroups: [{
-//           targetGroupIdentifier: 'targetGroupIdentifier',
-//           weight: 123,
-//         }],
-//       },
-//     },
-//     name: 'name',
-//     port: 123,
-//     protocol: 'protocol',
-//     serviceIdentifier: 'serviceIdentifier',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnListenerPropsMixin := awscdkcfnpropertymixins.Aws_vpclattice.NewCfnListenerPropsMixin(&CfnListenerMixinProps{
+//   	DefaultAction: &DefaultActionProperty{
+//   		FixedResponse: &FixedResponseProperty{
+//   			StatusCode: jsii.Number(123),
+//   		},
+//   		Forward: &ForwardProperty{
+//   			TargetGroups: &[]interface{}{
+//   				&WeightedTargetGroupProperty{
+//   					TargetGroupIdentifier: jsii.String("targetGroupIdentifier"),
+//   					Weight: jsii.Number(123),
+//   				},
+//   			},
+//   		},
+//   	},
+//   	Name: jsii.String("name"),
+//   	Port: jsii.Number(123),
+//   	Protocol: jsii.String("protocol"),
+//   	ServiceIdentifier: jsii.String("serviceIdentifier"),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-vpclattice-listener.html
 //

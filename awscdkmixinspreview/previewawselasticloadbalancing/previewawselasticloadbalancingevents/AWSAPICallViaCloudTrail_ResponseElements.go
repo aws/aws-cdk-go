@@ -6,20 +6,37 @@ package previewawselasticloadbalancingevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as elasticloadbalancing_events } from '@aws-cdk/mixins-preview/aws-elasticloadbalancing';
-//   const responseElements: elasticloadbalancing_events.AWSAPICallViaCloudTrail.ResponseElements = {
-//     dNsName: ['dNsName'],
-//     healthCheck: {
-//       healthyThreshold: ['healthyThreshold'],
-//       interval: ['interval'],
-//       target: ['target'],
-//       timeout: ['timeout'],
-//       unhealthyThreshold: ['unhealthyThreshold'],
-//     },
-//     instances: [{
-//       instanceId: ['instanceId'],
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   responseElements := &ResponseElements{
+//   	DNsName: &[]*string{
+//   		jsii.String("dNsName"),
+//   	},
+//   	HealthCheck: &HealthCheck{
+//   		HealthyThreshold: &[]*string{
+//   			jsii.String("healthyThreshold"),
+//   		},
+//   		Interval: &[]*string{
+//   			jsii.String("interval"),
+//   		},
+//   		Target: &[]*string{
+//   			jsii.String("target"),
+//   		},
+//   		Timeout: &[]*string{
+//   			jsii.String("timeout"),
+//   		},
+//   		UnhealthyThreshold: &[]*string{
+//   			jsii.String("unhealthyThreshold"),
+//   		},
+//   	},
+//   	Instances: &[]ResponseElementsItem{
+//   		&ResponseElementsItem{
+//   			InstanceId: &[]*string{
+//   				jsii.String("instanceId"),
+//   			},
+//   		},
+//   	},
+//   }
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_ResponseElements struct {

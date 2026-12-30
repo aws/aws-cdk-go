@@ -9,37 +9,52 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_ssmcontacts as ssmcontacts } from '@aws-cdk/cfn-property-mixins';
-//   const cfnRotationMixinProps: ssmcontacts.CfnRotationMixinProps = {
-//     contactIds: ['contactIds'],
-//     name: 'name',
-//     recurrence: {
-//       dailySettings: ['dailySettings'],
-//       monthlySettings: [{
-//         dayOfMonth: 123,
-//         handOffTime: 'handOffTime',
-//       }],
-//       numberOfOnCalls: 123,
-//       recurrenceMultiplier: 123,
-//       shiftCoverages: [{
-//         coverageTimes: [{
-//           endTime: 'endTime',
-//           startTime: 'startTime',
-//         }],
-//         dayOfWeek: 'dayOfWeek',
-//       }],
-//       weeklySettings: [{
-//         dayOfWeek: 'dayOfWeek',
-//         handOffTime: 'handOffTime',
-//       }],
-//     },
-//     startTime: 'startTime',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//     timeZoneId: 'timeZoneId',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnRotationMixinProps := &CfnRotationMixinProps{
+//   	ContactIds: &[]*string{
+//   		jsii.String("contactIds"),
+//   	},
+//   	Name: jsii.String("name"),
+//   	Recurrence: &RecurrenceSettingsProperty{
+//   		DailySettings: &[]*string{
+//   			jsii.String("dailySettings"),
+//   		},
+//   		MonthlySettings: &[]interface{}{
+//   			&MonthlySettingProperty{
+//   				DayOfMonth: jsii.Number(123),
+//   				HandOffTime: jsii.String("handOffTime"),
+//   			},
+//   		},
+//   		NumberOfOnCalls: jsii.Number(123),
+//   		RecurrenceMultiplier: jsii.Number(123),
+//   		ShiftCoverages: &[]interface{}{
+//   			&ShiftCoverageProperty{
+//   				CoverageTimes: &[]interface{}{
+//   					&CoverageTimeProperty{
+//   						EndTime: jsii.String("endTime"),
+//   						StartTime: jsii.String("startTime"),
+//   					},
+//   				},
+//   				DayOfWeek: jsii.String("dayOfWeek"),
+//   			},
+//   		},
+//   		WeeklySettings: &[]interface{}{
+//   			&WeeklySettingProperty{
+//   				DayOfWeek: jsii.String("dayOfWeek"),
+//   				HandOffTime: jsii.String("handOffTime"),
+//   			},
+//   		},
+//   	},
+//   	StartTime: jsii.String("startTime"),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	TimeZoneId: jsii.String("timeZoneId"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ssmcontacts-rotation.html
 //

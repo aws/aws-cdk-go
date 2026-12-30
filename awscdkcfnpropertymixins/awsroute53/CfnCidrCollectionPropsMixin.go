@@ -15,19 +15,24 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_route53 as route53 } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnCidrCollectionPropsMixin = new route53.CfnCidrCollectionPropsMixin({
-//     locations: [{
-//       cidrList: ['cidrList'],
-//       locationName: 'locationName',
-//     }],
-//     name: 'name',
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnCidrCollectionPropsMixin := awscdkcfnpropertymixins.Aws_route53.NewCfnCidrCollectionPropsMixin(&CfnCidrCollectionMixinProps{
+//   	Locations: &[]interface{}{
+//   		&LocationProperty{
+//   			CidrList: &[]*string{
+//   				jsii.String("cidrList"),
+//   			},
+//   			LocationName: jsii.String("locationName"),
+//   		},
+//   	},
+//   	Name: jsii.String("name"),
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-route53-cidrcollection.html
 //

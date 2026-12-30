@@ -15,491 +15,510 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnDataSourcePropsMixin = new quicksight.CfnDataSourcePropsMixin({
-//     alternateDataSourceParameters: [{
-//       amazonElasticsearchParameters: {
-//         domain: 'domain',
-//       },
-//       amazonOpenSearchParameters: {
-//         domain: 'domain',
-//       },
-//       athenaParameters: {
-//         consumerAccountRoleArn: 'consumerAccountRoleArn',
-//         identityCenterConfiguration: {
-//           enableIdentityPropagation: false,
-//         },
-//         roleArn: 'roleArn',
-//         workGroup: 'workGroup',
-//       },
-//       auroraParameters: {
-//         database: 'database',
-//         host: 'host',
-//         port: 123,
-//       },
-//       auroraPostgreSqlParameters: {
-//         database: 'database',
-//         host: 'host',
-//         port: 123,
-//       },
-//       databricksParameters: {
-//         authenticationType: 'authenticationType',
-//         host: 'host',
-//         oAuthParameters: {
-//           identityProviderResourceUri: 'identityProviderResourceUri',
-//           identityProviderVpcConnectionProperties: {
-//             vpcConnectionArn: 'vpcConnectionArn',
-//           },
-//           oAuthScope: 'oAuthScope',
-//           tokenProviderUrl: 'tokenProviderUrl',
-//         },
-//         port: 123,
-//         sqlEndpointPath: 'sqlEndpointPath',
-//       },
-//       mariaDbParameters: {
-//         database: 'database',
-//         host: 'host',
-//         port: 123,
-//       },
-//       mySqlParameters: {
-//         database: 'database',
-//         host: 'host',
-//         port: 123,
-//       },
-//       oracleParameters: {
-//         database: 'database',
-//         host: 'host',
-//         port: 123,
-//         useServiceName: false,
-//       },
-//       postgreSqlParameters: {
-//         database: 'database',
-//         host: 'host',
-//         port: 123,
-//       },
-//       prestoParameters: {
-//         catalog: 'catalog',
-//         host: 'host',
-//         port: 123,
-//       },
-//       rdsParameters: {
-//         database: 'database',
-//         instanceId: 'instanceId',
-//       },
-//       redshiftParameters: {
-//         clusterId: 'clusterId',
-//         database: 'database',
-//         host: 'host',
-//         iamParameters: {
-//           autoCreateDatabaseUser: false,
-//           databaseGroups: ['databaseGroups'],
-//           databaseUser: 'databaseUser',
-//           roleArn: 'roleArn',
-//         },
-//         identityCenterConfiguration: {
-//           enableIdentityPropagation: false,
-//         },
-//         port: 123,
-//       },
-//       s3Parameters: {
-//         manifestFileLocation: {
-//           bucket: 'bucket',
-//           key: 'key',
-//         },
-//         roleArn: 'roleArn',
-//       },
-//       s3TablesParameters: {
-//         tableBucketArn: 'tableBucketArn',
-//       },
-//       snowflakeParameters: {
-//         authenticationType: 'authenticationType',
-//         database: 'database',
-//         databaseAccessControlRole: 'databaseAccessControlRole',
-//         host: 'host',
-//         oAuthParameters: {
-//           identityProviderResourceUri: 'identityProviderResourceUri',
-//           identityProviderVpcConnectionProperties: {
-//             vpcConnectionArn: 'vpcConnectionArn',
-//           },
-//           oAuthScope: 'oAuthScope',
-//           tokenProviderUrl: 'tokenProviderUrl',
-//         },
-//         warehouse: 'warehouse',
-//       },
-//       sparkParameters: {
-//         host: 'host',
-//         port: 123,
-//       },
-//       sqlServerParameters: {
-//         database: 'database',
-//         host: 'host',
-//         port: 123,
-//       },
-//       starburstParameters: {
-//         authenticationType: 'authenticationType',
-//         catalog: 'catalog',
-//         databaseAccessControlRole: 'databaseAccessControlRole',
-//         host: 'host',
-//         oAuthParameters: {
-//           identityProviderResourceUri: 'identityProviderResourceUri',
-//           identityProviderVpcConnectionProperties: {
-//             vpcConnectionArn: 'vpcConnectionArn',
-//           },
-//           oAuthScope: 'oAuthScope',
-//           tokenProviderUrl: 'tokenProviderUrl',
-//         },
-//         port: 123,
-//         productType: 'productType',
-//       },
-//       teradataParameters: {
-//         database: 'database',
-//         host: 'host',
-//         port: 123,
-//       },
-//       trinoParameters: {
-//         catalog: 'catalog',
-//         host: 'host',
-//         port: 123,
-//       },
-//     }],
-//     awsAccountId: 'awsAccountId',
-//     credentials: {
-//       copySourceArn: 'copySourceArn',
-//       credentialPair: {
-//         alternateDataSourceParameters: [{
-//           amazonElasticsearchParameters: {
-//             domain: 'domain',
-//           },
-//           amazonOpenSearchParameters: {
-//             domain: 'domain',
-//           },
-//           athenaParameters: {
-//             consumerAccountRoleArn: 'consumerAccountRoleArn',
-//             identityCenterConfiguration: {
-//               enableIdentityPropagation: false,
-//             },
-//             roleArn: 'roleArn',
-//             workGroup: 'workGroup',
-//           },
-//           auroraParameters: {
-//             database: 'database',
-//             host: 'host',
-//             port: 123,
-//           },
-//           auroraPostgreSqlParameters: {
-//             database: 'database',
-//             host: 'host',
-//             port: 123,
-//           },
-//           databricksParameters: {
-//             authenticationType: 'authenticationType',
-//             host: 'host',
-//             oAuthParameters: {
-//               identityProviderResourceUri: 'identityProviderResourceUri',
-//               identityProviderVpcConnectionProperties: {
-//                 vpcConnectionArn: 'vpcConnectionArn',
-//               },
-//               oAuthScope: 'oAuthScope',
-//               tokenProviderUrl: 'tokenProviderUrl',
-//             },
-//             port: 123,
-//             sqlEndpointPath: 'sqlEndpointPath',
-//           },
-//           mariaDbParameters: {
-//             database: 'database',
-//             host: 'host',
-//             port: 123,
-//           },
-//           mySqlParameters: {
-//             database: 'database',
-//             host: 'host',
-//             port: 123,
-//           },
-//           oracleParameters: {
-//             database: 'database',
-//             host: 'host',
-//             port: 123,
-//             useServiceName: false,
-//           },
-//           postgreSqlParameters: {
-//             database: 'database',
-//             host: 'host',
-//             port: 123,
-//           },
-//           prestoParameters: {
-//             catalog: 'catalog',
-//             host: 'host',
-//             port: 123,
-//           },
-//           rdsParameters: {
-//             database: 'database',
-//             instanceId: 'instanceId',
-//           },
-//           redshiftParameters: {
-//             clusterId: 'clusterId',
-//             database: 'database',
-//             host: 'host',
-//             iamParameters: {
-//               autoCreateDatabaseUser: false,
-//               databaseGroups: ['databaseGroups'],
-//               databaseUser: 'databaseUser',
-//               roleArn: 'roleArn',
-//             },
-//             identityCenterConfiguration: {
-//               enableIdentityPropagation: false,
-//             },
-//             port: 123,
-//           },
-//           s3Parameters: {
-//             manifestFileLocation: {
-//               bucket: 'bucket',
-//               key: 'key',
-//             },
-//             roleArn: 'roleArn',
-//           },
-//           s3TablesParameters: {
-//             tableBucketArn: 'tableBucketArn',
-//           },
-//           snowflakeParameters: {
-//             authenticationType: 'authenticationType',
-//             database: 'database',
-//             databaseAccessControlRole: 'databaseAccessControlRole',
-//             host: 'host',
-//             oAuthParameters: {
-//               identityProviderResourceUri: 'identityProviderResourceUri',
-//               identityProviderVpcConnectionProperties: {
-//                 vpcConnectionArn: 'vpcConnectionArn',
-//               },
-//               oAuthScope: 'oAuthScope',
-//               tokenProviderUrl: 'tokenProviderUrl',
-//             },
-//             warehouse: 'warehouse',
-//           },
-//           sparkParameters: {
-//             host: 'host',
-//             port: 123,
-//           },
-//           sqlServerParameters: {
-//             database: 'database',
-//             host: 'host',
-//             port: 123,
-//           },
-//           starburstParameters: {
-//             authenticationType: 'authenticationType',
-//             catalog: 'catalog',
-//             databaseAccessControlRole: 'databaseAccessControlRole',
-//             host: 'host',
-//             oAuthParameters: {
-//               identityProviderResourceUri: 'identityProviderResourceUri',
-//               identityProviderVpcConnectionProperties: {
-//                 vpcConnectionArn: 'vpcConnectionArn',
-//               },
-//               oAuthScope: 'oAuthScope',
-//               tokenProviderUrl: 'tokenProviderUrl',
-//             },
-//             port: 123,
-//             productType: 'productType',
-//           },
-//           teradataParameters: {
-//             database: 'database',
-//             host: 'host',
-//             port: 123,
-//           },
-//           trinoParameters: {
-//             catalog: 'catalog',
-//             host: 'host',
-//             port: 123,
-//           },
-//         }],
-//         password: 'password',
-//         username: 'username',
-//       },
-//       keyPairCredentials: {
-//         keyPairUsername: 'keyPairUsername',
-//         privateKey: 'privateKey',
-//         privateKeyPassphrase: 'privateKeyPassphrase',
-//       },
-//       oAuthClientCredentials: {
-//         clientId: 'clientId',
-//         clientSecret: 'clientSecret',
-//         username: 'username',
-//       },
-//       secretArn: 'secretArn',
-//     },
-//     dataSourceId: 'dataSourceId',
-//     dataSourceParameters: {
-//       amazonElasticsearchParameters: {
-//         domain: 'domain',
-//       },
-//       amazonOpenSearchParameters: {
-//         domain: 'domain',
-//       },
-//       athenaParameters: {
-//         consumerAccountRoleArn: 'consumerAccountRoleArn',
-//         identityCenterConfiguration: {
-//           enableIdentityPropagation: false,
-//         },
-//         roleArn: 'roleArn',
-//         workGroup: 'workGroup',
-//       },
-//       auroraParameters: {
-//         database: 'database',
-//         host: 'host',
-//         port: 123,
-//       },
-//       auroraPostgreSqlParameters: {
-//         database: 'database',
-//         host: 'host',
-//         port: 123,
-//       },
-//       databricksParameters: {
-//         authenticationType: 'authenticationType',
-//         host: 'host',
-//         oAuthParameters: {
-//           identityProviderResourceUri: 'identityProviderResourceUri',
-//           identityProviderVpcConnectionProperties: {
-//             vpcConnectionArn: 'vpcConnectionArn',
-//           },
-//           oAuthScope: 'oAuthScope',
-//           tokenProviderUrl: 'tokenProviderUrl',
-//         },
-//         port: 123,
-//         sqlEndpointPath: 'sqlEndpointPath',
-//       },
-//       mariaDbParameters: {
-//         database: 'database',
-//         host: 'host',
-//         port: 123,
-//       },
-//       mySqlParameters: {
-//         database: 'database',
-//         host: 'host',
-//         port: 123,
-//       },
-//       oracleParameters: {
-//         database: 'database',
-//         host: 'host',
-//         port: 123,
-//         useServiceName: false,
-//       },
-//       postgreSqlParameters: {
-//         database: 'database',
-//         host: 'host',
-//         port: 123,
-//       },
-//       prestoParameters: {
-//         catalog: 'catalog',
-//         host: 'host',
-//         port: 123,
-//       },
-//       rdsParameters: {
-//         database: 'database',
-//         instanceId: 'instanceId',
-//       },
-//       redshiftParameters: {
-//         clusterId: 'clusterId',
-//         database: 'database',
-//         host: 'host',
-//         iamParameters: {
-//           autoCreateDatabaseUser: false,
-//           databaseGroups: ['databaseGroups'],
-//           databaseUser: 'databaseUser',
-//           roleArn: 'roleArn',
-//         },
-//         identityCenterConfiguration: {
-//           enableIdentityPropagation: false,
-//         },
-//         port: 123,
-//       },
-//       s3Parameters: {
-//         manifestFileLocation: {
-//           bucket: 'bucket',
-//           key: 'key',
-//         },
-//         roleArn: 'roleArn',
-//       },
-//       s3TablesParameters: {
-//         tableBucketArn: 'tableBucketArn',
-//       },
-//       snowflakeParameters: {
-//         authenticationType: 'authenticationType',
-//         database: 'database',
-//         databaseAccessControlRole: 'databaseAccessControlRole',
-//         host: 'host',
-//         oAuthParameters: {
-//           identityProviderResourceUri: 'identityProviderResourceUri',
-//           identityProviderVpcConnectionProperties: {
-//             vpcConnectionArn: 'vpcConnectionArn',
-//           },
-//           oAuthScope: 'oAuthScope',
-//           tokenProviderUrl: 'tokenProviderUrl',
-//         },
-//         warehouse: 'warehouse',
-//       },
-//       sparkParameters: {
-//         host: 'host',
-//         port: 123,
-//       },
-//       sqlServerParameters: {
-//         database: 'database',
-//         host: 'host',
-//         port: 123,
-//       },
-//       starburstParameters: {
-//         authenticationType: 'authenticationType',
-//         catalog: 'catalog',
-//         databaseAccessControlRole: 'databaseAccessControlRole',
-//         host: 'host',
-//         oAuthParameters: {
-//           identityProviderResourceUri: 'identityProviderResourceUri',
-//           identityProviderVpcConnectionProperties: {
-//             vpcConnectionArn: 'vpcConnectionArn',
-//           },
-//           oAuthScope: 'oAuthScope',
-//           tokenProviderUrl: 'tokenProviderUrl',
-//         },
-//         port: 123,
-//         productType: 'productType',
-//       },
-//       teradataParameters: {
-//         database: 'database',
-//         host: 'host',
-//         port: 123,
-//       },
-//       trinoParameters: {
-//         catalog: 'catalog',
-//         host: 'host',
-//         port: 123,
-//       },
-//     },
-//     errorInfo: {
-//       message: 'message',
-//       type: 'type',
-//     },
-//     folderArns: ['folderArns'],
-//     name: 'name',
-//     permissions: [{
-//       actions: ['actions'],
-//       principal: 'principal',
-//       resource: 'resource',
-//     }],
-//     sslProperties: {
-//       disableSsl: false,
-//     },
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//     type: 'type',
-//     vpcConnectionProperties: {
-//       vpcConnectionArn: 'vpcConnectionArn',
-//     },
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnDataSourcePropsMixin := awscdkcfnpropertymixins.Aws_quicksight.NewCfnDataSourcePropsMixin(&CfnDataSourceMixinProps{
+//   	AlternateDataSourceParameters: &[]interface{}{
+//   		&DataSourceParametersProperty{
+//   			AmazonElasticsearchParameters: &AmazonElasticsearchParametersProperty{
+//   				Domain: jsii.String("domain"),
+//   			},
+//   			AmazonOpenSearchParameters: &AmazonOpenSearchParametersProperty{
+//   				Domain: jsii.String("domain"),
+//   			},
+//   			AthenaParameters: &AthenaParametersProperty{
+//   				ConsumerAccountRoleArn: jsii.String("consumerAccountRoleArn"),
+//   				IdentityCenterConfiguration: &IdentityCenterConfigurationProperty{
+//   					EnableIdentityPropagation: jsii.Boolean(false),
+//   				},
+//   				RoleArn: jsii.String("roleArn"),
+//   				WorkGroup: jsii.String("workGroup"),
+//   			},
+//   			AuroraParameters: &AuroraParametersProperty{
+//   				Database: jsii.String("database"),
+//   				Host: jsii.String("host"),
+//   				Port: jsii.Number(123),
+//   			},
+//   			AuroraPostgreSqlParameters: &AuroraPostgreSqlParametersProperty{
+//   				Database: jsii.String("database"),
+//   				Host: jsii.String("host"),
+//   				Port: jsii.Number(123),
+//   			},
+//   			DatabricksParameters: &DatabricksParametersProperty{
+//   				AuthenticationType: jsii.String("authenticationType"),
+//   				Host: jsii.String("host"),
+//   				OAuthParameters: &OAuthParametersProperty{
+//   					IdentityProviderResourceUri: jsii.String("identityProviderResourceUri"),
+//   					IdentityProviderVpcConnectionProperties: &VpcConnectionPropertiesProperty{
+//   						VpcConnectionArn: jsii.String("vpcConnectionArn"),
+//   					},
+//   					OAuthScope: jsii.String("oAuthScope"),
+//   					TokenProviderUrl: jsii.String("tokenProviderUrl"),
+//   				},
+//   				Port: jsii.Number(123),
+//   				SqlEndpointPath: jsii.String("sqlEndpointPath"),
+//   			},
+//   			MariaDbParameters: &MariaDbParametersProperty{
+//   				Database: jsii.String("database"),
+//   				Host: jsii.String("host"),
+//   				Port: jsii.Number(123),
+//   			},
+//   			MySqlParameters: &MySqlParametersProperty{
+//   				Database: jsii.String("database"),
+//   				Host: jsii.String("host"),
+//   				Port: jsii.Number(123),
+//   			},
+//   			OracleParameters: &OracleParametersProperty{
+//   				Database: jsii.String("database"),
+//   				Host: jsii.String("host"),
+//   				Port: jsii.Number(123),
+//   				UseServiceName: jsii.Boolean(false),
+//   			},
+//   			PostgreSqlParameters: &PostgreSqlParametersProperty{
+//   				Database: jsii.String("database"),
+//   				Host: jsii.String("host"),
+//   				Port: jsii.Number(123),
+//   			},
+//   			PrestoParameters: &PrestoParametersProperty{
+//   				Catalog: jsii.String("catalog"),
+//   				Host: jsii.String("host"),
+//   				Port: jsii.Number(123),
+//   			},
+//   			RdsParameters: &RdsParametersProperty{
+//   				Database: jsii.String("database"),
+//   				InstanceId: jsii.String("instanceId"),
+//   			},
+//   			RedshiftParameters: &RedshiftParametersProperty{
+//   				ClusterId: jsii.String("clusterId"),
+//   				Database: jsii.String("database"),
+//   				Host: jsii.String("host"),
+//   				IamParameters: &RedshiftIAMParametersProperty{
+//   					AutoCreateDatabaseUser: jsii.Boolean(false),
+//   					DatabaseGroups: &[]*string{
+//   						jsii.String("databaseGroups"),
+//   					},
+//   					DatabaseUser: jsii.String("databaseUser"),
+//   					RoleArn: jsii.String("roleArn"),
+//   				},
+//   				IdentityCenterConfiguration: &IdentityCenterConfigurationProperty{
+//   					EnableIdentityPropagation: jsii.Boolean(false),
+//   				},
+//   				Port: jsii.Number(123),
+//   			},
+//   			S3Parameters: &S3ParametersProperty{
+//   				ManifestFileLocation: &ManifestFileLocationProperty{
+//   					Bucket: jsii.String("bucket"),
+//   					Key: jsii.String("key"),
+//   				},
+//   				RoleArn: jsii.String("roleArn"),
+//   			},
+//   			S3TablesParameters: &S3TablesParametersProperty{
+//   				TableBucketArn: jsii.String("tableBucketArn"),
+//   			},
+//   			SnowflakeParameters: &SnowflakeParametersProperty{
+//   				AuthenticationType: jsii.String("authenticationType"),
+//   				Database: jsii.String("database"),
+//   				DatabaseAccessControlRole: jsii.String("databaseAccessControlRole"),
+//   				Host: jsii.String("host"),
+//   				OAuthParameters: &OAuthParametersProperty{
+//   					IdentityProviderResourceUri: jsii.String("identityProviderResourceUri"),
+//   					IdentityProviderVpcConnectionProperties: &VpcConnectionPropertiesProperty{
+//   						VpcConnectionArn: jsii.String("vpcConnectionArn"),
+//   					},
+//   					OAuthScope: jsii.String("oAuthScope"),
+//   					TokenProviderUrl: jsii.String("tokenProviderUrl"),
+//   				},
+//   				Warehouse: jsii.String("warehouse"),
+//   			},
+//   			SparkParameters: &SparkParametersProperty{
+//   				Host: jsii.String("host"),
+//   				Port: jsii.Number(123),
+//   			},
+//   			SqlServerParameters: &SqlServerParametersProperty{
+//   				Database: jsii.String("database"),
+//   				Host: jsii.String("host"),
+//   				Port: jsii.Number(123),
+//   			},
+//   			StarburstParameters: &StarburstParametersProperty{
+//   				AuthenticationType: jsii.String("authenticationType"),
+//   				Catalog: jsii.String("catalog"),
+//   				DatabaseAccessControlRole: jsii.String("databaseAccessControlRole"),
+//   				Host: jsii.String("host"),
+//   				OAuthParameters: &OAuthParametersProperty{
+//   					IdentityProviderResourceUri: jsii.String("identityProviderResourceUri"),
+//   					IdentityProviderVpcConnectionProperties: &VpcConnectionPropertiesProperty{
+//   						VpcConnectionArn: jsii.String("vpcConnectionArn"),
+//   					},
+//   					OAuthScope: jsii.String("oAuthScope"),
+//   					TokenProviderUrl: jsii.String("tokenProviderUrl"),
+//   				},
+//   				Port: jsii.Number(123),
+//   				ProductType: jsii.String("productType"),
+//   			},
+//   			TeradataParameters: &TeradataParametersProperty{
+//   				Database: jsii.String("database"),
+//   				Host: jsii.String("host"),
+//   				Port: jsii.Number(123),
+//   			},
+//   			TrinoParameters: &TrinoParametersProperty{
+//   				Catalog: jsii.String("catalog"),
+//   				Host: jsii.String("host"),
+//   				Port: jsii.Number(123),
+//   			},
+//   		},
+//   	},
+//   	AwsAccountId: jsii.String("awsAccountId"),
+//   	Credentials: &DataSourceCredentialsProperty{
+//   		CopySourceArn: jsii.String("copySourceArn"),
+//   		CredentialPair: &CredentialPairProperty{
+//   			AlternateDataSourceParameters: &[]interface{}{
+//   				&DataSourceParametersProperty{
+//   					AmazonElasticsearchParameters: &AmazonElasticsearchParametersProperty{
+//   						Domain: jsii.String("domain"),
+//   					},
+//   					AmazonOpenSearchParameters: &AmazonOpenSearchParametersProperty{
+//   						Domain: jsii.String("domain"),
+//   					},
+//   					AthenaParameters: &AthenaParametersProperty{
+//   						ConsumerAccountRoleArn: jsii.String("consumerAccountRoleArn"),
+//   						IdentityCenterConfiguration: &IdentityCenterConfigurationProperty{
+//   							EnableIdentityPropagation: jsii.Boolean(false),
+//   						},
+//   						RoleArn: jsii.String("roleArn"),
+//   						WorkGroup: jsii.String("workGroup"),
+//   					},
+//   					AuroraParameters: &AuroraParametersProperty{
+//   						Database: jsii.String("database"),
+//   						Host: jsii.String("host"),
+//   						Port: jsii.Number(123),
+//   					},
+//   					AuroraPostgreSqlParameters: &AuroraPostgreSqlParametersProperty{
+//   						Database: jsii.String("database"),
+//   						Host: jsii.String("host"),
+//   						Port: jsii.Number(123),
+//   					},
+//   					DatabricksParameters: &DatabricksParametersProperty{
+//   						AuthenticationType: jsii.String("authenticationType"),
+//   						Host: jsii.String("host"),
+//   						OAuthParameters: &OAuthParametersProperty{
+//   							IdentityProviderResourceUri: jsii.String("identityProviderResourceUri"),
+//   							IdentityProviderVpcConnectionProperties: &VpcConnectionPropertiesProperty{
+//   								VpcConnectionArn: jsii.String("vpcConnectionArn"),
+//   							},
+//   							OAuthScope: jsii.String("oAuthScope"),
+//   							TokenProviderUrl: jsii.String("tokenProviderUrl"),
+//   						},
+//   						Port: jsii.Number(123),
+//   						SqlEndpointPath: jsii.String("sqlEndpointPath"),
+//   					},
+//   					MariaDbParameters: &MariaDbParametersProperty{
+//   						Database: jsii.String("database"),
+//   						Host: jsii.String("host"),
+//   						Port: jsii.Number(123),
+//   					},
+//   					MySqlParameters: &MySqlParametersProperty{
+//   						Database: jsii.String("database"),
+//   						Host: jsii.String("host"),
+//   						Port: jsii.Number(123),
+//   					},
+//   					OracleParameters: &OracleParametersProperty{
+//   						Database: jsii.String("database"),
+//   						Host: jsii.String("host"),
+//   						Port: jsii.Number(123),
+//   						UseServiceName: jsii.Boolean(false),
+//   					},
+//   					PostgreSqlParameters: &PostgreSqlParametersProperty{
+//   						Database: jsii.String("database"),
+//   						Host: jsii.String("host"),
+//   						Port: jsii.Number(123),
+//   					},
+//   					PrestoParameters: &PrestoParametersProperty{
+//   						Catalog: jsii.String("catalog"),
+//   						Host: jsii.String("host"),
+//   						Port: jsii.Number(123),
+//   					},
+//   					RdsParameters: &RdsParametersProperty{
+//   						Database: jsii.String("database"),
+//   						InstanceId: jsii.String("instanceId"),
+//   					},
+//   					RedshiftParameters: &RedshiftParametersProperty{
+//   						ClusterId: jsii.String("clusterId"),
+//   						Database: jsii.String("database"),
+//   						Host: jsii.String("host"),
+//   						IamParameters: &RedshiftIAMParametersProperty{
+//   							AutoCreateDatabaseUser: jsii.Boolean(false),
+//   							DatabaseGroups: &[]*string{
+//   								jsii.String("databaseGroups"),
+//   							},
+//   							DatabaseUser: jsii.String("databaseUser"),
+//   							RoleArn: jsii.String("roleArn"),
+//   						},
+//   						IdentityCenterConfiguration: &IdentityCenterConfigurationProperty{
+//   							EnableIdentityPropagation: jsii.Boolean(false),
+//   						},
+//   						Port: jsii.Number(123),
+//   					},
+//   					S3Parameters: &S3ParametersProperty{
+//   						ManifestFileLocation: &ManifestFileLocationProperty{
+//   							Bucket: jsii.String("bucket"),
+//   							Key: jsii.String("key"),
+//   						},
+//   						RoleArn: jsii.String("roleArn"),
+//   					},
+//   					S3TablesParameters: &S3TablesParametersProperty{
+//   						TableBucketArn: jsii.String("tableBucketArn"),
+//   					},
+//   					SnowflakeParameters: &SnowflakeParametersProperty{
+//   						AuthenticationType: jsii.String("authenticationType"),
+//   						Database: jsii.String("database"),
+//   						DatabaseAccessControlRole: jsii.String("databaseAccessControlRole"),
+//   						Host: jsii.String("host"),
+//   						OAuthParameters: &OAuthParametersProperty{
+//   							IdentityProviderResourceUri: jsii.String("identityProviderResourceUri"),
+//   							IdentityProviderVpcConnectionProperties: &VpcConnectionPropertiesProperty{
+//   								VpcConnectionArn: jsii.String("vpcConnectionArn"),
+//   							},
+//   							OAuthScope: jsii.String("oAuthScope"),
+//   							TokenProviderUrl: jsii.String("tokenProviderUrl"),
+//   						},
+//   						Warehouse: jsii.String("warehouse"),
+//   					},
+//   					SparkParameters: &SparkParametersProperty{
+//   						Host: jsii.String("host"),
+//   						Port: jsii.Number(123),
+//   					},
+//   					SqlServerParameters: &SqlServerParametersProperty{
+//   						Database: jsii.String("database"),
+//   						Host: jsii.String("host"),
+//   						Port: jsii.Number(123),
+//   					},
+//   					StarburstParameters: &StarburstParametersProperty{
+//   						AuthenticationType: jsii.String("authenticationType"),
+//   						Catalog: jsii.String("catalog"),
+//   						DatabaseAccessControlRole: jsii.String("databaseAccessControlRole"),
+//   						Host: jsii.String("host"),
+//   						OAuthParameters: &OAuthParametersProperty{
+//   							IdentityProviderResourceUri: jsii.String("identityProviderResourceUri"),
+//   							IdentityProviderVpcConnectionProperties: &VpcConnectionPropertiesProperty{
+//   								VpcConnectionArn: jsii.String("vpcConnectionArn"),
+//   							},
+//   							OAuthScope: jsii.String("oAuthScope"),
+//   							TokenProviderUrl: jsii.String("tokenProviderUrl"),
+//   						},
+//   						Port: jsii.Number(123),
+//   						ProductType: jsii.String("productType"),
+//   					},
+//   					TeradataParameters: &TeradataParametersProperty{
+//   						Database: jsii.String("database"),
+//   						Host: jsii.String("host"),
+//   						Port: jsii.Number(123),
+//   					},
+//   					TrinoParameters: &TrinoParametersProperty{
+//   						Catalog: jsii.String("catalog"),
+//   						Host: jsii.String("host"),
+//   						Port: jsii.Number(123),
+//   					},
+//   				},
+//   			},
+//   			Password: jsii.String("password"),
+//   			Username: jsii.String("username"),
+//   		},
+//   		KeyPairCredentials: &KeyPairCredentialsProperty{
+//   			KeyPairUsername: jsii.String("keyPairUsername"),
+//   			PrivateKey: jsii.String("privateKey"),
+//   			PrivateKeyPassphrase: jsii.String("privateKeyPassphrase"),
+//   		},
+//   		OAuthClientCredentials: &OAuthClientCredentialsProperty{
+//   			ClientId: jsii.String("clientId"),
+//   			ClientSecret: jsii.String("clientSecret"),
+//   			Username: jsii.String("username"),
+//   		},
+//   		SecretArn: jsii.String("secretArn"),
+//   	},
+//   	DataSourceId: jsii.String("dataSourceId"),
+//   	DataSourceParameters: &DataSourceParametersProperty{
+//   		AmazonElasticsearchParameters: &AmazonElasticsearchParametersProperty{
+//   			Domain: jsii.String("domain"),
+//   		},
+//   		AmazonOpenSearchParameters: &AmazonOpenSearchParametersProperty{
+//   			Domain: jsii.String("domain"),
+//   		},
+//   		AthenaParameters: &AthenaParametersProperty{
+//   			ConsumerAccountRoleArn: jsii.String("consumerAccountRoleArn"),
+//   			IdentityCenterConfiguration: &IdentityCenterConfigurationProperty{
+//   				EnableIdentityPropagation: jsii.Boolean(false),
+//   			},
+//   			RoleArn: jsii.String("roleArn"),
+//   			WorkGroup: jsii.String("workGroup"),
+//   		},
+//   		AuroraParameters: &AuroraParametersProperty{
+//   			Database: jsii.String("database"),
+//   			Host: jsii.String("host"),
+//   			Port: jsii.Number(123),
+//   		},
+//   		AuroraPostgreSqlParameters: &AuroraPostgreSqlParametersProperty{
+//   			Database: jsii.String("database"),
+//   			Host: jsii.String("host"),
+//   			Port: jsii.Number(123),
+//   		},
+//   		DatabricksParameters: &DatabricksParametersProperty{
+//   			AuthenticationType: jsii.String("authenticationType"),
+//   			Host: jsii.String("host"),
+//   			OAuthParameters: &OAuthParametersProperty{
+//   				IdentityProviderResourceUri: jsii.String("identityProviderResourceUri"),
+//   				IdentityProviderVpcConnectionProperties: &VpcConnectionPropertiesProperty{
+//   					VpcConnectionArn: jsii.String("vpcConnectionArn"),
+//   				},
+//   				OAuthScope: jsii.String("oAuthScope"),
+//   				TokenProviderUrl: jsii.String("tokenProviderUrl"),
+//   			},
+//   			Port: jsii.Number(123),
+//   			SqlEndpointPath: jsii.String("sqlEndpointPath"),
+//   		},
+//   		MariaDbParameters: &MariaDbParametersProperty{
+//   			Database: jsii.String("database"),
+//   			Host: jsii.String("host"),
+//   			Port: jsii.Number(123),
+//   		},
+//   		MySqlParameters: &MySqlParametersProperty{
+//   			Database: jsii.String("database"),
+//   			Host: jsii.String("host"),
+//   			Port: jsii.Number(123),
+//   		},
+//   		OracleParameters: &OracleParametersProperty{
+//   			Database: jsii.String("database"),
+//   			Host: jsii.String("host"),
+//   			Port: jsii.Number(123),
+//   			UseServiceName: jsii.Boolean(false),
+//   		},
+//   		PostgreSqlParameters: &PostgreSqlParametersProperty{
+//   			Database: jsii.String("database"),
+//   			Host: jsii.String("host"),
+//   			Port: jsii.Number(123),
+//   		},
+//   		PrestoParameters: &PrestoParametersProperty{
+//   			Catalog: jsii.String("catalog"),
+//   			Host: jsii.String("host"),
+//   			Port: jsii.Number(123),
+//   		},
+//   		RdsParameters: &RdsParametersProperty{
+//   			Database: jsii.String("database"),
+//   			InstanceId: jsii.String("instanceId"),
+//   		},
+//   		RedshiftParameters: &RedshiftParametersProperty{
+//   			ClusterId: jsii.String("clusterId"),
+//   			Database: jsii.String("database"),
+//   			Host: jsii.String("host"),
+//   			IamParameters: &RedshiftIAMParametersProperty{
+//   				AutoCreateDatabaseUser: jsii.Boolean(false),
+//   				DatabaseGroups: &[]*string{
+//   					jsii.String("databaseGroups"),
+//   				},
+//   				DatabaseUser: jsii.String("databaseUser"),
+//   				RoleArn: jsii.String("roleArn"),
+//   			},
+//   			IdentityCenterConfiguration: &IdentityCenterConfigurationProperty{
+//   				EnableIdentityPropagation: jsii.Boolean(false),
+//   			},
+//   			Port: jsii.Number(123),
+//   		},
+//   		S3Parameters: &S3ParametersProperty{
+//   			ManifestFileLocation: &ManifestFileLocationProperty{
+//   				Bucket: jsii.String("bucket"),
+//   				Key: jsii.String("key"),
+//   			},
+//   			RoleArn: jsii.String("roleArn"),
+//   		},
+//   		S3TablesParameters: &S3TablesParametersProperty{
+//   			TableBucketArn: jsii.String("tableBucketArn"),
+//   		},
+//   		SnowflakeParameters: &SnowflakeParametersProperty{
+//   			AuthenticationType: jsii.String("authenticationType"),
+//   			Database: jsii.String("database"),
+//   			DatabaseAccessControlRole: jsii.String("databaseAccessControlRole"),
+//   			Host: jsii.String("host"),
+//   			OAuthParameters: &OAuthParametersProperty{
+//   				IdentityProviderResourceUri: jsii.String("identityProviderResourceUri"),
+//   				IdentityProviderVpcConnectionProperties: &VpcConnectionPropertiesProperty{
+//   					VpcConnectionArn: jsii.String("vpcConnectionArn"),
+//   				},
+//   				OAuthScope: jsii.String("oAuthScope"),
+//   				TokenProviderUrl: jsii.String("tokenProviderUrl"),
+//   			},
+//   			Warehouse: jsii.String("warehouse"),
+//   		},
+//   		SparkParameters: &SparkParametersProperty{
+//   			Host: jsii.String("host"),
+//   			Port: jsii.Number(123),
+//   		},
+//   		SqlServerParameters: &SqlServerParametersProperty{
+//   			Database: jsii.String("database"),
+//   			Host: jsii.String("host"),
+//   			Port: jsii.Number(123),
+//   		},
+//   		StarburstParameters: &StarburstParametersProperty{
+//   			AuthenticationType: jsii.String("authenticationType"),
+//   			Catalog: jsii.String("catalog"),
+//   			DatabaseAccessControlRole: jsii.String("databaseAccessControlRole"),
+//   			Host: jsii.String("host"),
+//   			OAuthParameters: &OAuthParametersProperty{
+//   				IdentityProviderResourceUri: jsii.String("identityProviderResourceUri"),
+//   				IdentityProviderVpcConnectionProperties: &VpcConnectionPropertiesProperty{
+//   					VpcConnectionArn: jsii.String("vpcConnectionArn"),
+//   				},
+//   				OAuthScope: jsii.String("oAuthScope"),
+//   				TokenProviderUrl: jsii.String("tokenProviderUrl"),
+//   			},
+//   			Port: jsii.Number(123),
+//   			ProductType: jsii.String("productType"),
+//   		},
+//   		TeradataParameters: &TeradataParametersProperty{
+//   			Database: jsii.String("database"),
+//   			Host: jsii.String("host"),
+//   			Port: jsii.Number(123),
+//   		},
+//   		TrinoParameters: &TrinoParametersProperty{
+//   			Catalog: jsii.String("catalog"),
+//   			Host: jsii.String("host"),
+//   			Port: jsii.Number(123),
+//   		},
+//   	},
+//   	ErrorInfo: &DataSourceErrorInfoProperty{
+//   		Message: jsii.String("message"),
+//   		Type: jsii.String("type"),
+//   	},
+//   	FolderArns: &[]*string{
+//   		jsii.String("folderArns"),
+//   	},
+//   	Name: jsii.String("name"),
+//   	Permissions: &[]interface{}{
+//   		&ResourcePermissionProperty{
+//   			Actions: &[]*string{
+//   				jsii.String("actions"),
+//   			},
+//   			Principal: jsii.String("principal"),
+//   			Resource: jsii.String("resource"),
+//   		},
+//   	},
+//   	SslProperties: &SslPropertiesProperty{
+//   		DisableSsl: jsii.Boolean(false),
+//   	},
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	Type: jsii.String("type"),
+//   	VpcConnectionProperties: &VpcConnectionPropertiesProperty{
+//   		VpcConnectionArn: jsii.String("vpcConnectionArn"),
+//   	},
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-quicksight-datasource.html
 //

@@ -6,38 +6,47 @@ package awsrtbfabric
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_rtbfabric as rtbfabric } from '@aws-cdk/cfn-property-mixins';
-//   const moduleConfigurationProperty: rtbfabric.CfnLinkPropsMixin.ModuleConfigurationProperty = {
-//     dependsOn: ['dependsOn'],
-//     moduleParameters: {
-//       noBid: {
-//         passThroughPercentage: 123,
-//         reason: 'reason',
-//         reasonCode: 123,
-//       },
-//       openRtbAttribute: {
-//         action: {
-//           headerTag: {
-//             name: 'name',
-//             value: 'value',
-//           },
-//           noBid: {
-//             noBidReasonCode: 123,
-//           },
-//         },
-//         filterConfiguration: [{
-//           criteria: [{
-//             path: 'path',
-//             values: ['values'],
-//           }],
-//         }],
-//         filterType: 'filterType',
-//         holdbackPercentage: 123,
-//       },
-//     },
-//     name: 'name',
-//     version: 'version',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   moduleConfigurationProperty := &ModuleConfigurationProperty{
+//   	DependsOn: &[]*string{
+//   		jsii.String("dependsOn"),
+//   	},
+//   	ModuleParameters: &ModuleParametersProperty{
+//   		NoBid: &NoBidModuleParametersProperty{
+//   			PassThroughPercentage: jsii.Number(123),
+//   			Reason: jsii.String("reason"),
+//   			ReasonCode: jsii.Number(123),
+//   		},
+//   		OpenRtbAttribute: &OpenRtbAttributeModuleParametersProperty{
+//   			Action: &ActionProperty{
+//   				HeaderTag: &HeaderTagActionProperty{
+//   					Name: jsii.String("name"),
+//   					Value: jsii.String("value"),
+//   				},
+//   				NoBid: &NoBidActionProperty{
+//   					NoBidReasonCode: jsii.Number(123),
+//   				},
+//   			},
+//   			FilterConfiguration: &[]interface{}{
+//   				&FilterProperty{
+//   					Criteria: &[]interface{}{
+//   						&FilterCriterionProperty{
+//   							Path: jsii.String("path"),
+//   							Values: &[]*string{
+//   								jsii.String("values"),
+//   							},
+//   						},
+//   					},
+//   				},
+//   			},
+//   			FilterType: jsii.String("filterType"),
+//   			HoldbackPercentage: jsii.Number(123),
+//   		},
+//   	},
+//   	Name: jsii.String("name"),
+//   	Version: jsii.String("version"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-rtbfabric-link-moduleconfiguration.html
 //

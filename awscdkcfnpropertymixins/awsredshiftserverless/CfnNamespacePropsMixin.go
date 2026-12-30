@@ -15,38 +15,47 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_redshiftserverless as redshiftserverless } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   declare const namespaceResourcePolicy: any;
-//   const cfnNamespacePropsMixin = new redshiftserverless.CfnNamespacePropsMixin({
-//     adminPasswordSecretKmsKeyId: 'adminPasswordSecretKmsKeyId',
-//     adminUsername: 'adminUsername',
-//     adminUserPassword: 'adminUserPassword',
-//     dbName: 'dbName',
-//     defaultIamRoleArn: 'defaultIamRoleArn',
-//     finalSnapshotName: 'finalSnapshotName',
-//     finalSnapshotRetentionPeriod: 123,
-//     iamRoles: ['iamRoles'],
-//     kmsKeyId: 'kmsKeyId',
-//     logExports: ['logExports'],
-//     manageAdminPassword: false,
-//     namespaceName: 'namespaceName',
-//     namespaceResourcePolicy: namespaceResourcePolicy,
-//     redshiftIdcApplicationArn: 'redshiftIdcApplicationArn',
-//     snapshotCopyConfigurations: [{
-//       destinationKmsKeyId: 'destinationKmsKeyId',
-//       destinationRegion: 'destinationRegion',
-//       snapshotRetentionPeriod: 123,
-//     }],
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//   var namespaceResourcePolicy interface{}
+//
+//   cfnNamespacePropsMixin := awscdkcfnpropertymixins.Aws_redshiftserverless.NewCfnNamespacePropsMixin(&CfnNamespaceMixinProps{
+//   	AdminPasswordSecretKmsKeyId: jsii.String("adminPasswordSecretKmsKeyId"),
+//   	AdminUsername: jsii.String("adminUsername"),
+//   	AdminUserPassword: jsii.String("adminUserPassword"),
+//   	DbName: jsii.String("dbName"),
+//   	DefaultIamRoleArn: jsii.String("defaultIamRoleArn"),
+//   	FinalSnapshotName: jsii.String("finalSnapshotName"),
+//   	FinalSnapshotRetentionPeriod: jsii.Number(123),
+//   	IamRoles: &[]interface{}{
+//   		jsii.String("iamRoles"),
+//   	},
+//   	KmsKeyId: jsii.String("kmsKeyId"),
+//   	LogExports: &[]*string{
+//   		jsii.String("logExports"),
+//   	},
+//   	ManageAdminPassword: jsii.Boolean(false),
+//   	NamespaceName: jsii.String("namespaceName"),
+//   	NamespaceResourcePolicy: namespaceResourcePolicy,
+//   	RedshiftIdcApplicationArn: jsii.String("redshiftIdcApplicationArn"),
+//   	SnapshotCopyConfigurations: &[]interface{}{
+//   		&SnapshotCopyConfigurationProperty{
+//   			DestinationKmsKeyId: jsii.String("destinationKmsKeyId"),
+//   			DestinationRegion: jsii.String("destinationRegion"),
+//   			SnapshotRetentionPeriod: jsii.Number(123),
+//   		},
+//   	},
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-redshiftserverless-namespace.html
 //

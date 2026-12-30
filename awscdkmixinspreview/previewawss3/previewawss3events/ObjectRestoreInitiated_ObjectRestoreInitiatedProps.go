@@ -9,28 +9,55 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as s3_events } from '@aws-cdk/mixins-preview/aws-s3';
-//   const objectRestoreInitiatedProps: s3_events.ObjectRestoreInitiated.ObjectRestoreInitiatedProps = {
-//     bucket: {
-//       name: ['name'],
-//     },
-//     eventMetadata: {
-//       region: ['region'],
-//       resources: ['resources'],
-//       version: ['version'],
-//     },
-//     object: {
-//       etag: ['etag'],
-//       key: ['key'],
-//       size: ['size'],
-//       versionId: ['versionId'],
-//     },
-//     requester: ['requester'],
-//     requestId: ['requestId'],
-//     sourceIpAddress: ['sourceIpAddress'],
-//     sourceStorageClass: ['sourceStorageClass'],
-//     version: ['version'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   objectRestoreInitiatedProps := &ObjectRestoreInitiatedProps{
+//   	Bucket: &Bucket{
+//   		Name: &[]*string{
+//   			jsii.String("name"),
+//   		},
+//   	},
+//   	EventMetadata: &AWSEventMetadataProps{
+//   		Region: &[]*string{
+//   			jsii.String("region"),
+//   		},
+//   		Resources: &[]*string{
+//   			jsii.String("resources"),
+//   		},
+//   		Version: &[]*string{
+//   			jsii.String("version"),
+//   		},
+//   	},
+//   	Object: &ObjectType{
+//   		Etag: &[]*string{
+//   			jsii.String("etag"),
+//   		},
+//   		Key: &[]*string{
+//   			jsii.String("key"),
+//   		},
+//   		Size: &[]*string{
+//   			jsii.String("size"),
+//   		},
+//   		VersionId: &[]*string{
+//   			jsii.String("versionId"),
+//   		},
+//   	},
+//   	Requester: &[]*string{
+//   		jsii.String("requester"),
+//   	},
+//   	RequestId: &[]*string{
+//   		jsii.String("requestId"),
+//   	},
+//   	SourceIpAddress: &[]*string{
+//   		jsii.String("sourceIpAddress"),
+//   	},
+//   	SourceStorageClass: &[]*string{
+//   		jsii.String("sourceStorageClass"),
+//   	},
+//   	Version: &[]*string{
+//   		jsii.String("version"),
+//   	},
+//   }
 //
 // Experimental.
 type ObjectRestoreInitiated_ObjectRestoreInitiatedProps struct {

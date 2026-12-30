@@ -6,12 +6,13 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
-//   const userContextProperty: sagemaker.CfnModelCardPropsMixin.UserContextProperty = {
-//     domainId: 'domainId',
-//     userProfileArn: 'userProfileArn',
-//     userProfileName: 'userProfileName',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   userContextProperty := &UserContextProperty{
+//   	DomainId: jsii.String("domainId"),
+//   	UserProfileArn: jsii.String("userProfileArn"),
+//   	UserProfileName: jsii.String("userProfileName"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-modelcard-usercontext.html
 //

@@ -17,35 +17,44 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_ssmcontacts as ssmcontacts } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnContactPropsMixin = new ssmcontacts.CfnContactPropsMixin({
-//     alias: 'alias',
-//     displayName: 'displayName',
-//     plan: [{
-//       durationInMinutes: 123,
-//       rotationIds: ['rotationIds'],
-//       targets: [{
-//         channelTargetInfo: {
-//           channelId: 'channelId',
-//           retryIntervalInMinutes: 123,
-//         },
-//         contactTargetInfo: {
-//           contactId: 'contactId',
-//           isEssential: false,
-//         },
-//       }],
-//     }],
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//     type: 'type',
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnContactPropsMixin := awscdkcfnpropertymixins.Aws_ssmcontacts.NewCfnContactPropsMixin(&CfnContactMixinProps{
+//   	Alias: jsii.String("alias"),
+//   	DisplayName: jsii.String("displayName"),
+//   	Plan: &[]interface{}{
+//   		&StageProperty{
+//   			DurationInMinutes: jsii.Number(123),
+//   			RotationIds: &[]*string{
+//   				jsii.String("rotationIds"),
+//   			},
+//   			Targets: &[]interface{}{
+//   				&TargetsProperty{
+//   					ChannelTargetInfo: &ChannelTargetInfoProperty{
+//   						ChannelId: jsii.String("channelId"),
+//   						RetryIntervalInMinutes: jsii.Number(123),
+//   					},
+//   					ContactTargetInfo: &ContactTargetInfoProperty{
+//   						ContactId: jsii.String("contactId"),
+//   						IsEssential: jsii.Boolean(false),
+//   					},
+//   				},
+//   			},
+//   		},
+//   	},
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	Type: jsii.String("type"),
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ssmcontacts-contact.html
 //

@@ -6,13 +6,14 @@ package awssynthetics
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_synthetics as synthetics } from '@aws-cdk/cfn-property-mixins';
-//   const artifactConfigProperty: synthetics.CfnCanaryPropsMixin.ArtifactConfigProperty = {
-//     s3Encryption: {
-//       encryptionMode: 'encryptionMode',
-//       kmsKeyArn: 'kmsKeyArn',
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   artifactConfigProperty := &ArtifactConfigProperty{
+//   	S3Encryption: &S3EncryptionProperty{
+//   		EncryptionMode: jsii.String("encryptionMode"),
+//   		KmsKeyArn: jsii.String("kmsKeyArn"),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-synthetics-canary-artifactconfig.html
 //

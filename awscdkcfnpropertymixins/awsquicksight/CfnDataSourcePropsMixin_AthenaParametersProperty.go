@@ -6,15 +6,16 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
-//   const athenaParametersProperty: quicksight.CfnDataSourcePropsMixin.AthenaParametersProperty = {
-//     consumerAccountRoleArn: 'consumerAccountRoleArn',
-//     identityCenterConfiguration: {
-//       enableIdentityPropagation: false,
-//     },
-//     roleArn: 'roleArn',
-//     workGroup: 'workGroup',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   athenaParametersProperty := &AthenaParametersProperty{
+//   	ConsumerAccountRoleArn: jsii.String("consumerAccountRoleArn"),
+//   	IdentityCenterConfiguration: &IdentityCenterConfigurationProperty{
+//   		EnableIdentityPropagation: jsii.Boolean(false),
+//   	},
+//   	RoleArn: jsii.String("roleArn"),
+//   	WorkGroup: jsii.String("workGroup"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-datasource-athenaparameters.html
 //

@@ -9,17 +9,30 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as sagemaker_events } from '@aws-cdk/mixins-preview/aws-sagemaker';
-//   const sageMakerGroundTruthLabelingJobTaskStatusChangeProps: sagemaker_events.SageMakerGroundTruthLabelingJobTaskStatusChange.SageMakerGroundTruthLabelingJobTaskStatusChangeProps = {
-//     eventMetadata: {
-//       region: ['region'],
-//       resources: ['resources'],
-//       version: ['version'],
-//     },
-//     labelingJobArn: ['labelingJobArn'],
-//     state: ['state'],
-//     workteamTeamArn: ['workteamTeamArn'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   sageMakerGroundTruthLabelingJobTaskStatusChangeProps := &SageMakerGroundTruthLabelingJobTaskStatusChangeProps{
+//   	EventMetadata: &AWSEventMetadataProps{
+//   		Region: &[]*string{
+//   			jsii.String("region"),
+//   		},
+//   		Resources: &[]*string{
+//   			jsii.String("resources"),
+//   		},
+//   		Version: &[]*string{
+//   			jsii.String("version"),
+//   		},
+//   	},
+//   	LabelingJobArn: &[]*string{
+//   		jsii.String("labelingJobArn"),
+//   	},
+//   	State: &[]*string{
+//   		jsii.String("state"),
+//   	},
+//   	WorkteamTeamArn: &[]*string{
+//   		jsii.String("workteamTeamArn"),
+//   	},
+//   }
 //
 // Experimental.
 type SageMakerGroundTruthLabelingJobTaskStatusChange_SageMakerGroundTruthLabelingJobTaskStatusChangeProps struct {

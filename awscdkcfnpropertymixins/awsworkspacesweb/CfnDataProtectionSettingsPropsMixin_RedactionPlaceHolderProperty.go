@@ -6,11 +6,12 @@ package awsworkspacesweb
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_workspacesweb as workspacesweb } from '@aws-cdk/cfn-property-mixins';
-//   const redactionPlaceHolderProperty: workspacesweb.CfnDataProtectionSettingsPropsMixin.RedactionPlaceHolderProperty = {
-//     redactionPlaceHolderText: 'redactionPlaceHolderText',
-//     redactionPlaceHolderType: 'redactionPlaceHolderType',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   redactionPlaceHolderProperty := &RedactionPlaceHolderProperty{
+//   	RedactionPlaceHolderText: jsii.String("redactionPlaceHolderText"),
+//   	RedactionPlaceHolderType: jsii.String("redactionPlaceHolderType"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-workspacesweb-dataprotectionsettings-redactionplaceholder.html
 //

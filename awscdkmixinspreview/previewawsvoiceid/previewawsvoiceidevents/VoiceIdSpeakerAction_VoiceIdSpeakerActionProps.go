@@ -9,32 +9,63 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as voiceid_events } from '@aws-cdk/mixins-preview/aws-voiceid';
-//   const voiceIdSpeakerActionProps: voiceid_events.VoiceIdSpeakerAction.VoiceIdSpeakerActionProps = {
-//     action: ['action'],
-//     data: {
-//       enrollmentSource: ['enrollmentSource'],
-//       enrollmentSourceId: ['enrollmentSourceId'],
-//       enrollmentStatus: ['enrollmentStatus'],
-//     },
-//     domainId: ['domainId'],
-//     errorInfo: {
-//       errorCode: ['errorCode'],
-//       errorMessage: ['errorMessage'],
-//       errorType: ['errorType'],
-//     },
-//     eventMetadata: {
-//       region: ['region'],
-//       resources: ['resources'],
-//       version: ['version'],
-//     },
-//     generatedSpeakerId: ['generatedSpeakerId'],
-//     sourceId: ['sourceId'],
-//     status: ['status'],
-//     systemAttributes: {
-//       awsConnectOriginalContactArn: ['awsConnectOriginalContactArn'],
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   voiceIdSpeakerActionProps := &VoiceIdSpeakerActionProps{
+//   	Action: &[]*string{
+//   		jsii.String("action"),
+//   	},
+//   	Data: &Data{
+//   		EnrollmentSource: &[]*string{
+//   			jsii.String("enrollmentSource"),
+//   		},
+//   		EnrollmentSourceId: &[]*string{
+//   			jsii.String("enrollmentSourceId"),
+//   		},
+//   		EnrollmentStatus: &[]*string{
+//   			jsii.String("enrollmentStatus"),
+//   		},
+//   	},
+//   	DomainId: &[]*string{
+//   		jsii.String("domainId"),
+//   	},
+//   	ErrorInfo: &ErrorInfo{
+//   		ErrorCode: &[]*string{
+//   			jsii.String("errorCode"),
+//   		},
+//   		ErrorMessage: &[]*string{
+//   			jsii.String("errorMessage"),
+//   		},
+//   		ErrorType: &[]*string{
+//   			jsii.String("errorType"),
+//   		},
+//   	},
+//   	EventMetadata: &AWSEventMetadataProps{
+//   		Region: &[]*string{
+//   			jsii.String("region"),
+//   		},
+//   		Resources: &[]*string{
+//   			jsii.String("resources"),
+//   		},
+//   		Version: &[]*string{
+//   			jsii.String("version"),
+//   		},
+//   	},
+//   	GeneratedSpeakerId: &[]*string{
+//   		jsii.String("generatedSpeakerId"),
+//   	},
+//   	SourceId: &[]*string{
+//   		jsii.String("sourceId"),
+//   	},
+//   	Status: &[]*string{
+//   		jsii.String("status"),
+//   	},
+//   	SystemAttributes: &SystemAttributes{
+//   		AwsConnectOriginalContactArn: &[]*string{
+//   			jsii.String("awsConnectOriginalContactArn"),
+//   		},
+//   	},
+//   }
 //
 // Experimental.
 type VoiceIdSpeakerAction_VoiceIdSpeakerActionProps struct {

@@ -6,11 +6,14 @@ package awsssmincidents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_ssmincidents as ssmincidents } from '@aws-cdk/cfn-property-mixins';
-//   const ssmParameterProperty: ssmincidents.CfnResponsePlanPropsMixin.SsmParameterProperty = {
-//     key: 'key',
-//     values: ['values'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   ssmParameterProperty := &SsmParameterProperty{
+//   	Key: jsii.String("key"),
+//   	Values: &[]*string{
+//   		jsii.String("values"),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ssmincidents-responseplan-ssmparameter.html
 //

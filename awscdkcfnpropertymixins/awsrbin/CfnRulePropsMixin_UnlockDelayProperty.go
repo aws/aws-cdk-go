@@ -8,11 +8,12 @@ package awsrbin
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_rbin as rbin } from '@aws-cdk/cfn-property-mixins';
-//   const unlockDelayProperty: rbin.CfnRulePropsMixin.UnlockDelayProperty = {
-//     unlockDelayUnit: 'unlockDelayUnit',
-//     unlockDelayValue: 123,
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   unlockDelayProperty := &UnlockDelayProperty{
+//   	UnlockDelayUnit: jsii.String("unlockDelayUnit"),
+//   	UnlockDelayValue: jsii.Number(123),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-rbin-rule-unlockdelay.html
 //

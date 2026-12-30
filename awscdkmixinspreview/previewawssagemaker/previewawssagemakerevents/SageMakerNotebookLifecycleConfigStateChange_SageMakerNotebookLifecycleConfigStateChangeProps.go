@@ -9,22 +9,43 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as sagemaker_events } from '@aws-cdk/mixins-preview/aws-sagemaker';
-//   const sageMakerNotebookLifecycleConfigStateChangeProps: sagemaker_events.SageMakerNotebookLifecycleConfigStateChange.SageMakerNotebookLifecycleConfigStateChangeProps = {
-//     creationTime: ['creationTime'],
-//     eventMetadata: {
-//       region: ['region'],
-//       resources: ['resources'],
-//       version: ['version'],
-//     },
-//     lastModifiedTime: ['lastModifiedTime'],
-//     notebookInstanceLifecycleConfigArn: ['notebookInstanceLifecycleConfigArn'],
-//     notebookInstanceLifecycleConfigName: ['notebookInstanceLifecycleConfigName'],
-//     tags: [{
-//       key: ['key'],
-//       value: ['value'],
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   sageMakerNotebookLifecycleConfigStateChangeProps := &SageMakerNotebookLifecycleConfigStateChangeProps{
+//   	CreationTime: &[]*string{
+//   		jsii.String("creationTime"),
+//   	},
+//   	EventMetadata: &AWSEventMetadataProps{
+//   		Region: &[]*string{
+//   			jsii.String("region"),
+//   		},
+//   		Resources: &[]*string{
+//   			jsii.String("resources"),
+//   		},
+//   		Version: &[]*string{
+//   			jsii.String("version"),
+//   		},
+//   	},
+//   	LastModifiedTime: &[]*string{
+//   		jsii.String("lastModifiedTime"),
+//   	},
+//   	NotebookInstanceLifecycleConfigArn: &[]*string{
+//   		jsii.String("notebookInstanceLifecycleConfigArn"),
+//   	},
+//   	NotebookInstanceLifecycleConfigName: &[]*string{
+//   		jsii.String("notebookInstanceLifecycleConfigName"),
+//   	},
+//   	Tags: &[]Tags{
+//   		&Tags{
+//   			Key: &[]*string{
+//   				jsii.String("key"),
+//   			},
+//   			Value: &[]*string{
+//   				jsii.String("value"),
+//   			},
+//   		},
+//   	},
+//   }
 //
 // Experimental.
 type SageMakerNotebookLifecycleConfigStateChange_SageMakerNotebookLifecycleConfigStateChangeProps struct {

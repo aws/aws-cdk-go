@@ -9,28 +9,55 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as mediapackage_events } from '@aws-cdk/mixins-preview/aws-mediapackage';
-//   const mediaPackageHarvestJobNotificationProps: mediapackage_events.MediaPackageHarvestJobNotification.MediaPackageHarvestJobNotificationProps = {
-//     eventMetadata: {
-//       region: ['region'],
-//       resources: ['resources'],
-//       version: ['version'],
-//     },
-//     harvestJob: {
-//       arn: ['arn'],
-//       createdAt: ['createdAt'],
-//       endTime: ['endTime'],
-//       id: ['id'],
-//       originEndpointId: ['originEndpointId'],
-//       s3Destination: {
-//         bucketName: ['bucketName'],
-//         manifestKey: ['manifestKey'],
-//         roleArn: ['roleArn'],
-//       },
-//       startTime: ['startTime'],
-//       status: ['status'],
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   mediaPackageHarvestJobNotificationProps := &MediaPackageHarvestJobNotificationProps{
+//   	EventMetadata: &AWSEventMetadataProps{
+//   		Region: &[]*string{
+//   			jsii.String("region"),
+//   		},
+//   		Resources: &[]*string{
+//   			jsii.String("resources"),
+//   		},
+//   		Version: &[]*string{
+//   			jsii.String("version"),
+//   		},
+//   	},
+//   	HarvestJob: &HarvestJob{
+//   		Arn: &[]*string{
+//   			jsii.String("arn"),
+//   		},
+//   		CreatedAt: &[]*string{
+//   			jsii.String("createdAt"),
+//   		},
+//   		EndTime: &[]*string{
+//   			jsii.String("endTime"),
+//   		},
+//   		Id: &[]*string{
+//   			jsii.String("id"),
+//   		},
+//   		OriginEndpointId: &[]*string{
+//   			jsii.String("originEndpointId"),
+//   		},
+//   		S3Destination: &S3Destination{
+//   			BucketName: &[]*string{
+//   				jsii.String("bucketName"),
+//   			},
+//   			ManifestKey: &[]*string{
+//   				jsii.String("manifestKey"),
+//   			},
+//   			RoleArn: &[]*string{
+//   				jsii.String("roleArn"),
+//   			},
+//   		},
+//   		StartTime: &[]*string{
+//   			jsii.String("startTime"),
+//   		},
+//   		Status: &[]*string{
+//   			jsii.String("status"),
+//   		},
+//   	},
+//   }
 //
 // Experimental.
 type MediaPackageHarvestJobNotification_MediaPackageHarvestJobNotificationProps struct {

@@ -6,20 +6,35 @@ package previewawssagemakerevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as sagemaker_events } from '@aws-cdk/mixins-preview/aws-sagemaker';
-//   const sageMakerTrainingJobStateChangeItem: sagemaker_events.SageMakerTrainingJobStateChange.SageMakerTrainingJobStateChangeItem = {
-//     channelName: ['channelName'],
-//     compressionType: ['compressionType'],
-//     contentType: ['contentType'],
-//     dataSource: {
-//       s3DataSource: {
-//         s3DataDistributionType: ['s3DataDistributionType'],
-//         s3DataType: ['s3DataType'],
-//         s3Uri: ['s3Uri'],
-//       },
-//     },
-//     recordWrapperType: ['recordWrapperType'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   sageMakerTrainingJobStateChangeItem := &SageMakerTrainingJobStateChangeItem{
+//   	ChannelName: &[]*string{
+//   		jsii.String("channelName"),
+//   	},
+//   	CompressionType: &[]*string{
+//   		jsii.String("compressionType"),
+//   	},
+//   	ContentType: &[]*string{
+//   		jsii.String("contentType"),
+//   	},
+//   	DataSource: &DataSource{
+//   		S3DataSource: &S3DataSource{
+//   			S3DataDistributionType: &[]*string{
+//   				jsii.String("s3DataDistributionType"),
+//   			},
+//   			S3DataType: &[]*string{
+//   				jsii.String("s3DataType"),
+//   			},
+//   			S3Uri: &[]*string{
+//   				jsii.String("s3Uri"),
+//   			},
+//   		},
+//   	},
+//   	RecordWrapperType: &[]*string{
+//   		jsii.String("recordWrapperType"),
+//   	},
+//   }
 //
 // Experimental.
 type SageMakerTrainingJobStateChange_SageMakerTrainingJobStateChangeItem struct {

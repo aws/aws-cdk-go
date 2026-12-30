@@ -4,11 +4,12 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
-//   const dataSetColumnIdMappingProperty: quicksight.CfnDataSetPropsMixin.DataSetColumnIdMappingProperty = {
-//     sourceColumnId: 'sourceColumnId',
-//     targetColumnId: 'targetColumnId',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   dataSetColumnIdMappingProperty := &DataSetColumnIdMappingProperty{
+//   	SourceColumnId: jsii.String("sourceColumnId"),
+//   	TargetColumnId: jsii.String("targetColumnId"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-dataset-datasetcolumnidmapping.html
 //

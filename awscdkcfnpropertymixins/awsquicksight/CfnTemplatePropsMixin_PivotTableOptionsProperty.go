@@ -6,265 +6,268 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
-//   const pivotTableOptionsProperty: quicksight.CfnTemplatePropsMixin.PivotTableOptionsProperty = {
-//     cellStyle: {
-//       backgroundColor: 'backgroundColor',
-//       border: {
-//         sideSpecificBorder: {
-//           bottom: {
-//             color: 'color',
-//             style: 'style',
-//             thickness: 123,
-//           },
-//           innerHorizontal: {
-//             color: 'color',
-//             style: 'style',
-//             thickness: 123,
-//           },
-//           innerVertical: {
-//             color: 'color',
-//             style: 'style',
-//             thickness: 123,
-//           },
-//           left: {
-//             color: 'color',
-//             style: 'style',
-//             thickness: 123,
-//           },
-//           right: {
-//             color: 'color',
-//             style: 'style',
-//             thickness: 123,
-//           },
-//           top: {
-//             color: 'color',
-//             style: 'style',
-//             thickness: 123,
-//           },
-//         },
-//         uniformBorder: {
-//           color: 'color',
-//           style: 'style',
-//           thickness: 123,
-//         },
-//       },
-//       fontConfiguration: {
-//         fontColor: 'fontColor',
-//         fontDecoration: 'fontDecoration',
-//         fontFamily: 'fontFamily',
-//         fontSize: {
-//           absolute: 'absolute',
-//           relative: 'relative',
-//         },
-//         fontStyle: 'fontStyle',
-//         fontWeight: {
-//           name: 'name',
-//         },
-//       },
-//       height: 123,
-//       horizontalTextAlignment: 'horizontalTextAlignment',
-//       textWrap: 'textWrap',
-//       verticalTextAlignment: 'verticalTextAlignment',
-//       visibility: 'visibility',
-//     },
-//     collapsedRowDimensionsVisibility: 'collapsedRowDimensionsVisibility',
-//     columnHeaderStyle: {
-//       backgroundColor: 'backgroundColor',
-//       border: {
-//         sideSpecificBorder: {
-//           bottom: {
-//             color: 'color',
-//             style: 'style',
-//             thickness: 123,
-//           },
-//           innerHorizontal: {
-//             color: 'color',
-//             style: 'style',
-//             thickness: 123,
-//           },
-//           innerVertical: {
-//             color: 'color',
-//             style: 'style',
-//             thickness: 123,
-//           },
-//           left: {
-//             color: 'color',
-//             style: 'style',
-//             thickness: 123,
-//           },
-//           right: {
-//             color: 'color',
-//             style: 'style',
-//             thickness: 123,
-//           },
-//           top: {
-//             color: 'color',
-//             style: 'style',
-//             thickness: 123,
-//           },
-//         },
-//         uniformBorder: {
-//           color: 'color',
-//           style: 'style',
-//           thickness: 123,
-//         },
-//       },
-//       fontConfiguration: {
-//         fontColor: 'fontColor',
-//         fontDecoration: 'fontDecoration',
-//         fontFamily: 'fontFamily',
-//         fontSize: {
-//           absolute: 'absolute',
-//           relative: 'relative',
-//         },
-//         fontStyle: 'fontStyle',
-//         fontWeight: {
-//           name: 'name',
-//         },
-//       },
-//       height: 123,
-//       horizontalTextAlignment: 'horizontalTextAlignment',
-//       textWrap: 'textWrap',
-//       verticalTextAlignment: 'verticalTextAlignment',
-//       visibility: 'visibility',
-//     },
-//     columnNamesVisibility: 'columnNamesVisibility',
-//     defaultCellWidth: 'defaultCellWidth',
-//     metricPlacement: 'metricPlacement',
-//     rowAlternateColorOptions: {
-//       rowAlternateColors: ['rowAlternateColors'],
-//       status: 'status',
-//       usePrimaryBackgroundColor: 'usePrimaryBackgroundColor',
-//     },
-//     rowFieldNamesStyle: {
-//       backgroundColor: 'backgroundColor',
-//       border: {
-//         sideSpecificBorder: {
-//           bottom: {
-//             color: 'color',
-//             style: 'style',
-//             thickness: 123,
-//           },
-//           innerHorizontal: {
-//             color: 'color',
-//             style: 'style',
-//             thickness: 123,
-//           },
-//           innerVertical: {
-//             color: 'color',
-//             style: 'style',
-//             thickness: 123,
-//           },
-//           left: {
-//             color: 'color',
-//             style: 'style',
-//             thickness: 123,
-//           },
-//           right: {
-//             color: 'color',
-//             style: 'style',
-//             thickness: 123,
-//           },
-//           top: {
-//             color: 'color',
-//             style: 'style',
-//             thickness: 123,
-//           },
-//         },
-//         uniformBorder: {
-//           color: 'color',
-//           style: 'style',
-//           thickness: 123,
-//         },
-//       },
-//       fontConfiguration: {
-//         fontColor: 'fontColor',
-//         fontDecoration: 'fontDecoration',
-//         fontFamily: 'fontFamily',
-//         fontSize: {
-//           absolute: 'absolute',
-//           relative: 'relative',
-//         },
-//         fontStyle: 'fontStyle',
-//         fontWeight: {
-//           name: 'name',
-//         },
-//       },
-//       height: 123,
-//       horizontalTextAlignment: 'horizontalTextAlignment',
-//       textWrap: 'textWrap',
-//       verticalTextAlignment: 'verticalTextAlignment',
-//       visibility: 'visibility',
-//     },
-//     rowHeaderStyle: {
-//       backgroundColor: 'backgroundColor',
-//       border: {
-//         sideSpecificBorder: {
-//           bottom: {
-//             color: 'color',
-//             style: 'style',
-//             thickness: 123,
-//           },
-//           innerHorizontal: {
-//             color: 'color',
-//             style: 'style',
-//             thickness: 123,
-//           },
-//           innerVertical: {
-//             color: 'color',
-//             style: 'style',
-//             thickness: 123,
-//           },
-//           left: {
-//             color: 'color',
-//             style: 'style',
-//             thickness: 123,
-//           },
-//           right: {
-//             color: 'color',
-//             style: 'style',
-//             thickness: 123,
-//           },
-//           top: {
-//             color: 'color',
-//             style: 'style',
-//             thickness: 123,
-//           },
-//         },
-//         uniformBorder: {
-//           color: 'color',
-//           style: 'style',
-//           thickness: 123,
-//         },
-//       },
-//       fontConfiguration: {
-//         fontColor: 'fontColor',
-//         fontDecoration: 'fontDecoration',
-//         fontFamily: 'fontFamily',
-//         fontSize: {
-//           absolute: 'absolute',
-//           relative: 'relative',
-//         },
-//         fontStyle: 'fontStyle',
-//         fontWeight: {
-//           name: 'name',
-//         },
-//       },
-//       height: 123,
-//       horizontalTextAlignment: 'horizontalTextAlignment',
-//       textWrap: 'textWrap',
-//       verticalTextAlignment: 'verticalTextAlignment',
-//       visibility: 'visibility',
-//     },
-//     rowsLabelOptions: {
-//       customLabel: 'customLabel',
-//       visibility: 'visibility',
-//     },
-//     rowsLayout: 'rowsLayout',
-//     singleMetricVisibility: 'singleMetricVisibility',
-//     toggleButtonsVisibility: 'toggleButtonsVisibility',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   pivotTableOptionsProperty := &PivotTableOptionsProperty{
+//   	CellStyle: &TableCellStyleProperty{
+//   		BackgroundColor: jsii.String("backgroundColor"),
+//   		Border: &GlobalTableBorderOptionsProperty{
+//   			SideSpecificBorder: &TableSideBorderOptionsProperty{
+//   				Bottom: &TableBorderOptionsProperty{
+//   					Color: jsii.String("color"),
+//   					Style: jsii.String("style"),
+//   					Thickness: jsii.Number(123),
+//   				},
+//   				InnerHorizontal: &TableBorderOptionsProperty{
+//   					Color: jsii.String("color"),
+//   					Style: jsii.String("style"),
+//   					Thickness: jsii.Number(123),
+//   				},
+//   				InnerVertical: &TableBorderOptionsProperty{
+//   					Color: jsii.String("color"),
+//   					Style: jsii.String("style"),
+//   					Thickness: jsii.Number(123),
+//   				},
+//   				Left: &TableBorderOptionsProperty{
+//   					Color: jsii.String("color"),
+//   					Style: jsii.String("style"),
+//   					Thickness: jsii.Number(123),
+//   				},
+//   				Right: &TableBorderOptionsProperty{
+//   					Color: jsii.String("color"),
+//   					Style: jsii.String("style"),
+//   					Thickness: jsii.Number(123),
+//   				},
+//   				Top: &TableBorderOptionsProperty{
+//   					Color: jsii.String("color"),
+//   					Style: jsii.String("style"),
+//   					Thickness: jsii.Number(123),
+//   				},
+//   			},
+//   			UniformBorder: &TableBorderOptionsProperty{
+//   				Color: jsii.String("color"),
+//   				Style: jsii.String("style"),
+//   				Thickness: jsii.Number(123),
+//   			},
+//   		},
+//   		FontConfiguration: &FontConfigurationProperty{
+//   			FontColor: jsii.String("fontColor"),
+//   			FontDecoration: jsii.String("fontDecoration"),
+//   			FontFamily: jsii.String("fontFamily"),
+//   			FontSize: &FontSizeProperty{
+//   				Absolute: jsii.String("absolute"),
+//   				Relative: jsii.String("relative"),
+//   			},
+//   			FontStyle: jsii.String("fontStyle"),
+//   			FontWeight: &FontWeightProperty{
+//   				Name: jsii.String("name"),
+//   			},
+//   		},
+//   		Height: jsii.Number(123),
+//   		HorizontalTextAlignment: jsii.String("horizontalTextAlignment"),
+//   		TextWrap: jsii.String("textWrap"),
+//   		VerticalTextAlignment: jsii.String("verticalTextAlignment"),
+//   		Visibility: jsii.String("visibility"),
+//   	},
+//   	CollapsedRowDimensionsVisibility: jsii.String("collapsedRowDimensionsVisibility"),
+//   	ColumnHeaderStyle: &TableCellStyleProperty{
+//   		BackgroundColor: jsii.String("backgroundColor"),
+//   		Border: &GlobalTableBorderOptionsProperty{
+//   			SideSpecificBorder: &TableSideBorderOptionsProperty{
+//   				Bottom: &TableBorderOptionsProperty{
+//   					Color: jsii.String("color"),
+//   					Style: jsii.String("style"),
+//   					Thickness: jsii.Number(123),
+//   				},
+//   				InnerHorizontal: &TableBorderOptionsProperty{
+//   					Color: jsii.String("color"),
+//   					Style: jsii.String("style"),
+//   					Thickness: jsii.Number(123),
+//   				},
+//   				InnerVertical: &TableBorderOptionsProperty{
+//   					Color: jsii.String("color"),
+//   					Style: jsii.String("style"),
+//   					Thickness: jsii.Number(123),
+//   				},
+//   				Left: &TableBorderOptionsProperty{
+//   					Color: jsii.String("color"),
+//   					Style: jsii.String("style"),
+//   					Thickness: jsii.Number(123),
+//   				},
+//   				Right: &TableBorderOptionsProperty{
+//   					Color: jsii.String("color"),
+//   					Style: jsii.String("style"),
+//   					Thickness: jsii.Number(123),
+//   				},
+//   				Top: &TableBorderOptionsProperty{
+//   					Color: jsii.String("color"),
+//   					Style: jsii.String("style"),
+//   					Thickness: jsii.Number(123),
+//   				},
+//   			},
+//   			UniformBorder: &TableBorderOptionsProperty{
+//   				Color: jsii.String("color"),
+//   				Style: jsii.String("style"),
+//   				Thickness: jsii.Number(123),
+//   			},
+//   		},
+//   		FontConfiguration: &FontConfigurationProperty{
+//   			FontColor: jsii.String("fontColor"),
+//   			FontDecoration: jsii.String("fontDecoration"),
+//   			FontFamily: jsii.String("fontFamily"),
+//   			FontSize: &FontSizeProperty{
+//   				Absolute: jsii.String("absolute"),
+//   				Relative: jsii.String("relative"),
+//   			},
+//   			FontStyle: jsii.String("fontStyle"),
+//   			FontWeight: &FontWeightProperty{
+//   				Name: jsii.String("name"),
+//   			},
+//   		},
+//   		Height: jsii.Number(123),
+//   		HorizontalTextAlignment: jsii.String("horizontalTextAlignment"),
+//   		TextWrap: jsii.String("textWrap"),
+//   		VerticalTextAlignment: jsii.String("verticalTextAlignment"),
+//   		Visibility: jsii.String("visibility"),
+//   	},
+//   	ColumnNamesVisibility: jsii.String("columnNamesVisibility"),
+//   	DefaultCellWidth: jsii.String("defaultCellWidth"),
+//   	MetricPlacement: jsii.String("metricPlacement"),
+//   	RowAlternateColorOptions: &RowAlternateColorOptionsProperty{
+//   		RowAlternateColors: &[]*string{
+//   			jsii.String("rowAlternateColors"),
+//   		},
+//   		Status: jsii.String("status"),
+//   		UsePrimaryBackgroundColor: jsii.String("usePrimaryBackgroundColor"),
+//   	},
+//   	RowFieldNamesStyle: &TableCellStyleProperty{
+//   		BackgroundColor: jsii.String("backgroundColor"),
+//   		Border: &GlobalTableBorderOptionsProperty{
+//   			SideSpecificBorder: &TableSideBorderOptionsProperty{
+//   				Bottom: &TableBorderOptionsProperty{
+//   					Color: jsii.String("color"),
+//   					Style: jsii.String("style"),
+//   					Thickness: jsii.Number(123),
+//   				},
+//   				InnerHorizontal: &TableBorderOptionsProperty{
+//   					Color: jsii.String("color"),
+//   					Style: jsii.String("style"),
+//   					Thickness: jsii.Number(123),
+//   				},
+//   				InnerVertical: &TableBorderOptionsProperty{
+//   					Color: jsii.String("color"),
+//   					Style: jsii.String("style"),
+//   					Thickness: jsii.Number(123),
+//   				},
+//   				Left: &TableBorderOptionsProperty{
+//   					Color: jsii.String("color"),
+//   					Style: jsii.String("style"),
+//   					Thickness: jsii.Number(123),
+//   				},
+//   				Right: &TableBorderOptionsProperty{
+//   					Color: jsii.String("color"),
+//   					Style: jsii.String("style"),
+//   					Thickness: jsii.Number(123),
+//   				},
+//   				Top: &TableBorderOptionsProperty{
+//   					Color: jsii.String("color"),
+//   					Style: jsii.String("style"),
+//   					Thickness: jsii.Number(123),
+//   				},
+//   			},
+//   			UniformBorder: &TableBorderOptionsProperty{
+//   				Color: jsii.String("color"),
+//   				Style: jsii.String("style"),
+//   				Thickness: jsii.Number(123),
+//   			},
+//   		},
+//   		FontConfiguration: &FontConfigurationProperty{
+//   			FontColor: jsii.String("fontColor"),
+//   			FontDecoration: jsii.String("fontDecoration"),
+//   			FontFamily: jsii.String("fontFamily"),
+//   			FontSize: &FontSizeProperty{
+//   				Absolute: jsii.String("absolute"),
+//   				Relative: jsii.String("relative"),
+//   			},
+//   			FontStyle: jsii.String("fontStyle"),
+//   			FontWeight: &FontWeightProperty{
+//   				Name: jsii.String("name"),
+//   			},
+//   		},
+//   		Height: jsii.Number(123),
+//   		HorizontalTextAlignment: jsii.String("horizontalTextAlignment"),
+//   		TextWrap: jsii.String("textWrap"),
+//   		VerticalTextAlignment: jsii.String("verticalTextAlignment"),
+//   		Visibility: jsii.String("visibility"),
+//   	},
+//   	RowHeaderStyle: &TableCellStyleProperty{
+//   		BackgroundColor: jsii.String("backgroundColor"),
+//   		Border: &GlobalTableBorderOptionsProperty{
+//   			SideSpecificBorder: &TableSideBorderOptionsProperty{
+//   				Bottom: &TableBorderOptionsProperty{
+//   					Color: jsii.String("color"),
+//   					Style: jsii.String("style"),
+//   					Thickness: jsii.Number(123),
+//   				},
+//   				InnerHorizontal: &TableBorderOptionsProperty{
+//   					Color: jsii.String("color"),
+//   					Style: jsii.String("style"),
+//   					Thickness: jsii.Number(123),
+//   				},
+//   				InnerVertical: &TableBorderOptionsProperty{
+//   					Color: jsii.String("color"),
+//   					Style: jsii.String("style"),
+//   					Thickness: jsii.Number(123),
+//   				},
+//   				Left: &TableBorderOptionsProperty{
+//   					Color: jsii.String("color"),
+//   					Style: jsii.String("style"),
+//   					Thickness: jsii.Number(123),
+//   				},
+//   				Right: &TableBorderOptionsProperty{
+//   					Color: jsii.String("color"),
+//   					Style: jsii.String("style"),
+//   					Thickness: jsii.Number(123),
+//   				},
+//   				Top: &TableBorderOptionsProperty{
+//   					Color: jsii.String("color"),
+//   					Style: jsii.String("style"),
+//   					Thickness: jsii.Number(123),
+//   				},
+//   			},
+//   			UniformBorder: &TableBorderOptionsProperty{
+//   				Color: jsii.String("color"),
+//   				Style: jsii.String("style"),
+//   				Thickness: jsii.Number(123),
+//   			},
+//   		},
+//   		FontConfiguration: &FontConfigurationProperty{
+//   			FontColor: jsii.String("fontColor"),
+//   			FontDecoration: jsii.String("fontDecoration"),
+//   			FontFamily: jsii.String("fontFamily"),
+//   			FontSize: &FontSizeProperty{
+//   				Absolute: jsii.String("absolute"),
+//   				Relative: jsii.String("relative"),
+//   			},
+//   			FontStyle: jsii.String("fontStyle"),
+//   			FontWeight: &FontWeightProperty{
+//   				Name: jsii.String("name"),
+//   			},
+//   		},
+//   		Height: jsii.Number(123),
+//   		HorizontalTextAlignment: jsii.String("horizontalTextAlignment"),
+//   		TextWrap: jsii.String("textWrap"),
+//   		VerticalTextAlignment: jsii.String("verticalTextAlignment"),
+//   		Visibility: jsii.String("visibility"),
+//   	},
+//   	RowsLabelOptions: &PivotTableRowsLabelOptionsProperty{
+//   		CustomLabel: jsii.String("customLabel"),
+//   		Visibility: jsii.String("visibility"),
+//   	},
+//   	RowsLayout: jsii.String("rowsLayout"),
+//   	SingleMetricVisibility: jsii.String("singleMetricVisibility"),
+//   	ToggleButtonsVisibility: jsii.String("toggleButtonsVisibility"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-template-pivottableoptions.html
 //

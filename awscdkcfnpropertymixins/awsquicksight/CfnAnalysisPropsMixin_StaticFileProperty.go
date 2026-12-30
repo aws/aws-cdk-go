@@ -6,35 +6,36 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
-//   const staticFileProperty: quicksight.CfnAnalysisPropsMixin.StaticFileProperty = {
-//     imageStaticFile: {
-//       source: {
-//         s3Options: {
-//           bucketName: 'bucketName',
-//           objectKey: 'objectKey',
-//           region: 'region',
-//         },
-//         urlOptions: {
-//           url: 'url',
-//         },
-//       },
-//       staticFileId: 'staticFileId',
-//     },
-//     spatialStaticFile: {
-//       source: {
-//         s3Options: {
-//           bucketName: 'bucketName',
-//           objectKey: 'objectKey',
-//           region: 'region',
-//         },
-//         urlOptions: {
-//           url: 'url',
-//         },
-//       },
-//       staticFileId: 'staticFileId',
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   staticFileProperty := &StaticFileProperty{
+//   	ImageStaticFile: &ImageStaticFileProperty{
+//   		Source: &StaticFileSourceProperty{
+//   			S3Options: &StaticFileS3SourceOptionsProperty{
+//   				BucketName: jsii.String("bucketName"),
+//   				ObjectKey: jsii.String("objectKey"),
+//   				Region: jsii.String("region"),
+//   			},
+//   			UrlOptions: &StaticFileUrlSourceOptionsProperty{
+//   				Url: jsii.String("url"),
+//   			},
+//   		},
+//   		StaticFileId: jsii.String("staticFileId"),
+//   	},
+//   	SpatialStaticFile: &SpatialStaticFileProperty{
+//   		Source: &StaticFileSourceProperty{
+//   			S3Options: &StaticFileS3SourceOptionsProperty{
+//   				BucketName: jsii.String("bucketName"),
+//   				ObjectKey: jsii.String("objectKey"),
+//   				Region: jsii.String("region"),
+//   			},
+//   			UrlOptions: &StaticFileUrlSourceOptionsProperty{
+//   				Url: jsii.String("url"),
+//   			},
+//   		},
+//   		StaticFileId: jsii.String("staticFileId"),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-analysis-staticfile.html
 //

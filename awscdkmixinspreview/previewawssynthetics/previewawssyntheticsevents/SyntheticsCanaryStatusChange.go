@@ -12,8 +12,9 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as synthetics_events } from '@aws-cdk/mixins-preview/aws-synthetics';
-//   const syntheticsCanaryStatusChange = new synthetics_events.SyntheticsCanaryStatusChange();
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   syntheticsCanaryStatusChange := awscdkmixinspreview.Events.NewSyntheticsCanaryStatusChange()
 //
 // Experimental.
 type SyntheticsCanaryStatusChange interface {

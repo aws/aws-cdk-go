@@ -6,10 +6,13 @@ package previewawsbatchevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as batch_events } from '@aws-cdk/mixins-preview/aws-batch';
-//   const retryStrategy: batch_events.BatchJobStateChange.RetryStrategy = {
-//     attempts: ['attempts'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   retryStrategy := &RetryStrategy{
+//   	Attempts: &[]*string{
+//   		jsii.String("attempts"),
+//   	},
+//   }
 //
 // Experimental.
 type BatchJobStateChange_RetryStrategy struct {

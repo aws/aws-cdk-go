@@ -9,19 +9,22 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_signer as signer } from '@aws-cdk/cfn-property-mixins';
-//   const cfnSigningProfileMixinProps: signer.CfnSigningProfileMixinProps = {
-//     platformId: 'platformId',
-//     profileName: 'profileName',
-//     signatureValidityPeriod: {
-//       type: 'type',
-//       value: 123,
-//     },
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnSigningProfileMixinProps := &CfnSigningProfileMixinProps{
+//   	PlatformId: jsii.String("platformId"),
+//   	ProfileName: jsii.String("profileName"),
+//   	SignatureValidityPeriod: &SignatureValidityPeriodProperty{
+//   		Type: jsii.String("type"),
+//   		Value: jsii.Number(123),
+//   	},
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-signer-signingprofile.html
 //

@@ -6,11 +6,16 @@ package previewawscodebuildevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as codebuild_events } from '@aws-cdk/mixins-preview/aws-codebuild';
-//   const cache: codebuild_events.AWSAPICallViaCloudTrail.Cache = {
-//     location: ['location'],
-//     type: ['type'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   cache := &Cache{
+//   	Location: &[]*string{
+//   		jsii.String("location"),
+//   	},
+//   	Type: &[]*string{
+//   		jsii.String("type"),
+//   	},
+//   }
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_Cache struct {

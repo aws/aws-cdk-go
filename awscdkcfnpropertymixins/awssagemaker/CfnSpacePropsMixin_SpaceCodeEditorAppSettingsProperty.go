@@ -6,21 +6,22 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
-//   const spaceCodeEditorAppSettingsProperty: sagemaker.CfnSpacePropsMixin.SpaceCodeEditorAppSettingsProperty = {
-//     appLifecycleManagement: {
-//       idleSettings: {
-//         idleTimeoutInMinutes: 123,
-//       },
-//     },
-//     defaultResourceSpec: {
-//       instanceType: 'instanceType',
-//       lifecycleConfigArn: 'lifecycleConfigArn',
-//       sageMakerImageArn: 'sageMakerImageArn',
-//       sageMakerImageVersionArn: 'sageMakerImageVersionArn',
-//       trainingPlanArn: 'trainingPlanArn',
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   spaceCodeEditorAppSettingsProperty := &SpaceCodeEditorAppSettingsProperty{
+//   	AppLifecycleManagement: &SpaceAppLifecycleManagementProperty{
+//   		IdleSettings: &SpaceIdleSettingsProperty{
+//   			IdleTimeoutInMinutes: jsii.Number(123),
+//   		},
+//   	},
+//   	DefaultResourceSpec: &ResourceSpecProperty{
+//   		InstanceType: jsii.String("instanceType"),
+//   		LifecycleConfigArn: jsii.String("lifecycleConfigArn"),
+//   		SageMakerImageArn: jsii.String("sageMakerImageArn"),
+//   		SageMakerImageVersionArn: jsii.String("sageMakerImageVersionArn"),
+//   		TrainingPlanArn: jsii.String("trainingPlanArn"),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-space-spacecodeeditorappsettings.html
 //

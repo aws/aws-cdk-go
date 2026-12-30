@@ -9,28 +9,35 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_wisdom as wisdom } from '@aws-cdk/cfn-property-mixins';
-//   const cfnQuickResponseMixinProps: wisdom.CfnQuickResponseMixinProps = {
-//     channels: ['channels'],
-//     content: {
-//       content: 'content',
-//     },
-//     contentType: 'contentType',
-//     description: 'description',
-//     groupingConfiguration: {
-//       criteria: 'criteria',
-//       values: ['values'],
-//     },
-//     isActive: false,
-//     knowledgeBaseArn: 'knowledgeBaseArn',
-//     language: 'language',
-//     name: 'name',
-//     shortcutKey: 'shortcutKey',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnQuickResponseMixinProps := &CfnQuickResponseMixinProps{
+//   	Channels: &[]*string{
+//   		jsii.String("channels"),
+//   	},
+//   	Content: &QuickResponseContentProviderProperty{
+//   		Content: jsii.String("content"),
+//   	},
+//   	ContentType: jsii.String("contentType"),
+//   	Description: jsii.String("description"),
+//   	GroupingConfiguration: &GroupingConfigurationProperty{
+//   		Criteria: jsii.String("criteria"),
+//   		Values: &[]*string{
+//   			jsii.String("values"),
+//   		},
+//   	},
+//   	IsActive: jsii.Boolean(false),
+//   	KnowledgeBaseArn: jsii.String("knowledgeBaseArn"),
+//   	Language: jsii.String("language"),
+//   	Name: jsii.String("name"),
+//   	ShortcutKey: jsii.String("shortcutKey"),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-wisdom-quickresponse.html
 //

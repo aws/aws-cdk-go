@@ -6,20 +6,41 @@ package previewawscodebuildevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as codebuild_events } from '@aws-cdk/mixins-preview/aws-codebuild';
-//   const environment: codebuild_events.AWSAPICallViaCloudTrail.Environment = {
-//     certificate: ['certificate'],
-//     computeType: ['computeType'],
-//     environmentVariables: [{
-//       name: ['name'],
-//       type: ['type'],
-//       value: ['value'],
-//     }],
-//     image: ['image'],
-//     imagePullCredentialsType: ['imagePullCredentialsType'],
-//     privilegedMode: ['privilegedMode'],
-//     type: ['type'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   environment := &Environment{
+//   	Certificate: &[]*string{
+//   		jsii.String("certificate"),
+//   	},
+//   	ComputeType: &[]*string{
+//   		jsii.String("computeType"),
+//   	},
+//   	EnvironmentVariables: &[]EnvironmentItem{
+//   		&EnvironmentItem{
+//   			Name: &[]*string{
+//   				jsii.String("name"),
+//   			},
+//   			Type: &[]*string{
+//   				jsii.String("type"),
+//   			},
+//   			Value: &[]*string{
+//   				jsii.String("value"),
+//   			},
+//   		},
+//   	},
+//   	Image: &[]*string{
+//   		jsii.String("image"),
+//   	},
+//   	ImagePullCredentialsType: &[]*string{
+//   		jsii.String("imagePullCredentialsType"),
+//   	},
+//   	PrivilegedMode: &[]*string{
+//   		jsii.String("privilegedMode"),
+//   	},
+//   	Type: &[]*string{
+//   		jsii.String("type"),
+//   	},
+//   }
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_Environment struct {

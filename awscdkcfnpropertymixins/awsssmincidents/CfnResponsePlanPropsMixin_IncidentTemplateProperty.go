@@ -6,20 +6,25 @@ package awsssmincidents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_ssmincidents as ssmincidents } from '@aws-cdk/cfn-property-mixins';
-//   const incidentTemplateProperty: ssmincidents.CfnResponsePlanPropsMixin.IncidentTemplateProperty = {
-//     dedupeString: 'dedupeString',
-//     impact: 123,
-//     incidentTags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//     notificationTargets: [{
-//       snsTopicArn: 'snsTopicArn',
-//     }],
-//     summary: 'summary',
-//     title: 'title',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   incidentTemplateProperty := &IncidentTemplateProperty{
+//   	DedupeString: jsii.String("dedupeString"),
+//   	Impact: jsii.Number(123),
+//   	IncidentTags: &[]interface{}{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	NotificationTargets: &[]interface{}{
+//   		&NotificationTargetItemProperty{
+//   			SnsTopicArn: jsii.String("snsTopicArn"),
+//   		},
+//   	},
+//   	Summary: jsii.String("summary"),
+//   	Title: jsii.String("title"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ssmincidents-responseplan-incidenttemplate.html
 //

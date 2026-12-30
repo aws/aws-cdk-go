@@ -9,20 +9,39 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as elasticache_events } from '@aws-cdk/mixins-preview/aws-elasticache';
-//   const snapshotExportFailedProps: elasticache_events.SnapshotExportFailed.SnapshotExportFailedProps = {
-//     eventCategories: ['eventCategories'],
-//     eventId: ['eventId'],
-//     eventMetadata: {
-//       region: ['region'],
-//       resources: ['resources'],
-//       version: ['version'],
-//     },
-//     message: ['message'],
-//     sourceArn: ['sourceArn'],
-//     sourceIdentifier: ['sourceIdentifier'],
-//     sourceType: ['sourceType'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   snapshotExportFailedProps := &SnapshotExportFailedProps{
+//   	EventCategories: &[]*string{
+//   		jsii.String("eventCategories"),
+//   	},
+//   	EventId: &[]*string{
+//   		jsii.String("eventId"),
+//   	},
+//   	EventMetadata: &AWSEventMetadataProps{
+//   		Region: &[]*string{
+//   			jsii.String("region"),
+//   		},
+//   		Resources: &[]*string{
+//   			jsii.String("resources"),
+//   		},
+//   		Version: &[]*string{
+//   			jsii.String("version"),
+//   		},
+//   	},
+//   	Message: &[]*string{
+//   		jsii.String("message"),
+//   	},
+//   	SourceArn: &[]*string{
+//   		jsii.String("sourceArn"),
+//   	},
+//   	SourceIdentifier: &[]*string{
+//   		jsii.String("sourceIdentifier"),
+//   	},
+//   	SourceType: &[]*string{
+//   		jsii.String("sourceType"),
+//   	},
+//   }
 //
 // Experimental.
 type SnapshotExportFailed_SnapshotExportFailedProps struct {

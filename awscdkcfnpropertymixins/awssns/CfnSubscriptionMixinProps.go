@@ -6,25 +6,26 @@ package awssns
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sns as sns } from '@aws-cdk/cfn-property-mixins';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
-//   declare const deliveryPolicy: any;
-//   declare const filterPolicy: any;
-//   declare const redrivePolicy: any;
-//   declare const replayPolicy: any;
-//   const cfnSubscriptionMixinProps: sns.CfnSubscriptionMixinProps = {
-//     deliveryPolicy: deliveryPolicy,
-//     endpoint: 'endpoint',
-//     filterPolicy: filterPolicy,
-//     filterPolicyScope: 'filterPolicyScope',
-//     protocol: 'protocol',
-//     rawMessageDelivery: false,
-//     redrivePolicy: redrivePolicy,
-//     region: 'region',
-//     replayPolicy: replayPolicy,
-//     subscriptionRoleArn: 'subscriptionRoleArn',
-//     topicArn: 'topicArn',
-//   };
+//   var deliveryPolicy interface{}
+//   var filterPolicy interface{}
+//   var redrivePolicy interface{}
+//   var replayPolicy interface{}
+//
+//   cfnSubscriptionMixinProps := &CfnSubscriptionMixinProps{
+//   	DeliveryPolicy: deliveryPolicy,
+//   	Endpoint: jsii.String("endpoint"),
+//   	FilterPolicy: filterPolicy,
+//   	FilterPolicyScope: jsii.String("filterPolicyScope"),
+//   	Protocol: jsii.String("protocol"),
+//   	RawMessageDelivery: jsii.Boolean(false),
+//   	RedrivePolicy: redrivePolicy,
+//   	Region: jsii.String("region"),
+//   	ReplayPolicy: replayPolicy,
+//   	SubscriptionRoleArn: jsii.String("subscriptionRoleArn"),
+//   	TopicArn: jsii.String("topicArn"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-sns-subscription.html
 //

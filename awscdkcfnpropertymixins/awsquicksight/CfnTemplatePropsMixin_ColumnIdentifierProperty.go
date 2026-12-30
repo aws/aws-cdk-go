@@ -6,12 +6,13 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
-//   const columnIdentifierProperty: quicksight.CfnTemplatePropsMixin.ColumnIdentifierProperty = {
-//     columnName: 'columnName',
-//     dataSetIdentifier: 'dataSetIdentifier',
-//     topicIdentifier: 'topicIdentifier',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   columnIdentifierProperty := &ColumnIdentifierProperty{
+//   	ColumnName: jsii.String("columnName"),
+//   	DataSetIdentifier: jsii.String("dataSetIdentifier"),
+//   	TopicIdentifier: jsii.String("topicIdentifier"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-template-columnidentifier.html
 //

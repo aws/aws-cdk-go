@@ -6,16 +6,17 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
-//   const geospatialMapStateProperty: quicksight.CfnDashboardPropsMixin.GeospatialMapStateProperty = {
-//     bounds: {
-//       east: 123,
-//       north: 123,
-//       south: 123,
-//       west: 123,
-//     },
-//     mapNavigation: 'mapNavigation',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   geospatialMapStateProperty := &GeospatialMapStateProperty{
+//   	Bounds: &GeospatialCoordinateBoundsProperty{
+//   		East: jsii.Number(123),
+//   		North: jsii.Number(123),
+//   		South: jsii.Number(123),
+//   		West: jsii.Number(123),
+//   	},
+//   	MapNavigation: jsii.String("mapNavigation"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-dashboard-geospatialmapstate.html
 //

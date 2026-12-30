@@ -4,27 +4,28 @@ package awsses
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_ses as ses } from '@aws-cdk/cfn-property-mixins';
-//   const replyActionProperty: ses.CfnMailManagerRuleSetPropsMixin.ReplyActionProperty = {
-//     actionFailurePolicy: 'actionFailurePolicy',
-//     configurationSetName: 'configurationSetName',
-//     engine: {
-//       agentCoreHarness: {
-//         agentHarnessArn: 'agentHarnessArn',
-//         harnessQualifier: 'harnessQualifier',
-//       },
-//       agentCoreRuntime: {
-//         agentRuntimeArn: 'agentRuntimeArn',
-//         runtimeQualifier: 'runtimeQualifier',
-//       },
-//       lambda: {
-//         functionArn: 'functionArn',
-//       },
-//     },
-//     fromEmailAddress: 'fromEmailAddress',
-//     retryTimeMinutes: 123,
-//     roleArn: 'roleArn',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   replyActionProperty := &ReplyActionProperty{
+//   	ActionFailurePolicy: jsii.String("actionFailurePolicy"),
+//   	ConfigurationSetName: jsii.String("configurationSetName"),
+//   	Engine: &ReplyEngineProperty{
+//   		AgentCoreHarness: &AgentCoreHarnessReplyEngineProperty{
+//   			AgentHarnessArn: jsii.String("agentHarnessArn"),
+//   			HarnessQualifier: jsii.String("harnessQualifier"),
+//   		},
+//   		AgentCoreRuntime: &AgentCoreRuntimeReplyEngineProperty{
+//   			AgentRuntimeArn: jsii.String("agentRuntimeArn"),
+//   			RuntimeQualifier: jsii.String("runtimeQualifier"),
+//   		},
+//   		Lambda: &LambdaReplyEngineProperty{
+//   			FunctionArn: jsii.String("functionArn"),
+//   		},
+//   	},
+//   	FromEmailAddress: jsii.String("fromEmailAddress"),
+//   	RetryTimeMinutes: jsii.Number(123),
+//   	RoleArn: jsii.String("roleArn"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ses-mailmanagerruleset-replyaction.html
 //

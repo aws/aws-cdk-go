@@ -8,13 +8,16 @@ package awswisdom
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_wisdom as wisdom } from '@aws-cdk/cfn-property-mixins';
-//   const hierarchicalChunkingConfigurationProperty: wisdom.CfnKnowledgeBasePropsMixin.HierarchicalChunkingConfigurationProperty = {
-//     levelConfigurations: [{
-//       maxTokens: 123,
-//     }],
-//     overlapTokens: 123,
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   hierarchicalChunkingConfigurationProperty := &HierarchicalChunkingConfigurationProperty{
+//   	LevelConfigurations: &[]interface{}{
+//   		&HierarchicalChunkingLevelConfigurationProperty{
+//   			MaxTokens: jsii.Number(123),
+//   		},
+//   	},
+//   	OverlapTokens: jsii.Number(123),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-wisdom-knowledgebase-hierarchicalchunkingconfiguration.html
 //

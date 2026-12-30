@@ -15,18 +15,19 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_route53profiles as route53profiles } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnProfileResourceAssociationPropsMixin = new route53profiles.CfnProfileResourceAssociationPropsMixin({
-//     name: 'name',
-//     profileId: 'profileId',
-//     resourceArn: 'resourceArn',
-//     resourceProperties: 'resourceProperties',
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnProfileResourceAssociationPropsMixin := awscdkcfnpropertymixins.Aws_route53profiles.NewCfnProfileResourceAssociationPropsMixin(&CfnProfileResourceAssociationMixinProps{
+//   	Name: jsii.String("name"),
+//   	ProfileId: jsii.String("profileId"),
+//   	ResourceArn: jsii.String("resourceArn"),
+//   	ResourceProperties: jsii.String("resourceProperties"),
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-route53profiles-profileresourceassociation.html
 //

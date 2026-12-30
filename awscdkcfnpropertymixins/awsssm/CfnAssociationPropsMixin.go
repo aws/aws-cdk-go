@@ -17,46 +17,55 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_ssm as ssm } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   declare const parameters: any;
-//   const cfnAssociationPropsMixin = new ssm.CfnAssociationPropsMixin({
-//     applyOnlyAtCronInterval: false,
-//     associationDispatchAssumeRole: 'associationDispatchAssumeRole',
-//     associationName: 'associationName',
-//     automationTargetParameterName: 'automationTargetParameterName',
-//     calendarNames: ['calendarNames'],
-//     complianceSeverity: 'complianceSeverity',
-//     documentVersion: 'documentVersion',
-//     instanceId: 'instanceId',
-//     maxConcurrency: 'maxConcurrency',
-//     maxErrors: 'maxErrors',
-//     name: 'name',
-//     outputLocation: {
-//       s3Location: {
-//         outputS3BucketName: 'outputS3BucketName',
-//         outputS3KeyPrefix: 'outputS3KeyPrefix',
-//         outputS3Region: 'outputS3Region',
-//       },
-//     },
-//     parameters: parameters,
-//     scheduleExpression: 'scheduleExpression',
-//     scheduleOffset: 123,
-//     syncCompliance: 'syncCompliance',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//     targets: [{
-//       key: 'key',
-//       values: ['values'],
-//     }],
-//     waitForSuccessTimeoutSeconds: 123,
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//   var parameters interface{}
+//
+//   cfnAssociationPropsMixin := awscdkcfnpropertymixins.Aws_ssm.NewCfnAssociationPropsMixin(&CfnAssociationMixinProps{
+//   	ApplyOnlyAtCronInterval: jsii.Boolean(false),
+//   	AssociationDispatchAssumeRole: jsii.String("associationDispatchAssumeRole"),
+//   	AssociationName: jsii.String("associationName"),
+//   	AutomationTargetParameterName: jsii.String("automationTargetParameterName"),
+//   	CalendarNames: &[]*string{
+//   		jsii.String("calendarNames"),
+//   	},
+//   	ComplianceSeverity: jsii.String("complianceSeverity"),
+//   	DocumentVersion: jsii.String("documentVersion"),
+//   	InstanceId: jsii.String("instanceId"),
+//   	MaxConcurrency: jsii.String("maxConcurrency"),
+//   	MaxErrors: jsii.String("maxErrors"),
+//   	Name: jsii.String("name"),
+//   	OutputLocation: &InstanceAssociationOutputLocationProperty{
+//   		S3Location: &S3OutputLocationProperty{
+//   			OutputS3BucketName: jsii.String("outputS3BucketName"),
+//   			OutputS3KeyPrefix: jsii.String("outputS3KeyPrefix"),
+//   			OutputS3Region: jsii.String("outputS3Region"),
+//   		},
+//   	},
+//   	Parameters: parameters,
+//   	ScheduleExpression: jsii.String("scheduleExpression"),
+//   	ScheduleOffset: jsii.Number(123),
+//   	SyncCompliance: jsii.String("syncCompliance"),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	Targets: &[]interface{}{
+//   		&TargetProperty{
+//   			Key: jsii.String("key"),
+//   			Values: &[]interface{}{
+//   				jsii.String("values"),
+//   			},
+//   		},
+//   	},
+//   	WaitForSuccessTimeoutSeconds: jsii.Number(123),
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ssm-association.html
 //

@@ -13,11 +13,12 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as organizations_events } from '@aws-cdk/mixins-preview/aws-organizations';
-//   import { aws_organizations as interfaces_organizations } from 'aws-cdk-lib/interfaces';
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//   import "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const accountRef: interfaces_organizations.IAccountRef;
-//   const accountEvents = organizations_events.AccountEvents.fromAccount(accountRef);
+//   var accountRef IAccountRef
+//
+//   accountEvents := awscdkmixinspreview.Events.AccountEvents_FromAccount(accountRef)
 //
 // Experimental.
 type AccountEvents interface {

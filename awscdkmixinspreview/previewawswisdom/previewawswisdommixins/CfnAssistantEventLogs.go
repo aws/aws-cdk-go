@@ -14,8 +14,9 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { mixins as wisdom_mixins } from '@aws-cdk/mixins-preview/aws-wisdom';
-//   const cfnAssistantEventLogs = new wisdom_mixins.CfnAssistantEventLogs();
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   cfnAssistantEventLogs := awscdkmixinspreview.Mixins.NewCfnAssistantEventLogs()
 //
 type CfnAssistantEventLogs interface {
 	// Delivers logs to a pre-created delivery destination.

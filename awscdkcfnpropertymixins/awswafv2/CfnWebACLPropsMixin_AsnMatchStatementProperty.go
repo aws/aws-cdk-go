@@ -8,14 +8,17 @@ package awswafv2
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_wafv2 as wafv2 } from '@aws-cdk/cfn-property-mixins';
-//   const asnMatchStatementProperty: wafv2.CfnWebACLPropsMixin.AsnMatchStatementProperty = {
-//     asnList: [123],
-//     forwardedIpConfig: {
-//       fallbackBehavior: 'fallbackBehavior',
-//       headerName: 'headerName',
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   asnMatchStatementProperty := &AsnMatchStatementProperty{
+//   	AsnList: &[]interface{}{
+//   		jsii.Number(123),
+//   	},
+//   	ForwardedIpConfig: &ForwardedIPConfigurationProperty{
+//   		FallbackBehavior: jsii.String("fallbackBehavior"),
+//   		HeaderName: jsii.String("headerName"),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-wafv2-webacl-asnmatchstatement.html
 //

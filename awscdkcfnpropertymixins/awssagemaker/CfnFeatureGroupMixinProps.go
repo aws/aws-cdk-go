@@ -9,32 +9,37 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
-//   declare const offlineStoreConfig: any;
-//   declare const onlineStoreConfig: any;
-//   const cfnFeatureGroupMixinProps: sagemaker.CfnFeatureGroupMixinProps = {
-//     description: 'description',
-//     eventTimeFeatureName: 'eventTimeFeatureName',
-//     featureDefinitions: [{
-//       featureName: 'featureName',
-//       featureType: 'featureType',
-//     }],
-//     featureGroupName: 'featureGroupName',
-//     offlineStoreConfig: offlineStoreConfig,
-//     onlineStoreConfig: onlineStoreConfig,
-//     recordIdentifierFeatureName: 'recordIdentifierFeatureName',
-//     roleArn: 'roleArn',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//     throughputConfig: {
-//       provisionedReadCapacityUnits: 123,
-//       provisionedWriteCapacityUnits: 123,
-//       throughputMode: 'throughputMode',
-//     },
-//   };
+//   var offlineStoreConfig interface{}
+//   var onlineStoreConfig interface{}
+//
+//   cfnFeatureGroupMixinProps := &CfnFeatureGroupMixinProps{
+//   	Description: jsii.String("description"),
+//   	EventTimeFeatureName: jsii.String("eventTimeFeatureName"),
+//   	FeatureDefinitions: &[]interface{}{
+//   		&FeatureDefinitionProperty{
+//   			FeatureName: jsii.String("featureName"),
+//   			FeatureType: jsii.String("featureType"),
+//   		},
+//   	},
+//   	FeatureGroupName: jsii.String("featureGroupName"),
+//   	OfflineStoreConfig: offlineStoreConfig,
+//   	OnlineStoreConfig: onlineStoreConfig,
+//   	RecordIdentifierFeatureName: jsii.String("recordIdentifierFeatureName"),
+//   	RoleArn: jsii.String("roleArn"),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	ThroughputConfig: &ThroughputConfigProperty{
+//   		ProvisionedReadCapacityUnits: jsii.Number(123),
+//   		ProvisionedWriteCapacityUnits: jsii.Number(123),
+//   		ThroughputMode: jsii.String("throughputMode"),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-sagemaker-featuregroup.html
 //

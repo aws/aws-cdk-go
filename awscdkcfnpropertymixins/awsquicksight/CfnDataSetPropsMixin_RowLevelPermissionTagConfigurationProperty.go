@@ -6,19 +6,22 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
-//   declare const tagRuleConfigurations: any;
-//   const rowLevelPermissionTagConfigurationProperty: quicksight.CfnDataSetPropsMixin.RowLevelPermissionTagConfigurationProperty = {
-//     status: 'status',
-//     tagRuleConfigurations: tagRuleConfigurations,
-//     tagRules: [{
-//       columnName: 'columnName',
-//       matchAllValue: 'matchAllValue',
-//       tagKey: 'tagKey',
-//       tagMultiValueDelimiter: 'tagMultiValueDelimiter',
-//     }],
-//   };
+//   var tagRuleConfigurations interface{}
+//
+//   rowLevelPermissionTagConfigurationProperty := &RowLevelPermissionTagConfigurationProperty{
+//   	Status: jsii.String("status"),
+//   	TagRuleConfigurations: tagRuleConfigurations,
+//   	TagRules: &[]interface{}{
+//   		&RowLevelPermissionTagRuleProperty{
+//   			ColumnName: jsii.String("columnName"),
+//   			MatchAllValue: jsii.String("matchAllValue"),
+//   			TagKey: jsii.String("tagKey"),
+//   			TagMultiValueDelimiter: jsii.String("tagMultiValueDelimiter"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-dataset-rowlevelpermissiontagconfiguration.html
 //

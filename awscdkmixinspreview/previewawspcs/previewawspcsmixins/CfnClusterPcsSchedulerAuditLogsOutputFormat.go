@@ -10,8 +10,9 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { mixins as pcs_mixins } from '@aws-cdk/mixins-preview/aws-pcs';
-//   const cfnClusterPcsSchedulerAuditLogsOutputFormat = new pcs_mixins.CfnClusterPcsSchedulerAuditLogsOutputFormat();
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   cfnClusterPcsSchedulerAuditLogsOutputFormat := awscdkmixinspreview.Mixins.NewCfnClusterPcsSchedulerAuditLogsOutputFormat()
 //
 // Experimental.
 type CfnClusterPcsSchedulerAuditLogsOutputFormat interface {

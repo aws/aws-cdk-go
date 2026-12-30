@@ -9,18 +9,33 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as ec2_events } from '@aws-cdk/mixins-preview/aws-ec2';
-//   const eBSVolumeNotificationProps: ec2_events.EBSVolumeNotification.EBSVolumeNotificationProps = {
-//     cause: ['cause'],
-//     event: ['event'],
-//     eventMetadata: {
-//       region: ['region'],
-//       resources: ['resources'],
-//       version: ['version'],
-//     },
-//     requestId: ['requestId'],
-//     result: ['result'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   eBSVolumeNotificationProps := &EBSVolumeNotificationProps{
+//   	Cause: &[]*string{
+//   		jsii.String("cause"),
+//   	},
+//   	Event: &[]*string{
+//   		jsii.String("event"),
+//   	},
+//   	EventMetadata: &AWSEventMetadataProps{
+//   		Region: &[]*string{
+//   			jsii.String("region"),
+//   		},
+//   		Resources: &[]*string{
+//   			jsii.String("resources"),
+//   		},
+//   		Version: &[]*string{
+//   			jsii.String("version"),
+//   		},
+//   	},
+//   	RequestId: &[]*string{
+//   		jsii.String("requestId"),
+//   	},
+//   	Result: &[]*string{
+//   		jsii.String("result"),
+//   	},
+//   }
 //
 // Experimental.
 type EBSVolumeNotification_EBSVolumeNotificationProps struct {

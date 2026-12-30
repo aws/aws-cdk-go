@@ -8,56 +8,59 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
-//   const productionVariantProperty: sagemaker.CfnEndpointConfigPropsMixin.ProductionVariantProperty = {
-//     acceleratorType: 'acceleratorType',
-//     capacityReservationConfig: {
-//       capacityReservationPreference: 'capacityReservationPreference',
-//       mlReservationArn: 'mlReservationArn',
-//     },
-//     containerStartupHealthCheckTimeoutInSeconds: 123,
-//     coreDumpConfig: {
-//       destinationS3Uri: 'destinationS3Uri',
-//       kmsKeyId: 'kmsKeyId',
-//     },
-//     enableSsmAccess: false,
-//     inferenceAmiVersion: 'inferenceAmiVersion',
-//     initialInstanceCount: 123,
-//     initialVariantWeight: 123,
-//     instancePools: [{
-//       instanceType: 'instanceType',
-//       modelNameOverride: 'modelNameOverride',
-//       priority: 123,
-//     }],
-//     instanceType: 'instanceType',
-//     managedInstanceScaling: {
-//       maxInstanceCount: 123,
-//       minInstanceCount: 123,
-//       scaleInPolicy: {
-//         cooldownInMinutes: 123,
-//         maximumStepSize: 123,
-//         strategy: 'strategy',
-//       },
-//       status: 'status',
-//     },
-//     modelDataDownloadTimeoutInSeconds: 123,
-//     modelName: 'modelName',
-//     routingConfig: {
-//       prefixAwareRoutingConfig: {
-//         concurrencyThreshold: 123,
-//         prefixLength: 123,
-//       },
-//       routingStrategy: 'routingStrategy',
-//     },
-//     serverlessConfig: {
-//       maxConcurrency: 123,
-//       memorySizeInMb: 123,
-//       provisionedConcurrency: 123,
-//     },
-//     variantInstanceProvisionTimeoutInSeconds: 123,
-//     variantName: 'variantName',
-//     volumeSizeInGb: 123,
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   productionVariantProperty := &ProductionVariantProperty{
+//   	AcceleratorType: jsii.String("acceleratorType"),
+//   	CapacityReservationConfig: &CapacityReservationConfigProperty{
+//   		CapacityReservationPreference: jsii.String("capacityReservationPreference"),
+//   		MlReservationArn: jsii.String("mlReservationArn"),
+//   	},
+//   	ContainerStartupHealthCheckTimeoutInSeconds: jsii.Number(123),
+//   	CoreDumpConfig: &CoreDumpConfigProperty{
+//   		DestinationS3Uri: jsii.String("destinationS3Uri"),
+//   		KmsKeyId: jsii.String("kmsKeyId"),
+//   	},
+//   	EnableSsmAccess: jsii.Boolean(false),
+//   	InferenceAmiVersion: jsii.String("inferenceAmiVersion"),
+//   	InitialInstanceCount: jsii.Number(123),
+//   	InitialVariantWeight: jsii.Number(123),
+//   	InstancePools: &[]interface{}{
+//   		&InstancePoolProperty{
+//   			InstanceType: jsii.String("instanceType"),
+//   			ModelNameOverride: jsii.String("modelNameOverride"),
+//   			Priority: jsii.Number(123),
+//   		},
+//   	},
+//   	InstanceType: jsii.String("instanceType"),
+//   	ManagedInstanceScaling: &ManagedInstanceScalingProperty{
+//   		MaxInstanceCount: jsii.Number(123),
+//   		MinInstanceCount: jsii.Number(123),
+//   		ScaleInPolicy: &ScaleInPolicyProperty{
+//   			CooldownInMinutes: jsii.Number(123),
+//   			MaximumStepSize: jsii.Number(123),
+//   			Strategy: jsii.String("strategy"),
+//   		},
+//   		Status: jsii.String("status"),
+//   	},
+//   	ModelDataDownloadTimeoutInSeconds: jsii.Number(123),
+//   	ModelName: jsii.String("modelName"),
+//   	RoutingConfig: &RoutingConfigProperty{
+//   		PrefixAwareRoutingConfig: &PrefixAwareRoutingConfigProperty{
+//   			ConcurrencyThreshold: jsii.Number(123),
+//   			PrefixLength: jsii.Number(123),
+//   		},
+//   		RoutingStrategy: jsii.String("routingStrategy"),
+//   	},
+//   	ServerlessConfig: &ServerlessConfigProperty{
+//   		MaxConcurrency: jsii.Number(123),
+//   		MemorySizeInMb: jsii.Number(123),
+//   		ProvisionedConcurrency: jsii.Number(123),
+//   	},
+//   	VariantInstanceProvisionTimeoutInSeconds: jsii.Number(123),
+//   	VariantName: jsii.String("variantName"),
+//   	VolumeSizeInGb: jsii.Number(123),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-endpointconfig-productionvariant.html
 //

@@ -17,21 +17,24 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnExperimentPropsMixin = new sagemaker.CfnExperimentPropsMixin({
-//     description: 'description',
-//     displayName: 'displayName',
-//     experimentName: 'experimentName',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnExperimentPropsMixin := awscdkcfnpropertymixins.Aws_sagemaker.NewCfnExperimentPropsMixin(&CfnExperimentMixinProps{
+//   	Description: jsii.String("description"),
+//   	DisplayName: jsii.String("displayName"),
+//   	ExperimentName: jsii.String("experimentName"),
+//   	Tags: &[]TagsItemsProperty{
+//   		&TagsItemsProperty{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-sagemaker-experiment.html
 //

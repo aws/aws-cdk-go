@@ -10,8 +10,9 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { mixins as events_mixins } from '@aws-cdk/mixins-preview/aws-events';
-//   const cfnEventBusErrorLogsOutputFormat = new events_mixins.CfnEventBusErrorLogsOutputFormat();
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   cfnEventBusErrorLogsOutputFormat := awscdkmixinspreview.Mixins.NewCfnEventBusErrorLogsOutputFormat()
 //
 // Experimental.
 type CfnEventBusErrorLogsOutputFormat interface {

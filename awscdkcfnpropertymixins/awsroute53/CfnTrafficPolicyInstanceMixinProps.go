@@ -6,14 +6,15 @@ package awsroute53
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_route53 as route53 } from '@aws-cdk/cfn-property-mixins';
-//   const cfnTrafficPolicyInstanceMixinProps: route53.CfnTrafficPolicyInstanceMixinProps = {
-//     hostedZoneId: 'hostedZoneId',
-//     name: 'name',
-//     trafficPolicyId: 'trafficPolicyId',
-//     trafficPolicyVersion: 123,
-//     ttl: 123,
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnTrafficPolicyInstanceMixinProps := &CfnTrafficPolicyInstanceMixinProps{
+//   	HostedZoneId: jsii.String("hostedZoneId"),
+//   	Name: jsii.String("name"),
+//   	TrafficPolicyId: jsii.String("trafficPolicyId"),
+//   	TrafficPolicyVersion: jsii.Number(123),
+//   	Ttl: jsii.Number(123),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-route53-trafficpolicyinstance.html
 //

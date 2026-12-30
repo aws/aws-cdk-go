@@ -6,10 +6,13 @@ package awsrtbfabric
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_rtbfabric as rtbfabric } from '@aws-cdk/cfn-property-mixins';
-//   const trustStoreConfigurationProperty: rtbfabric.CfnResponderGatewayPropsMixin.TrustStoreConfigurationProperty = {
-//     certificateAuthorityCertificates: ['certificateAuthorityCertificates'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   trustStoreConfigurationProperty := &TrustStoreConfigurationProperty{
+//   	CertificateAuthorityCertificates: &[]*string{
+//   		jsii.String("certificateAuthorityCertificates"),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-rtbfabric-respondergateway-truststoreconfiguration.html
 //

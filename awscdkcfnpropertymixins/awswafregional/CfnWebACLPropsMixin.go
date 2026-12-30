@@ -23,26 +23,29 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_wafregional as wafregional } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnWebACLPropsMixin = new wafregional.CfnWebACLPropsMixin({
-//     defaultAction: {
-//       type: 'type',
-//     },
-//     metricName: 'metricName',
-//     name: 'name',
-//     rules: [{
-//       action: {
-//         type: 'type',
-//       },
-//       priority: 123,
-//       ruleId: 'ruleId',
-//     }],
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnWebACLPropsMixin := awscdkcfnpropertymixins.Aws_wafregional.NewCfnWebACLPropsMixin(&CfnWebACLMixinProps{
+//   	DefaultAction: &ActionProperty{
+//   		Type: jsii.String("type"),
+//   	},
+//   	MetricName: jsii.String("metricName"),
+//   	Name: jsii.String("name"),
+//   	Rules: &[]interface{}{
+//   		&RuleProperty{
+//   			Action: &ActionProperty{
+//   				Type: jsii.String("type"),
+//   			},
+//   			Priority: jsii.Number(123),
+//   			RuleId: jsii.String("ruleId"),
+//   		},
+//   	},
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-wafregional-webacl.html
 //

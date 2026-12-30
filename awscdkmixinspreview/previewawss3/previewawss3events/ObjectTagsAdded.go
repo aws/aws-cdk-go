@@ -12,8 +12,9 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as s3_events } from '@aws-cdk/mixins-preview/aws-s3';
-//   const objectTagsAdded = new s3_events.ObjectTagsAdded();
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   objectTagsAdded := awscdkmixinspreview.Events.NewObjectTagsAdded()
 //
 // Experimental.
 type ObjectTagsAdded interface {

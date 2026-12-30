@@ -9,16 +9,27 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as mediapackage_events } from '@aws-cdk/mixins-preview/aws-mediapackage';
-//   const mediaPackageKeyProviderNotificationProps: mediapackage_events.MediaPackageKeyProviderNotification.MediaPackageKeyProviderNotificationProps = {
-//     event: ['event'],
-//     eventMetadata: {
-//       region: ['region'],
-//       resources: ['resources'],
-//       version: ['version'],
-//     },
-//     message: ['message'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   mediaPackageKeyProviderNotificationProps := &MediaPackageKeyProviderNotificationProps{
+//   	Event: &[]*string{
+//   		jsii.String("event"),
+//   	},
+//   	EventMetadata: &AWSEventMetadataProps{
+//   		Region: &[]*string{
+//   			jsii.String("region"),
+//   		},
+//   		Resources: &[]*string{
+//   			jsii.String("resources"),
+//   		},
+//   		Version: &[]*string{
+//   			jsii.String("version"),
+//   		},
+//   	},
+//   	Message: &[]*string{
+//   		jsii.String("message"),
+//   	},
+//   }
 //
 // Experimental.
 type MediaPackageKeyProviderNotification_MediaPackageKeyProviderNotificationProps struct {

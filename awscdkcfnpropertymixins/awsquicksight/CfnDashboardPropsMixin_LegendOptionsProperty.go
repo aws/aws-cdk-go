@@ -6,43 +6,44 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
-//   const legendOptionsProperty: quicksight.CfnDashboardPropsMixin.LegendOptionsProperty = {
-//     height: 'height',
-//     position: 'position',
-//     title: {
-//       customLabel: 'customLabel',
-//       fontConfiguration: {
-//         fontColor: 'fontColor',
-//         fontDecoration: 'fontDecoration',
-//         fontFamily: 'fontFamily',
-//         fontSize: {
-//           absolute: 'absolute',
-//           relative: 'relative',
-//         },
-//         fontStyle: 'fontStyle',
-//         fontWeight: {
-//           name: 'name',
-//         },
-//       },
-//       visibility: 'visibility',
-//     },
-//     valueFontConfiguration: {
-//       fontColor: 'fontColor',
-//       fontDecoration: 'fontDecoration',
-//       fontFamily: 'fontFamily',
-//       fontSize: {
-//         absolute: 'absolute',
-//         relative: 'relative',
-//       },
-//       fontStyle: 'fontStyle',
-//       fontWeight: {
-//         name: 'name',
-//       },
-//     },
-//     visibility: 'visibility',
-//     width: 'width',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   legendOptionsProperty := &LegendOptionsProperty{
+//   	Height: jsii.String("height"),
+//   	Position: jsii.String("position"),
+//   	Title: &LabelOptionsProperty{
+//   		CustomLabel: jsii.String("customLabel"),
+//   		FontConfiguration: &FontConfigurationProperty{
+//   			FontColor: jsii.String("fontColor"),
+//   			FontDecoration: jsii.String("fontDecoration"),
+//   			FontFamily: jsii.String("fontFamily"),
+//   			FontSize: &FontSizeProperty{
+//   				Absolute: jsii.String("absolute"),
+//   				Relative: jsii.String("relative"),
+//   			},
+//   			FontStyle: jsii.String("fontStyle"),
+//   			FontWeight: &FontWeightProperty{
+//   				Name: jsii.String("name"),
+//   			},
+//   		},
+//   		Visibility: jsii.String("visibility"),
+//   	},
+//   	ValueFontConfiguration: &FontConfigurationProperty{
+//   		FontColor: jsii.String("fontColor"),
+//   		FontDecoration: jsii.String("fontDecoration"),
+//   		FontFamily: jsii.String("fontFamily"),
+//   		FontSize: &FontSizeProperty{
+//   			Absolute: jsii.String("absolute"),
+//   			Relative: jsii.String("relative"),
+//   		},
+//   		FontStyle: jsii.String("fontStyle"),
+//   		FontWeight: &FontWeightProperty{
+//   			Name: jsii.String("name"),
+//   		},
+//   	},
+//   	Visibility: jsii.String("visibility"),
+//   	Width: jsii.String("width"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-dashboard-legendoptions.html
 //

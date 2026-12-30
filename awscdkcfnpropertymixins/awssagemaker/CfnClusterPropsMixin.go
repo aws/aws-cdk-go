@@ -17,219 +17,258 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   declare const onDemand: any;
-//   declare const spot: any;
-//   const cfnClusterPropsMixin = new sagemaker.CfnClusterPropsMixin({
-//     autoScaling: {
-//       autoScalerType: 'autoScalerType',
-//       mode: 'mode',
-//     },
-//     clusterName: 'clusterName',
-//     clusterRole: 'clusterRole',
-//     instanceGroups: [{
-//       autoPatchConfig: {
-//         deploymentConfig: {
-//           autoRollbackConfiguration: [{
-//             alarmName: 'alarmName',
-//           }],
-//           rollingUpdatePolicy: {
-//             maximumBatchSize: {
-//               type: 'type',
-//               value: 123,
-//             },
-//             rollbackMaximumBatchSize: {
-//               type: 'type',
-//               value: 123,
-//             },
-//           },
-//           waitIntervalInSeconds: 123,
-//         },
-//         drainPolicy: {
-//           drainTimeoutInSeconds: 123,
-//           onDrainTimeout: 'onDrainTimeout',
-//         },
-//         idleWaitWindowInSeconds: 123,
-//         patchingStrategy: 'patchingStrategy',
-//         patchSchedule: {
-//           nextPatchDate: 'nextPatchDate',
-//         },
-//       },
-//       capacityRequirements: {
-//         onDemand: onDemand,
-//         spot: spot,
-//       },
-//       currentCount: 123,
-//       deploymentConfig: {
-//         autoRollbackConfiguration: [{
-//           alarmName: 'alarmName',
-//         }],
-//         rollingUpdatePolicy: {
-//           maximumBatchSize: {
-//             type: 'type',
-//             value: 123,
-//           },
-//           rollbackMaximumBatchSize: {
-//             type: 'type',
-//             value: 123,
-//           },
-//         },
-//         waitIntervalInSeconds: 123,
-//       },
-//       executionRole: 'executionRole',
-//       imageId: 'imageId',
-//       imageReleaseVersion: 'imageReleaseVersion',
-//       instanceCount: 123,
-//       instanceGroupName: 'instanceGroupName',
-//       instanceRequirements: {
-//         instanceTypes: ['instanceTypes'],
-//       },
-//       instanceStorageConfigs: [{
-//         ebsVolumeConfig: {
-//           rootVolume: false,
-//           volumeKmsKeyId: 'volumeKmsKeyId',
-//           volumeSizeInGb: 123,
-//         },
-//         fsxLustreConfig: {
-//           dnsName: 'dnsName',
-//           mountName: 'mountName',
-//           mountPath: 'mountPath',
-//         },
-//         fsxOpenZfsConfig: {
-//           dnsName: 'dnsName',
-//           mountPath: 'mountPath',
-//         },
-//       }],
-//       instanceType: 'instanceType',
-//       kubernetesConfig: {
-//         labels: {
-//           labelsKey: 'labels',
-//         },
-//         taints: [{
-//           effect: 'effect',
-//           key: 'key',
-//           value: 'value',
-//         }],
-//       },
-//       lifeCycleConfig: {
-//         onCreate: 'onCreate',
-//         onInitComplete: 'onInitComplete',
-//         sourceS3Uri: 'sourceS3Uri',
-//       },
-//       minInstanceCount: 123,
-//       networkInterface: {
-//         interfaceType: 'interfaceType',
-//       },
-//       onStartDeepHealthChecks: ['onStartDeepHealthChecks'],
-//       overrideVpcConfig: {
-//         securityGroupIds: ['securityGroupIds'],
-//         subnets: ['subnets'],
-//       },
-//       scheduledUpdateConfig: {
-//         deploymentConfig: {
-//           autoRollbackConfiguration: [{
-//             alarmName: 'alarmName',
-//           }],
-//           rollingUpdatePolicy: {
-//             maximumBatchSize: {
-//               type: 'type',
-//               value: 123,
-//             },
-//             rollbackMaximumBatchSize: {
-//               type: 'type',
-//               value: 123,
-//             },
-//           },
-//           waitIntervalInSeconds: 123,
-//         },
-//         scheduleExpression: 'scheduleExpression',
-//       },
-//       slurmConfig: {
-//         nodeType: 'nodeType',
-//         partitionNames: ['partitionNames'],
-//       },
-//       threadsPerCore: 123,
-//       trainingPlanArn: 'trainingPlanArn',
-//     }],
-//     nodeProvisioningMode: 'nodeProvisioningMode',
-//     nodeRecovery: 'nodeRecovery',
-//     orchestrator: {
-//       eks: {
-//         clusterArn: 'clusterArn',
-//       },
-//       slurm: {
-//         accountingDatabase: {
-//           endpoint: 'endpoint',
-//           name: 'name',
-//           port: 123,
-//           secretArn: 'secretArn',
-//         },
-//         slurmConfigStrategy: 'slurmConfigStrategy',
-//       },
-//     },
-//     restrictedInstanceGroups: [{
-//       currentCount: 123,
-//       environmentConfig: {
-//         fSxLustreConfig: {
-//           perUnitStorageThroughput: 123,
-//           sizeInGiB: 123,
-//         },
-//       },
-//       executionRole: 'executionRole',
-//       instanceCount: 123,
-//       instanceGroupName: 'instanceGroupName',
-//       instanceStorageConfigs: [{
-//         ebsVolumeConfig: {
-//           rootVolume: false,
-//           volumeKmsKeyId: 'volumeKmsKeyId',
-//           volumeSizeInGb: 123,
-//         },
-//         fsxLustreConfig: {
-//           dnsName: 'dnsName',
-//           mountName: 'mountName',
-//           mountPath: 'mountPath',
-//         },
-//         fsxOpenZfsConfig: {
-//           dnsName: 'dnsName',
-//           mountPath: 'mountPath',
-//         },
-//       }],
-//       instanceType: 'instanceType',
-//       onStartDeepHealthChecks: ['onStartDeepHealthChecks'],
-//       overrideVpcConfig: {
-//         securityGroupIds: ['securityGroupIds'],
-//         subnets: ['subnets'],
-//       },
-//       threadsPerCore: 123,
-//       trainingPlanArn: 'trainingPlanArn',
-//     }],
-//     restrictedInstanceGroupsConfig: {
-//       sharedEnvironmentConfig: {
-//         fSxLustreConfig: {
-//           perUnitStorageThroughput: 123,
-//           sizeInGiB: 123,
-//         },
-//         fSxLustreDeletionPolicy: 'fSxLustreDeletionPolicy',
-//       },
-//     },
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//     tieredStorageConfig: {
-//       instanceMemoryAllocationPercentage: 123,
-//       mode: 'mode',
-//     },
-//     vpcConfig: {
-//       securityGroupIds: ['securityGroupIds'],
-//       subnets: ['subnets'],
-//     },
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//   var onDemand interface{}
+//   var spot interface{}
+//
+//   cfnClusterPropsMixin := awscdkcfnpropertymixins.Aws_sagemaker.NewCfnClusterPropsMixin(&CfnClusterMixinProps{
+//   	AutoScaling: &ClusterAutoScalingConfigProperty{
+//   		AutoScalerType: jsii.String("autoScalerType"),
+//   		Mode: jsii.String("mode"),
+//   	},
+//   	ClusterName: jsii.String("clusterName"),
+//   	ClusterRole: jsii.String("clusterRole"),
+//   	InstanceGroups: &[]interface{}{
+//   		&ClusterInstanceGroupProperty{
+//   			AutoPatchConfig: &AutoPatchConfigProperty{
+//   				DeploymentConfig: &DeploymentConfigProperty{
+//   					AutoRollbackConfiguration: &[]interface{}{
+//   						&AlarmDetailsProperty{
+//   							AlarmName: jsii.String("alarmName"),
+//   						},
+//   					},
+//   					RollingUpdatePolicy: &RollingUpdatePolicyProperty{
+//   						MaximumBatchSize: &CapacitySizeConfigProperty{
+//   							Type: jsii.String("type"),
+//   							Value: jsii.Number(123),
+//   						},
+//   						RollbackMaximumBatchSize: &CapacitySizeConfigProperty{
+//   							Type: jsii.String("type"),
+//   							Value: jsii.Number(123),
+//   						},
+//   					},
+//   					WaitIntervalInSeconds: jsii.Number(123),
+//   				},
+//   				DrainPolicy: &DrainPolicyProperty{
+//   					DrainTimeoutInSeconds: jsii.Number(123),
+//   					OnDrainTimeout: jsii.String("onDrainTimeout"),
+//   				},
+//   				IdleWaitWindowInSeconds: jsii.Number(123),
+//   				PatchingStrategy: jsii.String("patchingStrategy"),
+//   				PatchSchedule: &PatchScheduleProperty{
+//   					NextPatchDate: jsii.String("nextPatchDate"),
+//   				},
+//   			},
+//   			CapacityRequirements: &ClusterCapacityRequirementsProperty{
+//   				OnDemand: onDemand,
+//   				Spot: spot,
+//   			},
+//   			CurrentCount: jsii.Number(123),
+//   			DeploymentConfig: &DeploymentConfigProperty{
+//   				AutoRollbackConfiguration: &[]interface{}{
+//   					&AlarmDetailsProperty{
+//   						AlarmName: jsii.String("alarmName"),
+//   					},
+//   				},
+//   				RollingUpdatePolicy: &RollingUpdatePolicyProperty{
+//   					MaximumBatchSize: &CapacitySizeConfigProperty{
+//   						Type: jsii.String("type"),
+//   						Value: jsii.Number(123),
+//   					},
+//   					RollbackMaximumBatchSize: &CapacitySizeConfigProperty{
+//   						Type: jsii.String("type"),
+//   						Value: jsii.Number(123),
+//   					},
+//   				},
+//   				WaitIntervalInSeconds: jsii.Number(123),
+//   			},
+//   			ExecutionRole: jsii.String("executionRole"),
+//   			ImageId: jsii.String("imageId"),
+//   			ImageReleaseVersion: jsii.String("imageReleaseVersion"),
+//   			InstanceCount: jsii.Number(123),
+//   			InstanceGroupName: jsii.String("instanceGroupName"),
+//   			InstanceRequirements: &InstanceRequirementsProperty{
+//   				InstanceTypes: &[]*string{
+//   					jsii.String("instanceTypes"),
+//   				},
+//   			},
+//   			InstanceStorageConfigs: &[]interface{}{
+//   				&ClusterInstanceStorageConfigProperty{
+//   					EbsVolumeConfig: &ClusterEbsVolumeConfigProperty{
+//   						RootVolume: jsii.Boolean(false),
+//   						VolumeKmsKeyId: jsii.String("volumeKmsKeyId"),
+//   						VolumeSizeInGb: jsii.Number(123),
+//   					},
+//   					FsxLustreConfig: &ClusterFsxLustreConfigProperty{
+//   						DnsName: jsii.String("dnsName"),
+//   						MountName: jsii.String("mountName"),
+//   						MountPath: jsii.String("mountPath"),
+//   					},
+//   					FsxOpenZfsConfig: &ClusterFsxOpenZfsConfigProperty{
+//   						DnsName: jsii.String("dnsName"),
+//   						MountPath: jsii.String("mountPath"),
+//   					},
+//   				},
+//   			},
+//   			InstanceType: jsii.String("instanceType"),
+//   			KubernetesConfig: &ClusterKubernetesConfigProperty{
+//   				Labels: map[string]*string{
+//   					"labelsKey": jsii.String("labels"),
+//   				},
+//   				Taints: &[]interface{}{
+//   					&ClusterKubernetesTaintProperty{
+//   						Effect: jsii.String("effect"),
+//   						Key: jsii.String("key"),
+//   						Value: jsii.String("value"),
+//   					},
+//   				},
+//   			},
+//   			LifeCycleConfig: &ClusterLifeCycleConfigProperty{
+//   				OnCreate: jsii.String("onCreate"),
+//   				OnInitComplete: jsii.String("onInitComplete"),
+//   				SourceS3Uri: jsii.String("sourceS3Uri"),
+//   			},
+//   			MinInstanceCount: jsii.Number(123),
+//   			NetworkInterface: &ClusterNetworkInterfaceProperty{
+//   				InterfaceType: jsii.String("interfaceType"),
+//   			},
+//   			OnStartDeepHealthChecks: &[]*string{
+//   				jsii.String("onStartDeepHealthChecks"),
+//   			},
+//   			OverrideVpcConfig: &VpcConfigProperty{
+//   				SecurityGroupIds: &[]*string{
+//   					jsii.String("securityGroupIds"),
+//   				},
+//   				Subnets: &[]*string{
+//   					jsii.String("subnets"),
+//   				},
+//   			},
+//   			ScheduledUpdateConfig: &ScheduledUpdateConfigProperty{
+//   				DeploymentConfig: &DeploymentConfigProperty{
+//   					AutoRollbackConfiguration: &[]interface{}{
+//   						&AlarmDetailsProperty{
+//   							AlarmName: jsii.String("alarmName"),
+//   						},
+//   					},
+//   					RollingUpdatePolicy: &RollingUpdatePolicyProperty{
+//   						MaximumBatchSize: &CapacitySizeConfigProperty{
+//   							Type: jsii.String("type"),
+//   							Value: jsii.Number(123),
+//   						},
+//   						RollbackMaximumBatchSize: &CapacitySizeConfigProperty{
+//   							Type: jsii.String("type"),
+//   							Value: jsii.Number(123),
+//   						},
+//   					},
+//   					WaitIntervalInSeconds: jsii.Number(123),
+//   				},
+//   				ScheduleExpression: jsii.String("scheduleExpression"),
+//   			},
+//   			SlurmConfig: &ClusterSlurmConfigProperty{
+//   				NodeType: jsii.String("nodeType"),
+//   				PartitionNames: &[]*string{
+//   					jsii.String("partitionNames"),
+//   				},
+//   			},
+//   			ThreadsPerCore: jsii.Number(123),
+//   			TrainingPlanArn: jsii.String("trainingPlanArn"),
+//   		},
+//   	},
+//   	NodeProvisioningMode: jsii.String("nodeProvisioningMode"),
+//   	NodeRecovery: jsii.String("nodeRecovery"),
+//   	Orchestrator: &OrchestratorProperty{
+//   		Eks: &ClusterOrchestratorEksConfigProperty{
+//   			ClusterArn: jsii.String("clusterArn"),
+//   		},
+//   		Slurm: &ClusterOrchestratorSlurmConfigProperty{
+//   			AccountingDatabase: &ClusterAccountingDatabaseProperty{
+//   				Endpoint: jsii.String("endpoint"),
+//   				Name: jsii.String("name"),
+//   				Port: jsii.Number(123),
+//   				SecretArn: jsii.String("secretArn"),
+//   			},
+//   			SlurmConfigStrategy: jsii.String("slurmConfigStrategy"),
+//   		},
+//   	},
+//   	RestrictedInstanceGroups: &[]interface{}{
+//   		&ClusterRestrictedInstanceGroupProperty{
+//   			CurrentCount: jsii.Number(123),
+//   			EnvironmentConfig: &EnvironmentConfigProperty{
+//   				FSxLustreConfig: &FSxLustreConfigProperty{
+//   					PerUnitStorageThroughput: jsii.Number(123),
+//   					SizeInGiB: jsii.Number(123),
+//   				},
+//   			},
+//   			ExecutionRole: jsii.String("executionRole"),
+//   			InstanceCount: jsii.Number(123),
+//   			InstanceGroupName: jsii.String("instanceGroupName"),
+//   			InstanceStorageConfigs: &[]interface{}{
+//   				&ClusterInstanceStorageConfigProperty{
+//   					EbsVolumeConfig: &ClusterEbsVolumeConfigProperty{
+//   						RootVolume: jsii.Boolean(false),
+//   						VolumeKmsKeyId: jsii.String("volumeKmsKeyId"),
+//   						VolumeSizeInGb: jsii.Number(123),
+//   					},
+//   					FsxLustreConfig: &ClusterFsxLustreConfigProperty{
+//   						DnsName: jsii.String("dnsName"),
+//   						MountName: jsii.String("mountName"),
+//   						MountPath: jsii.String("mountPath"),
+//   					},
+//   					FsxOpenZfsConfig: &ClusterFsxOpenZfsConfigProperty{
+//   						DnsName: jsii.String("dnsName"),
+//   						MountPath: jsii.String("mountPath"),
+//   					},
+//   				},
+//   			},
+//   			InstanceType: jsii.String("instanceType"),
+//   			OnStartDeepHealthChecks: &[]*string{
+//   				jsii.String("onStartDeepHealthChecks"),
+//   			},
+//   			OverrideVpcConfig: &VpcConfigProperty{
+//   				SecurityGroupIds: &[]*string{
+//   					jsii.String("securityGroupIds"),
+//   				},
+//   				Subnets: &[]*string{
+//   					jsii.String("subnets"),
+//   				},
+//   			},
+//   			ThreadsPerCore: jsii.Number(123),
+//   			TrainingPlanArn: jsii.String("trainingPlanArn"),
+//   		},
+//   	},
+//   	RestrictedInstanceGroupsConfig: &RestrictedInstanceGroupsConfigProperty{
+//   		SharedEnvironmentConfig: &SharedEnvironmentConfigProperty{
+//   			FSxLustreConfig: &FSxLustreConfigProperty{
+//   				PerUnitStorageThroughput: jsii.Number(123),
+//   				SizeInGiB: jsii.Number(123),
+//   			},
+//   			FSxLustreDeletionPolicy: jsii.String("fSxLustreDeletionPolicy"),
+//   		},
+//   	},
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	TieredStorageConfig: &TieredStorageConfigProperty{
+//   		InstanceMemoryAllocationPercentage: jsii.Number(123),
+//   		Mode: jsii.String("mode"),
+//   	},
+//   	VpcConfig: &VpcConfigProperty{
+//   		SecurityGroupIds: &[]*string{
+//   			jsii.String("securityGroupIds"),
+//   		},
+//   		Subnets: &[]*string{
+//   			jsii.String("subnets"),
+//   		},
+//   	},
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-sagemaker-cluster.html
 //

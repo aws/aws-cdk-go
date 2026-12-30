@@ -9,21 +9,42 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as healthimaging_events } from '@aws-cdk/mixins-preview/aws-healthimaging';
-//   const importJobSubmittedProps: healthimaging_events.ImportJobSubmitted.ImportJobSubmittedProps = {
-//     datastoreId: ['datastoreId'],
-//     eventMetadata: {
-//       region: ['region'],
-//       resources: ['resources'],
-//       version: ['version'],
-//     },
-//     imagingVersion: ['imagingVersion'],
-//     inputS3Uri: ['inputS3Uri'],
-//     jobId: ['jobId'],
-//     jobName: ['jobName'],
-//     jobStatus: ['jobStatus'],
-//     outputS3Uri: ['outputS3Uri'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   importJobSubmittedProps := &ImportJobSubmittedProps{
+//   	DatastoreId: &[]*string{
+//   		jsii.String("datastoreId"),
+//   	},
+//   	EventMetadata: &AWSEventMetadataProps{
+//   		Region: &[]*string{
+//   			jsii.String("region"),
+//   		},
+//   		Resources: &[]*string{
+//   			jsii.String("resources"),
+//   		},
+//   		Version: &[]*string{
+//   			jsii.String("version"),
+//   		},
+//   	},
+//   	ImagingVersion: &[]*string{
+//   		jsii.String("imagingVersion"),
+//   	},
+//   	InputS3Uri: &[]*string{
+//   		jsii.String("inputS3Uri"),
+//   	},
+//   	JobId: &[]*string{
+//   		jsii.String("jobId"),
+//   	},
+//   	JobName: &[]*string{
+//   		jsii.String("jobName"),
+//   	},
+//   	JobStatus: &[]*string{
+//   		jsii.String("jobStatus"),
+//   	},
+//   	OutputS3Uri: &[]*string{
+//   		jsii.String("outputS3Uri"),
+//   	},
+//   }
 //
 // Experimental.
 type ImportJobSubmitted_ImportJobSubmittedProps struct {

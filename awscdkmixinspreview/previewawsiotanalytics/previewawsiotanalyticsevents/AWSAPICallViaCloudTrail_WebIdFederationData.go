@@ -6,13 +6,16 @@ package previewawsiotanalyticsevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as iotanalytics_events } from '@aws-cdk/mixins-preview/aws-iotanalytics';
-//   const webIdFederationData: iotanalytics_events.AWSAPICallViaCloudTrail.WebIdFederationData = {
-//     attributes: {
-//       attributesKey: 'attributes',
-//     },
-//     federatedProvider: ['federatedProvider'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   webIdFederationData := &WebIdFederationData{
+//   	Attributes: map[string]*string{
+//   		"attributesKey": jsii.String("attributes"),
+//   	},
+//   	FederatedProvider: &[]*string{
+//   		jsii.String("federatedProvider"),
+//   	},
+//   }
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_WebIdFederationData struct {

@@ -14,8 +14,9 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { mixins as qbusiness_mixins } from '@aws-cdk/mixins-preview/aws-qbusiness';
-//   const cfnApplicationEventLogs = new qbusiness_mixins.CfnApplicationEventLogs();
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   cfnApplicationEventLogs := awscdkmixinspreview.Mixins.NewCfnApplicationEventLogs()
 //
 type CfnApplicationEventLogs interface {
 	// Delivers logs to a pre-created delivery destination.

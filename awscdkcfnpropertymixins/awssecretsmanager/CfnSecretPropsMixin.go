@@ -27,39 +27,44 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_secretsmanager as secretsmanager } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnSecretPropsMixin = new secretsmanager.CfnSecretPropsMixin({
-//     description: 'description',
-//     generateSecretString: {
-//       excludeCharacters: 'excludeCharacters',
-//       excludeLowercase: false,
-//       excludeNumbers: false,
-//       excludePunctuation: false,
-//       excludeUppercase: false,
-//       generateStringKey: 'generateStringKey',
-//       includeSpace: false,
-//       passwordLength: 123,
-//       requireEachIncludedType: false,
-//       secretStringTemplate: 'secretStringTemplate',
-//     },
-//     kmsKeyId: 'kmsKeyId',
-//     name: 'name',
-//     replicaRegions: [{
-//       kmsKeyId: 'kmsKeyId',
-//       region: 'region',
-//     }],
-//     secretString: 'secretString',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//     type: 'type',
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnSecretPropsMixin := awscdkcfnpropertymixins.Aws_secretsmanager.NewCfnSecretPropsMixin(&CfnSecretMixinProps{
+//   	Description: jsii.String("description"),
+//   	GenerateSecretString: &GenerateSecretStringProperty{
+//   		ExcludeCharacters: jsii.String("excludeCharacters"),
+//   		ExcludeLowercase: jsii.Boolean(false),
+//   		ExcludeNumbers: jsii.Boolean(false),
+//   		ExcludePunctuation: jsii.Boolean(false),
+//   		ExcludeUppercase: jsii.Boolean(false),
+//   		GenerateStringKey: jsii.String("generateStringKey"),
+//   		IncludeSpace: jsii.Boolean(false),
+//   		PasswordLength: jsii.Number(123),
+//   		RequireEachIncludedType: jsii.Boolean(false),
+//   		SecretStringTemplate: jsii.String("secretStringTemplate"),
+//   	},
+//   	KmsKeyId: jsii.String("kmsKeyId"),
+//   	Name: jsii.String("name"),
+//   	ReplicaRegions: &[]interface{}{
+//   		&ReplicaRegionProperty{
+//   			KmsKeyId: jsii.String("kmsKeyId"),
+//   			Region: jsii.String("region"),
+//   		},
+//   	},
+//   	SecretString: jsii.String("secretString"),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	Type: jsii.String("type"),
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-secretsmanager-secret.html
 //

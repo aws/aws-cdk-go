@@ -4,10 +4,13 @@ package previewawsbedrockmixins
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { mixins as bedrock_mixins } from '@aws-cdk/mixins-preview/aws-bedrock';
-//   const cfnAgentAliasEventLogsDestProps: bedrock_mixins.CfnAgentAliasEventLogsDestProps = {
-//     recordFields: [bedrock_mixins.CfnAgentAliasEventLogsRecordFields.RESOURCE_ID],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   cfnAgentAliasEventLogsDestProps := &CfnAgentAliasEventLogsDestProps{
+//   	RecordFields: &[]CfnAgentAliasEventLogsRecordFields{
+//   		awscdkmixinspreview.Mixins.CfnAgentAliasEventLogsRecordFields_RESOURCE_ID,
+//   	},
+//   }
 //
 // Experimental.
 type CfnAgentAliasEventLogsDestProps struct {

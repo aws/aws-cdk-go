@@ -6,12 +6,13 @@ package awsstepfunctions
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_stepfunctions as stepfunctions } from '@aws-cdk/cfn-property-mixins';
-//   const cfnStateMachineVersionMixinProps: stepfunctions.CfnStateMachineVersionMixinProps = {
-//     description: 'description',
-//     stateMachineArn: 'stateMachineArn',
-//     stateMachineRevisionId: 'stateMachineRevisionId',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnStateMachineVersionMixinProps := &CfnStateMachineVersionMixinProps{
+//   	Description: jsii.String("description"),
+//   	StateMachineArn: jsii.String("stateMachineArn"),
+//   	StateMachineRevisionId: jsii.String("stateMachineRevisionId"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-stepfunctions-statemachineversion.html
 //

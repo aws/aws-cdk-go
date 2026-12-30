@@ -6,14 +6,15 @@ package awsses
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_ses as ses } from '@aws-cdk/cfn-property-mixins';
-//   const filterProperty: ses.CfnReceiptFilterPropsMixin.FilterProperty = {
-//     ipFilter: {
-//       cidr: 'cidr',
-//       policy: 'policy',
-//     },
-//     name: 'name',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   filterProperty := &FilterProperty{
+//   	IpFilter: &IpFilterProperty{
+//   		Cidr: jsii.String("cidr"),
+//   		Policy: jsii.String("policy"),
+//   	},
+//   	Name: jsii.String("name"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ses-receiptfilter-filter.html
 //

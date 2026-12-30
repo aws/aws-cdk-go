@@ -8,14 +8,17 @@ package awsstepfunctions
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_stepfunctions as stepfunctions } from '@aws-cdk/cfn-property-mixins';
-//   const deploymentPreferenceProperty: stepfunctions.CfnStateMachineAliasPropsMixin.DeploymentPreferenceProperty = {
-//     alarms: ['alarms'],
-//     interval: 123,
-//     percentage: 123,
-//     stateMachineVersionArn: 'stateMachineVersionArn',
-//     type: 'type',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   deploymentPreferenceProperty := &DeploymentPreferenceProperty{
+//   	Alarms: &[]*string{
+//   		jsii.String("alarms"),
+//   	},
+//   	Interval: jsii.Number(123),
+//   	Percentage: jsii.Number(123),
+//   	StateMachineVersionArn: jsii.String("stateMachineVersionArn"),
+//   	Type: jsii.String("type"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-stepfunctions-statemachinealias-deploymentpreference.html
 //

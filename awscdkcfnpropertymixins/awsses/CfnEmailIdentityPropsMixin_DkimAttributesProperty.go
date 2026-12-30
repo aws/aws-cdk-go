@@ -6,10 +6,11 @@ package awsses
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_ses as ses } from '@aws-cdk/cfn-property-mixins';
-//   const dkimAttributesProperty: ses.CfnEmailIdentityPropsMixin.DkimAttributesProperty = {
-//     signingEnabled: false,
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   dkimAttributesProperty := &DkimAttributesProperty{
+//   	SigningEnabled: jsii.Boolean(false),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ses-emailidentity-dkimattributes.html
 //

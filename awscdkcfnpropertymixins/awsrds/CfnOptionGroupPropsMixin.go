@@ -15,33 +15,44 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_rds as rds } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnOptionGroupPropsMixin = new rds.CfnOptionGroupPropsMixin({
-//     engineName: 'engineName',
-//     majorEngineVersion: 'majorEngineVersion',
-//     optionConfigurations: [{
-//       dbSecurityGroupMemberships: ['dbSecurityGroupMemberships'],
-//       optionName: 'optionName',
-//       optionSettings: [{
-//         name: 'name',
-//         value: 'value',
-//       }],
-//       optionVersion: 'optionVersion',
-//       port: 123,
-//       vpcSecurityGroupMemberships: ['vpcSecurityGroupMemberships'],
-//     }],
-//     optionGroupDescription: 'optionGroupDescription',
-//     optionGroupName: 'optionGroupName',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnOptionGroupPropsMixin := awscdkcfnpropertymixins.Aws_rds.NewCfnOptionGroupPropsMixin(&CfnOptionGroupMixinProps{
+//   	EngineName: jsii.String("engineName"),
+//   	MajorEngineVersion: jsii.String("majorEngineVersion"),
+//   	OptionConfigurations: &[]interface{}{
+//   		&OptionConfigurationProperty{
+//   			DbSecurityGroupMemberships: &[]*string{
+//   				jsii.String("dbSecurityGroupMemberships"),
+//   			},
+//   			OptionName: jsii.String("optionName"),
+//   			OptionSettings: &[]interface{}{
+//   				&OptionSettingProperty{
+//   					Name: jsii.String("name"),
+//   					Value: jsii.String("value"),
+//   				},
+//   			},
+//   			OptionVersion: jsii.String("optionVersion"),
+//   			Port: jsii.Number(123),
+//   			VpcSecurityGroupMemberships: &[]*string{
+//   				jsii.String("vpcSecurityGroupMemberships"),
+//   			},
+//   		},
+//   	},
+//   	OptionGroupDescription: jsii.String("optionGroupDescription"),
+//   	OptionGroupName: jsii.String("optionGroupName"),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-rds-optiongroup.html
 //

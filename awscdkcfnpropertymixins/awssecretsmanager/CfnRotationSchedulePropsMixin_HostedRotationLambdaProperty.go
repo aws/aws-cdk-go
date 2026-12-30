@@ -12,22 +12,23 @@ package awssecretsmanager
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_secretsmanager as secretsmanager } from '@aws-cdk/cfn-property-mixins';
-//   const hostedRotationLambdaProperty: secretsmanager.CfnRotationSchedulePropsMixin.HostedRotationLambdaProperty = {
-//     excludeCharacters: 'excludeCharacters',
-//     kmsKeyArn: 'kmsKeyArn',
-//     masterSecretArn: 'masterSecretArn',
-//     masterSecretKmsKeyArn: 'masterSecretKmsKeyArn',
-//     permissionsBoundaryArn: 'permissionsBoundaryArn',
-//     roleArn: 'roleArn',
-//     rotationLambdaName: 'rotationLambdaName',
-//     rotationType: 'rotationType',
-//     runtime: 'runtime',
-//     superuserSecretArn: 'superuserSecretArn',
-//     superuserSecretKmsKeyArn: 'superuserSecretKmsKeyArn',
-//     vpcSecurityGroupIds: 'vpcSecurityGroupIds',
-//     vpcSubnetIds: 'vpcSubnetIds',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   hostedRotationLambdaProperty := &HostedRotationLambdaProperty{
+//   	ExcludeCharacters: jsii.String("excludeCharacters"),
+//   	KmsKeyArn: jsii.String("kmsKeyArn"),
+//   	MasterSecretArn: jsii.String("masterSecretArn"),
+//   	MasterSecretKmsKeyArn: jsii.String("masterSecretKmsKeyArn"),
+//   	PermissionsBoundaryArn: jsii.String("permissionsBoundaryArn"),
+//   	RoleArn: jsii.String("roleArn"),
+//   	RotationLambdaName: jsii.String("rotationLambdaName"),
+//   	RotationType: jsii.String("rotationType"),
+//   	Runtime: jsii.String("runtime"),
+//   	SuperuserSecretArn: jsii.String("superuserSecretArn"),
+//   	SuperuserSecretKmsKeyArn: jsii.String("superuserSecretKmsKeyArn"),
+//   	VpcSecurityGroupIds: jsii.String("vpcSecurityGroupIds"),
+//   	VpcSubnetIds: jsii.String("vpcSubnetIds"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-secretsmanager-rotationschedule-hostedrotationlambda.html
 //

@@ -4,28 +4,31 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
-//   const hyperParameterSpecificationProperty: sagemaker.CfnAlgorithmPropsMixin.HyperParameterSpecificationProperty = {
-//     defaultValue: 'defaultValue',
-//     description: 'description',
-//     isRequired: false,
-//     isTunable: false,
-//     name: 'name',
-//     range: {
-//       categoricalParameterRangeSpecification: {
-//         values: ['values'],
-//       },
-//       continuousParameterRangeSpecification: {
-//         maxValue: 'maxValue',
-//         minValue: 'minValue',
-//       },
-//       integerParameterRangeSpecification: {
-//         maxValue: 'maxValue',
-//         minValue: 'minValue',
-//       },
-//     },
-//     type: 'type',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   hyperParameterSpecificationProperty := &HyperParameterSpecificationProperty{
+//   	DefaultValue: jsii.String("defaultValue"),
+//   	Description: jsii.String("description"),
+//   	IsRequired: jsii.Boolean(false),
+//   	IsTunable: jsii.Boolean(false),
+//   	Name: jsii.String("name"),
+//   	Range: &ParameterRangeProperty{
+//   		CategoricalParameterRangeSpecification: &CategoricalParameterRangeSpecificationProperty{
+//   			Values: &[]*string{
+//   				jsii.String("values"),
+//   			},
+//   		},
+//   		ContinuousParameterRangeSpecification: &ContinuousParameterRangeSpecificationProperty{
+//   			MaxValue: jsii.String("maxValue"),
+//   			MinValue: jsii.String("minValue"),
+//   		},
+//   		IntegerParameterRangeSpecification: &IntegerParameterRangeSpecificationProperty{
+//   			MaxValue: jsii.String("maxValue"),
+//   			MinValue: jsii.String("minValue"),
+//   		},
+//   	},
+//   	Type: jsii.String("type"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-algorithm-hyperparameterspecification.html
 //

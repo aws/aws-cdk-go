@@ -9,17 +9,22 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_logs as logs } from '@aws-cdk/mixins-preview';
-//   import { aws_kms as interfaces_kms } from 'aws-cdk-lib/interfaces';
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//   import "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const keyRef: interfaces_kms.IKeyRef;
-//   const s3LogsDeliveryProps: logs.S3LogsDeliveryProps = {
-//     encryptionKey: keyRef,
-//     mandatoryFields: ['mandatoryFields'],
-//     outputFormat: 'outputFormat',
-//     permissionsVersion: logs.S3LogsDeliveryPermissionsVersion.V1,
-//     providedFields: ['providedFields'],
-//   };
+//   var keyRef IKeyRef
+//
+//   s3LogsDeliveryProps := &S3LogsDeliveryProps{
+//   	EncryptionKey: keyRef,
+//   	MandatoryFields: &[]*string{
+//   		jsii.String("mandatoryFields"),
+//   	},
+//   	OutputFormat: jsii.String("outputFormat"),
+//   	PermissionsVersion: awscdkmixinspreview.Aws_logs.S3LogsDeliveryPermissionsVersion_V1,
+//   	ProvidedFields: &[]*string{
+//   		jsii.String("providedFields"),
+//   	},
+//   }
 //
 // Experimental.
 type S3LogsDeliveryProps struct {

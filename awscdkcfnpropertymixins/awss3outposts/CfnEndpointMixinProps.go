@@ -6,18 +6,19 @@ package awss3outposts
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_s3outposts as s3outposts } from '@aws-cdk/cfn-property-mixins';
-//   const cfnEndpointMixinProps: s3outposts.CfnEndpointMixinProps = {
-//     accessType: 'accessType',
-//     customerOwnedIpv4Pool: 'customerOwnedIpv4Pool',
-//     failedReason: {
-//       errorCode: 'errorCode',
-//       message: 'message',
-//     },
-//     outpostId: 'outpostId',
-//     securityGroupId: 'securityGroupId',
-//     subnetId: 'subnetId',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnEndpointMixinProps := &CfnEndpointMixinProps{
+//   	AccessType: jsii.String("accessType"),
+//   	CustomerOwnedIpv4Pool: jsii.String("customerOwnedIpv4Pool"),
+//   	FailedReason: &FailedReasonProperty{
+//   		ErrorCode: jsii.String("errorCode"),
+//   		Message: jsii.String("message"),
+//   	},
+//   	OutpostId: jsii.String("outpostId"),
+//   	SecurityGroupId: jsii.String("securityGroupId"),
+//   	SubnetId: jsii.String("subnetId"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-s3outposts-endpoint.html
 //

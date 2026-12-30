@@ -6,13 +6,22 @@ package previewawsdevopsguruevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as devopsguru_events } from '@aws-cdk/mixins-preview/aws-devopsguru';
-//   const referenceValue: devopsguru_events.DevOpsGuruNewInsightOpen.ReferenceValue = {
-//     comparisonOperator: ['comparisonOperator'],
-//     datapointsToAlarm: ['datapointsToAlarm'],
-//     evaluationPeriod: ['evaluationPeriod'],
-//     threshold: ['threshold'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   referenceValue := &ReferenceValue{
+//   	ComparisonOperator: &[]*string{
+//   		jsii.String("comparisonOperator"),
+//   	},
+//   	DatapointsToAlarm: &[]*string{
+//   		jsii.String("datapointsToAlarm"),
+//   	},
+//   	EvaluationPeriod: &[]*string{
+//   		jsii.String("evaluationPeriod"),
+//   	},
+//   	Threshold: &[]*string{
+//   		jsii.String("threshold"),
+//   	},
+//   }
 //
 // Experimental.
 type DevOpsGuruNewInsightOpen_ReferenceValue struct {

@@ -19,17 +19,18 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_route53recoverycontrol as route53recoverycontrol } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnRoutingControlPropsMixin = new route53recoverycontrol.CfnRoutingControlPropsMixin({
-//     clusterArn: 'clusterArn',
-//     controlPanelArn: 'controlPanelArn',
-//     name: 'name',
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnRoutingControlPropsMixin := awscdkcfnpropertymixins.Aws_route53recoverycontrol.NewCfnRoutingControlPropsMixin(&CfnRoutingControlMixinProps{
+//   	ClusterArn: jsii.String("clusterArn"),
+//   	ControlPanelArn: jsii.String("controlPanelArn"),
+//   	Name: jsii.String("name"),
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-route53recoverycontrol-routingcontrol.html
 //

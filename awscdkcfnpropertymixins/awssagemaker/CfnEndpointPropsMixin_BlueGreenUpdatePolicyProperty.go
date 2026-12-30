@@ -8,23 +8,24 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
-//   const blueGreenUpdatePolicyProperty: sagemaker.CfnEndpointPropsMixin.BlueGreenUpdatePolicyProperty = {
-//     maximumExecutionTimeoutInSeconds: 123,
-//     terminationWaitInSeconds: 123,
-//     trafficRoutingConfiguration: {
-//       canarySize: {
-//         type: 'type',
-//         value: 123,
-//       },
-//       linearStepSize: {
-//         type: 'type',
-//         value: 123,
-//       },
-//       type: 'type',
-//       waitIntervalInSeconds: 123,
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   blueGreenUpdatePolicyProperty := &BlueGreenUpdatePolicyProperty{
+//   	MaximumExecutionTimeoutInSeconds: jsii.Number(123),
+//   	TerminationWaitInSeconds: jsii.Number(123),
+//   	TrafficRoutingConfiguration: &TrafficRoutingConfigProperty{
+//   		CanarySize: &CapacitySizeProperty{
+//   			Type: jsii.String("type"),
+//   			Value: jsii.Number(123),
+//   		},
+//   		LinearStepSize: &CapacitySizeProperty{
+//   			Type: jsii.String("type"),
+//   			Value: jsii.Number(123),
+//   		},
+//   		Type: jsii.String("type"),
+//   		WaitIntervalInSeconds: jsii.Number(123),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-endpoint-bluegreenupdatepolicy.html
 //

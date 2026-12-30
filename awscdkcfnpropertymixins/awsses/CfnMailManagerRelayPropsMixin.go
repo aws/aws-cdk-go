@@ -15,26 +15,29 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_ses as ses } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   declare const noAuthentication: any;
-//   const cfnMailManagerRelayPropsMixin = new ses.CfnMailManagerRelayPropsMixin({
-//     authentication: {
-//       noAuthentication: noAuthentication,
-//       secretArn: 'secretArn',
-//     },
-//     relayName: 'relayName',
-//     serverName: 'serverName',
-//     serverPort: 123,
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//   var noAuthentication interface{}
+//
+//   cfnMailManagerRelayPropsMixin := awscdkcfnpropertymixins.Aws_ses.NewCfnMailManagerRelayPropsMixin(&CfnMailManagerRelayMixinProps{
+//   	Authentication: &RelayAuthenticationProperty{
+//   		NoAuthentication: noAuthentication,
+//   		SecretArn: jsii.String("secretArn"),
+//   	},
+//   	RelayName: jsii.String("relayName"),
+//   	ServerName: jsii.String("serverName"),
+//   	ServerPort: jsii.Number(123),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ses-mailmanagerrelay.html
 //

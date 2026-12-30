@@ -4,12 +4,13 @@ package awsworkspacesinstances
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_workspacesinstances as workspacesinstances } from '@aws-cdk/cfn-property-mixins';
-//   const privateDnsNameOptionsRequestProperty: workspacesinstances.CfnWorkspaceInstancePropsMixin.PrivateDnsNameOptionsRequestProperty = {
-//     enableResourceNameDnsAaaaRecord: false,
-//     enableResourceNameDnsARecord: false,
-//     hostnameType: 'hostnameType',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   privateDnsNameOptionsRequestProperty := &PrivateDnsNameOptionsRequestProperty{
+//   	EnableResourceNameDnsAaaaRecord: jsii.Boolean(false),
+//   	EnableResourceNameDnsARecord: jsii.Boolean(false),
+//   	HostnameType: jsii.String("hostnameType"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-workspacesinstances-workspaceinstance-privatednsnameoptionsrequest.html
 //

@@ -12,8 +12,9 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as transfer_events } from '@aws-cdk/mixins-preview/aws-transfer';
-//   const aS2PayloadSendFailed = new transfer_events.AS2PayloadSendFailed();
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   aS2PayloadSendFailed := awscdkmixinspreview.Events.NewAS2PayloadSendFailed()
 //
 // Experimental.
 type AS2PayloadSendFailed interface {

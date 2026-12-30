@@ -6,28 +6,55 @@ package previewawswellarchitectedevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as wellarchitected_events } from '@aws-cdk/mixins-preview/aws-wellarchitected';
-//   const userIdentity: wellarchitected_events.AWSAPICallViaCloudTrail.UserIdentity = {
-//     accessKeyId: ['accessKeyId'],
-//     accountId: ['accountId'],
-//     arn: ['arn'],
-//     principalId: ['principalId'],
-//     sessionContext: {
-//       attributes: {
-//         creationDate: ['creationDate'],
-//         mfaAuthenticated: ['mfaAuthenticated'],
-//       },
-//       sessionIssuer: {
-//         accountId: ['accountId'],
-//         arn: ['arn'],
-//         principalId: ['principalId'],
-//         type: ['type'],
-//         userName: ['userName'],
-//       },
-//       webIdFederationData: ['webIdFederationData'],
-//     },
-//     type: ['type'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   userIdentity := &UserIdentity{
+//   	AccessKeyId: &[]*string{
+//   		jsii.String("accessKeyId"),
+//   	},
+//   	AccountId: &[]*string{
+//   		jsii.String("accountId"),
+//   	},
+//   	Arn: &[]*string{
+//   		jsii.String("arn"),
+//   	},
+//   	PrincipalId: &[]*string{
+//   		jsii.String("principalId"),
+//   	},
+//   	SessionContext: &SessionContext{
+//   		Attributes: &Attributes{
+//   			CreationDate: &[]*string{
+//   				jsii.String("creationDate"),
+//   			},
+//   			MfaAuthenticated: &[]*string{
+//   				jsii.String("mfaAuthenticated"),
+//   			},
+//   		},
+//   		SessionIssuer: &SessionIssuer{
+//   			AccountId: &[]*string{
+//   				jsii.String("accountId"),
+//   			},
+//   			Arn: &[]*string{
+//   				jsii.String("arn"),
+//   			},
+//   			PrincipalId: &[]*string{
+//   				jsii.String("principalId"),
+//   			},
+//   			Type: &[]*string{
+//   				jsii.String("type"),
+//   			},
+//   			UserName: &[]*string{
+//   				jsii.String("userName"),
+//   			},
+//   		},
+//   		WebIdFederationData: &[]*string{
+//   			jsii.String("webIdFederationData"),
+//   		},
+//   	},
+//   	Type: &[]*string{
+//   		jsii.String("type"),
+//   	},
+//   }
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_UserIdentity struct {

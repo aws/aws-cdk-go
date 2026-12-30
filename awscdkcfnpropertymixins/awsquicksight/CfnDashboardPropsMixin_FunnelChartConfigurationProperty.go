@@ -4,8 +4,7 @@ package awsquicksight
 // The configuration of a `FunnelChartVisual` .
 //
 // Example:
-//   // The generated example for this type would exceed 500 lines,
-//   // and has been elided for readability.
+//
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-dashboard-funnelchartconfiguration.html
 //

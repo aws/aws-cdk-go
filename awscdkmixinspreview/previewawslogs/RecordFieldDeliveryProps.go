@@ -6,11 +6,16 @@ package previewawslogs
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_logs as logs } from '@aws-cdk/mixins-preview';
-//   const recordFieldDeliveryProps: logs.RecordFieldDeliveryProps = {
-//     mandatoryFields: ['mandatoryFields'],
-//     providedFields: ['providedFields'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   recordFieldDeliveryProps := &RecordFieldDeliveryProps{
+//   	MandatoryFields: &[]*string{
+//   		jsii.String("mandatoryFields"),
+//   	},
+//   	ProvidedFields: &[]*string{
+//   		jsii.String("providedFields"),
+//   	},
+//   }
 //
 // Experimental.
 type RecordFieldDeliveryProps struct {

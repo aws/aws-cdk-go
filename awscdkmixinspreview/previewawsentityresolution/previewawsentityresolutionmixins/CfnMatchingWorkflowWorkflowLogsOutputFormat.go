@@ -10,8 +10,9 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { mixins as entityresolution_mixins } from '@aws-cdk/mixins-preview/aws-entityresolution';
-//   const cfnMatchingWorkflowWorkflowLogsOutputFormat = new entityresolution_mixins.CfnMatchingWorkflowWorkflowLogsOutputFormat();
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   cfnMatchingWorkflowWorkflowLogsOutputFormat := awscdkmixinspreview.Mixins.NewCfnMatchingWorkflowWorkflowLogsOutputFormat()
 //
 // Experimental.
 type CfnMatchingWorkflowWorkflowLogsOutputFormat interface {

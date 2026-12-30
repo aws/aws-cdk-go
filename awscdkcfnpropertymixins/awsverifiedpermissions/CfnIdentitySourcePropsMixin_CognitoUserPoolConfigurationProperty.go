@@ -6,14 +6,17 @@ package awsverifiedpermissions
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_verifiedpermissions as verifiedpermissions } from '@aws-cdk/cfn-property-mixins';
-//   const cognitoUserPoolConfigurationProperty: verifiedpermissions.CfnIdentitySourcePropsMixin.CognitoUserPoolConfigurationProperty = {
-//     clientIds: ['clientIds'],
-//     groupConfiguration: {
-//       groupEntityType: 'groupEntityType',
-//     },
-//     userPoolArn: 'userPoolArn',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cognitoUserPoolConfigurationProperty := &CognitoUserPoolConfigurationProperty{
+//   	ClientIds: &[]*string{
+//   		jsii.String("clientIds"),
+//   	},
+//   	GroupConfiguration: &CognitoGroupConfigurationProperty{
+//   		GroupEntityType: jsii.String("groupEntityType"),
+//   	},
+//   	UserPoolArn: jsii.String("userPoolArn"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-verifiedpermissions-identitysource-cognitouserpoolconfiguration.html
 //

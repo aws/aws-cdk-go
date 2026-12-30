@@ -4,10 +4,13 @@ package previewawsnetworkfirewallmixins
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { mixins as networkfirewall_mixins } from '@aws-cdk/mixins-preview/aws-networkfirewall';
-//   const cfnFirewallAllowLogsDestProps: networkfirewall_mixins.CfnFirewallAllowLogsDestProps = {
-//     recordFields: [networkfirewall_mixins.CfnFirewallAllowLogsRecordFields.TIMESTAMP],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   cfnFirewallAllowLogsDestProps := &CfnFirewallAllowLogsDestProps{
+//   	RecordFields: &[]CfnFirewallAllowLogsRecordFields{
+//   		awscdkmixinspreview.Mixins.CfnFirewallAllowLogsRecordFields_TIMESTAMP,
+//   	},
+//   }
 //
 // Experimental.
 type CfnFirewallAllowLogsDestProps struct {

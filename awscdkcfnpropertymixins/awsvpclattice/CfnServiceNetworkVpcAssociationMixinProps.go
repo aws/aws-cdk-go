@@ -9,21 +9,28 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_vpclattice as vpclattice } from '@aws-cdk/cfn-property-mixins';
-//   const cfnServiceNetworkVpcAssociationMixinProps: vpclattice.CfnServiceNetworkVpcAssociationMixinProps = {
-//     dnsOptions: {
-//       privateDnsPreference: 'privateDnsPreference',
-//       privateDnsSpecifiedDomains: ['privateDnsSpecifiedDomains'],
-//     },
-//     privateDnsEnabled: false,
-//     securityGroupIds: ['securityGroupIds'],
-//     serviceNetworkIdentifier: 'serviceNetworkIdentifier',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//     vpcIdentifier: 'vpcIdentifier',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnServiceNetworkVpcAssociationMixinProps := &CfnServiceNetworkVpcAssociationMixinProps{
+//   	DnsOptions: &DnsOptionsProperty{
+//   		PrivateDnsPreference: jsii.String("privateDnsPreference"),
+//   		PrivateDnsSpecifiedDomains: &[]*string{
+//   			jsii.String("privateDnsSpecifiedDomains"),
+//   		},
+//   	},
+//   	PrivateDnsEnabled: jsii.Boolean(false),
+//   	SecurityGroupIds: &[]*string{
+//   		jsii.String("securityGroupIds"),
+//   	},
+//   	ServiceNetworkIdentifier: jsii.String("serviceNetworkIdentifier"),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	VpcIdentifier: jsii.String("vpcIdentifier"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-vpclattice-servicenetworkvpcassociation.html
 //

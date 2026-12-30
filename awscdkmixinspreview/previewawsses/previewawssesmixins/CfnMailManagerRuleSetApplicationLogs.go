@@ -14,8 +14,9 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { mixins as ses_mixins } from '@aws-cdk/mixins-preview/aws-ses';
-//   const cfnMailManagerRuleSetApplicationLogs = new ses_mixins.CfnMailManagerRuleSetApplicationLogs();
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   cfnMailManagerRuleSetApplicationLogs := awscdkmixinspreview.Mixins.NewCfnMailManagerRuleSetApplicationLogs()
 //
 type CfnMailManagerRuleSetApplicationLogs interface {
 	// Delivers logs to a pre-created delivery destination.

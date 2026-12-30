@@ -6,13 +6,14 @@ package awsworkspacesweb
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_workspacesweb as workspacesweb } from '@aws-cdk/cfn-property-mixins';
-//   const customPatternProperty: workspacesweb.CfnDataProtectionSettingsPropsMixin.CustomPatternProperty = {
-//     keywordRegex: 'keywordRegex',
-//     patternDescription: 'patternDescription',
-//     patternName: 'patternName',
-//     patternRegex: 'patternRegex',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   customPatternProperty := &CustomPatternProperty{
+//   	KeywordRegex: jsii.String("keywordRegex"),
+//   	PatternDescription: jsii.String("patternDescription"),
+//   	PatternName: jsii.String("patternName"),
+//   	PatternRegex: jsii.String("patternRegex"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-workspacesweb-dataprotectionsettings-custompattern.html
 //

@@ -12,8 +12,9 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as autoscaling_events } from '@aws-cdk/mixins-preview/aws-autoscaling';
-//   const eC2InstanceLaunchLifecycleAction = new autoscaling_events.EC2InstanceLaunchLifecycleAction();
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   eC2InstanceLaunchLifecycleAction := awscdkmixinspreview.Events.NewEC2InstanceLaunchLifecycleAction()
 //
 // Experimental.
 type EC2InstanceLaunchLifecycleAction interface {

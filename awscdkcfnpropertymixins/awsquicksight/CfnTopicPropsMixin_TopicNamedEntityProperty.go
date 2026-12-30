@@ -6,31 +6,36 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
-//   const topicNamedEntityProperty: quicksight.CfnTopicPropsMixin.TopicNamedEntityProperty = {
-//     definition: [{
-//       fieldName: 'fieldName',
-//       metric: {
-//         aggregation: 'aggregation',
-//         aggregationFunctionParameters: {
-//           aggregationFunctionParametersKey: 'aggregationFunctionParameters',
-//         },
-//       },
-//       propertyName: 'propertyName',
-//       propertyRole: 'propertyRole',
-//       propertyUsage: 'propertyUsage',
-//     }],
-//     entityDescription: 'entityDescription',
-//     entityName: 'entityName',
-//     entitySynonyms: ['entitySynonyms'],
-//     semanticEntityType: {
-//       subTypeName: 'subTypeName',
-//       typeName: 'typeName',
-//       typeParameters: {
-//         typeParametersKey: 'typeParameters',
-//       },
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   topicNamedEntityProperty := &TopicNamedEntityProperty{
+//   	Definition: &[]interface{}{
+//   		&NamedEntityDefinitionProperty{
+//   			FieldName: jsii.String("fieldName"),
+//   			Metric: &NamedEntityDefinitionMetricProperty{
+//   				Aggregation: jsii.String("aggregation"),
+//   				AggregationFunctionParameters: map[string]*string{
+//   					"aggregationFunctionParametersKey": jsii.String("aggregationFunctionParameters"),
+//   				},
+//   			},
+//   			PropertyName: jsii.String("propertyName"),
+//   			PropertyRole: jsii.String("propertyRole"),
+//   			PropertyUsage: jsii.String("propertyUsage"),
+//   		},
+//   	},
+//   	EntityDescription: jsii.String("entityDescription"),
+//   	EntityName: jsii.String("entityName"),
+//   	EntitySynonyms: &[]*string{
+//   		jsii.String("entitySynonyms"),
+//   	},
+//   	SemanticEntityType: &SemanticEntityTypeProperty{
+//   		SubTypeName: jsii.String("subTypeName"),
+//   		TypeName: jsii.String("typeName"),
+//   		TypeParameters: map[string]*string{
+//   			"typeParametersKey": jsii.String("typeParameters"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-topic-topicnamedentity.html
 //

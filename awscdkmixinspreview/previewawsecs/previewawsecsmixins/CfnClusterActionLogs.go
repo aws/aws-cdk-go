@@ -14,8 +14,9 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { mixins as ecs_mixins } from '@aws-cdk/mixins-preview/aws-ecs';
-//   const cfnClusterActionLogs = new ecs_mixins.CfnClusterActionLogs();
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   cfnClusterActionLogs := awscdkmixinspreview.Mixins.NewCfnClusterActionLogs()
 //
 type CfnClusterActionLogs interface {
 	// Delivers logs to a pre-created delivery destination.

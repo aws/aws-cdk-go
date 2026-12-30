@@ -17,24 +17,27 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_redshift as redshift } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnUsageLimitPropsMixin = new redshift.CfnUsageLimitPropsMixin({
-//     amount: 123,
-//     breachAction: 'breachAction',
-//     clusterIdentifier: 'clusterIdentifier',
-//     featureType: 'featureType',
-//     limitType: 'limitType',
-//     period: 'period',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnUsageLimitPropsMixin := awscdkcfnpropertymixins.Aws_redshift.NewCfnUsageLimitPropsMixin(&CfnUsageLimitMixinProps{
+//   	Amount: jsii.Number(123),
+//   	BreachAction: jsii.String("breachAction"),
+//   	ClusterIdentifier: jsii.String("clusterIdentifier"),
+//   	FeatureType: jsii.String("featureType"),
+//   	LimitType: jsii.String("limitType"),
+//   	Period: jsii.String("period"),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-redshift-usagelimit.html
 //

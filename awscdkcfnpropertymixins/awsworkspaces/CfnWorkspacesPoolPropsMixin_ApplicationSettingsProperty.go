@@ -6,11 +6,12 @@ package awsworkspaces
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_workspaces as workspaces } from '@aws-cdk/cfn-property-mixins';
-//   const applicationSettingsProperty: workspaces.CfnWorkspacesPoolPropsMixin.ApplicationSettingsProperty = {
-//     settingsGroup: 'settingsGroup',
-//     status: 'status',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   applicationSettingsProperty := &ApplicationSettingsProperty{
+//   	SettingsGroup: jsii.String("settingsGroup"),
+//   	Status: jsii.String("status"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-workspaces-workspacespool-applicationsettings.html
 //

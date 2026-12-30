@@ -13,11 +13,12 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as cloudwatch_events } from '@aws-cdk/mixins-preview/aws-cloudwatch';
-//   import { aws_cloudwatch as interfaces_cloudwatch } from 'aws-cdk-lib/interfaces';
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//   import "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const alarmRef: interfaces_cloudwatch.IAlarmRef;
-//   const alarmEvents = cloudwatch_events.AlarmEvents.fromAlarm(alarmRef);
+//   var alarmRef IAlarmRef
+//
+//   alarmEvents := awscdkmixinspreview.Events.AlarmEvents_FromAlarm(alarmRef)
 //
 // Experimental.
 type AlarmEvents interface {

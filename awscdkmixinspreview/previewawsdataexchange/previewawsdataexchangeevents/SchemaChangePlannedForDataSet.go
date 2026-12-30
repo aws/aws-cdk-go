@@ -12,8 +12,9 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as dataexchange_events } from '@aws-cdk/mixins-preview/aws-dataexchange';
-//   const schemaChangePlannedForDataSet = new dataexchange_events.SchemaChangePlannedForDataSet();
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   schemaChangePlannedForDataSet := awscdkmixinspreview.Events.NewSchemaChangePlannedForDataSet()
 //
 // Experimental.
 type SchemaChangePlannedForDataSet interface {

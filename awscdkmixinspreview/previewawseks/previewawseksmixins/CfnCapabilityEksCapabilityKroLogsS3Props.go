@@ -7,15 +7,18 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { mixins as eks_mixins } from '@aws-cdk/mixins-preview/aws-eks';
-//   import { aws_kms as interfaces_kms } from 'aws-cdk-lib/interfaces';
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//   import "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const keyRef: interfaces_kms.IKeyRef;
-//   const cfnCapabilityEksCapabilityKroLogsS3Props: eks_mixins.CfnCapabilityEksCapabilityKroLogsS3Props = {
-//     encryptionKey: keyRef,
-//     outputFormat: eks_mixins.CfnCapabilityEksCapabilityKroLogsOutputFormat.S3.PLAIN,
-//     recordFields: [eks_mixins.CfnCapabilityEksCapabilityKroLogsRecordFields.TIMESTAMP],
-//   };
+//   var keyRef IKeyRef
+//
+//   cfnCapabilityEksCapabilityKroLogsS3Props := &CfnCapabilityEksCapabilityKroLogsS3Props{
+//   	EncryptionKey: keyRef,
+//   	OutputFormat: awscdkmixinspreview.Mixins.CfnCapabilityEksCapabilityKroLogsOutputFormat.S3_PLAIN,
+//   	RecordFields: &[]CfnCapabilityEksCapabilityKroLogsRecordFields{
+//   		awscdkmixinspreview.*Mixins.CfnCapabilityEksCapabilityKroLogsRecordFields_TIMESTAMP,
+//   	},
+//   }
 //
 // Experimental.
 type CfnCapabilityEksCapabilityKroLogsS3Props struct {

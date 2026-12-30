@@ -10,8 +10,9 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { mixins as elementalinference_mixins } from '@aws-cdk/mixins-preview/aws-elementalinference';
-//   const cfnFeedApplicationLogsOutputFormat = new elementalinference_mixins.CfnFeedApplicationLogsOutputFormat();
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   cfnFeedApplicationLogsOutputFormat := awscdkmixinspreview.Mixins.NewCfnFeedApplicationLogsOutputFormat()
 //
 // Experimental.
 type CfnFeedApplicationLogsOutputFormat interface {

@@ -6,18 +6,21 @@ package awsses
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_ses as ses } from '@aws-cdk/cfn-property-mixins';
-//   const suppressionOptionsProperty: ses.CfnConfigurationSetPropsMixin.SuppressionOptionsProperty = {
-//     suppressedReasons: ['suppressedReasons'],
-//     validationOptions: {
-//       conditionThreshold: {
-//         conditionThresholdEnabled: 'conditionThresholdEnabled',
-//         overallConfidenceThreshold: {
-//           confidenceVerdictThreshold: 'confidenceVerdictThreshold',
-//         },
-//       },
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   suppressionOptionsProperty := &SuppressionOptionsProperty{
+//   	SuppressedReasons: &[]*string{
+//   		jsii.String("suppressedReasons"),
+//   	},
+//   	ValidationOptions: &ValidationOptionsProperty{
+//   		ConditionThreshold: &ConditionThresholdProperty{
+//   			ConditionThresholdEnabled: jsii.String("conditionThresholdEnabled"),
+//   			OverallConfidenceThreshold: &OverallConfidenceThresholdProperty{
+//   				ConfidenceVerdictThreshold: jsii.String("confidenceVerdictThreshold"),
+//   			},
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ses-configurationset-suppressionoptions.html
 //

@@ -6,57 +6,68 @@ package awsses
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_ses as ses } from '@aws-cdk/cfn-property-mixins';
-//   const policyStatementProperty: ses.CfnMailManagerTrafficPolicyPropsMixin.PolicyStatementProperty = {
-//     action: 'action',
-//     conditions: [{
-//       booleanExpression: {
-//         evaluate: {
-//           analysis: {
-//             analyzer: 'analyzer',
-//             resultField: 'resultField',
-//           },
-//           isInAddressList: {
-//             addressLists: ['addressLists'],
-//             attribute: 'attribute',
-//           },
-//         },
-//         operator: 'operator',
-//       },
-//       ipExpression: {
-//         evaluate: {
-//           attribute: 'attribute',
-//         },
-//         operator: 'operator',
-//         values: ['values'],
-//       },
-//       ipv6Expression: {
-//         evaluate: {
-//           attribute: 'attribute',
-//         },
-//         operator: 'operator',
-//         values: ['values'],
-//       },
-//       stringExpression: {
-//         evaluate: {
-//           analysis: {
-//             analyzer: 'analyzer',
-//             resultField: 'resultField',
-//           },
-//           attribute: 'attribute',
-//         },
-//         operator: 'operator',
-//         values: ['values'],
-//       },
-//       tlsExpression: {
-//         evaluate: {
-//           attribute: 'attribute',
-//         },
-//         operator: 'operator',
-//         value: 'value',
-//       },
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   policyStatementProperty := &PolicyStatementProperty{
+//   	Action: jsii.String("action"),
+//   	Conditions: &[]interface{}{
+//   		&PolicyConditionProperty{
+//   			BooleanExpression: &IngressBooleanExpressionProperty{
+//   				Evaluate: &IngressBooleanToEvaluateProperty{
+//   					Analysis: &IngressAnalysisProperty{
+//   						Analyzer: jsii.String("analyzer"),
+//   						ResultField: jsii.String("resultField"),
+//   					},
+//   					IsInAddressList: &IngressIsInAddressListProperty{
+//   						AddressLists: &[]*string{
+//   							jsii.String("addressLists"),
+//   						},
+//   						Attribute: jsii.String("attribute"),
+//   					},
+//   				},
+//   				Operator: jsii.String("operator"),
+//   			},
+//   			IpExpression: &IngressIpv4ExpressionProperty{
+//   				Evaluate: &IngressIpToEvaluateProperty{
+//   					Attribute: jsii.String("attribute"),
+//   				},
+//   				Operator: jsii.String("operator"),
+//   				Values: &[]*string{
+//   					jsii.String("values"),
+//   				},
+//   			},
+//   			Ipv6Expression: &IngressIpv6ExpressionProperty{
+//   				Evaluate: &IngressIpv6ToEvaluateProperty{
+//   					Attribute: jsii.String("attribute"),
+//   				},
+//   				Operator: jsii.String("operator"),
+//   				Values: &[]*string{
+//   					jsii.String("values"),
+//   				},
+//   			},
+//   			StringExpression: &IngressStringExpressionProperty{
+//   				Evaluate: &IngressStringToEvaluateProperty{
+//   					Analysis: &IngressAnalysisProperty{
+//   						Analyzer: jsii.String("analyzer"),
+//   						ResultField: jsii.String("resultField"),
+//   					},
+//   					Attribute: jsii.String("attribute"),
+//   				},
+//   				Operator: jsii.String("operator"),
+//   				Values: &[]*string{
+//   					jsii.String("values"),
+//   				},
+//   			},
+//   			TlsExpression: &IngressTlsProtocolExpressionProperty{
+//   				Evaluate: &IngressTlsProtocolToEvaluateProperty{
+//   					Attribute: jsii.String("attribute"),
+//   				},
+//   				Operator: jsii.String("operator"),
+//   				Value: jsii.String("value"),
+//   			},
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ses-mailmanagertrafficpolicy-policystatement.html
 //

@@ -6,25 +6,28 @@ package awstranslate
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_translate as translate } from '@aws-cdk/cfn-property-mixins';
-//   const cfnTerminologyMixinProps: translate.CfnTerminologyMixinProps = {
-//     description: 'description',
-//     encryptionKey: {
-//       id: 'id',
-//       type: 'type',
-//     },
-//     mergeStrategy: 'mergeStrategy',
-//     name: 'name',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//     terminologyData: {
-//       directionality: 'directionality',
-//       file: 'file',
-//       format: 'format',
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnTerminologyMixinProps := &CfnTerminologyMixinProps{
+//   	Description: jsii.String("description"),
+//   	EncryptionKey: &EncryptionKeyProperty{
+//   		Id: jsii.String("id"),
+//   		Type: jsii.String("type"),
+//   	},
+//   	MergeStrategy: jsii.String("mergeStrategy"),
+//   	Name: jsii.String("name"),
+//   	Tags: &[]TagsItemsProperty{
+//   		&TagsItemsProperty{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	TerminologyData: &TerminologyDataProperty{
+//   		Directionality: jsii.String("directionality"),
+//   		File: jsii.String("file"),
+//   		Format: jsii.String("format"),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-translate-terminology.html
 //

@@ -6,11 +6,12 @@ package awswafregional
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_wafregional as wafregional } from '@aws-cdk/cfn-property-mixins';
-//   const cfnWebACLAssociationMixinProps: wafregional.CfnWebACLAssociationMixinProps = {
-//     resourceArn: 'resourceArn',
-//     webAclId: 'webAclId',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnWebACLAssociationMixinProps := &CfnWebACLAssociationMixinProps{
+//   	ResourceArn: jsii.String("resourceArn"),
+//   	WebAclId: jsii.String("webAclId"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-wafregional-webaclassociation.html
 //

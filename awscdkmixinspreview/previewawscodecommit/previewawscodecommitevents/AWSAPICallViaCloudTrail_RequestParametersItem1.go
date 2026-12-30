@@ -6,11 +6,16 @@ package previewawscodecommitevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as codecommit_events } from '@aws-cdk/mixins-preview/aws-codecommit';
-//   const requestParametersItem1: codecommit_events.AWSAPICallViaCloudTrail.RequestParametersItem1 = {
-//     commit: ['commit'],
-//     ref: ['ref'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   requestParametersItem1 := &RequestParametersItem1{
+//   	Commit: &[]*string{
+//   		jsii.String("commit"),
+//   	},
+//   	Ref: &[]*string{
+//   		jsii.String("ref"),
+//   	},
+//   }
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_RequestParametersItem1 struct {

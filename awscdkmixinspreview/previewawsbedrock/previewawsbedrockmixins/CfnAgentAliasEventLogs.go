@@ -14,8 +14,9 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { mixins as bedrock_mixins } from '@aws-cdk/mixins-preview/aws-bedrock';
-//   const cfnAgentAliasEventLogs = new bedrock_mixins.CfnAgentAliasEventLogs();
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   cfnAgentAliasEventLogs := awscdkmixinspreview.Mixins.NewCfnAgentAliasEventLogs()
 //
 type CfnAgentAliasEventLogs interface {
 	// Delivers logs to a pre-created delivery destination.

@@ -6,19 +6,26 @@ package awsrds
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_rds as rds } from '@aws-cdk/cfn-property-mixins';
-//   const cfnDBProxyEndpointMixinProps: rds.CfnDBProxyEndpointMixinProps = {
-//     dbProxyEndpointName: 'dbProxyEndpointName',
-//     dbProxyName: 'dbProxyName',
-//     endpointNetworkType: 'endpointNetworkType',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//     targetRole: 'targetRole',
-//     vpcSecurityGroupIds: ['vpcSecurityGroupIds'],
-//     vpcSubnetIds: ['vpcSubnetIds'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnDBProxyEndpointMixinProps := &CfnDBProxyEndpointMixinProps{
+//   	DbProxyEndpointName: jsii.String("dbProxyEndpointName"),
+//   	DbProxyName: jsii.String("dbProxyName"),
+//   	EndpointNetworkType: jsii.String("endpointNetworkType"),
+//   	Tags: &[]TagFormatProperty{
+//   		&TagFormatProperty{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	TargetRole: jsii.String("targetRole"),
+//   	VpcSecurityGroupIds: &[]interface{}{
+//   		jsii.String("vpcSecurityGroupIds"),
+//   	},
+//   	VpcSubnetIds: &[]interface{}{
+//   		jsii.String("vpcSubnetIds"),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-rds-dbproxyendpoint.html
 //

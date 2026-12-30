@@ -6,26 +6,27 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
-//   const aggregationProperty: quicksight.CfnDataSetPropsMixin.AggregationProperty = {
-//     aggregationFunction: {
-//       listAggregation: {
-//         distinct: false,
-//         inputColumnName: 'inputColumnName',
-//         separator: 'separator',
-//       },
-//       percentileAggregation: {
-//         inputColumnName: 'inputColumnName',
-//         percentileValue: 123,
-//       },
-//       simpleAggregation: {
-//         functionType: 'functionType',
-//         inputColumnName: 'inputColumnName',
-//       },
-//     },
-//     newColumnId: 'newColumnId',
-//     newColumnName: 'newColumnName',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   aggregationProperty := &AggregationProperty{
+//   	AggregationFunction: &DataPrepAggregationFunctionProperty{
+//   		ListAggregation: &DataPrepListAggregationFunctionProperty{
+//   			Distinct: jsii.Boolean(false),
+//   			InputColumnName: jsii.String("inputColumnName"),
+//   			Separator: jsii.String("separator"),
+//   		},
+//   		PercentileAggregation: &DataPrepPercentileAggregationFunctionProperty{
+//   			InputColumnName: jsii.String("inputColumnName"),
+//   			PercentileValue: jsii.Number(123),
+//   		},
+//   		SimpleAggregation: &DataPrepSimpleAggregationFunctionProperty{
+//   			FunctionType: jsii.String("functionType"),
+//   			InputColumnName: jsii.String("inputColumnName"),
+//   		},
+//   	},
+//   	NewColumnId: jsii.String("newColumnId"),
+//   	NewColumnName: jsii.String("newColumnName"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-dataset-aggregation.html
 //

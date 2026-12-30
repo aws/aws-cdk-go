@@ -8,13 +8,16 @@ package awssupportauthz
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_supportauthz as supportauthz } from '@aws-cdk/cfn-property-mixins';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
-//   declare const allResourcesInRegion: any;
-//   const resourceSetProperty: supportauthz.CfnSupportPermitPropsMixin.ResourceSetProperty = {
-//     allResourcesInRegion: allResourcesInRegion,
-//     resources: ['resources'],
-//   };
+//   var allResourcesInRegion interface{}
+//
+//   resourceSetProperty := &ResourceSetProperty{
+//   	AllResourcesInRegion: allResourcesInRegion,
+//   	Resources: &[]*string{
+//   		jsii.String("resources"),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-supportauthz-supportpermit-resourceset.html
 //

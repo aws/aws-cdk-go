@@ -9,35 +9,74 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as route53resolver_events } from '@aws-cdk/mixins-preview/aws-route53resolver';
-//   const dNSFirewallBlockProps: route53resolver_events.DNSFirewallBlock.DNSFirewallBlockProps = {
-//     accountId: ['accountId'],
-//     eventMetadata: {
-//       region: ['region'],
-//       resources: ['resources'],
-//       version: ['version'],
-//     },
-//     firewallDomainListId: ['firewallDomainListId'],
-//     firewallRuleAction: ['firewallRuleAction'],
-//     firewallRuleGroupId: ['firewallRuleGroupId'],
-//     lastObservedAt: ['lastObservedAt'],
-//     queryClass: ['queryClass'],
-//     queryName: ['queryName'],
-//     queryType: ['queryType'],
-//     resources: [{
-//       resolverEndpointDetails: {
-//         id: ['id'],
-//       },
-//       resolverNetworkInterfaceDetails: {
-//         id: ['id'],
-//       },
-//       resourceType: ['resourceType'],
-//     }],
-//     srcAddr: ['srcAddr'],
-//     srcPort: ['srcPort'],
-//     transport: ['transport'],
-//     vpcId: ['vpcId'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   dNSFirewallBlockProps := &DNSFirewallBlockProps{
+//   	AccountId: &[]*string{
+//   		jsii.String("accountId"),
+//   	},
+//   	EventMetadata: &AWSEventMetadataProps{
+//   		Region: &[]*string{
+//   			jsii.String("region"),
+//   		},
+//   		Resources: &[]*string{
+//   			jsii.String("resources"),
+//   		},
+//   		Version: &[]*string{
+//   			jsii.String("version"),
+//   		},
+//   	},
+//   	FirewallDomainListId: &[]*string{
+//   		jsii.String("firewallDomainListId"),
+//   	},
+//   	FirewallRuleAction: &[]*string{
+//   		jsii.String("firewallRuleAction"),
+//   	},
+//   	FirewallRuleGroupId: &[]*string{
+//   		jsii.String("firewallRuleGroupId"),
+//   	},
+//   	LastObservedAt: &[]*string{
+//   		jsii.String("lastObservedAt"),
+//   	},
+//   	QueryClass: &[]*string{
+//   		jsii.String("queryClass"),
+//   	},
+//   	QueryName: &[]*string{
+//   		jsii.String("queryName"),
+//   	},
+//   	QueryType: &[]*string{
+//   		jsii.String("queryType"),
+//   	},
+//   	Resources: &[]DnsFirewallBlockItem{
+//   		&DnsFirewallBlockItem{
+//   			ResolverEndpointDetails: &ResolverEndpointDetails{
+//   				Id: &[]*string{
+//   					jsii.String("id"),
+//   				},
+//   			},
+//   			ResolverNetworkInterfaceDetails: &ResolverNetworkInterfaceDetails{
+//   				Id: &[]*string{
+//   					jsii.String("id"),
+//   				},
+//   			},
+//   			ResourceType: &[]*string{
+//   				jsii.String("resourceType"),
+//   			},
+//   		},
+//   	},
+//   	SrcAddr: &[]*string{
+//   		jsii.String("srcAddr"),
+//   	},
+//   	SrcPort: &[]*string{
+//   		jsii.String("srcPort"),
+//   	},
+//   	Transport: &[]*string{
+//   		jsii.String("transport"),
+//   	},
+//   	VpcId: &[]*string{
+//   		jsii.String("vpcId"),
+//   	},
+//   }
 //
 // Experimental.
 type DNSFirewallBlock_DNSFirewallBlockProps struct {

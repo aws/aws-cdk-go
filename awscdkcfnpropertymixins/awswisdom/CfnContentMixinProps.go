@@ -9,21 +9,24 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_wisdom as wisdom } from '@aws-cdk/cfn-property-mixins';
-//   const cfnContentMixinProps: wisdom.CfnContentMixinProps = {
-//     knowledgeBaseId: 'knowledgeBaseId',
-//     metadata: {
-//       metadataKey: 'metadata',
-//     },
-//     name: 'name',
-//     overrideLinkOutUri: 'overrideLinkOutUri',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//     title: 'title',
-//     uploadId: 'uploadId',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnContentMixinProps := &CfnContentMixinProps{
+//   	KnowledgeBaseId: jsii.String("knowledgeBaseId"),
+//   	Metadata: map[string]*string{
+//   		"metadataKey": jsii.String("metadata"),
+//   	},
+//   	Name: jsii.String("name"),
+//   	OverrideLinkOutUri: jsii.String("overrideLinkOutUri"),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	Title: jsii.String("title"),
+//   	UploadId: jsii.String("uploadId"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-wisdom-content.html
 //

@@ -8,47 +8,50 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
-//   const inferenceComponentSpecificationForInstanceTypeProperty: sagemaker.CfnInferenceComponentPropsMixin.InferenceComponentSpecificationForInstanceTypeProperty = {
-//     computeResourceRequirements: {
-//       maxMemoryRequiredInMb: 123,
-//       minMemoryRequiredInMb: 123,
-//       numberOfAcceleratorDevicesRequired: 123,
-//       numberOfCpuCoresRequired: 123,
-//     },
-//     container: {
-//       artifactUrl: 'artifactUrl',
-//       containerMetricsConfig: {
-//         metricsEndpoints: [{
-//           metricPublishFrequencyInSeconds: 123,
-//           metricsEndpointPath: 'metricsEndpointPath',
-//         }],
-//       },
-//       environment: {
-//         environmentKey: 'environment',
-//       },
-//       image: 'image',
-//     },
-//     currentDataCacheConfig: {
-//       enableCaching: false,
-//     },
-//     dataCacheConfig: {
-//       enableCaching: false,
-//     },
-//     instanceType: 'instanceType',
-//     modelName: 'modelName',
-//     schedulingConfig: {
-//       availabilityZoneBalance: {
-//         enforcementMode: 'enforcementMode',
-//         maxImbalance: 123,
-//       },
-//       placementStrategy: 'placementStrategy',
-//     },
-//     startupParameters: {
-//       containerStartupHealthCheckTimeoutInSeconds: 123,
-//       modelDataDownloadTimeoutInSeconds: 123,
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   inferenceComponentSpecificationForInstanceTypeProperty := &InferenceComponentSpecificationForInstanceTypeProperty{
+//   	ComputeResourceRequirements: &InferenceComponentComputeResourceRequirementsProperty{
+//   		MaxMemoryRequiredInMb: jsii.Number(123),
+//   		MinMemoryRequiredInMb: jsii.Number(123),
+//   		NumberOfAcceleratorDevicesRequired: jsii.Number(123),
+//   		NumberOfCpuCoresRequired: jsii.Number(123),
+//   	},
+//   	Container: &InferenceComponentContainerSpecificationForInstanceTypeProperty{
+//   		ArtifactUrl: jsii.String("artifactUrl"),
+//   		ContainerMetricsConfig: &ContainerMetricsConfigProperty{
+//   			MetricsEndpoints: &[]interface{}{
+//   				&MetricsEndpointProperty{
+//   					MetricPublishFrequencyInSeconds: jsii.Number(123),
+//   					MetricsEndpointPath: jsii.String("metricsEndpointPath"),
+//   				},
+//   			},
+//   		},
+//   		Environment: map[string]*string{
+//   			"environmentKey": jsii.String("environment"),
+//   		},
+//   		Image: jsii.String("image"),
+//   	},
+//   	CurrentDataCacheConfig: &InferenceComponentDataCacheConfigProperty{
+//   		EnableCaching: jsii.Boolean(false),
+//   	},
+//   	DataCacheConfig: &InferenceComponentDataCacheConfigProperty{
+//   		EnableCaching: jsii.Boolean(false),
+//   	},
+//   	InstanceType: jsii.String("instanceType"),
+//   	ModelName: jsii.String("modelName"),
+//   	SchedulingConfig: &InferenceComponentSchedulingConfigProperty{
+//   		AvailabilityZoneBalance: &InferenceComponentAvailabilityZoneBalanceProperty{
+//   			EnforcementMode: jsii.String("enforcementMode"),
+//   			MaxImbalance: jsii.Number(123),
+//   		},
+//   		PlacementStrategy: jsii.String("placementStrategy"),
+//   	},
+//   	StartupParameters: &InferenceComponentStartupParametersProperty{
+//   		ContainerStartupHealthCheckTimeoutInSeconds: jsii.Number(123),
+//   		ModelDataDownloadTimeoutInSeconds: jsii.Number(123),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-inferencecomponent-inferencecomponentspecificationforinstancetype.html
 //

@@ -6,28 +6,51 @@ package previewawsec2events
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as ec2_events } from '@aws-cdk/mixins-preview/aws-ec2';
-//   const launchTemplateData: ec2_events.AWSAPICallViaCloudTrail.LaunchTemplateData = {
-//     imageId: ['imageId'],
-//     instanceMarketOptions: {
-//       marketType: ['marketType'],
-//       spotOptions: {
-//         maxPrice: ['maxPrice'],
-//         spotInstanceType: ['spotInstanceType'],
-//       },
-//     },
-//     instanceType: ['instanceType'],
-//     networkInterface: {
-//       deviceIndex: ['deviceIndex'],
-//       securityGroupId: {
-//         content: ['content'],
-//         tag: ['tag'],
-//       },
-//       subnetId: ['subnetId'],
-//       tag: ['tag'],
-//     },
-//     userData: ['userData'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   launchTemplateData := &LaunchTemplateData{
+//   	ImageId: &[]*string{
+//   		jsii.String("imageId"),
+//   	},
+//   	InstanceMarketOptions: &InstanceMarketOptions1{
+//   		MarketType: &[]*string{
+//   			jsii.String("marketType"),
+//   		},
+//   		SpotOptions: &SpotOptions2{
+//   			MaxPrice: &[]*string{
+//   				jsii.String("maxPrice"),
+//   			},
+//   			SpotInstanceType: &[]*string{
+//   				jsii.String("spotInstanceType"),
+//   			},
+//   		},
+//   	},
+//   	InstanceType: &[]*string{
+//   		jsii.String("instanceType"),
+//   	},
+//   	NetworkInterface: &NetworkInterface1{
+//   		DeviceIndex: &[]*string{
+//   			jsii.String("deviceIndex"),
+//   		},
+//   		SecurityGroupId: &SecurityGroupId{
+//   			Content: &[]*string{
+//   				jsii.String("content"),
+//   			},
+//   			Tag: &[]*string{
+//   				jsii.String("tag"),
+//   			},
+//   		},
+//   		SubnetId: &[]*string{
+//   			jsii.String("subnetId"),
+//   		},
+//   		Tag: &[]*string{
+//   			jsii.String("tag"),
+//   		},
+//   	},
+//   	UserData: &[]*string{
+//   		jsii.String("userData"),
+//   	},
+//   }
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_LaunchTemplateData struct {

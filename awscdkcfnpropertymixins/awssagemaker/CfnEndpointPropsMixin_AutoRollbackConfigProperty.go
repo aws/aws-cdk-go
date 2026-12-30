@@ -6,12 +6,15 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
-//   const autoRollbackConfigProperty: sagemaker.CfnEndpointPropsMixin.AutoRollbackConfigProperty = {
-//     alarms: [{
-//       alarmName: 'alarmName',
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   autoRollbackConfigProperty := &AutoRollbackConfigProperty{
+//   	Alarms: &[]interface{}{
+//   		&AlarmProperty{
+//   			AlarmName: jsii.String("alarmName"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-endpoint-autorollbackconfig.html
 //

@@ -6,12 +6,13 @@ package awsroute53globalresolver
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_route53globalresolver as route53globalresolver } from '@aws-cdk/cfn-property-mixins';
-//   const cfnHostedZoneAssociationMixinProps: route53globalresolver.CfnHostedZoneAssociationMixinProps = {
-//     hostedZoneId: 'hostedZoneId',
-//     name: 'name',
-//     resourceArn: 'resourceArn',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnHostedZoneAssociationMixinProps := &CfnHostedZoneAssociationMixinProps{
+//   	HostedZoneId: jsii.String("hostedZoneId"),
+//   	Name: jsii.String("name"),
+//   	ResourceArn: jsii.String("resourceArn"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-route53globalresolver-hostedzoneassociation.html
 //

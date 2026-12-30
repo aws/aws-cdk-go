@@ -6,14 +6,17 @@ package awswaf
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_waf as waf } from '@aws-cdk/cfn-property-mixins';
-//   const cfnIPSetMixinProps: waf.CfnIPSetMixinProps = {
-//     ipSetDescriptors: [{
-//       type: 'type',
-//       value: 'value',
-//     }],
-//     name: 'name',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnIPSetMixinProps := &CfnIPSetMixinProps{
+//   	IpSetDescriptors: &[]interface{}{
+//   		map[string]*string{
+//   			"type": jsii.String("type"),
+//   			"value": jsii.String("value"),
+//   		},
+//   	},
+//   	Name: jsii.String("name"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-waf-ipset.html
 //

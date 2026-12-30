@@ -9,26 +9,33 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_ses as ses } from '@aws-cdk/cfn-property-mixins';
-//   const cfnTenantMixinProps: ses.CfnTenantMixinProps = {
-//     reputationEntity: {
-//       policy: {
-//         reputationEntityPolicy: 'reputationEntityPolicy',
-//       },
-//     },
-//     resourceAssociations: [{
-//       resourceArn: 'resourceArn',
-//     }],
-//     suppressionAttributes: {
-//       suppressedReasons: ['suppressedReasons'],
-//       suppressionScope: 'suppressionScope',
-//     },
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//     tenantName: 'tenantName',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnTenantMixinProps := &CfnTenantMixinProps{
+//   	ReputationEntity: &ReputationEntityProperty{
+//   		Policy: &ReputationPolicyProperty{
+//   			ReputationEntityPolicy: jsii.String("reputationEntityPolicy"),
+//   		},
+//   	},
+//   	ResourceAssociations: &[]interface{}{
+//   		&ResourceAssociationProperty{
+//   			ResourceArn: jsii.String("resourceArn"),
+//   		},
+//   	},
+//   	SuppressionAttributes: &TenantSuppressionAttributesProperty{
+//   		SuppressedReasons: &[]*string{
+//   			jsii.String("suppressedReasons"),
+//   		},
+//   		SuppressionScope: jsii.String("suppressionScope"),
+//   	},
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	TenantName: jsii.String("tenantName"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ses-tenant.html
 //

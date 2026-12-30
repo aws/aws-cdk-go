@@ -10,8 +10,9 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { mixins as cloudfront_mixins } from '@aws-cdk/mixins-preview/aws-cloudfront';
-//   const cfnDistributionAccessLogsOutputFormat = new cloudfront_mixins.CfnDistributionAccessLogsOutputFormat();
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   cfnDistributionAccessLogsOutputFormat := awscdkmixinspreview.Mixins.NewCfnDistributionAccessLogsOutputFormat()
 //
 // Experimental.
 type CfnDistributionAccessLogsOutputFormat interface {

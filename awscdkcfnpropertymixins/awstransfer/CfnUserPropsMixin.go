@@ -17,35 +17,44 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_transfer as transfer } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnUserPropsMixin = new transfer.CfnUserPropsMixin({
-//     homeDirectory: 'homeDirectory',
-//     homeDirectoryMappings: [{
-//       entry: 'entry',
-//       target: 'target',
-//       type: 'type',
-//     }],
-//     homeDirectoryType: 'homeDirectoryType',
-//     policy: 'policy',
-//     posixProfile: {
-//       gid: 123,
-//       secondaryGids: [123],
-//       uid: 123,
-//     },
-//     role: 'role',
-//     serverId: 'serverId',
-//     sshPublicKeys: ['sshPublicKeys'],
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//     userName: 'userName',
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnUserPropsMixin := awscdkcfnpropertymixins.Aws_transfer.NewCfnUserPropsMixin(&CfnUserMixinProps{
+//   	HomeDirectory: jsii.String("homeDirectory"),
+//   	HomeDirectoryMappings: &[]interface{}{
+//   		&HomeDirectoryMapEntryProperty{
+//   			Entry: jsii.String("entry"),
+//   			Target: jsii.String("target"),
+//   			Type: jsii.String("type"),
+//   		},
+//   	},
+//   	HomeDirectoryType: jsii.String("homeDirectoryType"),
+//   	Policy: jsii.String("policy"),
+//   	PosixProfile: &PosixProfileProperty{
+//   		Gid: jsii.Number(123),
+//   		SecondaryGids: &[]interface{}{
+//   			jsii.Number(123),
+//   		},
+//   		Uid: jsii.Number(123),
+//   	},
+//   	Role: jsii.String("role"),
+//   	ServerId: jsii.String("serverId"),
+//   	SshPublicKeys: &[]*string{
+//   		jsii.String("sshPublicKeys"),
+//   	},
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	UserName: jsii.String("userName"),
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-transfer-user.html
 //

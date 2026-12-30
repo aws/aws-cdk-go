@@ -4,11 +4,14 @@ package previewawseksmixins
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { mixins as eks_mixins } from '@aws-cdk/mixins-preview/aws-eks';
-//   const cfnClusterAutoModeComputeLogsLogGroupProps: eks_mixins.CfnClusterAutoModeComputeLogsLogGroupProps = {
-//     outputFormat: eks_mixins.CfnClusterAutoModeComputeLogsOutputFormat.LogGroup.PLAIN,
-//     recordFields: [eks_mixins.CfnClusterAutoModeComputeLogsRecordFields.LEVEL],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   cfnClusterAutoModeComputeLogsLogGroupProps := &CfnClusterAutoModeComputeLogsLogGroupProps{
+//   	OutputFormat: awscdkmixinspreview.Mixins.CfnClusterAutoModeComputeLogsOutputFormat.LogGroup_PLAIN,
+//   	RecordFields: &[]CfnClusterAutoModeComputeLogsRecordFields{
+//   		awscdkmixinspreview.*Mixins.CfnClusterAutoModeComputeLogsRecordFields_LEVEL,
+//   	},
+//   }
 //
 // Experimental.
 type CfnClusterAutoModeComputeLogsLogGroupProps struct {

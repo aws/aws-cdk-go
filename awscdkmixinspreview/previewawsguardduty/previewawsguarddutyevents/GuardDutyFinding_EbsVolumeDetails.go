@@ -6,19 +6,38 @@ package previewawsguarddutyevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as guardduty_events } from '@aws-cdk/mixins-preview/aws-guardduty';
-//   const ebsVolumeDetails: guardduty_events.GuardDutyFinding.EbsVolumeDetails = {
-//     scannedVolumeDetails: [{
-//       deviceName: ['deviceName'],
-//       encryptionType: ['encryptionType'],
-//       kmsKeyArn: ['kmsKeyArn'],
-//       snapshotArn: ['snapshotArn'],
-//       volumeArn: ['volumeArn'],
-//       volumeSizeInGb: ['volumeSizeInGb'],
-//       volumeType: ['volumeType'],
-//     }],
-//     skippedVolumeDetails: ['skippedVolumeDetails'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   ebsVolumeDetails := &EbsVolumeDetails{
+//   	ScannedVolumeDetails: &[]EbsVolumeDetailsItem{
+//   		&EbsVolumeDetailsItem{
+//   			DeviceName: &[]*string{
+//   				jsii.String("deviceName"),
+//   			},
+//   			EncryptionType: &[]*string{
+//   				jsii.String("encryptionType"),
+//   			},
+//   			KmsKeyArn: &[]*string{
+//   				jsii.String("kmsKeyArn"),
+//   			},
+//   			SnapshotArn: &[]*string{
+//   				jsii.String("snapshotArn"),
+//   			},
+//   			VolumeArn: &[]*string{
+//   				jsii.String("volumeArn"),
+//   			},
+//   			VolumeSizeInGb: &[]*string{
+//   				jsii.String("volumeSizeInGb"),
+//   			},
+//   			VolumeType: &[]*string{
+//   				jsii.String("volumeType"),
+//   			},
+//   		},
+//   	},
+//   	SkippedVolumeDetails: &[]*string{
+//   		jsii.String("skippedVolumeDetails"),
+//   	},
+//   }
 //
 // Experimental.
 type GuardDutyFinding_EbsVolumeDetails struct {

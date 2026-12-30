@@ -17,60 +17,67 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnEndpointPropsMixin = new sagemaker.CfnEndpointPropsMixin({
-//     deploymentConfig: {
-//       autoRollbackConfiguration: {
-//         alarms: [{
-//           alarmName: 'alarmName',
-//         }],
-//       },
-//       blueGreenUpdatePolicy: {
-//         maximumExecutionTimeoutInSeconds: 123,
-//         terminationWaitInSeconds: 123,
-//         trafficRoutingConfiguration: {
-//           canarySize: {
-//             type: 'type',
-//             value: 123,
-//           },
-//           linearStepSize: {
-//             type: 'type',
-//             value: 123,
-//           },
-//           type: 'type',
-//           waitIntervalInSeconds: 123,
-//         },
-//       },
-//       rollingUpdatePolicy: {
-//         maximumBatchSize: {
-//           type: 'type',
-//           value: 123,
-//         },
-//         maximumExecutionTimeoutInSeconds: 123,
-//         rollbackMaximumBatchSize: {
-//           type: 'type',
-//           value: 123,
-//         },
-//         waitIntervalInSeconds: 123,
-//       },
-//     },
-//     endpointConfigName: 'endpointConfigName',
-//     endpointName: 'endpointName',
-//     excludeRetainedVariantProperties: [{
-//       variantPropertyType: 'variantPropertyType',
-//     }],
-//     retainAllVariantProperties: false,
-//     retainDeploymentConfig: false,
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnEndpointPropsMixin := awscdkcfnpropertymixins.Aws_sagemaker.NewCfnEndpointPropsMixin(&CfnEndpointMixinProps{
+//   	DeploymentConfig: &DeploymentConfigProperty{
+//   		AutoRollbackConfiguration: &AutoRollbackConfigProperty{
+//   			Alarms: &[]interface{}{
+//   				&AlarmProperty{
+//   					AlarmName: jsii.String("alarmName"),
+//   				},
+//   			},
+//   		},
+//   		BlueGreenUpdatePolicy: &BlueGreenUpdatePolicyProperty{
+//   			MaximumExecutionTimeoutInSeconds: jsii.Number(123),
+//   			TerminationWaitInSeconds: jsii.Number(123),
+//   			TrafficRoutingConfiguration: &TrafficRoutingConfigProperty{
+//   				CanarySize: &CapacitySizeProperty{
+//   					Type: jsii.String("type"),
+//   					Value: jsii.Number(123),
+//   				},
+//   				LinearStepSize: &CapacitySizeProperty{
+//   					Type: jsii.String("type"),
+//   					Value: jsii.Number(123),
+//   				},
+//   				Type: jsii.String("type"),
+//   				WaitIntervalInSeconds: jsii.Number(123),
+//   			},
+//   		},
+//   		RollingUpdatePolicy: &RollingUpdatePolicyProperty{
+//   			MaximumBatchSize: &CapacitySizeProperty{
+//   				Type: jsii.String("type"),
+//   				Value: jsii.Number(123),
+//   			},
+//   			MaximumExecutionTimeoutInSeconds: jsii.Number(123),
+//   			RollbackMaximumBatchSize: &CapacitySizeProperty{
+//   				Type: jsii.String("type"),
+//   				Value: jsii.Number(123),
+//   			},
+//   			WaitIntervalInSeconds: jsii.Number(123),
+//   		},
+//   	},
+//   	EndpointConfigName: jsii.String("endpointConfigName"),
+//   	EndpointName: jsii.String("endpointName"),
+//   	ExcludeRetainedVariantProperties: &[]interface{}{
+//   		&VariantPropertyProperty{
+//   			VariantPropertyType: jsii.String("variantPropertyType"),
+//   		},
+//   	},
+//   	RetainAllVariantProperties: jsii.Boolean(false),
+//   	RetainDeploymentConfig: jsii.Boolean(false),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-sagemaker-endpoint.html
 //

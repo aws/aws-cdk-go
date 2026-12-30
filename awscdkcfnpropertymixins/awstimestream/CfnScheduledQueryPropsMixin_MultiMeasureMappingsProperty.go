@@ -8,15 +8,18 @@ package awstimestream
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_timestream as timestream } from '@aws-cdk/cfn-property-mixins';
-//   const multiMeasureMappingsProperty: timestream.CfnScheduledQueryPropsMixin.MultiMeasureMappingsProperty = {
-//     multiMeasureAttributeMappings: [{
-//       measureValueType: 'measureValueType',
-//       sourceColumn: 'sourceColumn',
-//       targetMultiMeasureAttributeName: 'targetMultiMeasureAttributeName',
-//     }],
-//     targetMultiMeasureName: 'targetMultiMeasureName',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   multiMeasureMappingsProperty := &MultiMeasureMappingsProperty{
+//   	MultiMeasureAttributeMappings: &[]interface{}{
+//   		&MultiMeasureAttributeMappingProperty{
+//   			MeasureValueType: jsii.String("measureValueType"),
+//   			SourceColumn: jsii.String("sourceColumn"),
+//   			TargetMultiMeasureAttributeName: jsii.String("targetMultiMeasureAttributeName"),
+//   		},
+//   	},
+//   	TargetMultiMeasureName: jsii.String("targetMultiMeasureName"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-timestream-scheduledquery-multimeasuremappings.html
 //

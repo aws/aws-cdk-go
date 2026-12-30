@@ -12,8 +12,9 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as logs_events } from '@aws-cdk/mixins-preview/aws-logs';
-//   const aWSAPICallViaCloudTrail = new logs_events.AWSAPICallViaCloudTrail();
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   aWSAPICallViaCloudTrail := awscdkmixinspreview.Events.NewAWSAPICallViaCloudTrail()
 //
 // Experimental.
 type AWSAPICallViaCloudTrail interface {

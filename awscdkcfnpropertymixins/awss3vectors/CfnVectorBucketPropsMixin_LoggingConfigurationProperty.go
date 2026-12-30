@@ -6,16 +6,17 @@ package awss3vectors
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_s3vectors as s3vectors } from '@aws-cdk/cfn-property-mixins';
-//   const loggingConfigurationProperty: s3vectors.CfnVectorBucketPropsMixin.LoggingConfigurationProperty = {
-//     targetBucket: 'targetBucket',
-//     targetObjectKeyFormat: {
-//       partitionedPrefix: {
-//         partitionDateSource: 'partitionDateSource',
-//       },
-//     },
-//     targetPrefix: 'targetPrefix',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   loggingConfigurationProperty := &LoggingConfigurationProperty{
+//   	TargetBucket: jsii.String("targetBucket"),
+//   	TargetObjectKeyFormat: &TargetObjectKeyFormatProperty{
+//   		PartitionedPrefix: &PartitionedPrefixProperty{
+//   			PartitionDateSource: jsii.String("partitionDateSource"),
+//   		},
+//   	},
+//   	TargetPrefix: jsii.String("targetPrefix"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-s3vectors-vectorbucket-loggingconfiguration.html
 //

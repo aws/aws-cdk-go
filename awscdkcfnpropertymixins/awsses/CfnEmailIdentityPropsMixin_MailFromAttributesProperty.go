@@ -6,11 +6,12 @@ package awsses
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_ses as ses } from '@aws-cdk/cfn-property-mixins';
-//   const mailFromAttributesProperty: ses.CfnEmailIdentityPropsMixin.MailFromAttributesProperty = {
-//     behaviorOnMxFailure: 'behaviorOnMxFailure',
-//     mailFromDomain: 'mailFromDomain',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   mailFromAttributesProperty := &MailFromAttributesProperty{
+//   	BehaviorOnMxFailure: jsii.String("behaviorOnMxFailure"),
+//   	MailFromDomain: jsii.String("mailFromDomain"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ses-emailidentity-mailfromattributes.html
 //

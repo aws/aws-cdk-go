@@ -46,32 +46,37 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_refactorspaces as refactorspaces } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnRoutePropsMixin = new refactorspaces.CfnRoutePropsMixin({
-//     applicationIdentifier: 'applicationIdentifier',
-//     defaultRoute: {
-//       activationState: 'activationState',
-//     },
-//     environmentIdentifier: 'environmentIdentifier',
-//     routeType: 'routeType',
-//     serviceIdentifier: 'serviceIdentifier',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//     uriPathRoute: {
-//       activationState: 'activationState',
-//       appendSourcePath: false,
-//       includeChildPaths: false,
-//       methods: ['methods'],
-//       sourcePath: 'sourcePath',
-//     },
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnRoutePropsMixin := awscdkcfnpropertymixins.Aws_refactorspaces.NewCfnRoutePropsMixin(&CfnRouteMixinProps{
+//   	ApplicationIdentifier: jsii.String("applicationIdentifier"),
+//   	DefaultRoute: &DefaultRouteInputProperty{
+//   		ActivationState: jsii.String("activationState"),
+//   	},
+//   	EnvironmentIdentifier: jsii.String("environmentIdentifier"),
+//   	RouteType: jsii.String("routeType"),
+//   	ServiceIdentifier: jsii.String("serviceIdentifier"),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	UriPathRoute: &UriPathRouteInputProperty{
+//   		ActivationState: jsii.String("activationState"),
+//   		AppendSourcePath: jsii.Boolean(false),
+//   		IncludeChildPaths: jsii.Boolean(false),
+//   		Methods: &[]*string{
+//   			jsii.String("methods"),
+//   		},
+//   		SourcePath: jsii.String("sourcePath"),
+//   	},
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-refactorspaces-route.html
 //

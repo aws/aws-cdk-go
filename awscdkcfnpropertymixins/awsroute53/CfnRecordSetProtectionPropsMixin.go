@@ -17,18 +17,19 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_route53 as route53 } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnRecordSetProtectionPropsMixin = new route53.CfnRecordSetProtectionPropsMixin({
-//     comment: 'comment',
-//     hostedZoneId: 'hostedZoneId',
-//     recordName: 'recordName',
-//     recordType: 'recordType',
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnRecordSetProtectionPropsMixin := awscdkcfnpropertymixins.Aws_route53.NewCfnRecordSetProtectionPropsMixin(&CfnRecordSetProtectionMixinProps{
+//   	Comment: jsii.String("comment"),
+//   	HostedZoneId: jsii.String("hostedZoneId"),
+//   	RecordName: jsii.String("recordName"),
+//   	RecordType: jsii.String("recordType"),
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-route53-recordsetprotection.html
 //

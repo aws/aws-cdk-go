@@ -8,10 +8,11 @@ package awsmsk
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_msk as msk } from '@aws-cdk/cfn-property-mixins';
-//   const kafkaClusterOAuthClientCredentialsProperty: msk.CfnReplicatorPropsMixin.KafkaClusterOAuthClientCredentialsProperty = {
-//     tokenRequestSecretArn: 'tokenRequestSecretArn',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   kafkaClusterOAuthClientCredentialsProperty := &KafkaClusterOAuthClientCredentialsProperty{
+//   	TokenRequestSecretArn: jsii.String("tokenRequestSecretArn"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-msk-replicator-kafkaclusteroauthclientcredentials.html
 //

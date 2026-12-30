@@ -15,25 +15,32 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_smsvoice as smsvoice } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnNotifyConfigurationPropsMixin = new smsvoice.CfnNotifyConfigurationPropsMixin({
-//     defaultTemplateId: 'defaultTemplateId',
-//     deletionProtectionEnabled: false,
-//     displayName: 'displayName',
-//     enabledChannels: ['enabledChannels'],
-//     enabledCountries: ['enabledCountries'],
-//     poolId: 'poolId',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//     useCase: 'useCase',
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnNotifyConfigurationPropsMixin := awscdkcfnpropertymixins.Aws_smsvoice.NewCfnNotifyConfigurationPropsMixin(&CfnNotifyConfigurationMixinProps{
+//   	DefaultTemplateId: jsii.String("defaultTemplateId"),
+//   	DeletionProtectionEnabled: jsii.Boolean(false),
+//   	DisplayName: jsii.String("displayName"),
+//   	EnabledChannels: &[]*string{
+//   		jsii.String("enabledChannels"),
+//   	},
+//   	EnabledCountries: &[]*string{
+//   		jsii.String("enabledCountries"),
+//   	},
+//   	PoolId: jsii.String("poolId"),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	UseCase: jsii.String("useCase"),
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-smsvoice-notifyconfiguration.html
 //

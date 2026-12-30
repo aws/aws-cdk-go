@@ -6,10 +6,11 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
-//   const s3StorageConfigProperty: sagemaker.CfnHubPropsMixin.S3StorageConfigProperty = {
-//     s3OutputPath: 's3OutputPath',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   s3StorageConfigProperty := &S3StorageConfigProperty{
+//   	S3OutputPath: jsii.String("s3OutputPath"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-hub-s3storageconfig.html
 //

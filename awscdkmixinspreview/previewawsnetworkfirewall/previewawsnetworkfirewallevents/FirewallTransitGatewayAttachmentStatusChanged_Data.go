@@ -6,12 +6,19 @@ package previewawsnetworkfirewallevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as networkfirewall_events } from '@aws-cdk/mixins-preview/aws-networkfirewall';
-//   const data: networkfirewall_events.FirewallTransitGatewayAttachmentStatusChanged.Data = {
-//     attachmentId: ['attachmentId'],
-//     currentTransitGatewayAttachmentStatus: ['currentTransitGatewayAttachmentStatus'],
-//     previousTransitGatewayAttachmentStatus: ['previousTransitGatewayAttachmentStatus'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   data := &Data{
+//   	AttachmentId: &[]*string{
+//   		jsii.String("attachmentId"),
+//   	},
+//   	CurrentTransitGatewayAttachmentStatus: &[]*string{
+//   		jsii.String("currentTransitGatewayAttachmentStatus"),
+//   	},
+//   	PreviousTransitGatewayAttachmentStatus: &[]*string{
+//   		jsii.String("previousTransitGatewayAttachmentStatus"),
+//   	},
+//   }
 //
 // Experimental.
 type FirewallTransitGatewayAttachmentStatusChanged_Data struct {

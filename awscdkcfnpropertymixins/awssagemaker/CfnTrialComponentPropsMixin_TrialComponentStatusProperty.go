@@ -6,11 +6,12 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
-//   const trialComponentStatusProperty: sagemaker.CfnTrialComponentPropsMixin.TrialComponentStatusProperty = {
-//     message: 'message',
-//     primaryStatus: 'primaryStatus',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   trialComponentStatusProperty := &TrialComponentStatusProperty{
+//   	Message: jsii.String("message"),
+//   	PrimaryStatus: jsii.String("primaryStatus"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-trialcomponent-trialcomponentstatus.html
 //

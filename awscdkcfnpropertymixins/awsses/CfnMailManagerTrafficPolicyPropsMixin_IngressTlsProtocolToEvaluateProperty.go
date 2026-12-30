@@ -6,10 +6,11 @@ package awsses
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_ses as ses } from '@aws-cdk/cfn-property-mixins';
-//   const ingressTlsProtocolToEvaluateProperty: ses.CfnMailManagerTrafficPolicyPropsMixin.IngressTlsProtocolToEvaluateProperty = {
-//     attribute: 'attribute',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   ingressTlsProtocolToEvaluateProperty := &IngressTlsProtocolToEvaluateProperty{
+//   	Attribute: jsii.String("attribute"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ses-mailmanagertrafficpolicy-ingresstlsprotocoltoevaluate.html
 //

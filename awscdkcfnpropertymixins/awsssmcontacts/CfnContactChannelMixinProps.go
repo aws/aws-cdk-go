@@ -6,14 +6,15 @@ package awsssmcontacts
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_ssmcontacts as ssmcontacts } from '@aws-cdk/cfn-property-mixins';
-//   const cfnContactChannelMixinProps: ssmcontacts.CfnContactChannelMixinProps = {
-//     channelAddress: 'channelAddress',
-//     channelName: 'channelName',
-//     channelType: 'channelType',
-//     contactId: 'contactId',
-//     deferActivation: false,
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnContactChannelMixinProps := &CfnContactChannelMixinProps{
+//   	ChannelAddress: jsii.String("channelAddress"),
+//   	ChannelName: jsii.String("channelName"),
+//   	ChannelType: jsii.String("channelType"),
+//   	ContactId: jsii.String("contactId"),
+//   	DeferActivation: jsii.Boolean(false),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ssmcontacts-contactchannel.html
 //

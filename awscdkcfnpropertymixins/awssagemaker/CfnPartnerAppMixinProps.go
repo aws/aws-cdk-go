@@ -9,32 +9,37 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
-//   const cfnPartnerAppMixinProps: sagemaker.CfnPartnerAppMixinProps = {
-//     applicationConfig: {
-//       adminUsers: ['adminUsers'],
-//       arguments: {
-//         argumentsKey: 'arguments',
-//       },
-//     },
-//     appVersion: 'appVersion',
-//     authType: 'authType',
-//     clientToken: 'clientToken',
-//     enableAutoMinorVersionUpgrade: false,
-//     enableIamSessionBasedIdentity: false,
-//     executionRoleArn: 'executionRoleArn',
-//     kmsKeyId: 'kmsKeyId',
-//     maintenanceConfig: {
-//       maintenanceWindowStart: 'maintenanceWindowStart',
-//     },
-//     name: 'name',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//     tier: 'tier',
-//     type: 'type',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnPartnerAppMixinProps := &CfnPartnerAppMixinProps{
+//   	ApplicationConfig: &PartnerAppConfigProperty{
+//   		AdminUsers: &[]*string{
+//   			jsii.String("adminUsers"),
+//   		},
+//   		Arguments: map[string]*string{
+//   			"argumentsKey": jsii.String("arguments"),
+//   		},
+//   	},
+//   	AppVersion: jsii.String("appVersion"),
+//   	AuthType: jsii.String("authType"),
+//   	ClientToken: jsii.String("clientToken"),
+//   	EnableAutoMinorVersionUpgrade: jsii.Boolean(false),
+//   	EnableIamSessionBasedIdentity: jsii.Boolean(false),
+//   	ExecutionRoleArn: jsii.String("executionRoleArn"),
+//   	KmsKeyId: jsii.String("kmsKeyId"),
+//   	MaintenanceConfig: &PartnerAppMaintenanceConfigProperty{
+//   		MaintenanceWindowStart: jsii.String("maintenanceWindowStart"),
+//   	},
+//   	Name: jsii.String("name"),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	Tier: jsii.String("tier"),
+//   	Type: jsii.String("type"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-sagemaker-partnerapp.html
 //

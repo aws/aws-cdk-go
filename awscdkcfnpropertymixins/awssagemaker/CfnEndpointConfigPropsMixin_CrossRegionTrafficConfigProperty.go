@@ -8,11 +8,12 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
-//   const crossRegionTrafficConfigProperty: sagemaker.CfnEndpointConfigPropsMixin.CrossRegionTrafficConfigProperty = {
-//     maxCrossRegionPercentPerEndpoint: 123,
-//     maxInvocationsPerSecondPerInstance: 123,
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   crossRegionTrafficConfigProperty := &CrossRegionTrafficConfigProperty{
+//   	MaxCrossRegionPercentPerEndpoint: jsii.Number(123),
+//   	MaxInvocationsPerSecondPerInstance: jsii.Number(123),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-endpointconfig-crossregiontrafficconfig.html
 //

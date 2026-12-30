@@ -9,19 +9,36 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as glue_events } from '@aws-cdk/mixins-preview/aws-glue';
-//   const glueJobStateChangeProps: glue_events.GlueJobStateChange.GlueJobStateChangeProps = {
-//     eventMetadata: {
-//       region: ['region'],
-//       resources: ['resources'],
-//       version: ['version'],
-//     },
-//     jobName: ['jobName'],
-//     jobRunId: ['jobRunId'],
-//     message: ['message'],
-//     severity: ['severity'],
-//     state: ['state'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   glueJobStateChangeProps := &GlueJobStateChangeProps{
+//   	EventMetadata: &AWSEventMetadataProps{
+//   		Region: &[]*string{
+//   			jsii.String("region"),
+//   		},
+//   		Resources: &[]*string{
+//   			jsii.String("resources"),
+//   		},
+//   		Version: &[]*string{
+//   			jsii.String("version"),
+//   		},
+//   	},
+//   	JobName: &[]*string{
+//   		jsii.String("jobName"),
+//   	},
+//   	JobRunId: &[]*string{
+//   		jsii.String("jobRunId"),
+//   	},
+//   	Message: &[]*string{
+//   		jsii.String("message"),
+//   	},
+//   	Severity: &[]*string{
+//   		jsii.String("severity"),
+//   	},
+//   	State: &[]*string{
+//   		jsii.String("state"),
+//   	},
+//   }
 //
 // Experimental.
 type GlueJobStateChange_GlueJobStateChangeProps struct {

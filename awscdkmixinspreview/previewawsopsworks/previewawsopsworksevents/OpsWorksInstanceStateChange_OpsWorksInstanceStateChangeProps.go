@@ -9,21 +9,42 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as opsworks_events } from '@aws-cdk/mixins-preview/aws-opsworks';
-//   const opsWorksInstanceStateChangeProps: opsworks_events.OpsWorksInstanceStateChange.OpsWorksInstanceStateChangeProps = {
-//     ec2InstanceId: ['ec2InstanceId'],
-//     eventMetadata: {
-//       region: ['region'],
-//       resources: ['resources'],
-//       version: ['version'],
-//     },
-//     hostname: ['hostname'],
-//     initiatedBy: ['initiatedBy'],
-//     instanceId: ['instanceId'],
-//     layerIds: ['layerIds'],
-//     stackId: ['stackId'],
-//     status: ['status'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   opsWorksInstanceStateChangeProps := &OpsWorksInstanceStateChangeProps{
+//   	Ec2InstanceId: &[]*string{
+//   		jsii.String("ec2InstanceId"),
+//   	},
+//   	EventMetadata: &AWSEventMetadataProps{
+//   		Region: &[]*string{
+//   			jsii.String("region"),
+//   		},
+//   		Resources: &[]*string{
+//   			jsii.String("resources"),
+//   		},
+//   		Version: &[]*string{
+//   			jsii.String("version"),
+//   		},
+//   	},
+//   	Hostname: &[]*string{
+//   		jsii.String("hostname"),
+//   	},
+//   	InitiatedBy: &[]*string{
+//   		jsii.String("initiatedBy"),
+//   	},
+//   	InstanceId: &[]*string{
+//   		jsii.String("instanceId"),
+//   	},
+//   	LayerIds: &[]*string{
+//   		jsii.String("layerIds"),
+//   	},
+//   	StackId: &[]*string{
+//   		jsii.String("stackId"),
+//   	},
+//   	Status: &[]*string{
+//   		jsii.String("status"),
+//   	},
+//   }
 //
 // Experimental.
 type OpsWorksInstanceStateChange_OpsWorksInstanceStateChangeProps struct {

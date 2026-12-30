@@ -6,33 +6,78 @@ package previewawsecsevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as ecs_events } from '@aws-cdk/mixins-preview/aws-ecs';
-//   const containerDetails: ecs_events.ECSTaskStateChange.ContainerDetails = {
-//     containerArn: ['containerArn'],
-//     cpu: ['cpu'],
-//     exitCode: ['exitCode'],
-//     gpuIds: ['gpuIds'],
-//     image: ['image'],
-//     imageDigest: ['imageDigest'],
-//     lastStatus: ['lastStatus'],
-//     memory: ['memory'],
-//     memoryReservation: ['memoryReservation'],
-//     name: ['name'],
-//     networkBindings: [{
-//       bindIp: ['bindIp'],
-//       containerPort: ['containerPort'],
-//       hostPort: ['hostPort'],
-//       protocol: ['protocol'],
-//     }],
-//     networkInterfaces: [{
-//       attachmentId: ['attachmentId'],
-//       ipv6Address: ['ipv6Address'],
-//       privateIpv4Address: ['privateIpv4Address'],
-//     }],
-//     reason: ['reason'],
-//     runtimeId: ['runtimeId'],
-//     taskArn: ['taskArn'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   containerDetails := &ContainerDetails{
+//   	ContainerArn: &[]*string{
+//   		jsii.String("containerArn"),
+//   	},
+//   	Cpu: &[]*string{
+//   		jsii.String("cpu"),
+//   	},
+//   	ExitCode: &[]*string{
+//   		jsii.String("exitCode"),
+//   	},
+//   	GpuIds: &[]*string{
+//   		jsii.String("gpuIds"),
+//   	},
+//   	Image: &[]*string{
+//   		jsii.String("image"),
+//   	},
+//   	ImageDigest: &[]*string{
+//   		jsii.String("imageDigest"),
+//   	},
+//   	LastStatus: &[]*string{
+//   		jsii.String("lastStatus"),
+//   	},
+//   	Memory: &[]*string{
+//   		jsii.String("memory"),
+//   	},
+//   	MemoryReservation: &[]*string{
+//   		jsii.String("memoryReservation"),
+//   	},
+//   	Name: &[]*string{
+//   		jsii.String("name"),
+//   	},
+//   	NetworkBindings: &[]NetworkBindingDetails{
+//   		&NetworkBindingDetails{
+//   			BindIp: &[]*string{
+//   				jsii.String("bindIp"),
+//   			},
+//   			ContainerPort: &[]*string{
+//   				jsii.String("containerPort"),
+//   			},
+//   			HostPort: &[]*string{
+//   				jsii.String("hostPort"),
+//   			},
+//   			Protocol: &[]*string{
+//   				jsii.String("protocol"),
+//   			},
+//   		},
+//   	},
+//   	NetworkInterfaces: &[]NetworkInterfaceDetails{
+//   		&NetworkInterfaceDetails{
+//   			AttachmentId: &[]*string{
+//   				jsii.String("attachmentId"),
+//   			},
+//   			Ipv6Address: &[]*string{
+//   				jsii.String("ipv6Address"),
+//   			},
+//   			PrivateIpv4Address: &[]*string{
+//   				jsii.String("privateIpv4Address"),
+//   			},
+//   		},
+//   	},
+//   	Reason: &[]*string{
+//   		jsii.String("reason"),
+//   	},
+//   	RuntimeId: &[]*string{
+//   		jsii.String("runtimeId"),
+//   	},
+//   	TaskArn: &[]*string{
+//   		jsii.String("taskArn"),
+//   	},
+//   }
 //
 // Experimental.
 type ECSTaskStateChange_ContainerDetails struct {

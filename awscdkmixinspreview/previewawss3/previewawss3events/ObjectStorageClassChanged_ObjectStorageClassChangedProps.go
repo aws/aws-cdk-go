@@ -9,27 +9,52 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as s3_events } from '@aws-cdk/mixins-preview/aws-s3';
-//   const objectStorageClassChangedProps: s3_events.ObjectStorageClassChanged.ObjectStorageClassChangedProps = {
-//     bucket: {
-//       name: ['name'],
-//     },
-//     destinationStorageClass: ['destinationStorageClass'],
-//     eventMetadata: {
-//       region: ['region'],
-//       resources: ['resources'],
-//       version: ['version'],
-//     },
-//     object: {
-//       etag: ['etag'],
-//       key: ['key'],
-//       size: ['size'],
-//       versionId: ['versionId'],
-//     },
-//     requester: ['requester'],
-//     requestId: ['requestId'],
-//     version: ['version'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   objectStorageClassChangedProps := &ObjectStorageClassChangedProps{
+//   	Bucket: &Bucket{
+//   		Name: &[]*string{
+//   			jsii.String("name"),
+//   		},
+//   	},
+//   	DestinationStorageClass: &[]*string{
+//   		jsii.String("destinationStorageClass"),
+//   	},
+//   	EventMetadata: &AWSEventMetadataProps{
+//   		Region: &[]*string{
+//   			jsii.String("region"),
+//   		},
+//   		Resources: &[]*string{
+//   			jsii.String("resources"),
+//   		},
+//   		Version: &[]*string{
+//   			jsii.String("version"),
+//   		},
+//   	},
+//   	Object: &ObjectType{
+//   		Etag: &[]*string{
+//   			jsii.String("etag"),
+//   		},
+//   		Key: &[]*string{
+//   			jsii.String("key"),
+//   		},
+//   		Size: &[]*string{
+//   			jsii.String("size"),
+//   		},
+//   		VersionId: &[]*string{
+//   			jsii.String("versionId"),
+//   		},
+//   	},
+//   	Requester: &[]*string{
+//   		jsii.String("requester"),
+//   	},
+//   	RequestId: &[]*string{
+//   		jsii.String("requestId"),
+//   	},
+//   	Version: &[]*string{
+//   		jsii.String("version"),
+//   	},
+//   }
 //
 // Experimental.
 type ObjectStorageClassChanged_ObjectStorageClassChangedProps struct {

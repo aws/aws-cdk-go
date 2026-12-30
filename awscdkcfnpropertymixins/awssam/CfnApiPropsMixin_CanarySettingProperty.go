@@ -4,15 +4,16 @@ package awssam
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sam as sam } from '@aws-cdk/cfn-property-mixins';
-//   const canarySettingProperty: sam.CfnApiPropsMixin.CanarySettingProperty = {
-//     deploymentId: 'deploymentId',
-//     percentTraffic: 123,
-//     stageVariableOverrides: {
-//       stageVariableOverridesKey: 'stageVariableOverrides',
-//     },
-//     useStageCache: false,
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   canarySettingProperty := &CanarySettingProperty{
+//   	DeploymentId: jsii.String("deploymentId"),
+//   	PercentTraffic: jsii.Number(123),
+//   	StageVariableOverrides: map[string]*string{
+//   		"stageVariableOverridesKey": jsii.String("stageVariableOverrides"),
+//   	},
+//   	UseStageCache: jsii.Boolean(false),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-serverless-api-canarysetting.html
 //

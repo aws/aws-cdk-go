@@ -8,18 +8,19 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
-//   const computeQuotaResourceConfigProperty: sagemaker.CfnComputeQuotaPropsMixin.ComputeQuotaResourceConfigProperty = {
-//     acceleratorPartition: {
-//       count: 123,
-//       type: 'type',
-//     },
-//     accelerators: 123,
-//     count: 123,
-//     instanceType: 'instanceType',
-//     memoryInGiB: 123,
-//     vCpu: 123,
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   computeQuotaResourceConfigProperty := &ComputeQuotaResourceConfigProperty{
+//   	AcceleratorPartition: &AcceleratorPartitionConfigProperty{
+//   		Count: jsii.Number(123),
+//   		Type: jsii.String("type"),
+//   	},
+//   	Accelerators: jsii.Number(123),
+//   	Count: jsii.Number(123),
+//   	InstanceType: jsii.String("instanceType"),
+//   	MemoryInGiB: jsii.Number(123),
+//   	VCpu: jsii.Number(123),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-computequota-computequotaresourceconfig.html
 //

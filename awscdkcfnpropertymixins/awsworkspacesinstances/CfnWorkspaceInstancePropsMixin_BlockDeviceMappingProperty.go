@@ -4,20 +4,21 @@ package awsworkspacesinstances
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_workspacesinstances as workspacesinstances } from '@aws-cdk/cfn-property-mixins';
-//   const blockDeviceMappingProperty: workspacesinstances.CfnWorkspaceInstancePropsMixin.BlockDeviceMappingProperty = {
-//     deviceName: 'deviceName',
-//     ebs: {
-//       encrypted: false,
-//       iops: 123,
-//       kmsKeyId: 'kmsKeyId',
-//       throughput: 123,
-//       volumeSize: 123,
-//       volumeType: 'volumeType',
-//     },
-//     noDevice: 'noDevice',
-//     virtualName: 'virtualName',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   blockDeviceMappingProperty := &BlockDeviceMappingProperty{
+//   	DeviceName: jsii.String("deviceName"),
+//   	Ebs: &EbsBlockDeviceProperty{
+//   		Encrypted: jsii.Boolean(false),
+//   		Iops: jsii.Number(123),
+//   		KmsKeyId: jsii.String("kmsKeyId"),
+//   		Throughput: jsii.Number(123),
+//   		VolumeSize: jsii.Number(123),
+//   		VolumeType: jsii.String("volumeType"),
+//   	},
+//   	NoDevice: jsii.String("noDevice"),
+//   	VirtualName: jsii.String("virtualName"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-workspacesinstances-workspaceinstance-blockdevicemapping.html
 //

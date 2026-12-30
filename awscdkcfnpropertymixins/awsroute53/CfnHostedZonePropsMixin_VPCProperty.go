@@ -10,11 +10,12 @@ package awsroute53
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_route53 as route53 } from '@aws-cdk/cfn-property-mixins';
-//   const vPCProperty: route53.CfnHostedZonePropsMixin.VPCProperty = {
-//     vpcId: 'vpcId',
-//     vpcRegion: 'vpcRegion',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   vPCProperty := &VPCProperty{
+//   	VpcId: jsii.String("vpcId"),
+//   	VpcRegion: jsii.String("vpcRegion"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-route53-hostedzone-vpc.html
 //

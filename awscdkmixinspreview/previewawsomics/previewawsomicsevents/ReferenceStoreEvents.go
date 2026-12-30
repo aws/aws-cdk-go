@@ -13,11 +13,12 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as omics_events } from '@aws-cdk/mixins-preview/aws-omics';
-//   import { aws_omics as interfaces_omics } from 'aws-cdk-lib/interfaces';
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//   import "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const referenceStoreRef: interfaces_omics.IReferenceStoreRef;
-//   const referenceStoreEvents = omics_events.ReferenceStoreEvents.fromReferenceStore(referenceStoreRef);
+//   var referenceStoreRef IReferenceStoreRef
+//
+//   referenceStoreEvents := awscdkmixinspreview.Events.ReferenceStoreEvents_FromReferenceStore(referenceStoreRef)
 //
 // Experimental.
 type ReferenceStoreEvents interface {

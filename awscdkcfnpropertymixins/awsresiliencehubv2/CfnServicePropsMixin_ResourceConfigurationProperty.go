@@ -8,30 +8,41 @@ package awsresiliencehubv2
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_resiliencehubv2 as resiliencehubv2 } from '@aws-cdk/cfn-property-mixins';
-//   const resourceConfigurationProperty: resiliencehubv2.CfnServicePropsMixin.ResourceConfigurationProperty = {
-//     cfnStackArn: 'cfnStackArn',
-//     designFileS3Url: 'designFileS3Url',
-//     eks: {
-//       clusterArn: 'clusterArn',
-//       labelSelector: {
-//         matchExpressions: [{
-//           key: 'key',
-//           operator: 'operator',
-//           values: ['values'],
-//         }],
-//         matchLabels: {
-//           matchLabelsKey: 'matchLabels',
-//         },
-//       },
-//       namespaces: ['namespaces'],
-//     },
-//     resourceTags: [{
-//       key: 'key',
-//       values: ['values'],
-//     }],
-//     tfStateFileUrl: 'tfStateFileUrl',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   resourceConfigurationProperty := &ResourceConfigurationProperty{
+//   	CfnStackArn: jsii.String("cfnStackArn"),
+//   	DesignFileS3Url: jsii.String("designFileS3Url"),
+//   	Eks: &EksSourceProperty{
+//   		ClusterArn: jsii.String("clusterArn"),
+//   		LabelSelector: &EksLabelSelectorProperty{
+//   			MatchExpressions: &[]interface{}{
+//   				&EksLabelSelectorRequirementProperty{
+//   					Key: jsii.String("key"),
+//   					Operator: jsii.String("operator"),
+//   					Values: &[]*string{
+//   						jsii.String("values"),
+//   					},
+//   				},
+//   			},
+//   			MatchLabels: map[string]*string{
+//   				"matchLabelsKey": jsii.String("matchLabels"),
+//   			},
+//   		},
+//   		Namespaces: &[]*string{
+//   			jsii.String("namespaces"),
+//   		},
+//   	},
+//   	ResourceTags: &[]interface{}{
+//   		&ResourceTagProperty{
+//   			Key: jsii.String("key"),
+//   			Values: &[]*string{
+//   				jsii.String("values"),
+//   			},
+//   		},
+//   	},
+//   	TfStateFileUrl: jsii.String("tfStateFileUrl"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-resiliencehubv2-service-resourceconfiguration.html
 //

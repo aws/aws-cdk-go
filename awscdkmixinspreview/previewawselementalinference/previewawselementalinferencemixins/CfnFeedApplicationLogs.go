@@ -14,8 +14,9 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { mixins as elementalinference_mixins } from '@aws-cdk/mixins-preview/aws-elementalinference';
-//   const cfnFeedApplicationLogs = new elementalinference_mixins.CfnFeedApplicationLogs();
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   cfnFeedApplicationLogs := awscdkmixinspreview.Mixins.NewCfnFeedApplicationLogs()
 //
 type CfnFeedApplicationLogs interface {
 	// Delivers logs to a pre-created delivery destination.

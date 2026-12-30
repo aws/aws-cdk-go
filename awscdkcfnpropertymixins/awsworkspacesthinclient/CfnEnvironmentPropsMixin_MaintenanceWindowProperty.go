@@ -6,16 +6,19 @@ package awsworkspacesthinclient
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_workspacesthinclient as workspacesthinclient } from '@aws-cdk/cfn-property-mixins';
-//   const maintenanceWindowProperty: workspacesthinclient.CfnEnvironmentPropsMixin.MaintenanceWindowProperty = {
-//     applyTimeOf: 'applyTimeOf',
-//     daysOfTheWeek: ['daysOfTheWeek'],
-//     endTimeHour: 123,
-//     endTimeMinute: 123,
-//     startTimeHour: 123,
-//     startTimeMinute: 123,
-//     type: 'type',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   maintenanceWindowProperty := &MaintenanceWindowProperty{
+//   	ApplyTimeOf: jsii.String("applyTimeOf"),
+//   	DaysOfTheWeek: &[]*string{
+//   		jsii.String("daysOfTheWeek"),
+//   	},
+//   	EndTimeHour: jsii.Number(123),
+//   	EndTimeMinute: jsii.Number(123),
+//   	StartTimeHour: jsii.Number(123),
+//   	StartTimeMinute: jsii.Number(123),
+//   	Type: jsii.String("type"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-workspacesthinclient-environment-maintenancewindow.html
 //

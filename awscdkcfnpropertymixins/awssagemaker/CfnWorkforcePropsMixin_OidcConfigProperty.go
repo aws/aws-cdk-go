@@ -6,21 +6,22 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
-//   const oidcConfigProperty: sagemaker.CfnWorkforcePropsMixin.OidcConfigProperty = {
-//     authenticationRequestExtraParams: {
-//       authenticationRequestExtraParamsKey: 'authenticationRequestExtraParams',
-//     },
-//     authorizationEndpoint: 'authorizationEndpoint',
-//     clientId: 'clientId',
-//     clientSecret: 'clientSecret',
-//     issuer: 'issuer',
-//     jwksUri: 'jwksUri',
-//     logoutEndpoint: 'logoutEndpoint',
-//     scope: 'scope',
-//     tokenEndpoint: 'tokenEndpoint',
-//     userInfoEndpoint: 'userInfoEndpoint',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   oidcConfigProperty := &OidcConfigProperty{
+//   	AuthenticationRequestExtraParams: map[string]*string{
+//   		"authenticationRequestExtraParamsKey": jsii.String("authenticationRequestExtraParams"),
+//   	},
+//   	AuthorizationEndpoint: jsii.String("authorizationEndpoint"),
+//   	ClientId: jsii.String("clientId"),
+//   	ClientSecret: jsii.String("clientSecret"),
+//   	Issuer: jsii.String("issuer"),
+//   	JwksUri: jsii.String("jwksUri"),
+//   	LogoutEndpoint: jsii.String("logoutEndpoint"),
+//   	Scope: jsii.String("scope"),
+//   	TokenEndpoint: jsii.String("tokenEndpoint"),
+//   	UserInfoEndpoint: jsii.String("userInfoEndpoint"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-workforce-oidcconfig.html
 //

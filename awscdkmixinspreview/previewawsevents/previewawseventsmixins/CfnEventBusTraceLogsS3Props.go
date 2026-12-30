@@ -7,15 +7,18 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { mixins as events_mixins } from '@aws-cdk/mixins-preview/aws-events';
-//   import { aws_kms as interfaces_kms } from 'aws-cdk-lib/interfaces';
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//   import "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const keyRef: interfaces_kms.IKeyRef;
-//   const cfnEventBusTraceLogsS3Props: events_mixins.CfnEventBusTraceLogsS3Props = {
-//     encryptionKey: keyRef,
-//     outputFormat: events_mixins.CfnEventBusTraceLogsOutputFormat.S3.PLAIN,
-//     recordFields: [events_mixins.CfnEventBusTraceLogsRecordFields.TIMESTAMP],
-//   };
+//   var keyRef IKeyRef
+//
+//   cfnEventBusTraceLogsS3Props := &CfnEventBusTraceLogsS3Props{
+//   	EncryptionKey: keyRef,
+//   	OutputFormat: awscdkmixinspreview.Mixins.CfnEventBusTraceLogsOutputFormat.S3_PLAIN,
+//   	RecordFields: &[]CfnEventBusTraceLogsRecordFields{
+//   		awscdkmixinspreview.*Mixins.CfnEventBusTraceLogsRecordFields_TIMESTAMP,
+//   	},
+//   }
 //
 // Experimental.
 type CfnEventBusTraceLogsS3Props struct {

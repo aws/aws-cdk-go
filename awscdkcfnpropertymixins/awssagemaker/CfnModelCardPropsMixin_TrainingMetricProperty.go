@@ -6,12 +6,13 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
-//   const trainingMetricProperty: sagemaker.CfnModelCardPropsMixin.TrainingMetricProperty = {
-//     name: 'name',
-//     notes: 'notes',
-//     value: 123,
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   trainingMetricProperty := &TrainingMetricProperty{
+//   	Name: jsii.String("name"),
+//   	Notes: jsii.String("notes"),
+//   	Value: jsii.Number(123),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-modelcard-trainingmetric.html
 //

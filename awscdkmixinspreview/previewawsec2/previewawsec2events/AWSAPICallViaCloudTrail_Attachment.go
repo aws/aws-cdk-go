@@ -6,14 +6,25 @@ package previewawsec2events
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as ec2_events } from '@aws-cdk/mixins-preview/aws-ec2';
-//   const attachment: ec2_events.AWSAPICallViaCloudTrail.Attachment = {
-//     attachmentId: ['attachmentId'],
-//     attachTime: ['attachTime'],
-//     deleteOnTermination: ['deleteOnTermination'],
-//     deviceIndex: ['deviceIndex'],
-//     status: ['status'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   attachment := &Attachment{
+//   	AttachmentId: &[]*string{
+//   		jsii.String("attachmentId"),
+//   	},
+//   	AttachTime: &[]*string{
+//   		jsii.String("attachTime"),
+//   	},
+//   	DeleteOnTermination: &[]*string{
+//   		jsii.String("deleteOnTermination"),
+//   	},
+//   	DeviceIndex: &[]*string{
+//   		jsii.String("deviceIndex"),
+//   	},
+//   	Status: &[]*string{
+//   		jsii.String("status"),
+//   	},
+//   }
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_Attachment struct {

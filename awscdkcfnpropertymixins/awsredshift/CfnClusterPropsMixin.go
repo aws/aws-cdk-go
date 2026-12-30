@@ -17,78 +17,89 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_redshift as redshift } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   declare const namespaceResourcePolicy: any;
-//   const cfnClusterPropsMixin = new redshift.CfnClusterPropsMixin({
-//     allowVersionUpgrade: false,
-//     aquaConfigurationStatus: 'aquaConfigurationStatus',
-//     automatedSnapshotRetentionPeriod: 123,
-//     availabilityZone: 'availabilityZone',
-//     availabilityZoneRelocation: false,
-//     availabilityZoneRelocationStatus: 'availabilityZoneRelocationStatus',
-//     classic: false,
-//     clusterIdentifier: 'clusterIdentifier',
-//     clusterParameterGroupName: 'clusterParameterGroupName',
-//     clusterSecurityGroups: ['clusterSecurityGroups'],
-//     clusterSubnetGroupName: 'clusterSubnetGroupName',
-//     clusterType: 'clusterType',
-//     clusterVersion: 'clusterVersion',
-//     dbName: 'dbName',
-//     deferMaintenance: false,
-//     deferMaintenanceDuration: 123,
-//     deferMaintenanceEndTime: 'deferMaintenanceEndTime',
-//     deferMaintenanceStartTime: 'deferMaintenanceStartTime',
-//     destinationRegion: 'destinationRegion',
-//     elasticIp: 'elasticIp',
-//     encrypted: false,
-//     endpoint: {
-//       address: 'address',
-//       port: 'port',
-//     },
-//     enhancedVpcRouting: false,
-//     hsmClientCertificateIdentifier: 'hsmClientCertificateIdentifier',
-//     hsmConfigurationIdentifier: 'hsmConfigurationIdentifier',
-//     iamRoles: ['iamRoles'],
-//     kmsKeyId: 'kmsKeyId',
-//     loggingProperties: {
-//       bucketName: 'bucketName',
-//       logDestinationType: 'logDestinationType',
-//       logExports: ['logExports'],
-//       s3KeyPrefix: 's3KeyPrefix',
-//     },
-//     maintenanceTrackName: 'maintenanceTrackName',
-//     manageMasterPassword: false,
-//     manualSnapshotRetentionPeriod: 123,
-//     masterPasswordSecretKmsKeyId: 'masterPasswordSecretKmsKeyId',
-//     masterUsername: 'masterUsername',
-//     masterUserPassword: 'masterUserPassword',
-//     multiAz: false,
-//     namespaceResourcePolicy: namespaceResourcePolicy,
-//     nodeType: 'nodeType',
-//     numberOfNodes: 123,
-//     ownerAccount: 'ownerAccount',
-//     port: 123,
-//     preferredMaintenanceWindow: 'preferredMaintenanceWindow',
-//     publiclyAccessible: false,
-//     resourceAction: 'resourceAction',
-//     revisionTarget: 'revisionTarget',
-//     rotateEncryptionKey: false,
-//     snapshotClusterIdentifier: 'snapshotClusterIdentifier',
-//     snapshotCopyGrantName: 'snapshotCopyGrantName',
-//     snapshotCopyManual: false,
-//     snapshotCopyRetentionPeriod: 123,
-//     snapshotIdentifier: 'snapshotIdentifier',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//     vpcSecurityGroupIds: ['vpcSecurityGroupIds'],
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//   var namespaceResourcePolicy interface{}
+//
+//   cfnClusterPropsMixin := awscdkcfnpropertymixins.Aws_redshift.NewCfnClusterPropsMixin(&CfnClusterMixinProps{
+//   	AllowVersionUpgrade: jsii.Boolean(false),
+//   	AquaConfigurationStatus: jsii.String("aquaConfigurationStatus"),
+//   	AutomatedSnapshotRetentionPeriod: jsii.Number(123),
+//   	AvailabilityZone: jsii.String("availabilityZone"),
+//   	AvailabilityZoneRelocation: jsii.Boolean(false),
+//   	AvailabilityZoneRelocationStatus: jsii.String("availabilityZoneRelocationStatus"),
+//   	Classic: jsii.Boolean(false),
+//   	ClusterIdentifier: jsii.String("clusterIdentifier"),
+//   	ClusterParameterGroupName: jsii.String("clusterParameterGroupName"),
+//   	ClusterSecurityGroups: &[]interface{}{
+//   		jsii.String("clusterSecurityGroups"),
+//   	},
+//   	ClusterSubnetGroupName: jsii.String("clusterSubnetGroupName"),
+//   	ClusterType: jsii.String("clusterType"),
+//   	ClusterVersion: jsii.String("clusterVersion"),
+//   	DbName: jsii.String("dbName"),
+//   	DeferMaintenance: jsii.Boolean(false),
+//   	DeferMaintenanceDuration: jsii.Number(123),
+//   	DeferMaintenanceEndTime: jsii.String("deferMaintenanceEndTime"),
+//   	DeferMaintenanceStartTime: jsii.String("deferMaintenanceStartTime"),
+//   	DestinationRegion: jsii.String("destinationRegion"),
+//   	ElasticIp: jsii.String("elasticIp"),
+//   	Encrypted: jsii.Boolean(false),
+//   	Endpoint: &EndpointProperty{
+//   		Address: jsii.String("address"),
+//   		Port: jsii.String("port"),
+//   	},
+//   	EnhancedVpcRouting: jsii.Boolean(false),
+//   	HsmClientCertificateIdentifier: jsii.String("hsmClientCertificateIdentifier"),
+//   	HsmConfigurationIdentifier: jsii.String("hsmConfigurationIdentifier"),
+//   	IamRoles: &[]interface{}{
+//   		jsii.String("iamRoles"),
+//   	},
+//   	KmsKeyId: jsii.String("kmsKeyId"),
+//   	LoggingProperties: &LoggingPropertiesProperty{
+//   		BucketName: jsii.String("bucketName"),
+//   		LogDestinationType: jsii.String("logDestinationType"),
+//   		LogExports: &[]*string{
+//   			jsii.String("logExports"),
+//   		},
+//   		S3KeyPrefix: jsii.String("s3KeyPrefix"),
+//   	},
+//   	MaintenanceTrackName: jsii.String("maintenanceTrackName"),
+//   	ManageMasterPassword: jsii.Boolean(false),
+//   	ManualSnapshotRetentionPeriod: jsii.Number(123),
+//   	MasterPasswordSecretKmsKeyId: jsii.String("masterPasswordSecretKmsKeyId"),
+//   	MasterUsername: jsii.String("masterUsername"),
+//   	MasterUserPassword: jsii.String("masterUserPassword"),
+//   	MultiAz: jsii.Boolean(false),
+//   	NamespaceResourcePolicy: namespaceResourcePolicy,
+//   	NodeType: jsii.String("nodeType"),
+//   	NumberOfNodes: jsii.Number(123),
+//   	OwnerAccount: jsii.String("ownerAccount"),
+//   	Port: jsii.Number(123),
+//   	PreferredMaintenanceWindow: jsii.String("preferredMaintenanceWindow"),
+//   	PubliclyAccessible: jsii.Boolean(false),
+//   	ResourceAction: jsii.String("resourceAction"),
+//   	RevisionTarget: jsii.String("revisionTarget"),
+//   	RotateEncryptionKey: jsii.Boolean(false),
+//   	SnapshotClusterIdentifier: jsii.String("snapshotClusterIdentifier"),
+//   	SnapshotCopyGrantName: jsii.String("snapshotCopyGrantName"),
+//   	SnapshotCopyManual: jsii.Boolean(false),
+//   	SnapshotCopyRetentionPeriod: jsii.Number(123),
+//   	SnapshotIdentifier: jsii.String("snapshotIdentifier"),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	VpcSecurityGroupIds: &[]interface{}{
+//   		jsii.String("vpcSecurityGroupIds"),
+//   	},
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-redshift-cluster.html
 //

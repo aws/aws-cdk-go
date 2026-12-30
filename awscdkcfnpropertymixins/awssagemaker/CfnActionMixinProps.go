@@ -9,31 +9,34 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
-//   const cfnActionMixinProps: sagemaker.CfnActionMixinProps = {
-//     actionName: 'actionName',
-//     actionType: 'actionType',
-//     description: 'description',
-//     metadataProperties: {
-//       commitId: 'commitId',
-//       generatedBy: 'generatedBy',
-//       projectId: 'projectId',
-//       repository: 'repository',
-//     },
-//     properties: {
-//       propertiesKey: 'properties',
-//     },
-//     source: {
-//       sourceId: 'sourceId',
-//       sourceType: 'sourceType',
-//       sourceUri: 'sourceUri',
-//     },
-//     status: 'status',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnActionMixinProps := &CfnActionMixinProps{
+//   	ActionName: jsii.String("actionName"),
+//   	ActionType: jsii.String("actionType"),
+//   	Description: jsii.String("description"),
+//   	MetadataProperties: &MetadataPropertiesProperty{
+//   		CommitId: jsii.String("commitId"),
+//   		GeneratedBy: jsii.String("generatedBy"),
+//   		ProjectId: jsii.String("projectId"),
+//   		Repository: jsii.String("repository"),
+//   	},
+//   	Properties: map[string]*string{
+//   		"propertiesKey": jsii.String("properties"),
+//   	},
+//   	Source: &ActionSourceProperty{
+//   		SourceId: jsii.String("sourceId"),
+//   		SourceType: jsii.String("sourceType"),
+//   		SourceUri: jsii.String("sourceUri"),
+//   	},
+//   	Status: jsii.String("status"),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-sagemaker-action.html
 //

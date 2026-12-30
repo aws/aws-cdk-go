@@ -8,23 +8,30 @@ package awss3
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_s3 as s3 } from '@aws-cdk/cfn-property-mixins';
-//   const andProperty: s3.CfnStorageLensGroupPropsMixin.AndProperty = {
-//     matchAnyPrefix: ['matchAnyPrefix'],
-//     matchAnySuffix: ['matchAnySuffix'],
-//     matchAnyTag: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//     matchObjectAge: {
-//       daysGreaterThan: 123,
-//       daysLessThan: 123,
-//     },
-//     matchObjectSize: {
-//       bytesGreaterThan: 123,
-//       bytesLessThan: 123,
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   andProperty := &AndProperty{
+//   	MatchAnyPrefix: &[]*string{
+//   		jsii.String("matchAnyPrefix"),
+//   	},
+//   	MatchAnySuffix: &[]*string{
+//   		jsii.String("matchAnySuffix"),
+//   	},
+//   	MatchAnyTag: &[]interface{}{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	MatchObjectAge: &MatchObjectAgeProperty{
+//   		DaysGreaterThan: jsii.Number(123),
+//   		DaysLessThan: jsii.Number(123),
+//   	},
+//   	MatchObjectSize: &MatchObjectSizeProperty{
+//   		BytesGreaterThan: jsii.Number(123),
+//   		BytesLessThan: jsii.Number(123),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-s3-storagelensgroup-and.html
 //

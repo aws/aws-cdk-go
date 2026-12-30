@@ -6,27 +6,28 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
-//   declare const dataDriven: any;
-//   const numericAxisOptionsProperty: quicksight.CfnAnalysisPropsMixin.NumericAxisOptionsProperty = {
-//     range: {
-//       dataDriven: dataDriven,
-//       minMax: {
-//         maximum: 123,
-//         minimum: 123,
-//       },
-//     },
-//     scale: {
-//       linear: {
-//         stepCount: 123,
-//         stepSize: 123,
-//       },
-//       logarithmic: {
-//         base: 123,
-//       },
-//     },
-//   };
+//   var dataDriven interface{}
+//
+//   numericAxisOptionsProperty := &NumericAxisOptionsProperty{
+//   	Range: &AxisDisplayRangeProperty{
+//   		DataDriven: dataDriven,
+//   		MinMax: &AxisDisplayMinMaxRangeProperty{
+//   			Maximum: jsii.Number(123),
+//   			Minimum: jsii.Number(123),
+//   		},
+//   	},
+//   	Scale: &AxisScaleProperty{
+//   		Linear: &AxisLinearScaleProperty{
+//   			StepCount: jsii.Number(123),
+//   			StepSize: jsii.Number(123),
+//   		},
+//   		Logarithmic: &AxisLogarithmicScaleProperty{
+//   			Base: jsii.Number(123),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-analysis-numericaxisoptions.html
 //

@@ -6,11 +6,16 @@ package previewawsdataexchangeevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as dataexchange_events } from '@aws-cdk/mixins-preview/aws-dataexchange';
-//   const lakeFormationTagPolicyDetails: dataexchange_events.DeprecationPlannedForDataSet.LakeFormationTagPolicyDetails = {
-//     database: ['database'],
-//     table: ['table'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   lakeFormationTagPolicyDetails := &LakeFormationTagPolicyDetails{
+//   	Database: &[]*string{
+//   		jsii.String("database"),
+//   	},
+//   	Table: &[]*string{
+//   		jsii.String("table"),
+//   	},
+//   }
 //
 // Experimental.
 type DeprecationPlannedForDataSet_LakeFormationTagPolicyDetails struct {

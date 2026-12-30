@@ -15,77 +15,90 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_wisdom as wisdom } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnKnowledgeBasePropsMixin = new wisdom.CfnKnowledgeBasePropsMixin({
-//     description: 'description',
-//     knowledgeBaseType: 'knowledgeBaseType',
-//     name: 'name',
-//     renderingConfiguration: {
-//       templateUri: 'templateUri',
-//     },
-//     serverSideEncryptionConfiguration: {
-//       kmsKeyId: 'kmsKeyId',
-//     },
-//     sourceConfiguration: {
-//       appIntegrations: {
-//         appIntegrationArn: 'appIntegrationArn',
-//         objectFields: ['objectFields'],
-//       },
-//       managedSourceConfiguration: {
-//         webCrawlerConfiguration: {
-//           crawlerLimits: {
-//             rateLimit: 123,
-//           },
-//           exclusionFilters: ['exclusionFilters'],
-//           inclusionFilters: ['inclusionFilters'],
-//           scope: 'scope',
-//           urlConfiguration: {
-//             seedUrls: [{
-//               url: 'url',
-//             }],
-//           },
-//         },
-//       },
-//     },
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//     vectorIngestionConfiguration: {
-//       chunkingConfiguration: {
-//         chunkingStrategy: 'chunkingStrategy',
-//         fixedSizeChunkingConfiguration: {
-//           maxTokens: 123,
-//           overlapPercentage: 123,
-//         },
-//         hierarchicalChunkingConfiguration: {
-//           levelConfigurations: [{
-//             maxTokens: 123,
-//           }],
-//           overlapTokens: 123,
-//         },
-//         semanticChunkingConfiguration: {
-//           breakpointPercentileThreshold: 123,
-//           bufferSize: 123,
-//           maxTokens: 123,
-//         },
-//       },
-//       parsingConfiguration: {
-//         bedrockFoundationModelConfiguration: {
-//           modelArn: 'modelArn',
-//           parsingPrompt: {
-//             parsingPromptText: 'parsingPromptText',
-//           },
-//         },
-//         parsingStrategy: 'parsingStrategy',
-//       },
-//     },
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnKnowledgeBasePropsMixin := awscdkcfnpropertymixins.Aws_wisdom.NewCfnKnowledgeBasePropsMixin(&CfnKnowledgeBaseMixinProps{
+//   	Description: jsii.String("description"),
+//   	KnowledgeBaseType: jsii.String("knowledgeBaseType"),
+//   	Name: jsii.String("name"),
+//   	RenderingConfiguration: &RenderingConfigurationProperty{
+//   		TemplateUri: jsii.String("templateUri"),
+//   	},
+//   	ServerSideEncryptionConfiguration: &ServerSideEncryptionConfigurationProperty{
+//   		KmsKeyId: jsii.String("kmsKeyId"),
+//   	},
+//   	SourceConfiguration: &SourceConfigurationProperty{
+//   		AppIntegrations: &AppIntegrationsConfigurationProperty{
+//   			AppIntegrationArn: jsii.String("appIntegrationArn"),
+//   			ObjectFields: &[]*string{
+//   				jsii.String("objectFields"),
+//   			},
+//   		},
+//   		ManagedSourceConfiguration: &ManagedSourceConfigurationProperty{
+//   			WebCrawlerConfiguration: &WebCrawlerConfigurationProperty{
+//   				CrawlerLimits: &CrawlerLimitsProperty{
+//   					RateLimit: jsii.Number(123),
+//   				},
+//   				ExclusionFilters: &[]*string{
+//   					jsii.String("exclusionFilters"),
+//   				},
+//   				InclusionFilters: &[]*string{
+//   					jsii.String("inclusionFilters"),
+//   				},
+//   				Scope: jsii.String("scope"),
+//   				UrlConfiguration: &UrlConfigurationProperty{
+//   					SeedUrls: &[]interface{}{
+//   						&SeedUrlProperty{
+//   							Url: jsii.String("url"),
+//   						},
+//   					},
+//   				},
+//   			},
+//   		},
+//   	},
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	VectorIngestionConfiguration: &VectorIngestionConfigurationProperty{
+//   		ChunkingConfiguration: &ChunkingConfigurationProperty{
+//   			ChunkingStrategy: jsii.String("chunkingStrategy"),
+//   			FixedSizeChunkingConfiguration: &FixedSizeChunkingConfigurationProperty{
+//   				MaxTokens: jsii.Number(123),
+//   				OverlapPercentage: jsii.Number(123),
+//   			},
+//   			HierarchicalChunkingConfiguration: &HierarchicalChunkingConfigurationProperty{
+//   				LevelConfigurations: &[]interface{}{
+//   					&HierarchicalChunkingLevelConfigurationProperty{
+//   						MaxTokens: jsii.Number(123),
+//   					},
+//   				},
+//   				OverlapTokens: jsii.Number(123),
+//   			},
+//   			SemanticChunkingConfiguration: &SemanticChunkingConfigurationProperty{
+//   				BreakpointPercentileThreshold: jsii.Number(123),
+//   				BufferSize: jsii.Number(123),
+//   				MaxTokens: jsii.Number(123),
+//   			},
+//   		},
+//   		ParsingConfiguration: &ParsingConfigurationProperty{
+//   			BedrockFoundationModelConfiguration: &BedrockFoundationModelConfigurationProperty{
+//   				ModelArn: jsii.String("modelArn"),
+//   				ParsingPrompt: &ParsingPromptProperty{
+//   					ParsingPromptText: jsii.String("parsingPromptText"),
+//   				},
+//   			},
+//   			ParsingStrategy: jsii.String("parsingStrategy"),
+//   		},
+//   	},
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-wisdom-knowledgebase.html
 //

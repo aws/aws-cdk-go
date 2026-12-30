@@ -6,13 +6,14 @@ package awsrds
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_rds as rds } from '@aws-cdk/cfn-property-mixins';
-//   const dBInstanceStatusInfoProperty: rds.CfnDBInstancePropsMixin.DBInstanceStatusInfoProperty = {
-//     message: 'message',
-//     normal: false,
-//     status: 'status',
-//     statusType: 'statusType',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   dBInstanceStatusInfoProperty := &DBInstanceStatusInfoProperty{
+//   	Message: jsii.String("message"),
+//   	Normal: jsii.Boolean(false),
+//   	Status: jsii.String("status"),
+//   	StatusType: jsii.String("statusType"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-rds-dbinstance-dbinstancestatusinfo.html
 //

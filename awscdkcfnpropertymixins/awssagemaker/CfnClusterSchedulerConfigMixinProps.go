@@ -9,24 +9,29 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
-//   const cfnClusterSchedulerConfigMixinProps: sagemaker.CfnClusterSchedulerConfigMixinProps = {
-//     clusterArn: 'clusterArn',
-//     description: 'description',
-//     name: 'name',
-//     schedulerConfig: {
-//       fairShare: 'fairShare',
-//       idleResourceSharing: 'idleResourceSharing',
-//       priorityClasses: [{
-//         name: 'name',
-//         weight: 123,
-//       }],
-//     },
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnClusterSchedulerConfigMixinProps := &CfnClusterSchedulerConfigMixinProps{
+//   	ClusterArn: jsii.String("clusterArn"),
+//   	Description: jsii.String("description"),
+//   	Name: jsii.String("name"),
+//   	SchedulerConfig: &SchedulerConfigProperty{
+//   		FairShare: jsii.String("fairShare"),
+//   		IdleResourceSharing: jsii.String("idleResourceSharing"),
+//   		PriorityClasses: &[]interface{}{
+//   			&PriorityClassProperty{
+//   				Name: jsii.String("name"),
+//   				Weight: jsii.Number(123),
+//   			},
+//   		},
+//   	},
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-sagemaker-clusterschedulerconfig.html
 //

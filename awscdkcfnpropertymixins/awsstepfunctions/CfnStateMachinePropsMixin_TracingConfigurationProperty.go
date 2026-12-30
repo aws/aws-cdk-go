@@ -8,10 +8,11 @@ package awsstepfunctions
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_stepfunctions as stepfunctions } from '@aws-cdk/cfn-property-mixins';
-//   const tracingConfigurationProperty: stepfunctions.CfnStateMachinePropsMixin.TracingConfigurationProperty = {
-//     enabled: false,
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   tracingConfigurationProperty := &TracingConfigurationProperty{
+//   	Enabled: jsii.Boolean(false),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-stepfunctions-statemachine-tracingconfiguration.html
 //

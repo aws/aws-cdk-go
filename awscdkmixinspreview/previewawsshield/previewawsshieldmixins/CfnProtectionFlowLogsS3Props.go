@@ -7,15 +7,18 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { mixins as shield_mixins } from '@aws-cdk/mixins-preview/aws-shield';
-//   import { aws_kms as interfaces_kms } from 'aws-cdk-lib/interfaces';
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//   import "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const keyRef: interfaces_kms.IKeyRef;
-//   const cfnProtectionFlowLogsS3Props: shield_mixins.CfnProtectionFlowLogsS3Props = {
-//     encryptionKey: keyRef,
-//     outputFormat: shield_mixins.CfnProtectionFlowLogsOutputFormat.S3.PLAIN,
-//     recordFields: [shield_mixins.CfnProtectionFlowLogsRecordFields.TIMESTAMP],
-//   };
+//   var keyRef IKeyRef
+//
+//   cfnProtectionFlowLogsS3Props := &CfnProtectionFlowLogsS3Props{
+//   	EncryptionKey: keyRef,
+//   	OutputFormat: awscdkmixinspreview.Mixins.CfnProtectionFlowLogsOutputFormat.S3_PLAIN,
+//   	RecordFields: &[]CfnProtectionFlowLogsRecordFields{
+//   		awscdkmixinspreview.*Mixins.CfnProtectionFlowLogsRecordFields_TIMESTAMP,
+//   	},
+//   }
 //
 // Experimental.
 type CfnProtectionFlowLogsS3Props struct {

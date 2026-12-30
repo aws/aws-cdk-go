@@ -15,30 +15,35 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_rds as rds } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnCustomDBEngineVersionPropsMixin = new rds.CfnCustomDBEngineVersionPropsMixin({
-//     databaseInstallationFiles: ['databaseInstallationFiles'],
-//     databaseInstallationFilesS3BucketName: 'databaseInstallationFilesS3BucketName',
-//     databaseInstallationFilesS3Prefix: 'databaseInstallationFilesS3Prefix',
-//     description: 'description',
-//     engine: 'engine',
-//     engineVersion: 'engineVersion',
-//     imageId: 'imageId',
-//     kmsKeyId: 'kmsKeyId',
-//     manifest: 'manifest',
-//     sourceCustomDbEngineVersionIdentifier: 'sourceCustomDbEngineVersionIdentifier',
-//     status: 'status',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//     useAwsProvidedLatestImage: false,
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnCustomDBEngineVersionPropsMixin := awscdkcfnpropertymixins.Aws_rds.NewCfnCustomDBEngineVersionPropsMixin(&CfnCustomDBEngineVersionMixinProps{
+//   	DatabaseInstallationFiles: &[]*string{
+//   		jsii.String("databaseInstallationFiles"),
+//   	},
+//   	DatabaseInstallationFilesS3BucketName: jsii.String("databaseInstallationFilesS3BucketName"),
+//   	DatabaseInstallationFilesS3Prefix: jsii.String("databaseInstallationFilesS3Prefix"),
+//   	Description: jsii.String("description"),
+//   	Engine: jsii.String("engine"),
+//   	EngineVersion: jsii.String("engineVersion"),
+//   	ImageId: jsii.String("imageId"),
+//   	KmsKeyId: jsii.String("kmsKeyId"),
+//   	Manifest: jsii.String("manifest"),
+//   	SourceCustomDbEngineVersionIdentifier: jsii.String("sourceCustomDbEngineVersionIdentifier"),
+//   	Status: jsii.String("status"),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	UseAwsProvidedLatestImage: jsii.Boolean(false),
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-rds-customdbengineversion.html
 //

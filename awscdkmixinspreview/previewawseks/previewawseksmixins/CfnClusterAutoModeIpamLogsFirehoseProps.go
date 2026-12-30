@@ -4,11 +4,14 @@ package previewawseksmixins
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { mixins as eks_mixins } from '@aws-cdk/mixins-preview/aws-eks';
-//   const cfnClusterAutoModeIpamLogsFirehoseProps: eks_mixins.CfnClusterAutoModeIpamLogsFirehoseProps = {
-//     outputFormat: eks_mixins.CfnClusterAutoModeIpamLogsOutputFormat.Firehose.PLAIN,
-//     recordFields: [eks_mixins.CfnClusterAutoModeIpamLogsRecordFields.LEVEL],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   cfnClusterAutoModeIpamLogsFirehoseProps := &CfnClusterAutoModeIpamLogsFirehoseProps{
+//   	OutputFormat: awscdkmixinspreview.Mixins.CfnClusterAutoModeIpamLogsOutputFormat.Firehose_PLAIN,
+//   	RecordFields: &[]CfnClusterAutoModeIpamLogsRecordFields{
+//   		awscdkmixinspreview.*Mixins.CfnClusterAutoModeIpamLogsRecordFields_LEVEL,
+//   	},
+//   }
 //
 // Experimental.
 type CfnClusterAutoModeIpamLogsFirehoseProps struct {

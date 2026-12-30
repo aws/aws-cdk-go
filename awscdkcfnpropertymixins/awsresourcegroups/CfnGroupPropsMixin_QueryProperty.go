@@ -8,15 +8,22 @@ package awsresourcegroups
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_resourcegroups as resourcegroups } from '@aws-cdk/cfn-property-mixins';
-//   const queryProperty: resourcegroups.CfnGroupPropsMixin.QueryProperty = {
-//     resourceTypeFilters: ['resourceTypeFilters'],
-//     stackIdentifier: 'stackIdentifier',
-//     tagFilters: [{
-//       key: 'key',
-//       values: ['values'],
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   queryProperty := &QueryProperty{
+//   	ResourceTypeFilters: &[]*string{
+//   		jsii.String("resourceTypeFilters"),
+//   	},
+//   	StackIdentifier: jsii.String("stackIdentifier"),
+//   	TagFilters: &[]interface{}{
+//   		&TagFilterProperty{
+//   			Key: jsii.String("key"),
+//   			Values: &[]*string{
+//   				jsii.String("values"),
+//   			},
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-resourcegroups-group-query.html
 //

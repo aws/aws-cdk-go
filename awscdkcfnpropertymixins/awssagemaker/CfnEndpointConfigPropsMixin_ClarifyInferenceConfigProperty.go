@@ -6,20 +6,27 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
-//   const clarifyInferenceConfigProperty: sagemaker.CfnEndpointConfigPropsMixin.ClarifyInferenceConfigProperty = {
-//     contentTemplate: 'contentTemplate',
-//     featureHeaders: ['featureHeaders'],
-//     featuresAttribute: 'featuresAttribute',
-//     featureTypes: ['featureTypes'],
-//     labelAttribute: 'labelAttribute',
-//     labelHeaders: ['labelHeaders'],
-//     labelIndex: 123,
-//     maxPayloadInMb: 123,
-//     maxRecordCount: 123,
-//     probabilityAttribute: 'probabilityAttribute',
-//     probabilityIndex: 123,
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   clarifyInferenceConfigProperty := &ClarifyInferenceConfigProperty{
+//   	ContentTemplate: jsii.String("contentTemplate"),
+//   	FeatureHeaders: &[]*string{
+//   		jsii.String("featureHeaders"),
+//   	},
+//   	FeaturesAttribute: jsii.String("featuresAttribute"),
+//   	FeatureTypes: &[]*string{
+//   		jsii.String("featureTypes"),
+//   	},
+//   	LabelAttribute: jsii.String("labelAttribute"),
+//   	LabelHeaders: &[]*string{
+//   		jsii.String("labelHeaders"),
+//   	},
+//   	LabelIndex: jsii.Number(123),
+//   	MaxPayloadInMb: jsii.Number(123),
+//   	MaxRecordCount: jsii.Number(123),
+//   	ProbabilityAttribute: jsii.String("probabilityAttribute"),
+//   	ProbabilityIndex: jsii.Number(123),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-endpointconfig-clarifyinferenceconfig.html
 //

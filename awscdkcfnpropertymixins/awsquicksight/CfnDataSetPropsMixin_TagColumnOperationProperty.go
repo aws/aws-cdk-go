@@ -6,16 +6,19 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
-//   const tagColumnOperationProperty: quicksight.CfnDataSetPropsMixin.TagColumnOperationProperty = {
-//     columnName: 'columnName',
-//     tags: [{
-//       columnDescription: {
-//         text: 'text',
-//       },
-//       columnGeographicRole: 'columnGeographicRole',
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   tagColumnOperationProperty := &TagColumnOperationProperty{
+//   	ColumnName: jsii.String("columnName"),
+//   	Tags: &[]ColumnTagProperty{
+//   		&ColumnTagProperty{
+//   			ColumnDescription: &ColumnDescriptionProperty{
+//   				Text: jsii.String("text"),
+//   			},
+//   			ColumnGeographicRole: jsii.String("columnGeographicRole"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-dataset-tagcolumnoperation.html
 //

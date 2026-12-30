@@ -13,11 +13,12 @@ package awswaf
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_waf as waf } from '@aws-cdk/cfn-property-mixins';
-//   const fieldToMatchProperty: waf.CfnByteMatchSetPropsMixin.FieldToMatchProperty = {
-//     data: 'data',
-//     type: 'type',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   fieldToMatchProperty := &FieldToMatchProperty{
+//   	Data: jsii.String("data"),
+//   	Type: jsii.String("type"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-waf-bytematchset-fieldtomatch.html
 //

@@ -4,13 +4,16 @@ package awsworkspacesinstances
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_workspacesinstances as workspacesinstances } from '@aws-cdk/cfn-property-mixins';
-//   const instanceNetworkInterfaceSpecificationProperty: workspacesinstances.CfnWorkspaceInstancePropsMixin.InstanceNetworkInterfaceSpecificationProperty = {
-//     description: 'description',
-//     deviceIndex: 123,
-//     groups: ['groups'],
-//     subnetId: 'subnetId',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   instanceNetworkInterfaceSpecificationProperty := &InstanceNetworkInterfaceSpecificationProperty{
+//   	Description: jsii.String("description"),
+//   	DeviceIndex: jsii.Number(123),
+//   	Groups: &[]*string{
+//   		jsii.String("groups"),
+//   	},
+//   	SubnetId: jsii.String("subnetId"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-workspacesinstances-workspaceinstance-instancenetworkinterfacespecification.html
 //

@@ -10,8 +10,9 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { mixins as eks_mixins } from '@aws-cdk/mixins-preview/aws-eks';
-//   const cfnClusterAutoModeIpamLogsOutputFormat = new eks_mixins.CfnClusterAutoModeIpamLogsOutputFormat();
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   cfnClusterAutoModeIpamLogsOutputFormat := awscdkmixinspreview.Mixins.NewCfnClusterAutoModeIpamLogsOutputFormat()
 //
 // Experimental.
 type CfnClusterAutoModeIpamLogsOutputFormat interface {

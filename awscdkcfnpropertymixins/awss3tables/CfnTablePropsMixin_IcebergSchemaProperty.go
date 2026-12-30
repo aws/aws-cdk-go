@@ -6,15 +6,18 @@ package awss3tables
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_s3tables as s3tables } from '@aws-cdk/cfn-property-mixins';
-//   const icebergSchemaProperty: s3tables.CfnTablePropsMixin.IcebergSchemaProperty = {
-//     schemaFieldList: [{
-//       id: 123,
-//       name: 'name',
-//       required: false,
-//       type: 'type',
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   icebergSchemaProperty := &IcebergSchemaProperty{
+//   	SchemaFieldList: &[]interface{}{
+//   		&SchemaFieldProperty{
+//   			Id: jsii.Number(123),
+//   			Name: jsii.String("name"),
+//   			Required: jsii.Boolean(false),
+//   			Type: jsii.String("type"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-s3tables-table-icebergschema.html
 //

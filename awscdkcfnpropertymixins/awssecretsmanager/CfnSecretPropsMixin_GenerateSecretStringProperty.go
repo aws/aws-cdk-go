@@ -10,19 +10,20 @@ package awssecretsmanager
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_secretsmanager as secretsmanager } from '@aws-cdk/cfn-property-mixins';
-//   const generateSecretStringProperty: secretsmanager.CfnSecretPropsMixin.GenerateSecretStringProperty = {
-//     excludeCharacters: 'excludeCharacters',
-//     excludeLowercase: false,
-//     excludeNumbers: false,
-//     excludePunctuation: false,
-//     excludeUppercase: false,
-//     generateStringKey: 'generateStringKey',
-//     includeSpace: false,
-//     passwordLength: 123,
-//     requireEachIncludedType: false,
-//     secretStringTemplate: 'secretStringTemplate',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   generateSecretStringProperty := &GenerateSecretStringProperty{
+//   	ExcludeCharacters: jsii.String("excludeCharacters"),
+//   	ExcludeLowercase: jsii.Boolean(false),
+//   	ExcludeNumbers: jsii.Boolean(false),
+//   	ExcludePunctuation: jsii.Boolean(false),
+//   	ExcludeUppercase: jsii.Boolean(false),
+//   	GenerateStringKey: jsii.String("generateStringKey"),
+//   	IncludeSpace: jsii.Boolean(false),
+//   	PasswordLength: jsii.Number(123),
+//   	RequireEachIncludedType: jsii.Boolean(false),
+//   	SecretStringTemplate: jsii.String("secretStringTemplate"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-secretsmanager-secret-generatesecretstring.html
 //

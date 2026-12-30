@@ -6,14 +6,15 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
-//   const sharedEnvironmentConfigProperty: sagemaker.CfnClusterPropsMixin.SharedEnvironmentConfigProperty = {
-//     fSxLustreConfig: {
-//       perUnitStorageThroughput: 123,
-//       sizeInGiB: 123,
-//     },
-//     fSxLustreDeletionPolicy: 'fSxLustreDeletionPolicy',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   sharedEnvironmentConfigProperty := &SharedEnvironmentConfigProperty{
+//   	FSxLustreConfig: &FSxLustreConfigProperty{
+//   		PerUnitStorageThroughput: jsii.Number(123),
+//   		SizeInGiB: jsii.Number(123),
+//   	},
+//   	FSxLustreDeletionPolicy: jsii.String("fSxLustreDeletionPolicy"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-cluster-sharedenvironmentconfig.html
 //

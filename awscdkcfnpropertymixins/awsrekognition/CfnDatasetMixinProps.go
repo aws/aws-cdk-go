@@ -9,15 +9,18 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_rekognition as rekognition } from '@aws-cdk/cfn-property-mixins';
-//   const cfnDatasetMixinProps: rekognition.CfnDatasetMixinProps = {
-//     datasetType: 'datasetType',
-//     projectArn: 'projectArn',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnDatasetMixinProps := &CfnDatasetMixinProps{
+//   	DatasetType: jsii.String("datasetType"),
+//   	ProjectArn: jsii.String("projectArn"),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-rekognition-dataset.html
 //

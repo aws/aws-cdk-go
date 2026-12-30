@@ -15,44 +15,61 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnTopicV2PropsMixin = new quicksight.CfnTopicV2PropsMixin({
-//     awsAccountId: 'awsAccountId',
-//     customInstructions: {
-//       customInstructionsString: 'customInstructionsString',
-//     },
-//     dataSetRelations: [{
-//       left: {
-//         columnNames: ['columnNames'],
-//         dataSetArn: 'dataSetArn',
-//       },
-//       right: {
-//         columnNames: ['columnNames'],
-//         dataSetArn: 'dataSetArn',
-//       },
-//     }],
-//     dataSets: [{
-//       dataSetArn: 'dataSetArn',
-//       dataSetName: 'dataSetName',
-//     }],
-//     description: 'description',
-//     folderArns: ['folderArns'],
-//     name: 'name',
-//     permissions: [{
-//       actions: ['actions'],
-//       principal: 'principal',
-//     }],
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//     topicId: 'topicId',
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnTopicV2PropsMixin := awscdkcfnpropertymixins.Aws_quicksight.NewCfnTopicV2PropsMixin(&CfnTopicV2MixinProps{
+//   	AwsAccountId: jsii.String("awsAccountId"),
+//   	CustomInstructions: &CustomInstructionsProperty{
+//   		CustomInstructionsString: jsii.String("customInstructionsString"),
+//   	},
+//   	DataSetRelations: &[]interface{}{
+//   		&DataSetRelationProperty{
+//   			Left: &DataSetRelationEndpointProperty{
+//   				ColumnNames: &[]*string{
+//   					jsii.String("columnNames"),
+//   				},
+//   				DataSetArn: jsii.String("dataSetArn"),
+//   			},
+//   			Right: &DataSetRelationEndpointProperty{
+//   				ColumnNames: &[]*string{
+//   					jsii.String("columnNames"),
+//   				},
+//   				DataSetArn: jsii.String("dataSetArn"),
+//   			},
+//   		},
+//   	},
+//   	DataSets: &[]interface{}{
+//   		&DataSetReferenceProperty{
+//   			DataSetArn: jsii.String("dataSetArn"),
+//   			DataSetName: jsii.String("dataSetName"),
+//   		},
+//   	},
+//   	Description: jsii.String("description"),
+//   	FolderArns: &[]*string{
+//   		jsii.String("folderArns"),
+//   	},
+//   	Name: jsii.String("name"),
+//   	Permissions: &[]interface{}{
+//   		&ResourcePermissionProperty{
+//   			Actions: &[]*string{
+//   				jsii.String("actions"),
+//   			},
+//   			Principal: jsii.String("principal"),
+//   		},
+//   	},
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	TopicId: jsii.String("topicId"),
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-quicksight-topicv2.html
 //

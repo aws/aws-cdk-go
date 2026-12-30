@@ -6,12 +6,19 @@ package previewawsiotanalyticsevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as iotanalytics_events } from '@aws-cdk/mixins-preview/aws-iotanalytics';
-//   const mathType: iotanalytics_events.AWSAPICallViaCloudTrail.MathType = {
-//     attribute: ['attribute'],
-//     math: ['math'],
-//     name: ['name'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   mathType := &MathType{
+//   	Attribute: &[]*string{
+//   		jsii.String("attribute"),
+//   	},
+//   	Math: &[]*string{
+//   		jsii.String("math"),
+//   	},
+//   	Name: &[]*string{
+//   		jsii.String("name"),
+//   	},
+//   }
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_MathType struct {

@@ -6,13 +6,16 @@ package awssqs
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sqs as sqs } from '@aws-cdk/cfn-property-mixins';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
-//   declare const policyDocument: any;
-//   const cfnQueuePolicyMixinProps: sqs.CfnQueuePolicyMixinProps = {
-//     policyDocument: policyDocument,
-//     queues: ['queues'],
-//   };
+//   var policyDocument interface{}
+//
+//   cfnQueuePolicyMixinProps := &CfnQueuePolicyMixinProps{
+//   	PolicyDocument: policyDocument,
+//   	Queues: &[]*string{
+//   		jsii.String("queues"),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-sqs-queuepolicy.html
 //

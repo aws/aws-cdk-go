@@ -15,18 +15,19 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_servicediscovery as servicediscovery } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const instanceAttributes: any;
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnInstancePropsMixin = new servicediscovery.CfnInstancePropsMixin({
-//     instanceAttributes: instanceAttributes,
-//     instanceId: 'instanceId',
-//     serviceId: 'serviceId',
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var instanceAttributes interface{}
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnInstancePropsMixin := awscdkcfnpropertymixins.Aws_servicediscovery.NewCfnInstancePropsMixin(&CfnInstanceMixinProps{
+//   	InstanceAttributes: instanceAttributes,
+//   	InstanceId: jsii.String("instanceId"),
+//   	ServiceId: jsii.String("serviceId"),
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-servicediscovery-instance.html
 //

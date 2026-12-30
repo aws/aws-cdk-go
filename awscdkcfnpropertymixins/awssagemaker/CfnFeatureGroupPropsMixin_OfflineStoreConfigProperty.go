@@ -10,20 +10,21 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
-//   const offlineStoreConfigProperty: sagemaker.CfnFeatureGroupPropsMixin.OfflineStoreConfigProperty = {
-//     dataCatalogConfig: {
-//       catalog: 'catalog',
-//       database: 'database',
-//       tableName: 'tableName',
-//     },
-//     disableGlueTableCreation: false,
-//     s3StorageConfig: {
-//       kmsKeyId: 'kmsKeyId',
-//       s3Uri: 's3Uri',
-//     },
-//     tableFormat: 'tableFormat',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   offlineStoreConfigProperty := &OfflineStoreConfigProperty{
+//   	DataCatalogConfig: &DataCatalogConfigProperty{
+//   		Catalog: jsii.String("catalog"),
+//   		Database: jsii.String("database"),
+//   		TableName: jsii.String("tableName"),
+//   	},
+//   	DisableGlueTableCreation: jsii.Boolean(false),
+//   	S3StorageConfig: &S3StorageConfigProperty{
+//   		KmsKeyId: jsii.String("kmsKeyId"),
+//   		S3Uri: jsii.String("s3Uri"),
+//   	},
+//   	TableFormat: jsii.String("tableFormat"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-featuregroup-offlinestoreconfig.html
 //

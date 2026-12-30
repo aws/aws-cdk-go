@@ -8,10 +8,11 @@ package awsrekognition
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_rekognition as rekognition } from '@aws-cdk/cfn-property-mixins';
-//   const kinesisVideoStreamProperty: rekognition.CfnStreamProcessorPropsMixin.KinesisVideoStreamProperty = {
-//     arn: 'arn',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   kinesisVideoStreamProperty := &KinesisVideoStreamProperty{
+//   	Arn: jsii.String("arn"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-rekognition-streamprocessor-kinesisvideostream.html
 //

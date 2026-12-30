@@ -6,11 +6,12 @@ package awsredshift
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_redshift as redshift } from '@aws-cdk/cfn-property-mixins';
-//   const vpcSecurityGroupProperty: redshift.CfnEndpointAccessPropsMixin.VpcSecurityGroupProperty = {
-//     status: 'status',
-//     vpcSecurityGroupId: 'vpcSecurityGroupId',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   vpcSecurityGroupProperty := &VpcSecurityGroupProperty{
+//   	Status: jsii.String("status"),
+//   	VpcSecurityGroupId: jsii.String("vpcSecurityGroupId"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-redshift-endpointaccess-vpcsecuritygroup.html
 //

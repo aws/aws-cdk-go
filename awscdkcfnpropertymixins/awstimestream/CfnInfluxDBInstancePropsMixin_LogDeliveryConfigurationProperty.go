@@ -6,13 +6,14 @@ package awstimestream
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_timestream as timestream } from '@aws-cdk/cfn-property-mixins';
-//   const logDeliveryConfigurationProperty: timestream.CfnInfluxDBInstancePropsMixin.LogDeliveryConfigurationProperty = {
-//     s3Configuration: {
-//       bucketName: 'bucketName',
-//       enabled: false,
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   logDeliveryConfigurationProperty := &LogDeliveryConfigurationProperty{
+//   	S3Configuration: &S3ConfigurationProperty{
+//   		BucketName: jsii.String("bucketName"),
+//   		Enabled: jsii.Boolean(false),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-timestream-influxdbinstance-logdeliveryconfiguration.html
 //

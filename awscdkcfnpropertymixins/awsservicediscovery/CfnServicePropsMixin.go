@@ -15,41 +15,46 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_servicediscovery as servicediscovery } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnServicePropsMixin = new servicediscovery.CfnServicePropsMixin({
-//     description: 'description',
-//     dnsConfig: {
-//       dnsRecords: [{
-//         ttl: 123,
-//         type: 'type',
-//       }],
-//       namespaceId: 'namespaceId',
-//       routingPolicy: 'routingPolicy',
-//     },
-//     healthCheckConfig: {
-//       failureThreshold: 123,
-//       resourcePath: 'resourcePath',
-//       type: 'type',
-//     },
-//     healthCheckCustomConfig: {
-//       failureThreshold: 123,
-//     },
-//     name: 'name',
-//     namespaceId: 'namespaceId',
-//     serviceAttributes: {
-//       serviceAttributesKey: 'serviceAttributes',
-//     },
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//     type: 'type',
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnServicePropsMixin := awscdkcfnpropertymixins.Aws_servicediscovery.NewCfnServicePropsMixin(&CfnServiceMixinProps{
+//   	Description: jsii.String("description"),
+//   	DnsConfig: &DnsConfigProperty{
+//   		DnsRecords: &[]interface{}{
+//   			&DnsRecordProperty{
+//   				Ttl: jsii.Number(123),
+//   				Type: jsii.String("type"),
+//   			},
+//   		},
+//   		NamespaceId: jsii.String("namespaceId"),
+//   		RoutingPolicy: jsii.String("routingPolicy"),
+//   	},
+//   	HealthCheckConfig: &HealthCheckConfigProperty{
+//   		FailureThreshold: jsii.Number(123),
+//   		ResourcePath: jsii.String("resourcePath"),
+//   		Type: jsii.String("type"),
+//   	},
+//   	HealthCheckCustomConfig: &HealthCheckCustomConfigProperty{
+//   		FailureThreshold: jsii.Number(123),
+//   	},
+//   	Name: jsii.String("name"),
+//   	NamespaceId: jsii.String("namespaceId"),
+//   	ServiceAttributes: map[string]*string{
+//   		"serviceAttributesKey": jsii.String("serviceAttributes"),
+//   	},
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	Type: jsii.String("type"),
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-servicediscovery-service.html
 //

@@ -4,10 +4,11 @@ package awssam
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sam as sam } from '@aws-cdk/cfn-property-mixins';
-//   const parameterNameSAMPTProperty: sam.CfnFunctionPropsMixin.ParameterNameSAMPTProperty = {
-//     parameterName: 'parameterName',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   parameterNameSAMPTProperty := &ParameterNameSAMPTProperty{
+//   	ParameterName: jsii.String("parameterName"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-serverless-function-parameternamesampt.html
 //

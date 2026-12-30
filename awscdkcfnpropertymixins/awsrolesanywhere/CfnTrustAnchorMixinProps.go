@@ -9,30 +9,35 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_rolesanywhere as rolesanywhere } from '@aws-cdk/cfn-property-mixins';
-//   const cfnTrustAnchorMixinProps: rolesanywhere.CfnTrustAnchorMixinProps = {
-//     aliasName: 'aliasName',
-//     crlDpRevocationEnabled: false,
-//     enabled: false,
-//     name: 'name',
-//     notificationSettings: [{
-//       channel: 'channel',
-//       enabled: false,
-//       event: 'event',
-//       threshold: 123,
-//     }],
-//     source: {
-//       sourceData: {
-//         acmPcaArn: 'acmPcaArn',
-//         x509CertificateData: 'x509CertificateData',
-//       },
-//       sourceType: 'sourceType',
-//     },
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnTrustAnchorMixinProps := &CfnTrustAnchorMixinProps{
+//   	AliasName: jsii.String("aliasName"),
+//   	CrlDpRevocationEnabled: jsii.Boolean(false),
+//   	Enabled: jsii.Boolean(false),
+//   	Name: jsii.String("name"),
+//   	NotificationSettings: &[]interface{}{
+//   		&NotificationSettingProperty{
+//   			Channel: jsii.String("channel"),
+//   			Enabled: jsii.Boolean(false),
+//   			Event: jsii.String("event"),
+//   			Threshold: jsii.Number(123),
+//   		},
+//   	},
+//   	Source: &SourceProperty{
+//   		SourceData: &SourceDataProperty{
+//   			AcmPcaArn: jsii.String("acmPcaArn"),
+//   			X509CertificateData: jsii.String("x509CertificateData"),
+//   		},
+//   		SourceType: jsii.String("sourceType"),
+//   	},
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-rolesanywhere-trustanchor.html
 //

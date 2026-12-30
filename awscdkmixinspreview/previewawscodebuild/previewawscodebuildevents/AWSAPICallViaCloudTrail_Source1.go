@@ -6,21 +6,38 @@ package previewawscodebuildevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as codebuild_events } from '@aws-cdk/mixins-preview/aws-codebuild';
-//   const source1: codebuild_events.AWSAPICallViaCloudTrail.Source1 = {
-//     auth: {
-//       type: ['type'],
-//     },
-//     buildspec: ['buildspec'],
-//     gitCloneDepth: ['gitCloneDepth'],
-//     gitSubmodulesConfig: {
-//       fetchSubmodules: ['fetchSubmodules'],
-//     },
-//     insecureSsl: ['insecureSsl'],
-//     location: ['location'],
-//     reportBuildStatus: ['reportBuildStatus'],
-//     type: ['type'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   source1 := &Source1{
+//   	Auth: &Auth{
+//   		Type: &[]*string{
+//   			jsii.String("type"),
+//   		},
+//   	},
+//   	Buildspec: &[]*string{
+//   		jsii.String("buildspec"),
+//   	},
+//   	GitCloneDepth: &[]*string{
+//   		jsii.String("gitCloneDepth"),
+//   	},
+//   	GitSubmodulesConfig: &GitSubmodulesConfig{
+//   		FetchSubmodules: &[]*string{
+//   			jsii.String("fetchSubmodules"),
+//   		},
+//   	},
+//   	InsecureSsl: &[]*string{
+//   		jsii.String("insecureSsl"),
+//   	},
+//   	Location: &[]*string{
+//   		jsii.String("location"),
+//   	},
+//   	ReportBuildStatus: &[]*string{
+//   		jsii.String("reportBuildStatus"),
+//   	},
+//   	Type: &[]*string{
+//   		jsii.String("type"),
+//   	},
+//   }
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_Source1 struct {

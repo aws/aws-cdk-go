@@ -8,15 +8,20 @@ package awssso
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sso as sso } from '@aws-cdk/cfn-property-mixins';
-//   const instanceAccessControlAttributeConfigurationProperty: sso.CfnInstanceAccessControlAttributeConfigurationPropsMixin.InstanceAccessControlAttributeConfigurationProperty = {
-//     accessControlAttributes: [{
-//       key: 'key',
-//       value: {
-//         source: ['source'],
-//       },
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   instanceAccessControlAttributeConfigurationProperty := &InstanceAccessControlAttributeConfigurationProperty{
+//   	AccessControlAttributes: &[]interface{}{
+//   		&AccessControlAttributeProperty{
+//   			Key: jsii.String("key"),
+//   			Value: &AccessControlAttributeValueProperty{
+//   				Source: &[]*string{
+//   					jsii.String("source"),
+//   				},
+//   			},
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sso-instanceaccesscontrolattributeconfiguration-instanceaccesscontrolattributeconfiguration.html
 //

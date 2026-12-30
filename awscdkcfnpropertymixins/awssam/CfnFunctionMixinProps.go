@@ -6,102 +6,119 @@ package awssam
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sam as sam } from '@aws-cdk/cfn-property-mixins';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
-//   declare const assumeRolePolicyDocument: any;
-//   const cfnFunctionMixinProps: sam.CfnFunctionMixinProps = {
-//     architectures: ['architectures'],
-//     assumeRolePolicyDocument: assumeRolePolicyDocument,
-//     autoPublishAlias: 'autoPublishAlias',
-//     autoPublishCodeSha256: 'autoPublishCodeSha256',
-//     codeSigningConfigArn: 'codeSigningConfigArn',
-//     codeUri: 'codeUri',
-//     deadLetterQueue: {
-//       targetArn: 'targetArn',
-//       type: 'type',
-//     },
-//     deploymentPreference: {
-//       alarms: ['alarms'],
-//       enabled: false,
-//       hooks: {
-//         postTraffic: 'postTraffic',
-//         preTraffic: 'preTraffic',
-//       },
-//       role: 'role',
-//       type: 'type',
-//     },
-//     description: 'description',
-//     environment: {
-//       variables: {
-//         variablesKey: 'variables',
-//       },
-//     },
-//     ephemeralStorage: {
-//       size: 123,
-//     },
-//     eventInvokeConfig: {
-//       destinationConfig: {
-//         onFailure: {
-//           destination: 'destination',
-//           type: 'type',
-//         },
-//         onSuccess: {
-//           destination: 'destination',
-//           type: 'type',
-//         },
-//       },
-//       maximumEventAgeInSeconds: 123,
-//       maximumRetryAttempts: 123,
-//     },
-//     events: {
-//       eventsKey: {
-//         properties: {
-//           skillId: 'skillId',
-//         },
-//         type: 'type',
-//       },
-//     },
-//     fileSystemConfigs: [{
-//       arn: 'arn',
-//       localMountPath: 'localMountPath',
-//     }],
-//     functionName: 'functionName',
-//     functionUrlConfig: {
-//       authType: 'authType',
-//       cors: 'cors',
-//       invokeMode: 'invokeMode',
-//     },
-//     handler: 'handler',
-//     imageConfig: {
-//       command: ['command'],
-//       entryPoint: ['entryPoint'],
-//       workingDirectory: 'workingDirectory',
-//     },
-//     imageUri: 'imageUri',
-//     inlineCode: 'inlineCode',
-//     kmsKeyArn: 'kmsKeyArn',
-//     layers: ['layers'],
-//     memorySize: 123,
-//     packageType: 'packageType',
-//     permissionsBoundary: 'permissionsBoundary',
-//     policies: 'policies',
-//     provisionedConcurrencyConfig: {
-//       provisionedConcurrentExecutions: 'provisionedConcurrentExecutions',
-//     },
-//     reservedConcurrentExecutions: 123,
-//     role: 'role',
-//     runtime: 'runtime',
-//     tags: {
-//       tagsKey: 'tags',
-//     },
-//     timeout: 123,
-//     tracing: 'tracing',
-//     versionDescription: 'versionDescription',
-//     vpcConfig: {
-//       securityGroupIds: ['securityGroupIds'],
-//       subnetIds: ['subnetIds'],
-//     },
-//   };
+//   var assumeRolePolicyDocument interface{}
+//
+//   cfnFunctionMixinProps := &CfnFunctionMixinProps{
+//   	Architectures: &[]*string{
+//   		jsii.String("architectures"),
+//   	},
+//   	AssumeRolePolicyDocument: assumeRolePolicyDocument,
+//   	AutoPublishAlias: jsii.String("autoPublishAlias"),
+//   	AutoPublishCodeSha256: jsii.String("autoPublishCodeSha256"),
+//   	CodeSigningConfigArn: jsii.String("codeSigningConfigArn"),
+//   	CodeUri: jsii.String("codeUri"),
+//   	DeadLetterQueue: &DeadLetterQueueProperty{
+//   		TargetArn: jsii.String("targetArn"),
+//   		Type: jsii.String("type"),
+//   	},
+//   	DeploymentPreference: &DeploymentPreferenceProperty{
+//   		Alarms: &[]*string{
+//   			jsii.String("alarms"),
+//   		},
+//   		Enabled: jsii.Boolean(false),
+//   		Hooks: &HooksProperty{
+//   			PostTraffic: jsii.String("postTraffic"),
+//   			PreTraffic: jsii.String("preTraffic"),
+//   		},
+//   		Role: jsii.String("role"),
+//   		Type: jsii.String("type"),
+//   	},
+//   	Description: jsii.String("description"),
+//   	Environment: &FunctionEnvironmentProperty{
+//   		Variables: map[string]*string{
+//   			"variablesKey": jsii.String("variables"),
+//   		},
+//   	},
+//   	EphemeralStorage: &EphemeralStorageProperty{
+//   		Size: jsii.Number(123),
+//   	},
+//   	EventInvokeConfig: &EventInvokeConfigProperty{
+//   		DestinationConfig: &EventInvokeDestinationConfigProperty{
+//   			OnFailure: &DestinationProperty{
+//   				Destination: jsii.String("destination"),
+//   				Type: jsii.String("type"),
+//   			},
+//   			OnSuccess: &DestinationProperty{
+//   				Destination: jsii.String("destination"),
+//   				Type: jsii.String("type"),
+//   			},
+//   		},
+//   		MaximumEventAgeInSeconds: jsii.Number(123),
+//   		MaximumRetryAttempts: jsii.Number(123),
+//   	},
+//   	Events: map[string]interface{}{
+//   		"eventsKey": &EventSourceProperty{
+//   			Properties: &AlexaSkillEventProperty{
+//   				SkillId: jsii.String("skillId"),
+//   			},
+//   			Type: jsii.String("type"),
+//   		},
+//   	},
+//   	FileSystemConfigs: &[]interface{}{
+//   		&FileSystemConfigProperty{
+//   			Arn: jsii.String("arn"),
+//   			LocalMountPath: jsii.String("localMountPath"),
+//   		},
+//   	},
+//   	FunctionName: jsii.String("functionName"),
+//   	FunctionUrlConfig: &FunctionUrlConfigProperty{
+//   		AuthType: jsii.String("authType"),
+//   		Cors: jsii.String("cors"),
+//   		InvokeMode: jsii.String("invokeMode"),
+//   	},
+//   	Handler: jsii.String("handler"),
+//   	ImageConfig: &ImageConfigProperty{
+//   		Command: &[]*string{
+//   			jsii.String("command"),
+//   		},
+//   		EntryPoint: &[]*string{
+//   			jsii.String("entryPoint"),
+//   		},
+//   		WorkingDirectory: jsii.String("workingDirectory"),
+//   	},
+//   	ImageUri: jsii.String("imageUri"),
+//   	InlineCode: jsii.String("inlineCode"),
+//   	KmsKeyArn: jsii.String("kmsKeyArn"),
+//   	Layers: &[]*string{
+//   		jsii.String("layers"),
+//   	},
+//   	MemorySize: jsii.Number(123),
+//   	PackageType: jsii.String("packageType"),
+//   	PermissionsBoundary: jsii.String("permissionsBoundary"),
+//   	Policies: jsii.String("policies"),
+//   	ProvisionedConcurrencyConfig: &ProvisionedConcurrencyConfigProperty{
+//   		ProvisionedConcurrentExecutions: jsii.String("provisionedConcurrentExecutions"),
+//   	},
+//   	ReservedConcurrentExecutions: jsii.Number(123),
+//   	Role: jsii.String("role"),
+//   	Runtime: jsii.String("runtime"),
+//   	Tags: map[string]*string{
+//   		"tagsKey": jsii.String("tags"),
+//   	},
+//   	Timeout: jsii.Number(123),
+//   	Tracing: jsii.String("tracing"),
+//   	VersionDescription: jsii.String("versionDescription"),
+//   	VpcConfig: &VpcConfigProperty{
+//   		SecurityGroupIds: &[]*string{
+//   			jsii.String("securityGroupIds"),
+//   		},
+//   		SubnetIds: &[]*string{
+//   			jsii.String("subnetIds"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-serverless-function.html
 //

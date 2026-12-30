@@ -12,8 +12,9 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { mixins as bedrockagentcore_mixins } from '@aws-cdk/mixins-preview/aws-bedrockagentcore';
-//   const cfnMemoryTraces = new bedrockagentcore_mixins.CfnMemoryTraces();
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   cfnMemoryTraces := awscdkmixinspreview.Mixins.NewCfnMemoryTraces()
 //
 type CfnMemoryTraces interface {
 	// Delivers logs to a pre-created delivery destination.

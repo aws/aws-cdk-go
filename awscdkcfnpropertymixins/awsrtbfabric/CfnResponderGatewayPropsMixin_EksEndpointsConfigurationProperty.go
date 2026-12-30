@@ -6,15 +6,16 @@ package awsrtbfabric
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_rtbfabric as rtbfabric } from '@aws-cdk/cfn-property-mixins';
-//   const eksEndpointsConfigurationProperty: rtbfabric.CfnResponderGatewayPropsMixin.EksEndpointsConfigurationProperty = {
-//     clusterApiServerCaCertificateChain: 'clusterApiServerCaCertificateChain',
-//     clusterApiServerEndpointUri: 'clusterApiServerEndpointUri',
-//     clusterName: 'clusterName',
-//     endpointsResourceName: 'endpointsResourceName',
-//     endpointsResourceNamespace: 'endpointsResourceNamespace',
-//     roleArn: 'roleArn',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   eksEndpointsConfigurationProperty := &EksEndpointsConfigurationProperty{
+//   	ClusterApiServerCaCertificateChain: jsii.String("clusterApiServerCaCertificateChain"),
+//   	ClusterApiServerEndpointUri: jsii.String("clusterApiServerEndpointUri"),
+//   	ClusterName: jsii.String("clusterName"),
+//   	EndpointsResourceName: jsii.String("endpointsResourceName"),
+//   	EndpointsResourceNamespace: jsii.String("endpointsResourceNamespace"),
+//   	RoleArn: jsii.String("roleArn"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-rtbfabric-respondergateway-eksendpointsconfiguration.html
 //

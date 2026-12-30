@@ -6,10 +6,11 @@ package awsrefactorspaces
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_refactorspaces as refactorspaces } from '@aws-cdk/cfn-property-mixins';
-//   const lambdaEndpointInputProperty: refactorspaces.CfnServicePropsMixin.LambdaEndpointInputProperty = {
-//     arn: 'arn',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   lambdaEndpointInputProperty := &LambdaEndpointInputProperty{
+//   	Arn: jsii.String("arn"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-refactorspaces-service-lambdaendpointinput.html
 //

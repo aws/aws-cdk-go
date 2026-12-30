@@ -6,19 +6,36 @@ package awssecurityagent
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_securityagent as securityagent } from '@aws-cdk/cfn-property-mixins';
-//   const aWSResourcesProperty: securityagent.CfnAgentSpacePropsMixin.AWSResourcesProperty = {
-//     iamRoles: ['iamRoles'],
-//     lambdaFunctionArns: ['lambdaFunctionArns'],
-//     logGroups: ['logGroups'],
-//     s3Buckets: ['s3Buckets'],
-//     secretArns: ['secretArns'],
-//     vpcs: [{
-//       securityGroupArns: ['securityGroupArns'],
-//       subnetArns: ['subnetArns'],
-//       vpcArn: 'vpcArn',
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   aWSResourcesProperty := &AWSResourcesProperty{
+//   	IamRoles: &[]*string{
+//   		jsii.String("iamRoles"),
+//   	},
+//   	LambdaFunctionArns: &[]*string{
+//   		jsii.String("lambdaFunctionArns"),
+//   	},
+//   	LogGroups: &[]*string{
+//   		jsii.String("logGroups"),
+//   	},
+//   	S3Buckets: &[]*string{
+//   		jsii.String("s3Buckets"),
+//   	},
+//   	SecretArns: &[]*string{
+//   		jsii.String("secretArns"),
+//   	},
+//   	Vpcs: &[]interface{}{
+//   		&VpcConfigProperty{
+//   			SecurityGroupArns: &[]*string{
+//   				jsii.String("securityGroupArns"),
+//   			},
+//   			SubnetArns: &[]*string{
+//   				jsii.String("subnetArns"),
+//   			},
+//   			VpcArn: jsii.String("vpcArn"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-securityagent-agentspace-awsresources.html
 //

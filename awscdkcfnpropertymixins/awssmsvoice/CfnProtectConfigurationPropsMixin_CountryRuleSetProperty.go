@@ -8,21 +8,28 @@ package awssmsvoice
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_smsvoice as smsvoice } from '@aws-cdk/cfn-property-mixins';
-//   const countryRuleSetProperty: smsvoice.CfnProtectConfigurationPropsMixin.CountryRuleSetProperty = {
-//     mms: [{
-//       countryCode: 'countryCode',
-//       protectStatus: 'protectStatus',
-//     }],
-//     sms: [{
-//       countryCode: 'countryCode',
-//       protectStatus: 'protectStatus',
-//     }],
-//     voice: [{
-//       countryCode: 'countryCode',
-//       protectStatus: 'protectStatus',
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   countryRuleSetProperty := &CountryRuleSetProperty{
+//   	Mms: &[]interface{}{
+//   		&CountryRuleProperty{
+//   			CountryCode: jsii.String("countryCode"),
+//   			ProtectStatus: jsii.String("protectStatus"),
+//   		},
+//   	},
+//   	Sms: &[]interface{}{
+//   		&CountryRuleProperty{
+//   			CountryCode: jsii.String("countryCode"),
+//   			ProtectStatus: jsii.String("protectStatus"),
+//   		},
+//   	},
+//   	Voice: &[]interface{}{
+//   		&CountryRuleProperty{
+//   			CountryCode: jsii.String("countryCode"),
+//   			ProtectStatus: jsii.String("protectStatus"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-smsvoice-protectconfiguration-countryruleset.html
 //

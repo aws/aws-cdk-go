@@ -6,14 +6,23 @@ package previewawsdevopsguruevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as devopsguru_events } from '@aws-cdk/mixins-preview/aws-devopsguru';
-//   const relatedEvent: devopsguru_events.DevOpsGuruNewRecommendationCreated.RelatedEvent = {
-//     name: ['name'],
-//     resources: [{
-//       name: ['name'],
-//       type: ['type'],
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   relatedEvent := &RelatedEvent{
+//   	Name: &[]*string{
+//   		jsii.String("name"),
+//   	},
+//   	Resources: &[]EventResource{
+//   		&EventResource{
+//   			Name: &[]*string{
+//   				jsii.String("name"),
+//   			},
+//   			Type: &[]*string{
+//   				jsii.String("type"),
+//   			},
+//   		},
+//   	},
+//   }
 //
 // Experimental.
 type DevOpsGuruNewRecommendationCreated_RelatedEvent struct {

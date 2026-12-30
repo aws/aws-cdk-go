@@ -8,29 +8,34 @@ package awsses
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_ses as ses } from '@aws-cdk/cfn-property-mixins';
-//   const eventDestinationProperty: ses.CfnConfigurationSetEventDestinationPropsMixin.EventDestinationProperty = {
-//     cloudWatchDestination: {
-//       dimensionConfigurations: [{
-//         defaultDimensionValue: 'defaultDimensionValue',
-//         dimensionName: 'dimensionName',
-//         dimensionValueSource: 'dimensionValueSource',
-//       }],
-//     },
-//     enabled: false,
-//     eventBridgeDestination: {
-//       eventBusArn: 'eventBusArn',
-//     },
-//     kinesisFirehoseDestination: {
-//       deliveryStreamArn: 'deliveryStreamArn',
-//       iamRoleArn: 'iamRoleArn',
-//     },
-//     matchingEventTypes: ['matchingEventTypes'],
-//     name: 'name',
-//     snsDestination: {
-//       topicArn: 'topicArn',
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   eventDestinationProperty := &EventDestinationProperty{
+//   	CloudWatchDestination: &CloudWatchDestinationProperty{
+//   		DimensionConfigurations: &[]interface{}{
+//   			&DimensionConfigurationProperty{
+//   				DefaultDimensionValue: jsii.String("defaultDimensionValue"),
+//   				DimensionName: jsii.String("dimensionName"),
+//   				DimensionValueSource: jsii.String("dimensionValueSource"),
+//   			},
+//   		},
+//   	},
+//   	Enabled: jsii.Boolean(false),
+//   	EventBridgeDestination: &EventBridgeDestinationProperty{
+//   		EventBusArn: jsii.String("eventBusArn"),
+//   	},
+//   	KinesisFirehoseDestination: &KinesisFirehoseDestinationProperty{
+//   		DeliveryStreamArn: jsii.String("deliveryStreamArn"),
+//   		IamRoleArn: jsii.String("iamRoleArn"),
+//   	},
+//   	MatchingEventTypes: &[]*string{
+//   		jsii.String("matchingEventTypes"),
+//   	},
+//   	Name: jsii.String("name"),
+//   	SnsDestination: &SnsDestinationProperty{
+//   		TopicArn: jsii.String("topicArn"),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ses-configurationseteventdestination-eventdestination.html
 //

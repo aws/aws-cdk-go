@@ -49,484 +49,589 @@ package awswafv2
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_wafv2 as wafv2 } from '@aws-cdk/cfn-property-mixins';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
-//   declare const all: any;
-//   declare const allQueryArguments: any;
-//   declare const asn: any;
-//   declare const forwardedIp: any;
-//   declare const httpMethod: any;
-//   declare const ip: any;
-//   declare const method: any;
-//   declare const queryString: any;
-//   declare const rateBasedStatementProperty_: wafv2.CfnRuleGroupPropsMixin.RateBasedStatementProperty;
-//   declare const singleHeader: any;
-//   declare const singleQueryArgument: any;
-//   declare const statementProperty_: wafv2.CfnRuleGroupPropsMixin.StatementProperty;
-//   declare const uriPath: any;
-//   const rateBasedStatementProperty: wafv2.CfnRuleGroupPropsMixin.RateBasedStatementProperty = {
-//     aggregateKeyType: 'aggregateKeyType',
-//     customKeys: [{
-//       asn: asn,
-//       cookie: {
-//         name: 'name',
-//         textTransformations: [{
-//           priority: 123,
-//           type: 'type',
-//         }],
-//       },
-//       forwardedIp: forwardedIp,
-//       header: {
-//         name: 'name',
-//         textTransformations: [{
-//           priority: 123,
-//           type: 'type',
-//         }],
-//       },
-//       httpMethod: httpMethod,
-//       ip: ip,
-//       ja3Fingerprint: {
-//         fallbackBehavior: 'fallbackBehavior',
-//       },
-//       ja4Fingerprint: {
-//         fallbackBehavior: 'fallbackBehavior',
-//       },
-//       labelNamespace: {
-//         namespace: 'namespace',
-//       },
-//       queryArgument: {
-//         name: 'name',
-//         textTransformations: [{
-//           priority: 123,
-//           type: 'type',
-//         }],
-//       },
-//       queryString: {
-//         textTransformations: [{
-//           priority: 123,
-//           type: 'type',
-//         }],
-//       },
-//       uriPath: {
-//         textTransformations: [{
-//           priority: 123,
-//           type: 'type',
-//         }],
-//       },
-//     }],
-//     evaluationWindowSec: 123,
-//     forwardedIpConfig: {
-//       fallbackBehavior: 'fallbackBehavior',
-//       headerName: 'headerName',
-//     },
-//     limit: 123,
-//     scopeDownStatement: {
-//       andStatement: {
-//         statements: [statementProperty_],
-//       },
-//       asnMatchStatement: {
-//         asnList: [123],
-//         forwardedIpConfig: {
-//           fallbackBehavior: 'fallbackBehavior',
-//           headerName: 'headerName',
-//         },
-//       },
-//       byteMatchStatement: {
-//         fieldToMatch: {
-//           allQueryArguments: allQueryArguments,
-//           body: {
-//             oversizeHandling: 'oversizeHandling',
-//           },
-//           cookies: {
-//             matchPattern: {
-//               all: all,
-//               excludedCookies: ['excludedCookies'],
-//               includedCookies: ['includedCookies'],
-//             },
-//             matchScope: 'matchScope',
-//             oversizeHandling: 'oversizeHandling',
-//           },
-//           headerOrder: {
-//             oversizeHandling: 'oversizeHandling',
-//           },
-//           headers: {
-//             matchPattern: {
-//               all: all,
-//               excludedHeaders: ['excludedHeaders'],
-//               includedHeaders: ['includedHeaders'],
-//             },
-//             matchScope: 'matchScope',
-//             oversizeHandling: 'oversizeHandling',
-//           },
-//           ja3Fingerprint: {
-//             fallbackBehavior: 'fallbackBehavior',
-//           },
-//           ja4Fingerprint: {
-//             fallbackBehavior: 'fallbackBehavior',
-//           },
-//           jsonBody: {
-//             invalidFallbackBehavior: 'invalidFallbackBehavior',
-//             matchPattern: {
-//               all: all,
-//               includedPaths: ['includedPaths'],
-//             },
-//             matchScope: 'matchScope',
-//             oversizeHandling: 'oversizeHandling',
-//           },
-//           method: method,
-//           queryString: queryString,
-//           singleHeader: singleHeader,
-//           singleQueryArgument: singleQueryArgument,
-//           uriFragment: {
-//             fallbackBehavior: 'fallbackBehavior',
-//           },
-//           uriPath: uriPath,
-//         },
-//         positionalConstraint: 'positionalConstraint',
-//         preParseTextTransformations: [{
-//           priority: 123,
-//           type: 'type',
-//         }],
-//         searchString: 'searchString',
-//         searchStringBase64: 'searchStringBase64',
-//         textTransformations: [{
-//           priority: 123,
-//           type: 'type',
-//         }],
-//       },
-//       geoMatchStatement: {
-//         countryCodes: ['countryCodes'],
-//         forwardedIpConfig: {
-//           fallbackBehavior: 'fallbackBehavior',
-//           headerName: 'headerName',
-//         },
-//       },
-//       ipSetReferenceStatement: {
-//         arn: 'arn',
-//         ipSetForwardedIpConfig: {
-//           fallbackBehavior: 'fallbackBehavior',
-//           headerName: 'headerName',
-//           position: 'position',
-//         },
-//       },
-//       labelMatchStatement: {
-//         key: 'key',
-//         scope: 'scope',
-//       },
-//       notStatement: {
-//         statement: statementProperty_,
-//       },
-//       orStatement: {
-//         statements: [statementProperty_],
-//       },
-//       rateBasedStatement: rateBasedStatementProperty_,
-//       regexMatchStatement: {
-//         fieldToMatch: {
-//           allQueryArguments: allQueryArguments,
-//           body: {
-//             oversizeHandling: 'oversizeHandling',
-//           },
-//           cookies: {
-//             matchPattern: {
-//               all: all,
-//               excludedCookies: ['excludedCookies'],
-//               includedCookies: ['includedCookies'],
-//             },
-//             matchScope: 'matchScope',
-//             oversizeHandling: 'oversizeHandling',
-//           },
-//           headerOrder: {
-//             oversizeHandling: 'oversizeHandling',
-//           },
-//           headers: {
-//             matchPattern: {
-//               all: all,
-//               excludedHeaders: ['excludedHeaders'],
-//               includedHeaders: ['includedHeaders'],
-//             },
-//             matchScope: 'matchScope',
-//             oversizeHandling: 'oversizeHandling',
-//           },
-//           ja3Fingerprint: {
-//             fallbackBehavior: 'fallbackBehavior',
-//           },
-//           ja4Fingerprint: {
-//             fallbackBehavior: 'fallbackBehavior',
-//           },
-//           jsonBody: {
-//             invalidFallbackBehavior: 'invalidFallbackBehavior',
-//             matchPattern: {
-//               all: all,
-//               includedPaths: ['includedPaths'],
-//             },
-//             matchScope: 'matchScope',
-//             oversizeHandling: 'oversizeHandling',
-//           },
-//           method: method,
-//           queryString: queryString,
-//           singleHeader: singleHeader,
-//           singleQueryArgument: singleQueryArgument,
-//           uriFragment: {
-//             fallbackBehavior: 'fallbackBehavior',
-//           },
-//           uriPath: uriPath,
-//         },
-//         preParseTextTransformations: [{
-//           priority: 123,
-//           type: 'type',
-//         }],
-//         regexString: 'regexString',
-//         textTransformations: [{
-//           priority: 123,
-//           type: 'type',
-//         }],
-//       },
-//       regexPatternSetReferenceStatement: {
-//         arn: 'arn',
-//         fieldToMatch: {
-//           allQueryArguments: allQueryArguments,
-//           body: {
-//             oversizeHandling: 'oversizeHandling',
-//           },
-//           cookies: {
-//             matchPattern: {
-//               all: all,
-//               excludedCookies: ['excludedCookies'],
-//               includedCookies: ['includedCookies'],
-//             },
-//             matchScope: 'matchScope',
-//             oversizeHandling: 'oversizeHandling',
-//           },
-//           headerOrder: {
-//             oversizeHandling: 'oversizeHandling',
-//           },
-//           headers: {
-//             matchPattern: {
-//               all: all,
-//               excludedHeaders: ['excludedHeaders'],
-//               includedHeaders: ['includedHeaders'],
-//             },
-//             matchScope: 'matchScope',
-//             oversizeHandling: 'oversizeHandling',
-//           },
-//           ja3Fingerprint: {
-//             fallbackBehavior: 'fallbackBehavior',
-//           },
-//           ja4Fingerprint: {
-//             fallbackBehavior: 'fallbackBehavior',
-//           },
-//           jsonBody: {
-//             invalidFallbackBehavior: 'invalidFallbackBehavior',
-//             matchPattern: {
-//               all: all,
-//               includedPaths: ['includedPaths'],
-//             },
-//             matchScope: 'matchScope',
-//             oversizeHandling: 'oversizeHandling',
-//           },
-//           method: method,
-//           queryString: queryString,
-//           singleHeader: singleHeader,
-//           singleQueryArgument: singleQueryArgument,
-//           uriFragment: {
-//             fallbackBehavior: 'fallbackBehavior',
-//           },
-//           uriPath: uriPath,
-//         },
-//         preParseTextTransformations: [{
-//           priority: 123,
-//           type: 'type',
-//         }],
-//         textTransformations: [{
-//           priority: 123,
-//           type: 'type',
-//         }],
-//       },
-//       sizeConstraintStatement: {
-//         comparisonOperator: 'comparisonOperator',
-//         fieldToMatch: {
-//           allQueryArguments: allQueryArguments,
-//           body: {
-//             oversizeHandling: 'oversizeHandling',
-//           },
-//           cookies: {
-//             matchPattern: {
-//               all: all,
-//               excludedCookies: ['excludedCookies'],
-//               includedCookies: ['includedCookies'],
-//             },
-//             matchScope: 'matchScope',
-//             oversizeHandling: 'oversizeHandling',
-//           },
-//           headerOrder: {
-//             oversizeHandling: 'oversizeHandling',
-//           },
-//           headers: {
-//             matchPattern: {
-//               all: all,
-//               excludedHeaders: ['excludedHeaders'],
-//               includedHeaders: ['includedHeaders'],
-//             },
-//             matchScope: 'matchScope',
-//             oversizeHandling: 'oversizeHandling',
-//           },
-//           ja3Fingerprint: {
-//             fallbackBehavior: 'fallbackBehavior',
-//           },
-//           ja4Fingerprint: {
-//             fallbackBehavior: 'fallbackBehavior',
-//           },
-//           jsonBody: {
-//             invalidFallbackBehavior: 'invalidFallbackBehavior',
-//             matchPattern: {
-//               all: all,
-//               includedPaths: ['includedPaths'],
-//             },
-//             matchScope: 'matchScope',
-//             oversizeHandling: 'oversizeHandling',
-//           },
-//           method: method,
-//           queryString: queryString,
-//           singleHeader: singleHeader,
-//           singleQueryArgument: singleQueryArgument,
-//           uriFragment: {
-//             fallbackBehavior: 'fallbackBehavior',
-//           },
-//           uriPath: uriPath,
-//         },
-//         preParseTextTransformations: [{
-//           priority: 123,
-//           type: 'type',
-//         }],
-//         size: 123,
-//         textTransformations: [{
-//           priority: 123,
-//           type: 'type',
-//         }],
-//       },
-//       sqliMatchStatement: {
-//         fieldToMatch: {
-//           allQueryArguments: allQueryArguments,
-//           body: {
-//             oversizeHandling: 'oversizeHandling',
-//           },
-//           cookies: {
-//             matchPattern: {
-//               all: all,
-//               excludedCookies: ['excludedCookies'],
-//               includedCookies: ['includedCookies'],
-//             },
-//             matchScope: 'matchScope',
-//             oversizeHandling: 'oversizeHandling',
-//           },
-//           headerOrder: {
-//             oversizeHandling: 'oversizeHandling',
-//           },
-//           headers: {
-//             matchPattern: {
-//               all: all,
-//               excludedHeaders: ['excludedHeaders'],
-//               includedHeaders: ['includedHeaders'],
-//             },
-//             matchScope: 'matchScope',
-//             oversizeHandling: 'oversizeHandling',
-//           },
-//           ja3Fingerprint: {
-//             fallbackBehavior: 'fallbackBehavior',
-//           },
-//           ja4Fingerprint: {
-//             fallbackBehavior: 'fallbackBehavior',
-//           },
-//           jsonBody: {
-//             invalidFallbackBehavior: 'invalidFallbackBehavior',
-//             matchPattern: {
-//               all: all,
-//               includedPaths: ['includedPaths'],
-//             },
-//             matchScope: 'matchScope',
-//             oversizeHandling: 'oversizeHandling',
-//           },
-//           method: method,
-//           queryString: queryString,
-//           singleHeader: singleHeader,
-//           singleQueryArgument: singleQueryArgument,
-//           uriFragment: {
-//             fallbackBehavior: 'fallbackBehavior',
-//           },
-//           uriPath: uriPath,
-//         },
-//         preParseTextTransformations: [{
-//           priority: 123,
-//           type: 'type',
-//         }],
-//         sensitivityLevel: 'sensitivityLevel',
-//         textTransformations: [{
-//           priority: 123,
-//           type: 'type',
-//         }],
-//       },
-//       xssMatchStatement: {
-//         fieldToMatch: {
-//           allQueryArguments: allQueryArguments,
-//           body: {
-//             oversizeHandling: 'oversizeHandling',
-//           },
-//           cookies: {
-//             matchPattern: {
-//               all: all,
-//               excludedCookies: ['excludedCookies'],
-//               includedCookies: ['includedCookies'],
-//             },
-//             matchScope: 'matchScope',
-//             oversizeHandling: 'oversizeHandling',
-//           },
-//           headerOrder: {
-//             oversizeHandling: 'oversizeHandling',
-//           },
-//           headers: {
-//             matchPattern: {
-//               all: all,
-//               excludedHeaders: ['excludedHeaders'],
-//               includedHeaders: ['includedHeaders'],
-//             },
-//             matchScope: 'matchScope',
-//             oversizeHandling: 'oversizeHandling',
-//           },
-//           ja3Fingerprint: {
-//             fallbackBehavior: 'fallbackBehavior',
-//           },
-//           ja4Fingerprint: {
-//             fallbackBehavior: 'fallbackBehavior',
-//           },
-//           jsonBody: {
-//             invalidFallbackBehavior: 'invalidFallbackBehavior',
-//             matchPattern: {
-//               all: all,
-//               includedPaths: ['includedPaths'],
-//             },
-//             matchScope: 'matchScope',
-//             oversizeHandling: 'oversizeHandling',
-//           },
-//           method: method,
-//           queryString: queryString,
-//           singleHeader: singleHeader,
-//           singleQueryArgument: singleQueryArgument,
-//           uriFragment: {
-//             fallbackBehavior: 'fallbackBehavior',
-//           },
-//           uriPath: uriPath,
-//         },
-//         preParseTextTransformations: [{
-//           priority: 123,
-//           type: 'type',
-//         }],
-//         textTransformations: [{
-//           priority: 123,
-//           type: 'type',
-//         }],
-//       },
-//     },
-//   };
+//   var all interface{}
+//   var allQueryArguments interface{}
+//   var asn interface{}
+//   var forwardedIp interface{}
+//   var httpMethod interface{}
+//   var ip interface{}
+//   var method interface{}
+//   var queryString interface{}
+//   var rateBasedStatementProperty_ RateBasedStatementProperty
+//   var singleHeader interface{}
+//   var singleQueryArgument interface{}
+//   var statementProperty_ StatementProperty
+//   var uriPath interface{}
+//
+//   rateBasedStatementProperty := &RateBasedStatementProperty{
+//   	AggregateKeyType: jsii.String("aggregateKeyType"),
+//   	CustomKeys: &[]interface{}{
+//   		&RateBasedStatementCustomKeyProperty{
+//   			Asn: asn,
+//   			Cookie: &RateLimitCookieProperty{
+//   				Name: jsii.String("name"),
+//   				TextTransformations: &[]interface{}{
+//   					&TextTransformationProperty{
+//   						Priority: jsii.Number(123),
+//   						Type: jsii.String("type"),
+//   					},
+//   				},
+//   			},
+//   			ForwardedIp: forwardedIp,
+//   			Header: &RateLimitHeaderProperty{
+//   				Name: jsii.String("name"),
+//   				TextTransformations: &[]interface{}{
+//   					&TextTransformationProperty{
+//   						Priority: jsii.Number(123),
+//   						Type: jsii.String("type"),
+//   					},
+//   				},
+//   			},
+//   			HttpMethod: httpMethod,
+//   			Ip: ip,
+//   			Ja3Fingerprint: &RateLimitJA3FingerprintProperty{
+//   				FallbackBehavior: jsii.String("fallbackBehavior"),
+//   			},
+//   			Ja4Fingerprint: &RateLimitJA4FingerprintProperty{
+//   				FallbackBehavior: jsii.String("fallbackBehavior"),
+//   			},
+//   			LabelNamespace: &RateLimitLabelNamespaceProperty{
+//   				Namespace: jsii.String("namespace"),
+//   			},
+//   			QueryArgument: &RateLimitQueryArgumentProperty{
+//   				Name: jsii.String("name"),
+//   				TextTransformations: &[]interface{}{
+//   					&TextTransformationProperty{
+//   						Priority: jsii.Number(123),
+//   						Type: jsii.String("type"),
+//   					},
+//   				},
+//   			},
+//   			QueryString: &RateLimitQueryStringProperty{
+//   				TextTransformations: &[]interface{}{
+//   					&TextTransformationProperty{
+//   						Priority: jsii.Number(123),
+//   						Type: jsii.String("type"),
+//   					},
+//   				},
+//   			},
+//   			UriPath: &RateLimitUriPathProperty{
+//   				TextTransformations: &[]interface{}{
+//   					&TextTransformationProperty{
+//   						Priority: jsii.Number(123),
+//   						Type: jsii.String("type"),
+//   					},
+//   				},
+//   			},
+//   		},
+//   	},
+//   	EvaluationWindowSec: jsii.Number(123),
+//   	ForwardedIpConfig: &ForwardedIPConfigurationProperty{
+//   		FallbackBehavior: jsii.String("fallbackBehavior"),
+//   		HeaderName: jsii.String("headerName"),
+//   	},
+//   	Limit: jsii.Number(123),
+//   	ScopeDownStatement: &StatementProperty{
+//   		AndStatement: &AndStatementProperty{
+//   			Statements: &[]interface{}{
+//   				statementProperty_,
+//   			},
+//   		},
+//   		AsnMatchStatement: &AsnMatchStatementProperty{
+//   			AsnList: &[]interface{}{
+//   				jsii.Number(123),
+//   			},
+//   			ForwardedIpConfig: &ForwardedIPConfigurationProperty{
+//   				FallbackBehavior: jsii.String("fallbackBehavior"),
+//   				HeaderName: jsii.String("headerName"),
+//   			},
+//   		},
+//   		ByteMatchStatement: &ByteMatchStatementProperty{
+//   			FieldToMatch: &FieldToMatchProperty{
+//   				AllQueryArguments: allQueryArguments,
+//   				Body: &BodyProperty{
+//   					OversizeHandling: jsii.String("oversizeHandling"),
+//   				},
+//   				Cookies: &CookiesProperty{
+//   					MatchPattern: &CookieMatchPatternProperty{
+//   						All: all,
+//   						ExcludedCookies: &[]*string{
+//   							jsii.String("excludedCookies"),
+//   						},
+//   						IncludedCookies: &[]*string{
+//   							jsii.String("includedCookies"),
+//   						},
+//   					},
+//   					MatchScope: jsii.String("matchScope"),
+//   					OversizeHandling: jsii.String("oversizeHandling"),
+//   				},
+//   				HeaderOrder: &HeaderOrderProperty{
+//   					OversizeHandling: jsii.String("oversizeHandling"),
+//   				},
+//   				Headers: &HeadersProperty{
+//   					MatchPattern: &HeaderMatchPatternProperty{
+//   						All: all,
+//   						ExcludedHeaders: &[]*string{
+//   							jsii.String("excludedHeaders"),
+//   						},
+//   						IncludedHeaders: &[]*string{
+//   							jsii.String("includedHeaders"),
+//   						},
+//   					},
+//   					MatchScope: jsii.String("matchScope"),
+//   					OversizeHandling: jsii.String("oversizeHandling"),
+//   				},
+//   				Ja3Fingerprint: &JA3FingerprintProperty{
+//   					FallbackBehavior: jsii.String("fallbackBehavior"),
+//   				},
+//   				Ja4Fingerprint: &JA4FingerprintProperty{
+//   					FallbackBehavior: jsii.String("fallbackBehavior"),
+//   				},
+//   				JsonBody: &JsonBodyProperty{
+//   					InvalidFallbackBehavior: jsii.String("invalidFallbackBehavior"),
+//   					MatchPattern: &JsonMatchPatternProperty{
+//   						All: all,
+//   						IncludedPaths: &[]*string{
+//   							jsii.String("includedPaths"),
+//   						},
+//   					},
+//   					MatchScope: jsii.String("matchScope"),
+//   					OversizeHandling: jsii.String("oversizeHandling"),
+//   				},
+//   				Method: method,
+//   				QueryString: queryString,
+//   				SingleHeader: singleHeader,
+//   				SingleQueryArgument: singleQueryArgument,
+//   				UriFragment: &UriFragmentProperty{
+//   					FallbackBehavior: jsii.String("fallbackBehavior"),
+//   				},
+//   				UriPath: uriPath,
+//   			},
+//   			PositionalConstraint: jsii.String("positionalConstraint"),
+//   			PreParseTextTransformations: &[]interface{}{
+//   				&PreParseTextTransformationProperty{
+//   					Priority: jsii.Number(123),
+//   					Type: jsii.String("type"),
+//   				},
+//   			},
+//   			SearchString: jsii.String("searchString"),
+//   			SearchStringBase64: jsii.String("searchStringBase64"),
+//   			TextTransformations: &[]interface{}{
+//   				&TextTransformationProperty{
+//   					Priority: jsii.Number(123),
+//   					Type: jsii.String("type"),
+//   				},
+//   			},
+//   		},
+//   		GeoMatchStatement: &GeoMatchStatementProperty{
+//   			CountryCodes: &[]*string{
+//   				jsii.String("countryCodes"),
+//   			},
+//   			ForwardedIpConfig: &ForwardedIPConfigurationProperty{
+//   				FallbackBehavior: jsii.String("fallbackBehavior"),
+//   				HeaderName: jsii.String("headerName"),
+//   			},
+//   		},
+//   		IpSetReferenceStatement: map[string]*string{
+//   			"arn": jsii.String("arn"),
+//   			"ipSetForwardedIpConfig": map[string]*string{
+//   				"fallbackBehavior": jsii.String("fallbackBehavior"),
+//   				"headerName": jsii.String("headerName"),
+//   				"position": jsii.String("position"),
+//   			},
+//   		},
+//   		LabelMatchStatement: &LabelMatchStatementProperty{
+//   			Key: jsii.String("key"),
+//   			Scope: jsii.String("scope"),
+//   		},
+//   		NotStatement: &NotStatementProperty{
+//   			Statement: statementProperty_,
+//   		},
+//   		OrStatement: &OrStatementProperty{
+//   			Statements: &[]interface{}{
+//   				statementProperty_,
+//   			},
+//   		},
+//   		RateBasedStatement: rateBasedStatementProperty_,
+//   		RegexMatchStatement: &RegexMatchStatementProperty{
+//   			FieldToMatch: &FieldToMatchProperty{
+//   				AllQueryArguments: allQueryArguments,
+//   				Body: &BodyProperty{
+//   					OversizeHandling: jsii.String("oversizeHandling"),
+//   				},
+//   				Cookies: &CookiesProperty{
+//   					MatchPattern: &CookieMatchPatternProperty{
+//   						All: all,
+//   						ExcludedCookies: &[]*string{
+//   							jsii.String("excludedCookies"),
+//   						},
+//   						IncludedCookies: &[]*string{
+//   							jsii.String("includedCookies"),
+//   						},
+//   					},
+//   					MatchScope: jsii.String("matchScope"),
+//   					OversizeHandling: jsii.String("oversizeHandling"),
+//   				},
+//   				HeaderOrder: &HeaderOrderProperty{
+//   					OversizeHandling: jsii.String("oversizeHandling"),
+//   				},
+//   				Headers: &HeadersProperty{
+//   					MatchPattern: &HeaderMatchPatternProperty{
+//   						All: all,
+//   						ExcludedHeaders: &[]*string{
+//   							jsii.String("excludedHeaders"),
+//   						},
+//   						IncludedHeaders: &[]*string{
+//   							jsii.String("includedHeaders"),
+//   						},
+//   					},
+//   					MatchScope: jsii.String("matchScope"),
+//   					OversizeHandling: jsii.String("oversizeHandling"),
+//   				},
+//   				Ja3Fingerprint: &JA3FingerprintProperty{
+//   					FallbackBehavior: jsii.String("fallbackBehavior"),
+//   				},
+//   				Ja4Fingerprint: &JA4FingerprintProperty{
+//   					FallbackBehavior: jsii.String("fallbackBehavior"),
+//   				},
+//   				JsonBody: &JsonBodyProperty{
+//   					InvalidFallbackBehavior: jsii.String("invalidFallbackBehavior"),
+//   					MatchPattern: &JsonMatchPatternProperty{
+//   						All: all,
+//   						IncludedPaths: &[]*string{
+//   							jsii.String("includedPaths"),
+//   						},
+//   					},
+//   					MatchScope: jsii.String("matchScope"),
+//   					OversizeHandling: jsii.String("oversizeHandling"),
+//   				},
+//   				Method: method,
+//   				QueryString: queryString,
+//   				SingleHeader: singleHeader,
+//   				SingleQueryArgument: singleQueryArgument,
+//   				UriFragment: &UriFragmentProperty{
+//   					FallbackBehavior: jsii.String("fallbackBehavior"),
+//   				},
+//   				UriPath: uriPath,
+//   			},
+//   			PreParseTextTransformations: &[]interface{}{
+//   				&PreParseTextTransformationProperty{
+//   					Priority: jsii.Number(123),
+//   					Type: jsii.String("type"),
+//   				},
+//   			},
+//   			RegexString: jsii.String("regexString"),
+//   			TextTransformations: &[]interface{}{
+//   				&TextTransformationProperty{
+//   					Priority: jsii.Number(123),
+//   					Type: jsii.String("type"),
+//   				},
+//   			},
+//   		},
+//   		RegexPatternSetReferenceStatement: &RegexPatternSetReferenceStatementProperty{
+//   			Arn: jsii.String("arn"),
+//   			FieldToMatch: &FieldToMatchProperty{
+//   				AllQueryArguments: allQueryArguments,
+//   				Body: &BodyProperty{
+//   					OversizeHandling: jsii.String("oversizeHandling"),
+//   				},
+//   				Cookies: &CookiesProperty{
+//   					MatchPattern: &CookieMatchPatternProperty{
+//   						All: all,
+//   						ExcludedCookies: &[]*string{
+//   							jsii.String("excludedCookies"),
+//   						},
+//   						IncludedCookies: &[]*string{
+//   							jsii.String("includedCookies"),
+//   						},
+//   					},
+//   					MatchScope: jsii.String("matchScope"),
+//   					OversizeHandling: jsii.String("oversizeHandling"),
+//   				},
+//   				HeaderOrder: &HeaderOrderProperty{
+//   					OversizeHandling: jsii.String("oversizeHandling"),
+//   				},
+//   				Headers: &HeadersProperty{
+//   					MatchPattern: &HeaderMatchPatternProperty{
+//   						All: all,
+//   						ExcludedHeaders: &[]*string{
+//   							jsii.String("excludedHeaders"),
+//   						},
+//   						IncludedHeaders: &[]*string{
+//   							jsii.String("includedHeaders"),
+//   						},
+//   					},
+//   					MatchScope: jsii.String("matchScope"),
+//   					OversizeHandling: jsii.String("oversizeHandling"),
+//   				},
+//   				Ja3Fingerprint: &JA3FingerprintProperty{
+//   					FallbackBehavior: jsii.String("fallbackBehavior"),
+//   				},
+//   				Ja4Fingerprint: &JA4FingerprintProperty{
+//   					FallbackBehavior: jsii.String("fallbackBehavior"),
+//   				},
+//   				JsonBody: &JsonBodyProperty{
+//   					InvalidFallbackBehavior: jsii.String("invalidFallbackBehavior"),
+//   					MatchPattern: &JsonMatchPatternProperty{
+//   						All: all,
+//   						IncludedPaths: &[]*string{
+//   							jsii.String("includedPaths"),
+//   						},
+//   					},
+//   					MatchScope: jsii.String("matchScope"),
+//   					OversizeHandling: jsii.String("oversizeHandling"),
+//   				},
+//   				Method: method,
+//   				QueryString: queryString,
+//   				SingleHeader: singleHeader,
+//   				SingleQueryArgument: singleQueryArgument,
+//   				UriFragment: &UriFragmentProperty{
+//   					FallbackBehavior: jsii.String("fallbackBehavior"),
+//   				},
+//   				UriPath: uriPath,
+//   			},
+//   			PreParseTextTransformations: &[]interface{}{
+//   				&PreParseTextTransformationProperty{
+//   					Priority: jsii.Number(123),
+//   					Type: jsii.String("type"),
+//   				},
+//   			},
+//   			TextTransformations: &[]interface{}{
+//   				&TextTransformationProperty{
+//   					Priority: jsii.Number(123),
+//   					Type: jsii.String("type"),
+//   				},
+//   			},
+//   		},
+//   		SizeConstraintStatement: &SizeConstraintStatementProperty{
+//   			ComparisonOperator: jsii.String("comparisonOperator"),
+//   			FieldToMatch: &FieldToMatchProperty{
+//   				AllQueryArguments: allQueryArguments,
+//   				Body: &BodyProperty{
+//   					OversizeHandling: jsii.String("oversizeHandling"),
+//   				},
+//   				Cookies: &CookiesProperty{
+//   					MatchPattern: &CookieMatchPatternProperty{
+//   						All: all,
+//   						ExcludedCookies: &[]*string{
+//   							jsii.String("excludedCookies"),
+//   						},
+//   						IncludedCookies: &[]*string{
+//   							jsii.String("includedCookies"),
+//   						},
+//   					},
+//   					MatchScope: jsii.String("matchScope"),
+//   					OversizeHandling: jsii.String("oversizeHandling"),
+//   				},
+//   				HeaderOrder: &HeaderOrderProperty{
+//   					OversizeHandling: jsii.String("oversizeHandling"),
+//   				},
+//   				Headers: &HeadersProperty{
+//   					MatchPattern: &HeaderMatchPatternProperty{
+//   						All: all,
+//   						ExcludedHeaders: &[]*string{
+//   							jsii.String("excludedHeaders"),
+//   						},
+//   						IncludedHeaders: &[]*string{
+//   							jsii.String("includedHeaders"),
+//   						},
+//   					},
+//   					MatchScope: jsii.String("matchScope"),
+//   					OversizeHandling: jsii.String("oversizeHandling"),
+//   				},
+//   				Ja3Fingerprint: &JA3FingerprintProperty{
+//   					FallbackBehavior: jsii.String("fallbackBehavior"),
+//   				},
+//   				Ja4Fingerprint: &JA4FingerprintProperty{
+//   					FallbackBehavior: jsii.String("fallbackBehavior"),
+//   				},
+//   				JsonBody: &JsonBodyProperty{
+//   					InvalidFallbackBehavior: jsii.String("invalidFallbackBehavior"),
+//   					MatchPattern: &JsonMatchPatternProperty{
+//   						All: all,
+//   						IncludedPaths: &[]*string{
+//   							jsii.String("includedPaths"),
+//   						},
+//   					},
+//   					MatchScope: jsii.String("matchScope"),
+//   					OversizeHandling: jsii.String("oversizeHandling"),
+//   				},
+//   				Method: method,
+//   				QueryString: queryString,
+//   				SingleHeader: singleHeader,
+//   				SingleQueryArgument: singleQueryArgument,
+//   				UriFragment: &UriFragmentProperty{
+//   					FallbackBehavior: jsii.String("fallbackBehavior"),
+//   				},
+//   				UriPath: uriPath,
+//   			},
+//   			PreParseTextTransformations: &[]interface{}{
+//   				&PreParseTextTransformationProperty{
+//   					Priority: jsii.Number(123),
+//   					Type: jsii.String("type"),
+//   				},
+//   			},
+//   			Size: jsii.Number(123),
+//   			TextTransformations: &[]interface{}{
+//   				&TextTransformationProperty{
+//   					Priority: jsii.Number(123),
+//   					Type: jsii.String("type"),
+//   				},
+//   			},
+//   		},
+//   		SqliMatchStatement: &SqliMatchStatementProperty{
+//   			FieldToMatch: &FieldToMatchProperty{
+//   				AllQueryArguments: allQueryArguments,
+//   				Body: &BodyProperty{
+//   					OversizeHandling: jsii.String("oversizeHandling"),
+//   				},
+//   				Cookies: &CookiesProperty{
+//   					MatchPattern: &CookieMatchPatternProperty{
+//   						All: all,
+//   						ExcludedCookies: &[]*string{
+//   							jsii.String("excludedCookies"),
+//   						},
+//   						IncludedCookies: &[]*string{
+//   							jsii.String("includedCookies"),
+//   						},
+//   					},
+//   					MatchScope: jsii.String("matchScope"),
+//   					OversizeHandling: jsii.String("oversizeHandling"),
+//   				},
+//   				HeaderOrder: &HeaderOrderProperty{
+//   					OversizeHandling: jsii.String("oversizeHandling"),
+//   				},
+//   				Headers: &HeadersProperty{
+//   					MatchPattern: &HeaderMatchPatternProperty{
+//   						All: all,
+//   						ExcludedHeaders: &[]*string{
+//   							jsii.String("excludedHeaders"),
+//   						},
+//   						IncludedHeaders: &[]*string{
+//   							jsii.String("includedHeaders"),
+//   						},
+//   					},
+//   					MatchScope: jsii.String("matchScope"),
+//   					OversizeHandling: jsii.String("oversizeHandling"),
+//   				},
+//   				Ja3Fingerprint: &JA3FingerprintProperty{
+//   					FallbackBehavior: jsii.String("fallbackBehavior"),
+//   				},
+//   				Ja4Fingerprint: &JA4FingerprintProperty{
+//   					FallbackBehavior: jsii.String("fallbackBehavior"),
+//   				},
+//   				JsonBody: &JsonBodyProperty{
+//   					InvalidFallbackBehavior: jsii.String("invalidFallbackBehavior"),
+//   					MatchPattern: &JsonMatchPatternProperty{
+//   						All: all,
+//   						IncludedPaths: &[]*string{
+//   							jsii.String("includedPaths"),
+//   						},
+//   					},
+//   					MatchScope: jsii.String("matchScope"),
+//   					OversizeHandling: jsii.String("oversizeHandling"),
+//   				},
+//   				Method: method,
+//   				QueryString: queryString,
+//   				SingleHeader: singleHeader,
+//   				SingleQueryArgument: singleQueryArgument,
+//   				UriFragment: &UriFragmentProperty{
+//   					FallbackBehavior: jsii.String("fallbackBehavior"),
+//   				},
+//   				UriPath: uriPath,
+//   			},
+//   			PreParseTextTransformations: &[]interface{}{
+//   				&PreParseTextTransformationProperty{
+//   					Priority: jsii.Number(123),
+//   					Type: jsii.String("type"),
+//   				},
+//   			},
+//   			SensitivityLevel: jsii.String("sensitivityLevel"),
+//   			TextTransformations: &[]interface{}{
+//   				&TextTransformationProperty{
+//   					Priority: jsii.Number(123),
+//   					Type: jsii.String("type"),
+//   				},
+//   			},
+//   		},
+//   		XssMatchStatement: &XssMatchStatementProperty{
+//   			FieldToMatch: &FieldToMatchProperty{
+//   				AllQueryArguments: allQueryArguments,
+//   				Body: &BodyProperty{
+//   					OversizeHandling: jsii.String("oversizeHandling"),
+//   				},
+//   				Cookies: &CookiesProperty{
+//   					MatchPattern: &CookieMatchPatternProperty{
+//   						All: all,
+//   						ExcludedCookies: &[]*string{
+//   							jsii.String("excludedCookies"),
+//   						},
+//   						IncludedCookies: &[]*string{
+//   							jsii.String("includedCookies"),
+//   						},
+//   					},
+//   					MatchScope: jsii.String("matchScope"),
+//   					OversizeHandling: jsii.String("oversizeHandling"),
+//   				},
+//   				HeaderOrder: &HeaderOrderProperty{
+//   					OversizeHandling: jsii.String("oversizeHandling"),
+//   				},
+//   				Headers: &HeadersProperty{
+//   					MatchPattern: &HeaderMatchPatternProperty{
+//   						All: all,
+//   						ExcludedHeaders: &[]*string{
+//   							jsii.String("excludedHeaders"),
+//   						},
+//   						IncludedHeaders: &[]*string{
+//   							jsii.String("includedHeaders"),
+//   						},
+//   					},
+//   					MatchScope: jsii.String("matchScope"),
+//   					OversizeHandling: jsii.String("oversizeHandling"),
+//   				},
+//   				Ja3Fingerprint: &JA3FingerprintProperty{
+//   					FallbackBehavior: jsii.String("fallbackBehavior"),
+//   				},
+//   				Ja4Fingerprint: &JA4FingerprintProperty{
+//   					FallbackBehavior: jsii.String("fallbackBehavior"),
+//   				},
+//   				JsonBody: &JsonBodyProperty{
+//   					InvalidFallbackBehavior: jsii.String("invalidFallbackBehavior"),
+//   					MatchPattern: &JsonMatchPatternProperty{
+//   						All: all,
+//   						IncludedPaths: &[]*string{
+//   							jsii.String("includedPaths"),
+//   						},
+//   					},
+//   					MatchScope: jsii.String("matchScope"),
+//   					OversizeHandling: jsii.String("oversizeHandling"),
+//   				},
+//   				Method: method,
+//   				QueryString: queryString,
+//   				SingleHeader: singleHeader,
+//   				SingleQueryArgument: singleQueryArgument,
+//   				UriFragment: &UriFragmentProperty{
+//   					FallbackBehavior: jsii.String("fallbackBehavior"),
+//   				},
+//   				UriPath: uriPath,
+//   			},
+//   			PreParseTextTransformations: &[]interface{}{
+//   				&PreParseTextTransformationProperty{
+//   					Priority: jsii.Number(123),
+//   					Type: jsii.String("type"),
+//   				},
+//   			},
+//   			TextTransformations: &[]interface{}{
+//   				&TextTransformationProperty{
+//   					Priority: jsii.Number(123),
+//   					Type: jsii.String("type"),
+//   				},
+//   			},
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-wafv2-rulegroup-ratebasedstatement.html
 //

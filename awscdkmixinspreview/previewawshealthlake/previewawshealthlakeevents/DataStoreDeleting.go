@@ -12,8 +12,9 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as healthlake_events } from '@aws-cdk/mixins-preview/aws-healthlake';
-//   const dataStoreDeleting = new healthlake_events.DataStoreDeleting();
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   dataStoreDeleting := awscdkmixinspreview.Events.NewDataStoreDeleting()
 //
 // Experimental.
 type DataStoreDeleting interface {

@@ -14,8 +14,9 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { mixins as rtbfabric_mixins } from '@aws-cdk/mixins-preview/aws-rtbfabric';
-//   const cfnLinkApplicationLogs = new rtbfabric_mixins.CfnLinkApplicationLogs();
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   cfnLinkApplicationLogs := awscdkmixinspreview.Mixins.NewCfnLinkApplicationLogs()
 //
 type CfnLinkApplicationLogs interface {
 	// Delivers logs to a pre-created delivery destination.

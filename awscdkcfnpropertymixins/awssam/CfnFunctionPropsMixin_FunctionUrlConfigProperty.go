@@ -4,12 +4,13 @@ package awssam
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sam as sam } from '@aws-cdk/cfn-property-mixins';
-//   const functionUrlConfigProperty: sam.CfnFunctionPropsMixin.FunctionUrlConfigProperty = {
-//     authType: 'authType',
-//     cors: 'cors',
-//     invokeMode: 'invokeMode',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   functionUrlConfigProperty := &FunctionUrlConfigProperty{
+//   	AuthType: jsii.String("authType"),
+//   	Cors: jsii.String("cors"),
+//   	InvokeMode: jsii.String("invokeMode"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-serverless-function-functionurlconfig.html
 //

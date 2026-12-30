@@ -9,89 +9,104 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_workspaces as workspaces } from '@aws-cdk/cfn-property-mixins';
-//   const cfnDirectoryMixinProps: workspaces.CfnDirectoryMixinProps = {
-//     activeDirectoryConfig: {
-//       domainName: 'domainName',
-//       serviceAccountSecretArn: 'serviceAccountSecretArn',
-//     },
-//     certificateBasedAuthProperties: {
-//       certificateAuthorityArn: 'certificateAuthorityArn',
-//       status: 'status',
-//     },
-//     enableSelfService: false,
-//     endpointEncryptionMode: 'endpointEncryptionMode',
-//     idcInstanceArn: 'idcInstanceArn',
-//     ipGroupIds: ['ipGroupIds'],
-//     microsoftEntraConfig: {
-//       applicationConfigSecretArn: 'applicationConfigSecretArn',
-//       tenantId: 'tenantId',
-//     },
-//     samlProperties: {
-//       relayStateParameterName: 'relayStateParameterName',
-//       status: 'status',
-//       userAccessUrl: 'userAccessUrl',
-//     },
-//     selfservicePermissions: {
-//       changeComputeType: 'changeComputeType',
-//       increaseVolumeSize: 'increaseVolumeSize',
-//       rebuildWorkspace: 'rebuildWorkspace',
-//       restartWorkspace: 'restartWorkspace',
-//       switchRunningMode: 'switchRunningMode',
-//     },
-//     streamingProperties: {
-//       globalAccelerator: {
-//         mode: 'mode',
-//         preferredProtocol: 'preferredProtocol',
-//       },
-//       storageConnectors: [{
-//         connectorType: 'connectorType',
-//         status: 'status',
-//       }],
-//       streamingExperiencePreferredProtocol: 'streamingExperiencePreferredProtocol',
-//       userSettings: [{
-//         action: 'action',
-//         maximumLength: 123,
-//         permission: 'permission',
-//       }],
-//     },
-//     subnetIds: ['subnetIds'],
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//     tenancy: 'tenancy',
-//     userIdentityType: 'userIdentityType',
-//     workspaceAccessProperties: {
-//       accessEndpointConfig: {
-//         accessEndpoints: [{
-//           accessEndpointType: 'accessEndpointType',
-//           vpcEndpointId: 'vpcEndpointId',
-//         }],
-//         internetFallbackProtocols: ['internetFallbackProtocols'],
-//       },
-//       deviceTypeAndroid: 'deviceTypeAndroid',
-//       deviceTypeChromeOs: 'deviceTypeChromeOs',
-//       deviceTypeIos: 'deviceTypeIos',
-//       deviceTypeLinux: 'deviceTypeLinux',
-//       deviceTypeOsx: 'deviceTypeOsx',
-//       deviceTypeWeb: 'deviceTypeWeb',
-//       deviceTypeWindows: 'deviceTypeWindows',
-//       deviceTypeWorkSpacesThinClient: 'deviceTypeWorkSpacesThinClient',
-//       deviceTypeZeroClient: 'deviceTypeZeroClient',
-//     },
-//     workspaceCreationProperties: {
-//       customSecurityGroupId: 'customSecurityGroupId',
-//       defaultOu: 'defaultOu',
-//       enableInternetAccess: false,
-//       enableMaintenanceMode: false,
-//       instanceIamRoleArn: 'instanceIamRoleArn',
-//       userEnabledAsLocalAdministrator: false,
-//     },
-//     workspaceDirectoryDescription: 'workspaceDirectoryDescription',
-//     workspaceDirectoryName: 'workspaceDirectoryName',
-//     workspaceType: 'workspaceType',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnDirectoryMixinProps := &CfnDirectoryMixinProps{
+//   	ActiveDirectoryConfig: &ActiveDirectoryConfigProperty{
+//   		DomainName: jsii.String("domainName"),
+//   		ServiceAccountSecretArn: jsii.String("serviceAccountSecretArn"),
+//   	},
+//   	CertificateBasedAuthProperties: &CertificateBasedAuthPropertiesProperty{
+//   		CertificateAuthorityArn: jsii.String("certificateAuthorityArn"),
+//   		Status: jsii.String("status"),
+//   	},
+//   	EnableSelfService: jsii.Boolean(false),
+//   	EndpointEncryptionMode: jsii.String("endpointEncryptionMode"),
+//   	IdcInstanceArn: jsii.String("idcInstanceArn"),
+//   	IpGroupIds: &[]*string{
+//   		jsii.String("ipGroupIds"),
+//   	},
+//   	MicrosoftEntraConfig: &MicrosoftEntraConfigProperty{
+//   		ApplicationConfigSecretArn: jsii.String("applicationConfigSecretArn"),
+//   		TenantId: jsii.String("tenantId"),
+//   	},
+//   	SamlProperties: &SamlPropertiesProperty{
+//   		RelayStateParameterName: jsii.String("relayStateParameterName"),
+//   		Status: jsii.String("status"),
+//   		UserAccessUrl: jsii.String("userAccessUrl"),
+//   	},
+//   	SelfservicePermissions: &SelfservicePermissionsProperty{
+//   		ChangeComputeType: jsii.String("changeComputeType"),
+//   		IncreaseVolumeSize: jsii.String("increaseVolumeSize"),
+//   		RebuildWorkspace: jsii.String("rebuildWorkspace"),
+//   		RestartWorkspace: jsii.String("restartWorkspace"),
+//   		SwitchRunningMode: jsii.String("switchRunningMode"),
+//   	},
+//   	StreamingProperties: &StreamingPropertiesProperty{
+//   		GlobalAccelerator: &GlobalAcceleratorForDirectoryProperty{
+//   			Mode: jsii.String("mode"),
+//   			PreferredProtocol: jsii.String("preferredProtocol"),
+//   		},
+//   		StorageConnectors: &[]interface{}{
+//   			&StorageConnectorProperty{
+//   				ConnectorType: jsii.String("connectorType"),
+//   				Status: jsii.String("status"),
+//   			},
+//   		},
+//   		StreamingExperiencePreferredProtocol: jsii.String("streamingExperiencePreferredProtocol"),
+//   		UserSettings: &[]interface{}{
+//   			&UserSettingProperty{
+//   				Action: jsii.String("action"),
+//   				MaximumLength: jsii.Number(123),
+//   				Permission: jsii.String("permission"),
+//   			},
+//   		},
+//   	},
+//   	SubnetIds: &[]*string{
+//   		jsii.String("subnetIds"),
+//   	},
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	Tenancy: jsii.String("tenancy"),
+//   	UserIdentityType: jsii.String("userIdentityType"),
+//   	WorkspaceAccessProperties: &WorkspaceAccessPropertiesProperty{
+//   		AccessEndpointConfig: &AccessEndpointConfigProperty{
+//   			AccessEndpoints: &[]interface{}{
+//   				&AccessEndpointProperty{
+//   					AccessEndpointType: jsii.String("accessEndpointType"),
+//   					VpcEndpointId: jsii.String("vpcEndpointId"),
+//   				},
+//   			},
+//   			InternetFallbackProtocols: &[]*string{
+//   				jsii.String("internetFallbackProtocols"),
+//   			},
+//   		},
+//   		DeviceTypeAndroid: jsii.String("deviceTypeAndroid"),
+//   		DeviceTypeChromeOs: jsii.String("deviceTypeChromeOs"),
+//   		DeviceTypeIos: jsii.String("deviceTypeIos"),
+//   		DeviceTypeLinux: jsii.String("deviceTypeLinux"),
+//   		DeviceTypeOsx: jsii.String("deviceTypeOsx"),
+//   		DeviceTypeWeb: jsii.String("deviceTypeWeb"),
+//   		DeviceTypeWindows: jsii.String("deviceTypeWindows"),
+//   		DeviceTypeWorkSpacesThinClient: jsii.String("deviceTypeWorkSpacesThinClient"),
+//   		DeviceTypeZeroClient: jsii.String("deviceTypeZeroClient"),
+//   	},
+//   	WorkspaceCreationProperties: &DefaultWorkspaceCreationPropertiesProperty{
+//   		CustomSecurityGroupId: jsii.String("customSecurityGroupId"),
+//   		DefaultOu: jsii.String("defaultOu"),
+//   		EnableInternetAccess: jsii.Boolean(false),
+//   		EnableMaintenanceMode: jsii.Boolean(false),
+//   		InstanceIamRoleArn: jsii.String("instanceIamRoleArn"),
+//   		UserEnabledAsLocalAdministrator: jsii.Boolean(false),
+//   	},
+//   	WorkspaceDirectoryDescription: jsii.String("workspaceDirectoryDescription"),
+//   	WorkspaceDirectoryName: jsii.String("workspaceDirectoryName"),
+//   	WorkspaceType: jsii.String("workspaceType"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-workspaces-directory.html
 //

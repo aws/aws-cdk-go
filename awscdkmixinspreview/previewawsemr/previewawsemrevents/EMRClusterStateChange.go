@@ -12,8 +12,9 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as emr_events } from '@aws-cdk/mixins-preview/aws-emr';
-//   const eMRClusterStateChange = new emr_events.EMRClusterStateChange();
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   eMRClusterStateChange := awscdkmixinspreview.Events.NewEMRClusterStateChange()
 //
 // Experimental.
 type EMRClusterStateChange interface {

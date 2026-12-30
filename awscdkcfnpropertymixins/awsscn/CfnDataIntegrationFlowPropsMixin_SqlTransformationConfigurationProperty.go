@@ -6,10 +6,11 @@ package awsscn
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_scn as scn } from '@aws-cdk/cfn-property-mixins';
-//   const sqlTransformationConfigurationProperty: scn.CfnDataIntegrationFlowPropsMixin.SqlTransformationConfigurationProperty = {
-//     query: 'query',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   sqlTransformationConfigurationProperty := &SqlTransformationConfigurationProperty{
+//   	Query: jsii.String("query"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-scn-dataintegrationflow-sqltransformationconfiguration.html
 //

@@ -8,38 +8,39 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
-//   const parameterSliderControlProperty: quicksight.CfnDashboardPropsMixin.ParameterSliderControlProperty = {
-//     displayOptions: {
-//       infoIconLabelOptions: {
-//         infoIconText: 'infoIconText',
-//         visibility: 'visibility',
-//       },
-//       titleOptions: {
-//         customLabel: 'customLabel',
-//         fontConfiguration: {
-//           fontColor: 'fontColor',
-//           fontDecoration: 'fontDecoration',
-//           fontFamily: 'fontFamily',
-//           fontSize: {
-//             absolute: 'absolute',
-//             relative: 'relative',
-//           },
-//           fontStyle: 'fontStyle',
-//           fontWeight: {
-//             name: 'name',
-//           },
-//         },
-//         visibility: 'visibility',
-//       },
-//     },
-//     maximumValue: 123,
-//     minimumValue: 123,
-//     parameterControlId: 'parameterControlId',
-//     sourceParameterName: 'sourceParameterName',
-//     stepSize: 123,
-//     title: 'title',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   parameterSliderControlProperty := &ParameterSliderControlProperty{
+//   	DisplayOptions: &SliderControlDisplayOptionsProperty{
+//   		InfoIconLabelOptions: &SheetControlInfoIconLabelOptionsProperty{
+//   			InfoIconText: jsii.String("infoIconText"),
+//   			Visibility: jsii.String("visibility"),
+//   		},
+//   		TitleOptions: &LabelOptionsProperty{
+//   			CustomLabel: jsii.String("customLabel"),
+//   			FontConfiguration: &FontConfigurationProperty{
+//   				FontColor: jsii.String("fontColor"),
+//   				FontDecoration: jsii.String("fontDecoration"),
+//   				FontFamily: jsii.String("fontFamily"),
+//   				FontSize: &FontSizeProperty{
+//   					Absolute: jsii.String("absolute"),
+//   					Relative: jsii.String("relative"),
+//   				},
+//   				FontStyle: jsii.String("fontStyle"),
+//   				FontWeight: &FontWeightProperty{
+//   					Name: jsii.String("name"),
+//   				},
+//   			},
+//   			Visibility: jsii.String("visibility"),
+//   		},
+//   	},
+//   	MaximumValue: jsii.Number(123),
+//   	MinimumValue: jsii.Number(123),
+//   	ParameterControlId: jsii.String("parameterControlId"),
+//   	SourceParameterName: jsii.String("sourceParameterName"),
+//   	StepSize: jsii.Number(123),
+//   	Title: jsii.String("title"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-dashboard-parameterslidercontrol.html
 //

@@ -4,14 +4,17 @@ package awssam
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sam as sam } from '@aws-cdk/cfn-property-mixins';
-//   const kinesisEventProperty: sam.CfnFunctionPropsMixin.KinesisEventProperty = {
-//     batchSize: 123,
-//     enabled: false,
-//     functionResponseTypes: ['functionResponseTypes'],
-//     startingPosition: 'startingPosition',
-//     stream: 'stream',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   kinesisEventProperty := &KinesisEventProperty{
+//   	BatchSize: jsii.Number(123),
+//   	Enabled: jsii.Boolean(false),
+//   	FunctionResponseTypes: &[]*string{
+//   		jsii.String("functionResponseTypes"),
+//   	},
+//   	StartingPosition: jsii.String("startingPosition"),
+//   	Stream: jsii.String("stream"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-serverless-function-kinesisevent.html
 //

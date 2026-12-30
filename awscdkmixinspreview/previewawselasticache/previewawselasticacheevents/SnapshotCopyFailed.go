@@ -12,8 +12,9 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as elasticache_events } from '@aws-cdk/mixins-preview/aws-elasticache';
-//   const snapshotCopyFailed = new elasticache_events.SnapshotCopyFailed();
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   snapshotCopyFailed := awscdkmixinspreview.Events.NewSnapshotCopyFailed()
 //
 // Experimental.
 type SnapshotCopyFailed interface {

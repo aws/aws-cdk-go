@@ -8,12 +8,13 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
-//   const deployedImageProperty: sagemaker.CfnInferenceComponentPropsMixin.DeployedImageProperty = {
-//     resolutionTime: 'resolutionTime',
-//     resolvedImage: 'resolvedImage',
-//     specifiedImage: 'specifiedImage',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   deployedImageProperty := &DeployedImageProperty{
+//   	ResolutionTime: jsii.String("resolutionTime"),
+//   	ResolvedImage: jsii.String("resolvedImage"),
+//   	SpecifiedImage: jsii.String("specifiedImage"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-inferencecomponent-deployedimage.html
 //

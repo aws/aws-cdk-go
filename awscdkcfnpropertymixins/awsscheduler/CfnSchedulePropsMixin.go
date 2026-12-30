@@ -21,97 +21,110 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_scheduler as scheduler } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   declare const tags: any;
-//   const cfnSchedulePropsMixin = new scheduler.CfnSchedulePropsMixin({
-//     description: 'description',
-//     endDate: 'endDate',
-//     flexibleTimeWindow: {
-//       maximumWindowInMinutes: 123,
-//       mode: 'mode',
-//     },
-//     groupName: 'groupName',
-//     kmsKeyArn: 'kmsKeyArn',
-//     name: 'name',
-//     scheduleExpression: 'scheduleExpression',
-//     scheduleExpressionTimezone: 'scheduleExpressionTimezone',
-//     startDate: 'startDate',
-//     state: 'state',
-//     target: {
-//       arn: 'arn',
-//       deadLetterConfig: {
-//         arn: 'arn',
-//       },
-//       ecsParameters: {
-//         capacityProviderStrategy: [{
-//           base: 123,
-//           capacityProvider: 'capacityProvider',
-//           weight: 123,
-//         }],
-//         enableEcsManagedTags: false,
-//         enableExecuteCommand: false,
-//         group: 'group',
-//         launchType: 'launchType',
-//         networkConfiguration: {
-//           awsvpcConfiguration: {
-//             assignPublicIp: 'assignPublicIp',
-//             securityGroups: ['securityGroups'],
-//             subnets: ['subnets'],
-//           },
-//         },
-//         placementConstraints: [{
-//           expression: 'expression',
-//           type: 'type',
-//         }],
-//         placementStrategy: [{
-//           field: 'field',
-//           type: 'type',
-//         }],
-//         platformVersion: 'platformVersion',
-//         propagateTags: 'propagateTags',
-//         referenceId: 'referenceId',
-//         tags: tags,
-//         taskCount: 123,
-//         taskDefinitionArn: 'taskDefinitionArn',
-//       },
-//       eventBridgeParameters: {
-//         detailType: 'detailType',
-//         source: 'source',
-//       },
-//       eventBridgePutEventsV2Parameters: {
-//         detailType: 'detailType',
-//         source: 'source',
-//       },
-//       eventBridgePutRawEventsParameters: {
-//         metadata: {
-//           metadataKey: 'metadata',
-//         },
-//       },
-//       input: 'input',
-//       kinesisParameters: {
-//         partitionKey: 'partitionKey',
-//       },
-//       retryPolicy: {
-//         maximumEventAgeInSeconds: 123,
-//         maximumRetryAttempts: 123,
-//       },
-//       roleArn: 'roleArn',
-//       sageMakerPipelineParameters: {
-//         pipelineParameterList: [{
-//           name: 'name',
-//           value: 'value',
-//         }],
-//       },
-//       sqsParameters: {
-//         messageGroupId: 'messageGroupId',
-//       },
-//     },
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//   var tags interface{}
+//
+//   cfnSchedulePropsMixin := awscdkcfnpropertymixins.Aws_scheduler.NewCfnSchedulePropsMixin(&CfnScheduleMixinProps{
+//   	Description: jsii.String("description"),
+//   	EndDate: jsii.String("endDate"),
+//   	FlexibleTimeWindow: &FlexibleTimeWindowProperty{
+//   		MaximumWindowInMinutes: jsii.Number(123),
+//   		Mode: jsii.String("mode"),
+//   	},
+//   	GroupName: jsii.String("groupName"),
+//   	KmsKeyArn: jsii.String("kmsKeyArn"),
+//   	Name: jsii.String("name"),
+//   	ScheduleExpression: jsii.String("scheduleExpression"),
+//   	ScheduleExpressionTimezone: jsii.String("scheduleExpressionTimezone"),
+//   	StartDate: jsii.String("startDate"),
+//   	State: jsii.String("state"),
+//   	Target: &TargetProperty{
+//   		Arn: jsii.String("arn"),
+//   		DeadLetterConfig: &DeadLetterConfigProperty{
+//   			Arn: jsii.String("arn"),
+//   		},
+//   		EcsParameters: &EcsParametersProperty{
+//   			CapacityProviderStrategy: &[]interface{}{
+//   				&CapacityProviderStrategyItemProperty{
+//   					Base: jsii.Number(123),
+//   					CapacityProvider: jsii.String("capacityProvider"),
+//   					Weight: jsii.Number(123),
+//   				},
+//   			},
+//   			EnableEcsManagedTags: jsii.Boolean(false),
+//   			EnableExecuteCommand: jsii.Boolean(false),
+//   			Group: jsii.String("group"),
+//   			LaunchType: jsii.String("launchType"),
+//   			NetworkConfiguration: &NetworkConfigurationProperty{
+//   				AwsvpcConfiguration: &AwsVpcConfigurationProperty{
+//   					AssignPublicIp: jsii.String("assignPublicIp"),
+//   					SecurityGroups: &[]*string{
+//   						jsii.String("securityGroups"),
+//   					},
+//   					Subnets: &[]*string{
+//   						jsii.String("subnets"),
+//   					},
+//   				},
+//   			},
+//   			PlacementConstraints: &[]interface{}{
+//   				&PlacementConstraintProperty{
+//   					Expression: jsii.String("expression"),
+//   					Type: jsii.String("type"),
+//   				},
+//   			},
+//   			PlacementStrategy: &[]interface{}{
+//   				&PlacementStrategyProperty{
+//   					Field: jsii.String("field"),
+//   					Type: jsii.String("type"),
+//   				},
+//   			},
+//   			PlatformVersion: jsii.String("platformVersion"),
+//   			PropagateTags: jsii.String("propagateTags"),
+//   			ReferenceId: jsii.String("referenceId"),
+//   			Tags: tags,
+//   			TaskCount: jsii.Number(123),
+//   			TaskDefinitionArn: jsii.String("taskDefinitionArn"),
+//   		},
+//   		EventBridgeParameters: &EventBridgeParametersProperty{
+//   			DetailType: jsii.String("detailType"),
+//   			Source: jsii.String("source"),
+//   		},
+//   		EventBridgePutEventsV2Parameters: &EventBridgePutEventsV2ParametersProperty{
+//   			DetailType: jsii.String("detailType"),
+//   			Source: jsii.String("source"),
+//   		},
+//   		EventBridgePutRawEventsParameters: &EventBridgePutRawEventsParametersProperty{
+//   			Metadata: map[string]*string{
+//   				"metadataKey": jsii.String("metadata"),
+//   			},
+//   		},
+//   		Input: jsii.String("input"),
+//   		KinesisParameters: &KinesisParametersProperty{
+//   			PartitionKey: jsii.String("partitionKey"),
+//   		},
+//   		RetryPolicy: &RetryPolicyProperty{
+//   			MaximumEventAgeInSeconds: jsii.Number(123),
+//   			MaximumRetryAttempts: jsii.Number(123),
+//   		},
+//   		RoleArn: jsii.String("roleArn"),
+//   		SageMakerPipelineParameters: &SageMakerPipelineParametersProperty{
+//   			PipelineParameterList: &[]interface{}{
+//   				&SageMakerPipelineParameterProperty{
+//   					Name: jsii.String("name"),
+//   					Value: jsii.String("value"),
+//   				},
+//   			},
+//   		},
+//   		SqsParameters: &SqsParametersProperty{
+//   			MessageGroupId: jsii.String("messageGroupId"),
+//   		},
+//   	},
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-scheduler-schedule.html
 //

@@ -17,21 +17,22 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_ses as ses } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnReceiptFilterPropsMixin = new ses.CfnReceiptFilterPropsMixin({
-//     filter: {
-//       ipFilter: {
-//         cidr: 'cidr',
-//         policy: 'policy',
-//       },
-//       name: 'name',
-//     },
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnReceiptFilterPropsMixin := awscdkcfnpropertymixins.Aws_ses.NewCfnReceiptFilterPropsMixin(&CfnReceiptFilterMixinProps{
+//   	Filter: &FilterProperty{
+//   		IpFilter: &IpFilterProperty{
+//   			Cidr: jsii.String("cidr"),
+//   			Policy: jsii.String("policy"),
+//   		},
+//   		Name: jsii.String("name"),
+//   	},
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ses-receiptfilter.html
 //

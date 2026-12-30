@@ -13,11 +13,12 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as iotanalytics_events } from '@aws-cdk/mixins-preview/aws-iotanalytics';
-//   import { aws_iotanalytics as interfaces_iotanalytics } from 'aws-cdk-lib/interfaces';
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//   import "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const datasetRef: interfaces_iotanalytics.IDatasetRef;
-//   const datasetEvents = iotanalytics_events.DatasetEvents.fromDataset(datasetRef);
+//   var datasetRef IDatasetRef
+//
+//   datasetEvents := awscdkmixinspreview.Events.DatasetEvents_FromDataset(datasetRef)
 //
 // Experimental.
 type DatasetEvents interface {

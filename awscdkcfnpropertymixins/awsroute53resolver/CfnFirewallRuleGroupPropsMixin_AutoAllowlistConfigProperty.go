@@ -8,12 +8,13 @@ package awsroute53resolver
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_route53resolver as route53resolver } from '@aws-cdk/cfn-property-mixins';
-//   const autoAllowlistConfigProperty: route53resolver.CfnFirewallRuleGroupPropsMixin.AutoAllowlistConfigProperty = {
-//     autoAllowlistFirewallDomainListId: 'autoAllowlistFirewallDomainListId',
-//     importFromFirewallDomainListId: 'importFromFirewallDomainListId',
-//     initialDataTimeframeHours: 123,
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   autoAllowlistConfigProperty := &AutoAllowlistConfigProperty{
+//   	AutoAllowlistFirewallDomainListId: jsii.String("autoAllowlistFirewallDomainListId"),
+//   	ImportFromFirewallDomainListId: jsii.String("importFromFirewallDomainListId"),
+//   	InitialDataTimeframeHours: jsii.Number(123),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-route53resolver-firewallrulegroup-autoallowlistconfig.html
 //

@@ -12,15 +12,16 @@ package awsrds
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_rds as rds } from '@aws-cdk/cfn-property-mixins';
-//   const scalingConfigurationProperty: rds.CfnDBClusterPropsMixin.ScalingConfigurationProperty = {
-//     autoPause: false,
-//     maxCapacity: 123,
-//     minCapacity: 123,
-//     secondsBeforeTimeout: 123,
-//     secondsUntilAutoPause: 123,
-//     timeoutAction: 'timeoutAction',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   scalingConfigurationProperty := &ScalingConfigurationProperty{
+//   	AutoPause: jsii.Boolean(false),
+//   	MaxCapacity: jsii.Number(123),
+//   	MinCapacity: jsii.Number(123),
+//   	SecondsBeforeTimeout: jsii.Number(123),
+//   	SecondsUntilAutoPause: jsii.Number(123),
+//   	TimeoutAction: jsii.String("timeoutAction"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-rds-dbcluster-scalingconfiguration.html
 //

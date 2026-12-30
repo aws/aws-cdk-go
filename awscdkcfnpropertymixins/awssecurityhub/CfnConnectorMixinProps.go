@@ -6,32 +6,41 @@ package awssecurityhub
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_securityhub as securityhub } from '@aws-cdk/cfn-property-mixins';
-//   const cfnConnectorMixinProps: securityhub.CfnConnectorMixinProps = {
-//     description: 'description',
-//     name: 'name',
-//     provider: {
-//       azure: {
-//         awsConfigConnectorArn: 'awsConfigConnectorArn',
-//         azureRegions: ['azureRegions'],
-//         scopeConfiguration: {
-//           scopeType: 'scopeType',
-//           scopeValues: ['scopeValues'],
-//         },
-//       },
-//       gcp: {
-//         awsConfigConnectorArn: 'awsConfigConnectorArn',
-//         gcpRegions: ['gcpRegions'],
-//         scopeConfiguration: {
-//           scopeType: 'scopeType',
-//           scopeValues: ['scopeValues'],
-//         },
-//       },
-//     },
-//     tags: {
-//       tagsKey: 'tags',
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnConnectorMixinProps := &CfnConnectorMixinProps{
+//   	Description: jsii.String("description"),
+//   	Name: jsii.String("name"),
+//   	Provider: &ProviderProperty{
+//   		Azure: &AzureProviderConfigurationProperty{
+//   			AwsConfigConnectorArn: jsii.String("awsConfigConnectorArn"),
+//   			AzureRegions: &[]*string{
+//   				jsii.String("azureRegions"),
+//   			},
+//   			ScopeConfiguration: &AzureScopeConfigurationProperty{
+//   				ScopeType: jsii.String("scopeType"),
+//   				ScopeValues: &[]*string{
+//   					jsii.String("scopeValues"),
+//   				},
+//   			},
+//   		},
+//   		Gcp: &GcpProviderConfigurationProperty{
+//   			AwsConfigConnectorArn: jsii.String("awsConfigConnectorArn"),
+//   			GcpRegions: &[]*string{
+//   				jsii.String("gcpRegions"),
+//   			},
+//   			ScopeConfiguration: &GcpScopeConfigurationProperty{
+//   				ScopeType: jsii.String("scopeType"),
+//   				ScopeValues: &[]*string{
+//   					jsii.String("scopeValues"),
+//   				},
+//   			},
+//   		},
+//   	},
+//   	Tags: map[string]*string{
+//   		"tagsKey": jsii.String("tags"),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-securityhub-connector.html
 //

@@ -6,14 +6,25 @@ package previewawsautoscalingevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as autoscaling_events } from '@aws-cdk/mixins-preview/aws-autoscaling';
-//   const requestParametersItem: autoscaling_events.AWSAPICallViaCloudTrail.RequestParametersItem = {
-//     key: ['key'],
-//     propagateAtLaunch: ['propagateAtLaunch'],
-//     resourceId: ['resourceId'],
-//     resourceType: ['resourceType'],
-//     value: ['value'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   requestParametersItem := &RequestParametersItem{
+//   	Key: &[]*string{
+//   		jsii.String("key"),
+//   	},
+//   	PropagateAtLaunch: &[]*string{
+//   		jsii.String("propagateAtLaunch"),
+//   	},
+//   	ResourceId: &[]*string{
+//   		jsii.String("resourceId"),
+//   	},
+//   	ResourceType: &[]*string{
+//   		jsii.String("resourceType"),
+//   	},
+//   	Value: &[]*string{
+//   		jsii.String("value"),
+//   	},
+//   }
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_RequestParametersItem struct {

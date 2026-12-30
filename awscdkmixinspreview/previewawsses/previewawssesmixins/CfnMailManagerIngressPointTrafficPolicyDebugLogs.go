@@ -14,8 +14,9 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { mixins as ses_mixins } from '@aws-cdk/mixins-preview/aws-ses';
-//   const cfnMailManagerIngressPointTrafficPolicyDebugLogs = new ses_mixins.CfnMailManagerIngressPointTrafficPolicyDebugLogs();
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   cfnMailManagerIngressPointTrafficPolicyDebugLogs := awscdkmixinspreview.Mixins.NewCfnMailManagerIngressPointTrafficPolicyDebugLogs()
 //
 type CfnMailManagerIngressPointTrafficPolicyDebugLogs interface {
 	// Delivers logs to a pre-created delivery destination.

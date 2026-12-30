@@ -12,8 +12,9 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as healthimaging_events } from '@aws-cdk/mixins-preview/aws-healthimaging';
-//   const imageSetUpdateFailed = new healthimaging_events.ImageSetUpdateFailed();
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   imageSetUpdateFailed := awscdkmixinspreview.Events.NewImageSetUpdateFailed()
 //
 // Experimental.
 type ImageSetUpdateFailed interface {

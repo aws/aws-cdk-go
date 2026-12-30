@@ -6,25 +6,30 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
-//   const unpivotOperationProperty: quicksight.CfnDataSetPropsMixin.UnpivotOperationProperty = {
-//     alias: 'alias',
-//     columnsToUnpivot: [{
-//       columnName: 'columnName',
-//       newValue: 'newValue',
-//     }],
-//     source: {
-//       columnIdMappings: [{
-//         sourceColumnId: 'sourceColumnId',
-//         targetColumnId: 'targetColumnId',
-//       }],
-//       transformOperationId: 'transformOperationId',
-//     },
-//     unpivotedLabelColumnId: 'unpivotedLabelColumnId',
-//     unpivotedLabelColumnName: 'unpivotedLabelColumnName',
-//     unpivotedValueColumnId: 'unpivotedValueColumnId',
-//     unpivotedValueColumnName: 'unpivotedValueColumnName',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   unpivotOperationProperty := &UnpivotOperationProperty{
+//   	Alias: jsii.String("alias"),
+//   	ColumnsToUnpivot: &[]interface{}{
+//   		&ColumnToUnpivotProperty{
+//   			ColumnName: jsii.String("columnName"),
+//   			NewValue: jsii.String("newValue"),
+//   		},
+//   	},
+//   	Source: &TransformOperationSourceProperty{
+//   		ColumnIdMappings: &[]interface{}{
+//   			&DataSetColumnIdMappingProperty{
+//   				SourceColumnId: jsii.String("sourceColumnId"),
+//   				TargetColumnId: jsii.String("targetColumnId"),
+//   			},
+//   		},
+//   		TransformOperationId: jsii.String("transformOperationId"),
+//   	},
+//   	UnpivotedLabelColumnId: jsii.String("unpivotedLabelColumnId"),
+//   	UnpivotedLabelColumnName: jsii.String("unpivotedLabelColumnName"),
+//   	UnpivotedValueColumnId: jsii.String("unpivotedValueColumnId"),
+//   	UnpivotedValueColumnName: jsii.String("unpivotedValueColumnName"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-dataset-unpivotoperation.html
 //

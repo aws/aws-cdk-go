@@ -9,25 +9,48 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as codecommit_events } from '@aws-cdk/mixins-preview/aws-codecommit';
-//   const codeCommitApprovalRuleTemplateChangeProps: codecommit_events.CodeCommitApprovalRuleTemplateChange.CodeCommitApprovalRuleTemplateChangeProps = {
-//     approvalRuleTemplateContentSha256: ['approvalRuleTemplateContentSha256'],
-//     approvalRuleTemplateId: ['approvalRuleTemplateId'],
-//     approvalRuleTemplateName: ['approvalRuleTemplateName'],
-//     callerUserArn: ['callerUserArn'],
-//     creationDate: ['creationDate'],
-//     event: ['event'],
-//     eventMetadata: {
-//       region: ['region'],
-//       resources: ['resources'],
-//       version: ['version'],
-//     },
-//     lastModifiedDate: ['lastModifiedDate'],
-//     notificationBody: ['notificationBody'],
-//     repositories: {
-//       repositoriesKey: 'repositories',
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   codeCommitApprovalRuleTemplateChangeProps := &CodeCommitApprovalRuleTemplateChangeProps{
+//   	ApprovalRuleTemplateContentSha256: &[]*string{
+//   		jsii.String("approvalRuleTemplateContentSha256"),
+//   	},
+//   	ApprovalRuleTemplateId: &[]*string{
+//   		jsii.String("approvalRuleTemplateId"),
+//   	},
+//   	ApprovalRuleTemplateName: &[]*string{
+//   		jsii.String("approvalRuleTemplateName"),
+//   	},
+//   	CallerUserArn: &[]*string{
+//   		jsii.String("callerUserArn"),
+//   	},
+//   	CreationDate: &[]*string{
+//   		jsii.String("creationDate"),
+//   	},
+//   	Event: &[]*string{
+//   		jsii.String("event"),
+//   	},
+//   	EventMetadata: &AWSEventMetadataProps{
+//   		Region: &[]*string{
+//   			jsii.String("region"),
+//   		},
+//   		Resources: &[]*string{
+//   			jsii.String("resources"),
+//   		},
+//   		Version: &[]*string{
+//   			jsii.String("version"),
+//   		},
+//   	},
+//   	LastModifiedDate: &[]*string{
+//   		jsii.String("lastModifiedDate"),
+//   	},
+//   	NotificationBody: &[]*string{
+//   		jsii.String("notificationBody"),
+//   	},
+//   	Repositories: map[string]*string{
+//   		"repositoriesKey": jsii.String("repositories"),
+//   	},
+//   }
 //
 // Experimental.
 type CodeCommitApprovalRuleTemplateChange_CodeCommitApprovalRuleTemplateChangeProps struct {

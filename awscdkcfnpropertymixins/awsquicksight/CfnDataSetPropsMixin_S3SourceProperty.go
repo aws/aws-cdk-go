@@ -6,23 +6,26 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
-//   const s3SourceProperty: quicksight.CfnDataSetPropsMixin.S3SourceProperty = {
-//     dataSourceArn: 'dataSourceArn',
-//     inputColumns: [{
-//       id: 'id',
-//       name: 'name',
-//       subType: 'subType',
-//       type: 'type',
-//     }],
-//     uploadSettings: {
-//       containsHeader: false,
-//       delimiter: 'delimiter',
-//       format: 'format',
-//       startFromRow: 123,
-//       textQualifier: 'textQualifier',
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   s3SourceProperty := &S3SourceProperty{
+//   	DataSourceArn: jsii.String("dataSourceArn"),
+//   	InputColumns: &[]interface{}{
+//   		&InputColumnProperty{
+//   			Id: jsii.String("id"),
+//   			Name: jsii.String("name"),
+//   			SubType: jsii.String("subType"),
+//   			Type: jsii.String("type"),
+//   		},
+//   	},
+//   	UploadSettings: &UploadSettingsProperty{
+//   		ContainsHeader: jsii.Boolean(false),
+//   		Delimiter: jsii.String("delimiter"),
+//   		Format: jsii.String("format"),
+//   		StartFromRow: jsii.Number(123),
+//   		TextQualifier: jsii.String("textQualifier"),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-dataset-s3source.html
 //

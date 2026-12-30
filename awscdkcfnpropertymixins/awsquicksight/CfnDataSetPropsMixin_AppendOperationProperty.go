@@ -6,28 +6,35 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
-//   const appendOperationProperty: quicksight.CfnDataSetPropsMixin.AppendOperationProperty = {
-//     alias: 'alias',
-//     appendedColumns: [{
-//       columnName: 'columnName',
-//       newColumnId: 'newColumnId',
-//     }],
-//     firstSource: {
-//       columnIdMappings: [{
-//         sourceColumnId: 'sourceColumnId',
-//         targetColumnId: 'targetColumnId',
-//       }],
-//       transformOperationId: 'transformOperationId',
-//     },
-//     secondSource: {
-//       columnIdMappings: [{
-//         sourceColumnId: 'sourceColumnId',
-//         targetColumnId: 'targetColumnId',
-//       }],
-//       transformOperationId: 'transformOperationId',
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   appendOperationProperty := &AppendOperationProperty{
+//   	Alias: jsii.String("alias"),
+//   	AppendedColumns: &[]interface{}{
+//   		&AppendedColumnProperty{
+//   			ColumnName: jsii.String("columnName"),
+//   			NewColumnId: jsii.String("newColumnId"),
+//   		},
+//   	},
+//   	FirstSource: &TransformOperationSourceProperty{
+//   		ColumnIdMappings: &[]interface{}{
+//   			&DataSetColumnIdMappingProperty{
+//   				SourceColumnId: jsii.String("sourceColumnId"),
+//   				TargetColumnId: jsii.String("targetColumnId"),
+//   			},
+//   		},
+//   		TransformOperationId: jsii.String("transformOperationId"),
+//   	},
+//   	SecondSource: &TransformOperationSourceProperty{
+//   		ColumnIdMappings: &[]interface{}{
+//   			&DataSetColumnIdMappingProperty{
+//   				SourceColumnId: jsii.String("sourceColumnId"),
+//   				TargetColumnId: jsii.String("targetColumnId"),
+//   			},
+//   		},
+//   		TransformOperationId: jsii.String("transformOperationId"),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-dataset-appendoperation.html
 //

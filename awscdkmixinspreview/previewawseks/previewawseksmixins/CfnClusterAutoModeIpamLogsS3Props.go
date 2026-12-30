@@ -7,15 +7,18 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { mixins as eks_mixins } from '@aws-cdk/mixins-preview/aws-eks';
-//   import { aws_kms as interfaces_kms } from 'aws-cdk-lib/interfaces';
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//   import "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const keyRef: interfaces_kms.IKeyRef;
-//   const cfnClusterAutoModeIpamLogsS3Props: eks_mixins.CfnClusterAutoModeIpamLogsS3Props = {
-//     encryptionKey: keyRef,
-//     outputFormat: eks_mixins.CfnClusterAutoModeIpamLogsOutputFormat.S3.PLAIN,
-//     recordFields: [eks_mixins.CfnClusterAutoModeIpamLogsRecordFields.LEVEL],
-//   };
+//   var keyRef IKeyRef
+//
+//   cfnClusterAutoModeIpamLogsS3Props := &CfnClusterAutoModeIpamLogsS3Props{
+//   	EncryptionKey: keyRef,
+//   	OutputFormat: awscdkmixinspreview.Mixins.CfnClusterAutoModeIpamLogsOutputFormat.S3_PLAIN,
+//   	RecordFields: &[]CfnClusterAutoModeIpamLogsRecordFields{
+//   		awscdkmixinspreview.*Mixins.CfnClusterAutoModeIpamLogsRecordFields_LEVEL,
+//   	},
+//   }
 //
 // Experimental.
 type CfnClusterAutoModeIpamLogsS3Props struct {

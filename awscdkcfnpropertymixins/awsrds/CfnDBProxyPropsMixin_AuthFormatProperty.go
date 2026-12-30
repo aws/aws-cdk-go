@@ -6,14 +6,15 @@ package awsrds
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_rds as rds } from '@aws-cdk/cfn-property-mixins';
-//   const authFormatProperty: rds.CfnDBProxyPropsMixin.AuthFormatProperty = {
-//     authScheme: 'authScheme',
-//     clientPasswordAuthType: 'clientPasswordAuthType',
-//     description: 'description',
-//     iamAuth: 'iamAuth',
-//     secretArn: 'secretArn',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   authFormatProperty := &AuthFormatProperty{
+//   	AuthScheme: jsii.String("authScheme"),
+//   	ClientPasswordAuthType: jsii.String("clientPasswordAuthType"),
+//   	Description: jsii.String("description"),
+//   	IamAuth: jsii.String("iamAuth"),
+//   	SecretArn: jsii.String("secretArn"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-rds-dbproxy-authformat.html
 //

@@ -6,65 +6,146 @@ package previewawscodebuildevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as codebuild_events } from '@aws-cdk/mixins-preview/aws-codebuild';
-//   const project: codebuild_events.AWSAPICallViaCloudTrail.Project = {
-//     arn: ['arn'],
-//     artifacts: {
-//       encryptionDisabled: ['encryptionDisabled'],
-//       location: ['location'],
-//       name: ['name'],
-//       namespaceType: ['namespaceType'],
-//       packaging: ['packaging'],
-//       type: ['type'],
-//     },
-//     badge: {
-//       badgeEnabled: ['badgeEnabled'],
-//       badgeRequestUrl: ['badgeRequestUrl'],
-//     },
-//     cache: {
-//       location: ['location'],
-//       type: ['type'],
-//     },
-//     created: ['created'],
-//     description: ['description'],
-//     encryptionKey: ['encryptionKey'],
-//     environment: {
-//       computeType: ['computeType'],
-//       environmentVariables: [{
-//         name: ['name'],
-//         type: ['type'],
-//         value: ['value'],
-//       }],
-//       image: ['image'],
-//       imagePullCredentialsType: ['imagePullCredentialsType'],
-//       privilegedMode: ['privilegedMode'],
-//       type: ['type'],
-//     },
-//     lastModified: ['lastModified'],
-//     name: ['name'],
-//     queuedTimeoutInMinutes: ['queuedTimeoutInMinutes'],
-//     serviceRole: ['serviceRole'],
-//     source: {
-//       auth: {
-//         type: ['type'],
-//       },
-//       buildspec: ['buildspec'],
-//       gitCloneDepth: ['gitCloneDepth'],
-//       gitSubmodulesConfig: {
-//         fetchSubmodules: ['fetchSubmodules'],
-//       },
-//       insecureSsl: ['insecureSsl'],
-//       location: ['location'],
-//       reportBuildStatus: ['reportBuildStatus'],
-//       type: ['type'],
-//     },
-//     sourceVersion: ['sourceVersion'],
-//     tags: [{
-//       key: ['key'],
-//       value: ['value'],
-//     }],
-//     timeoutInMinutes: ['timeoutInMinutes'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   project := &Project{
+//   	Arn: &[]*string{
+//   		jsii.String("arn"),
+//   	},
+//   	Artifacts: &Artifacts1{
+//   		EncryptionDisabled: &[]*string{
+//   			jsii.String("encryptionDisabled"),
+//   		},
+//   		Location: &[]*string{
+//   			jsii.String("location"),
+//   		},
+//   		Name: &[]*string{
+//   			jsii.String("name"),
+//   		},
+//   		NamespaceType: &[]*string{
+//   			jsii.String("namespaceType"),
+//   		},
+//   		Packaging: &[]*string{
+//   			jsii.String("packaging"),
+//   		},
+//   		Type: &[]*string{
+//   			jsii.String("type"),
+//   		},
+//   	},
+//   	Badge: &Badge{
+//   		BadgeEnabled: &[]*string{
+//   			jsii.String("badgeEnabled"),
+//   		},
+//   		BadgeRequestUrl: &[]*string{
+//   			jsii.String("badgeRequestUrl"),
+//   		},
+//   	},
+//   	Cache: &Cache{
+//   		Location: &[]*string{
+//   			jsii.String("location"),
+//   		},
+//   		Type: &[]*string{
+//   			jsii.String("type"),
+//   		},
+//   	},
+//   	Created: &[]*string{
+//   		jsii.String("created"),
+//   	},
+//   	Description: &[]*string{
+//   		jsii.String("description"),
+//   	},
+//   	EncryptionKey: &[]*string{
+//   		jsii.String("encryptionKey"),
+//   	},
+//   	Environment: &Environment1{
+//   		ComputeType: &[]*string{
+//   			jsii.String("computeType"),
+//   		},
+//   		EnvironmentVariables: &[]EnvironmentItem{
+//   			&EnvironmentItem{
+//   				Name: &[]*string{
+//   					jsii.String("name"),
+//   				},
+//   				Type: &[]*string{
+//   					jsii.String("type"),
+//   				},
+//   				Value: &[]*string{
+//   					jsii.String("value"),
+//   				},
+//   			},
+//   		},
+//   		Image: &[]*string{
+//   			jsii.String("image"),
+//   		},
+//   		ImagePullCredentialsType: &[]*string{
+//   			jsii.String("imagePullCredentialsType"),
+//   		},
+//   		PrivilegedMode: &[]*string{
+//   			jsii.String("privilegedMode"),
+//   		},
+//   		Type: &[]*string{
+//   			jsii.String("type"),
+//   		},
+//   	},
+//   	LastModified: &[]*string{
+//   		jsii.String("lastModified"),
+//   	},
+//   	Name: &[]*string{
+//   		jsii.String("name"),
+//   	},
+//   	QueuedTimeoutInMinutes: &[]*string{
+//   		jsii.String("queuedTimeoutInMinutes"),
+//   	},
+//   	ServiceRole: &[]*string{
+//   		jsii.String("serviceRole"),
+//   	},
+//   	Source: &Source1{
+//   		Auth: &Auth{
+//   			Type: &[]*string{
+//   				jsii.String("type"),
+//   			},
+//   		},
+//   		Buildspec: &[]*string{
+//   			jsii.String("buildspec"),
+//   		},
+//   		GitCloneDepth: &[]*string{
+//   			jsii.String("gitCloneDepth"),
+//   		},
+//   		GitSubmodulesConfig: &GitSubmodulesConfig{
+//   			FetchSubmodules: &[]*string{
+//   				jsii.String("fetchSubmodules"),
+//   			},
+//   		},
+//   		InsecureSsl: &[]*string{
+//   			jsii.String("insecureSsl"),
+//   		},
+//   		Location: &[]*string{
+//   			jsii.String("location"),
+//   		},
+//   		ReportBuildStatus: &[]*string{
+//   			jsii.String("reportBuildStatus"),
+//   		},
+//   		Type: &[]*string{
+//   			jsii.String("type"),
+//   		},
+//   	},
+//   	SourceVersion: &[]*string{
+//   		jsii.String("sourceVersion"),
+//   	},
+//   	Tags: &[]ProjectItem{
+//   		&ProjectItem{
+//   			Key: &[]*string{
+//   				jsii.String("key"),
+//   			},
+//   			Value: &[]*string{
+//   				jsii.String("value"),
+//   			},
+//   		},
+//   	},
+//   	TimeoutInMinutes: &[]*string{
+//   		jsii.String("timeoutInMinutes"),
+//   	},
+//   }
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_Project struct {

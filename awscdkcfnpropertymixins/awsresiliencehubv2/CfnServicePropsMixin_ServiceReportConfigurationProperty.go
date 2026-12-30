@@ -6,15 +6,18 @@ package awsresiliencehubv2
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_resiliencehubv2 as resiliencehubv2 } from '@aws-cdk/cfn-property-mixins';
-//   const serviceReportConfigurationProperty: resiliencehubv2.CfnServicePropsMixin.ServiceReportConfigurationProperty = {
-//     reportOutput: [{
-//       s3: {
-//         bucketOwner: 'bucketOwner',
-//         bucketPath: 'bucketPath',
-//       },
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   serviceReportConfigurationProperty := &ServiceReportConfigurationProperty{
+//   	ReportOutput: &[]interface{}{
+//   		&ReportOutputConfigurationProperty{
+//   			S3: &S3ReportOutputConfigurationProperty{
+//   				BucketOwner: jsii.String("bucketOwner"),
+//   				BucketPath: jsii.String("bucketPath"),
+//   			},
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-resiliencehubv2-service-servicereportconfiguration.html
 //

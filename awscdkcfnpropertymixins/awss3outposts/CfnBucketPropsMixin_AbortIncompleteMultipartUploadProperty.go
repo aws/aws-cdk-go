@@ -8,10 +8,11 @@ package awss3outposts
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_s3outposts as s3outposts } from '@aws-cdk/cfn-property-mixins';
-//   const abortIncompleteMultipartUploadProperty: s3outposts.CfnBucketPropsMixin.AbortIncompleteMultipartUploadProperty = {
-//     daysAfterInitiation: 123,
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   abortIncompleteMultipartUploadProperty := &AbortIncompleteMultipartUploadProperty{
+//   	DaysAfterInitiation: jsii.Number(123),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-s3outposts-bucket-abortincompletemultipartupload.html
 //

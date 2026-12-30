@@ -4,12 +4,13 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
-//   const visualCustomActionDefaultsProperty: quicksight.CfnTemplatePropsMixin.VisualCustomActionDefaultsProperty = {
-//     highlightOperation: {
-//       trigger: 'trigger',
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   visualCustomActionDefaultsProperty := &VisualCustomActionDefaultsProperty{
+//   	HighlightOperation: &VisualHighlightOperationProperty{
+//   		Trigger: jsii.String("trigger"),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-template-visualcustomactiondefaults.html
 //

@@ -17,21 +17,22 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_servicecatalogappregistry as servicecatalogappregistry } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const attributes: any;
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnAttributeGroupPropsMixin = new servicecatalogappregistry.CfnAttributeGroupPropsMixin({
-//     attributes: attributes,
-//     description: 'description',
-//     name: 'name',
-//     tags: {
-//       tagsKey: 'tags',
-//     },
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var attributes interface{}
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnAttributeGroupPropsMixin := awscdkcfnpropertymixins.Aws_servicecatalogappregistry.NewCfnAttributeGroupPropsMixin(&CfnAttributeGroupMixinProps{
+//   	Attributes: attributes,
+//   	Description: jsii.String("description"),
+//   	Name: jsii.String("name"),
+//   	Tags: map[string]*string{
+//   		"tagsKey": jsii.String("tags"),
+//   	},
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-servicecatalogappregistry-attributegroup.html
 //

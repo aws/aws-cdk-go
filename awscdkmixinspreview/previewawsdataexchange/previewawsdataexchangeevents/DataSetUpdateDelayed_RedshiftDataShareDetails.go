@@ -6,14 +6,25 @@ package previewawsdataexchangeevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as dataexchange_events } from '@aws-cdk/mixins-preview/aws-dataexchange';
-//   const redshiftDataShareDetails: dataexchange_events.DataSetUpdateDelayed.RedshiftDataShareDetails = {
-//     arn: ['arn'],
-//     database: ['database'],
-//     function: ['function'],
-//     table: ['table'],
-//     view: ['view'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   redshiftDataShareDetails := &RedshiftDataShareDetails{
+//   	Arn: &[]*string{
+//   		jsii.String("arn"),
+//   	},
+//   	Database: &[]*string{
+//   		jsii.String("database"),
+//   	},
+//   	Function: &[]*string{
+//   		jsii.String("function"),
+//   	},
+//   	Table: &[]*string{
+//   		jsii.String("table"),
+//   	},
+//   	View: &[]*string{
+//   		jsii.String("view"),
+//   	},
+//   }
 //
 // Experimental.
 type DataSetUpdateDelayed_RedshiftDataShareDetails struct {

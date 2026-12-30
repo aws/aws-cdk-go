@@ -13,11 +13,12 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as ecr_events } from '@aws-cdk/mixins-preview/aws-ecr';
-//   import { aws_ecr as interfaces_ecr } from 'aws-cdk-lib/interfaces';
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//   import "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const repositoryRef: interfaces_ecr.IRepositoryRef;
-//   const repositoryEvents = ecr_events.RepositoryEvents.fromRepository(repositoryRef);
+//   var repositoryRef IRepositoryRef
+//
+//   repositoryEvents := awscdkmixinspreview.Events.RepositoryEvents_FromRepository(repositoryRef)
 //
 // Experimental.
 type RepositoryEvents interface {

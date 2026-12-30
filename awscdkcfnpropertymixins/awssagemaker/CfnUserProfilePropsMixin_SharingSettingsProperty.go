@@ -8,12 +8,13 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
-//   const sharingSettingsProperty: sagemaker.CfnUserProfilePropsMixin.SharingSettingsProperty = {
-//     notebookOutputOption: 'notebookOutputOption',
-//     s3KmsKeyId: 's3KmsKeyId',
-//     s3OutputPath: 's3OutputPath',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   sharingSettingsProperty := &SharingSettingsProperty{
+//   	NotebookOutputOption: jsii.String("notebookOutputOption"),
+//   	S3KmsKeyId: jsii.String("s3KmsKeyId"),
+//   	S3OutputPath: jsii.String("s3OutputPath"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-userprofile-sharingsettings.html
 //

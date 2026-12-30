@@ -9,16 +9,27 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as qldb_events } from '@aws-cdk/mixins-preview/aws-qldb';
-//   const qLDBLedgerStateChangeProps: qldb_events.QLDBLedgerStateChange.QLDBLedgerStateChangeProps = {
-//     eventMetadata: {
-//       region: ['region'],
-//       resources: ['resources'],
-//       version: ['version'],
-//     },
-//     ledgerName: ['ledgerName'],
-//     state: ['state'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   qLDBLedgerStateChangeProps := &QLDBLedgerStateChangeProps{
+//   	EventMetadata: &AWSEventMetadataProps{
+//   		Region: &[]*string{
+//   			jsii.String("region"),
+//   		},
+//   		Resources: &[]*string{
+//   			jsii.String("resources"),
+//   		},
+//   		Version: &[]*string{
+//   			jsii.String("version"),
+//   		},
+//   	},
+//   	LedgerName: &[]*string{
+//   		jsii.String("ledgerName"),
+//   	},
+//   	State: &[]*string{
+//   		jsii.String("state"),
+//   	},
+//   }
 //
 // Experimental.
 type QLDBLedgerStateChange_QLDBLedgerStateChangeProps struct {

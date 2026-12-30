@@ -6,32 +6,37 @@ package awssecurityhub
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_securityhub as securityhub } from '@aws-cdk/cfn-property-mixins';
-//   const automationRulesFindingFieldsUpdateProperty: securityhub.CfnAutomationRulePropsMixin.AutomationRulesFindingFieldsUpdateProperty = {
-//     confidence: 123,
-//     criticality: 123,
-//     note: {
-//       text: 'text',
-//       updatedBy: 'updatedBy',
-//     },
-//     relatedFindings: [{
-//       id: 'id',
-//       productArn: 'productArn',
-//     }],
-//     severity: {
-//       label: 'label',
-//       normalized: 123,
-//       product: 123,
-//     },
-//     types: ['types'],
-//     userDefinedFields: {
-//       userDefinedFieldsKey: 'userDefinedFields',
-//     },
-//     verificationState: 'verificationState',
-//     workflow: {
-//       status: 'status',
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   automationRulesFindingFieldsUpdateProperty := &AutomationRulesFindingFieldsUpdateProperty{
+//   	Confidence: jsii.Number(123),
+//   	Criticality: jsii.Number(123),
+//   	Note: &NoteUpdateProperty{
+//   		Text: jsii.String("text"),
+//   		UpdatedBy: jsii.String("updatedBy"),
+//   	},
+//   	RelatedFindings: &[]interface{}{
+//   		&RelatedFindingProperty{
+//   			Id: jsii.String("id"),
+//   			ProductArn: jsii.String("productArn"),
+//   		},
+//   	},
+//   	Severity: &SeverityUpdateProperty{
+//   		Label: jsii.String("label"),
+//   		Normalized: jsii.Number(123),
+//   		Product: jsii.Number(123),
+//   	},
+//   	Types: &[]*string{
+//   		jsii.String("types"),
+//   	},
+//   	UserDefinedFields: map[string]*string{
+//   		"userDefinedFieldsKey": jsii.String("userDefinedFields"),
+//   	},
+//   	VerificationState: jsii.String("verificationState"),
+//   	Workflow: &WorkflowUpdateProperty{
+//   		Status: jsii.String("status"),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-securityhub-automationrule-automationrulesfindingfieldsupdate.html
 //

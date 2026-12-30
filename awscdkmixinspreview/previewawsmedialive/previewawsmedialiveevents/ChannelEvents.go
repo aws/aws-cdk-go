@@ -13,11 +13,12 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as medialive_events } from '@aws-cdk/mixins-preview/aws-medialive';
-//   import { aws_medialive as interfaces_medialive } from 'aws-cdk-lib/interfaces';
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//   import "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const channelRef: interfaces_medialive.IChannelRef;
-//   const channelEvents = medialive_events.ChannelEvents.fromChannel(channelRef);
+//   var channelRef IChannelRef
+//
+//   channelEvents := awscdkmixinspreview.Events.ChannelEvents_FromChannel(channelRef)
 //
 // Experimental.
 type ChannelEvents interface {

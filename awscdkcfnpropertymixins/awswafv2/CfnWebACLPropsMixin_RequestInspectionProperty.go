@@ -10,16 +10,17 @@ package awswafv2
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_wafv2 as wafv2 } from '@aws-cdk/cfn-property-mixins';
-//   const requestInspectionProperty: wafv2.CfnWebACLPropsMixin.RequestInspectionProperty = {
-//     passwordField: {
-//       identifier: 'identifier',
-//     },
-//     payloadType: 'payloadType',
-//     usernameField: {
-//       identifier: 'identifier',
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   requestInspectionProperty := &RequestInspectionProperty{
+//   	PasswordField: &FieldIdentifierProperty{
+//   		Identifier: jsii.String("identifier"),
+//   	},
+//   	PayloadType: jsii.String("payloadType"),
+//   	UsernameField: &FieldIdentifierProperty{
+//   		Identifier: jsii.String("identifier"),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-wafv2-webacl-requestinspection.html
 //

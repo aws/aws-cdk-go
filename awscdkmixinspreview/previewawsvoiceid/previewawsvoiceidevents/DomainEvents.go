@@ -13,11 +13,12 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as voiceid_events } from '@aws-cdk/mixins-preview/aws-voiceid';
-//   import { aws_voiceid as interfaces_voiceid } from 'aws-cdk-lib/interfaces';
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//   import "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const domainRef: interfaces_voiceid.IDomainRef;
-//   const domainEvents = voiceid_events.DomainEvents.fromDomain(domainRef);
+//   var domainRef IDomainRef
+//
+//   domainEvents := awscdkmixinspreview.Events.DomainEvents_FromDomain(domainRef)
 //
 // Experimental.
 type DomainEvents interface {

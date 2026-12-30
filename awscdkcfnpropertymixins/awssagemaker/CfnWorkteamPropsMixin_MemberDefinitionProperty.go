@@ -6,17 +6,20 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
-//   const memberDefinitionProperty: sagemaker.CfnWorkteamPropsMixin.MemberDefinitionProperty = {
-//     cognitoMemberDefinition: {
-//       cognitoClientId: 'cognitoClientId',
-//       cognitoUserGroup: 'cognitoUserGroup',
-//       cognitoUserPool: 'cognitoUserPool',
-//     },
-//     oidcMemberDefinition: {
-//       oidcGroups: ['oidcGroups'],
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   memberDefinitionProperty := &MemberDefinitionProperty{
+//   	CognitoMemberDefinition: &CognitoMemberDefinitionProperty{
+//   		CognitoClientId: jsii.String("cognitoClientId"),
+//   		CognitoUserGroup: jsii.String("cognitoUserGroup"),
+//   		CognitoUserPool: jsii.String("cognitoUserPool"),
+//   	},
+//   	OidcMemberDefinition: &OidcMemberDefinitionProperty{
+//   		OidcGroups: &[]*string{
+//   			jsii.String("oidcGroups"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-workteam-memberdefinition.html
 //

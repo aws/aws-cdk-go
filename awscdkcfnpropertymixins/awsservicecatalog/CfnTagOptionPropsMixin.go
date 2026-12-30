@@ -17,17 +17,18 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_servicecatalog as servicecatalog } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnTagOptionPropsMixin = new servicecatalog.CfnTagOptionPropsMixin({
-//     active: false,
-//     key: 'key',
-//     value: 'value',
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnTagOptionPropsMixin := awscdkcfnpropertymixins.Aws_servicecatalog.NewCfnTagOptionPropsMixin(&CfnTagOptionMixinProps{
+//   	Active: jsii.Boolean(false),
+//   	Key: jsii.String("key"),
+//   	Value: jsii.String("value"),
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-servicecatalog-tagoption.html
 //

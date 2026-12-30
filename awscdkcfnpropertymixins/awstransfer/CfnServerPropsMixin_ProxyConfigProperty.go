@@ -4,10 +4,11 @@ package awstransfer
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_transfer as transfer } from '@aws-cdk/cfn-property-mixins';
-//   const proxyConfigProperty: transfer.CfnServerPropsMixin.ProxyConfigProperty = {
-//     sftpMode: 'sftpMode',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   proxyConfigProperty := &ProxyConfigProperty{
+//   	SftpMode: jsii.String("sftpMode"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-transfer-server-proxyconfig.html
 //

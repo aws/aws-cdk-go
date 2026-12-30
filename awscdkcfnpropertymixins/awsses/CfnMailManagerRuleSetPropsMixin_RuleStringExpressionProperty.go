@@ -6,20 +6,23 @@ package awsses
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_ses as ses } from '@aws-cdk/cfn-property-mixins';
-//   const ruleStringExpressionProperty: ses.CfnMailManagerRuleSetPropsMixin.RuleStringExpressionProperty = {
-//     evaluate: {
-//       analysis: {
-//         analyzer: 'analyzer',
-//         resultField: 'resultField',
-//       },
-//       attribute: 'attribute',
-//       clientCertificateAttribute: 'clientCertificateAttribute',
-//       mimeHeaderAttribute: 'mimeHeaderAttribute',
-//     },
-//     operator: 'operator',
-//     values: ['values'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   ruleStringExpressionProperty := &RuleStringExpressionProperty{
+//   	Evaluate: &RuleStringToEvaluateProperty{
+//   		Analysis: &AnalysisProperty{
+//   			Analyzer: jsii.String("analyzer"),
+//   			ResultField: jsii.String("resultField"),
+//   		},
+//   		Attribute: jsii.String("attribute"),
+//   		ClientCertificateAttribute: jsii.String("clientCertificateAttribute"),
+//   		MimeHeaderAttribute: jsii.String("mimeHeaderAttribute"),
+//   	},
+//   	Operator: jsii.String("operator"),
+//   	Values: &[]*string{
+//   		jsii.String("values"),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ses-mailmanagerruleset-rulestringexpression.html
 //

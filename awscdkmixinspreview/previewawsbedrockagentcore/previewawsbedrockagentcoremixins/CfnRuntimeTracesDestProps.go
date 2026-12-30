@@ -4,10 +4,13 @@ package previewawsbedrockagentcoremixins
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { mixins as bedrockagentcore_mixins } from '@aws-cdk/mixins-preview/aws-bedrockagentcore';
-//   const cfnRuntimeTracesDestProps: bedrockagentcore_mixins.CfnRuntimeTracesDestProps = {
-//     recordFields: [bedrockagentcore_mixins.CfnRuntimeTracesRecordFields.TIMESTAMP],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   cfnRuntimeTracesDestProps := &CfnRuntimeTracesDestProps{
+//   	RecordFields: &[]CfnRuntimeTracesRecordFields{
+//   		awscdkmixinspreview.Mixins.CfnRuntimeTracesRecordFields_TIMESTAMP,
+//   	},
+//   }
 //
 // Experimental.
 type CfnRuntimeTracesDestProps struct {

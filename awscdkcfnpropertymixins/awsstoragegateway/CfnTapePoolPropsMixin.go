@@ -15,22 +15,25 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_storagegateway as storagegateway } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnTapePoolPropsMixin = new storagegateway.CfnTapePoolPropsMixin({
-//     poolName: 'poolName',
-//     retentionLockTimeInDays: 123,
-//     retentionLockType: 'retentionLockType',
-//     storageClass: 'storageClass',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnTapePoolPropsMixin := awscdkcfnpropertymixins.Aws_storagegateway.NewCfnTapePoolPropsMixin(&CfnTapePoolMixinProps{
+//   	PoolName: jsii.String("poolName"),
+//   	RetentionLockTimeInDays: jsii.Number(123),
+//   	RetentionLockType: jsii.String("retentionLockType"),
+//   	StorageClass: jsii.String("storageClass"),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-storagegateway-tapepool.html
 //

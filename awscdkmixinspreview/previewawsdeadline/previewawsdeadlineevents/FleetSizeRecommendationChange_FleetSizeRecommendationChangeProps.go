@@ -9,18 +9,33 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as deadline_events } from '@aws-cdk/mixins-preview/aws-deadline';
-//   const fleetSizeRecommendationChangeProps: deadline_events.FleetSizeRecommendationChange.FleetSizeRecommendationChangeProps = {
-//     eventMetadata: {
-//       region: ['region'],
-//       resources: ['resources'],
-//       version: ['version'],
-//     },
-//     farmId: ['farmId'],
-//     fleetId: ['fleetId'],
-//     newFleetSize: ['newFleetSize'],
-//     oldFleetSize: ['oldFleetSize'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   fleetSizeRecommendationChangeProps := &FleetSizeRecommendationChangeProps{
+//   	EventMetadata: &AWSEventMetadataProps{
+//   		Region: &[]*string{
+//   			jsii.String("region"),
+//   		},
+//   		Resources: &[]*string{
+//   			jsii.String("resources"),
+//   		},
+//   		Version: &[]*string{
+//   			jsii.String("version"),
+//   		},
+//   	},
+//   	FarmId: &[]*string{
+//   		jsii.String("farmId"),
+//   	},
+//   	FleetId: &[]*string{
+//   		jsii.String("fleetId"),
+//   	},
+//   	NewFleetSize: &[]*string{
+//   		jsii.String("newFleetSize"),
+//   	},
+//   	OldFleetSize: &[]*string{
+//   		jsii.String("oldFleetSize"),
+//   	},
+//   }
 //
 // Experimental.
 type FleetSizeRecommendationChange_FleetSizeRecommendationChangeProps struct {

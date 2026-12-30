@@ -6,11 +6,12 @@ package awsram
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_ram as ram } from '@aws-cdk/cfn-property-mixins';
-//   const cfnResourceAssociationMixinProps: ram.CfnResourceAssociationMixinProps = {
-//     resourceArn: 'resourceArn',
-//     resourceShareArn: 'resourceShareArn',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnResourceAssociationMixinProps := &CfnResourceAssociationMixinProps{
+//   	ResourceArn: jsii.String("resourceArn"),
+//   	ResourceShareArn: jsii.String("resourceShareArn"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ram-resourceassociation.html
 //

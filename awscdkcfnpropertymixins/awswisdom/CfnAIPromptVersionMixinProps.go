@@ -6,12 +6,13 @@ package awswisdom
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_wisdom as wisdom } from '@aws-cdk/cfn-property-mixins';
-//   const cfnAIPromptVersionMixinProps: wisdom.CfnAIPromptVersionMixinProps = {
-//     aiPromptId: 'aiPromptId',
-//     assistantId: 'assistantId',
-//     modifiedTimeSeconds: 123,
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnAIPromptVersionMixinProps := &CfnAIPromptVersionMixinProps{
+//   	AiPromptId: jsii.String("aiPromptId"),
+//   	AssistantId: jsii.String("assistantId"),
+//   	ModifiedTimeSeconds: jsii.Number(123),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-wisdom-aipromptversion.html
 //

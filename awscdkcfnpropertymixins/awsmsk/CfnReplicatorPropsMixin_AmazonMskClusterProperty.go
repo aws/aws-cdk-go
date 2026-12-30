@@ -6,10 +6,11 @@ package awsmsk
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_msk as msk } from '@aws-cdk/cfn-property-mixins';
-//   const amazonMskClusterProperty: msk.CfnReplicatorPropsMixin.AmazonMskClusterProperty = {
-//     mskClusterArn: 'mskClusterArn',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   amazonMskClusterProperty := &AmazonMskClusterProperty{
+//   	MskClusterArn: jsii.String("mskClusterArn"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-msk-replicator-amazonmskcluster.html
 //

@@ -8,12 +8,13 @@ package awss3
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_s3 as s3 } from '@aws-cdk/cfn-property-mixins';
-//   const noncurrentVersionTransitionProperty: s3.CfnBucketPropsMixin.NoncurrentVersionTransitionProperty = {
-//     newerNoncurrentVersions: 123,
-//     storageClass: 'storageClass',
-//     transitionInDays: 123,
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   noncurrentVersionTransitionProperty := &NoncurrentVersionTransitionProperty{
+//   	NewerNoncurrentVersions: jsii.Number(123),
+//   	StorageClass: jsii.String("storageClass"),
+//   	TransitionInDays: jsii.Number(123),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-s3-bucket-noncurrentversiontransition.html
 //

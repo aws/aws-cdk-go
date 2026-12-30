@@ -6,18 +6,37 @@ package previewawsguarddutyevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as guardduty_events } from '@aws-cdk/mixins-preview/aws-guardduty';
-//   const newPolicy: guardduty_events.GuardDutyFinding.NewPolicy = {
-//     allowUsersToChangePassword: ['allowUsersToChangePassword'],
-//     hardExpiry: ['hardExpiry'],
-//     maxPasswordAge: ['maxPasswordAge'],
-//     minimumPasswordLength: ['minimumPasswordLength'],
-//     passwordReusePrevention: ['passwordReusePrevention'],
-//     requireLowercaseCharacters: ['requireLowercaseCharacters'],
-//     requireNumbers: ['requireNumbers'],
-//     requireSymbols: ['requireSymbols'],
-//     requireUppercaseCharacters: ['requireUppercaseCharacters'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   newPolicy := &NewPolicy{
+//   	AllowUsersToChangePassword: &[]*string{
+//   		jsii.String("allowUsersToChangePassword"),
+//   	},
+//   	HardExpiry: &[]*string{
+//   		jsii.String("hardExpiry"),
+//   	},
+//   	MaxPasswordAge: &[]*string{
+//   		jsii.String("maxPasswordAge"),
+//   	},
+//   	MinimumPasswordLength: &[]*string{
+//   		jsii.String("minimumPasswordLength"),
+//   	},
+//   	PasswordReusePrevention: &[]*string{
+//   		jsii.String("passwordReusePrevention"),
+//   	},
+//   	RequireLowercaseCharacters: &[]*string{
+//   		jsii.String("requireLowercaseCharacters"),
+//   	},
+//   	RequireNumbers: &[]*string{
+//   		jsii.String("requireNumbers"),
+//   	},
+//   	RequireSymbols: &[]*string{
+//   		jsii.String("requireSymbols"),
+//   	},
+//   	RequireUppercaseCharacters: &[]*string{
+//   		jsii.String("requireUppercaseCharacters"),
+//   	},
+//   }
 //
 // Experimental.
 type GuardDutyFinding_NewPolicy struct {

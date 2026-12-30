@@ -8,21 +8,24 @@ package awss3
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_s3 as s3 } from '@aws-cdk/cfn-property-mixins';
-//   const inventoryConfigurationProperty: s3.CfnBucketPropsMixin.InventoryConfigurationProperty = {
-//     destination: {
-//       bucketAccountId: 'bucketAccountId',
-//       bucketArn: 'bucketArn',
-//       format: 'format',
-//       prefix: 'prefix',
-//     },
-//     enabled: false,
-//     id: 'id',
-//     includedObjectVersions: 'includedObjectVersions',
-//     optionalFields: ['optionalFields'],
-//     prefix: 'prefix',
-//     scheduleFrequency: 'scheduleFrequency',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   inventoryConfigurationProperty := &InventoryConfigurationProperty{
+//   	Destination: &DestinationProperty{
+//   		BucketAccountId: jsii.String("bucketAccountId"),
+//   		BucketArn: jsii.String("bucketArn"),
+//   		Format: jsii.String("format"),
+//   		Prefix: jsii.String("prefix"),
+//   	},
+//   	Enabled: jsii.Boolean(false),
+//   	Id: jsii.String("id"),
+//   	IncludedObjectVersions: jsii.String("includedObjectVersions"),
+//   	OptionalFields: &[]*string{
+//   		jsii.String("optionalFields"),
+//   	},
+//   	Prefix: jsii.String("prefix"),
+//   	ScheduleFrequency: jsii.String("scheduleFrequency"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-s3-bucket-inventoryconfiguration.html
 //

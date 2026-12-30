@@ -6,15 +6,28 @@ package previewawsecrevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as ecr_events } from '@aws-cdk/mixins-preview/aws-ecr';
-//   const findingSeverityCounts: ecr_events.ECRImageScan.FindingSeverityCounts = {
-//     critical: ['critical'],
-//     high: ['high'],
-//     informational: ['informational'],
-//     low: ['low'],
-//     medium: ['medium'],
-//     undefined: ['undefined'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   findingSeverityCounts := &FindingSeverityCounts{
+//   	Critical: &[]*string{
+//   		jsii.String("critical"),
+//   	},
+//   	High: &[]*string{
+//   		jsii.String("high"),
+//   	},
+//   	Informational: &[]*string{
+//   		jsii.String("informational"),
+//   	},
+//   	Low: &[]*string{
+//   		jsii.String("low"),
+//   	},
+//   	Medium: &[]*string{
+//   		jsii.String("medium"),
+//   	},
+//   	Undefined: &[]*string{
+//   		jsii.String("undefined"),
+//   	},
+//   }
 //
 // Experimental.
 type ECRImageScan_FindingSeverityCounts struct {

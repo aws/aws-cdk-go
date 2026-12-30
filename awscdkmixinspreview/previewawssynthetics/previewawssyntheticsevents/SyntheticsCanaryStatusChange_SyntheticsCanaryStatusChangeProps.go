@@ -9,32 +9,63 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as synthetics_events } from '@aws-cdk/mixins-preview/aws-synthetics';
-//   const syntheticsCanaryStatusChangeProps: synthetics_events.SyntheticsCanaryStatusChange.SyntheticsCanaryStatusChangeProps = {
-//     accountId: ['accountId'],
-//     canaryId: ['canaryId'],
-//     canaryName: ['canaryName'],
-//     changedConfig: {
-//       executionArn: {
-//         currentValue: ['currentValue'],
-//         previousValue: ['previousValue'],
-//       },
-//       testCodeLayerVersionArn: {
-//         currentValue: ['currentValue'],
-//         previousValue: ['previousValue'],
-//       },
-//     },
-//     currentState: ['currentState'],
-//     eventMetadata: {
-//       region: ['region'],
-//       resources: ['resources'],
-//       version: ['version'],
-//     },
-//     message: ['message'],
-//     previousState: ['previousState'],
-//     sourceLocation: ['sourceLocation'],
-//     updatedOn: ['updatedOn'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   syntheticsCanaryStatusChangeProps := &SyntheticsCanaryStatusChangeProps{
+//   	AccountId: &[]*string{
+//   		jsii.String("accountId"),
+//   	},
+//   	CanaryId: &[]*string{
+//   		jsii.String("canaryId"),
+//   	},
+//   	CanaryName: &[]*string{
+//   		jsii.String("canaryName"),
+//   	},
+//   	ChangedConfig: &ChangedConfig{
+//   		ExecutionArn: &ExecutionArn{
+//   			CurrentValue: &[]*string{
+//   				jsii.String("currentValue"),
+//   			},
+//   			PreviousValue: &[]*string{
+//   				jsii.String("previousValue"),
+//   			},
+//   		},
+//   		TestCodeLayerVersionArn: &TestCodeLayerVersionArn{
+//   			CurrentValue: &[]*string{
+//   				jsii.String("currentValue"),
+//   			},
+//   			PreviousValue: &[]*string{
+//   				jsii.String("previousValue"),
+//   			},
+//   		},
+//   	},
+//   	CurrentState: &[]*string{
+//   		jsii.String("currentState"),
+//   	},
+//   	EventMetadata: &AWSEventMetadataProps{
+//   		Region: &[]*string{
+//   			jsii.String("region"),
+//   		},
+//   		Resources: &[]*string{
+//   			jsii.String("resources"),
+//   		},
+//   		Version: &[]*string{
+//   			jsii.String("version"),
+//   		},
+//   	},
+//   	Message: &[]*string{
+//   		jsii.String("message"),
+//   	},
+//   	PreviousState: &[]*string{
+//   		jsii.String("previousState"),
+//   	},
+//   	SourceLocation: &[]*string{
+//   		jsii.String("sourceLocation"),
+//   	},
+//   	UpdatedOn: &[]*string{
+//   		jsii.String("updatedOn"),
+//   	},
+//   }
 //
 // Experimental.
 type SyntheticsCanaryStatusChange_SyntheticsCanaryStatusChangeProps struct {

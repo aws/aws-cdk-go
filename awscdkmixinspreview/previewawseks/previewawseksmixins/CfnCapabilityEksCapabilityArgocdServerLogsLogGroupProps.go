@@ -4,11 +4,14 @@ package previewawseksmixins
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { mixins as eks_mixins } from '@aws-cdk/mixins-preview/aws-eks';
-//   const cfnCapabilityEksCapabilityArgocdServerLogsLogGroupProps: eks_mixins.CfnCapabilityEksCapabilityArgocdServerLogsLogGroupProps = {
-//     outputFormat: eks_mixins.CfnCapabilityEksCapabilityArgocdServerLogsOutputFormat.LogGroup.PLAIN,
-//     recordFields: [eks_mixins.CfnCapabilityEksCapabilityArgocdServerLogsRecordFields.TIMESTAMP],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   cfnCapabilityEksCapabilityArgocdServerLogsLogGroupProps := &CfnCapabilityEksCapabilityArgocdServerLogsLogGroupProps{
+//   	OutputFormat: awscdkmixinspreview.Mixins.CfnCapabilityEksCapabilityArgocdServerLogsOutputFormat.LogGroup_PLAIN,
+//   	RecordFields: &[]CfnCapabilityEksCapabilityArgocdServerLogsRecordFields{
+//   		awscdkmixinspreview.*Mixins.CfnCapabilityEksCapabilityArgocdServerLogsRecordFields_TIMESTAMP,
+//   	},
+//   }
 //
 // Experimental.
 type CfnCapabilityEksCapabilityArgocdServerLogsLogGroupProps struct {

@@ -15,23 +15,26 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_transfer as transfer } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnHostKeyPropsMixin = new transfer.CfnHostKeyPropsMixin({
-//     description: 'description',
-//     hostKeyBody: 'hostKeyBody',
-//     kmsKey: 'kmsKey',
-//     serverId: 'serverId',
-//     storageType: 'storageType',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnHostKeyPropsMixin := awscdkcfnpropertymixins.Aws_transfer.NewCfnHostKeyPropsMixin(&CfnHostKeyMixinProps{
+//   	Description: jsii.String("description"),
+//   	HostKeyBody: jsii.String("hostKeyBody"),
+//   	KmsKey: jsii.String("kmsKey"),
+//   	ServerId: jsii.String("serverId"),
+//   	StorageType: jsii.String("storageType"),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-transfer-hostkey.html
 //

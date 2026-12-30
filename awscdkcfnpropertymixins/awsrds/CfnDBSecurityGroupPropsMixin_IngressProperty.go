@@ -8,13 +8,14 @@ package awsrds
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_rds as rds } from '@aws-cdk/cfn-property-mixins';
-//   const ingressProperty: rds.CfnDBSecurityGroupPropsMixin.IngressProperty = {
-//     cidrip: 'cidrip',
-//     ec2SecurityGroupId: 'ec2SecurityGroupId',
-//     ec2SecurityGroupName: 'ec2SecurityGroupName',
-//     ec2SecurityGroupOwnerId: 'ec2SecurityGroupOwnerId',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   ingressProperty := &IngressProperty{
+//   	Cidrip: jsii.String("cidrip"),
+//   	Ec2SecurityGroupId: jsii.String("ec2SecurityGroupId"),
+//   	Ec2SecurityGroupName: jsii.String("ec2SecurityGroupName"),
+//   	Ec2SecurityGroupOwnerId: jsii.String("ec2SecurityGroupOwnerId"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-rds-dbsecuritygroup-ingress.html
 //

@@ -8,12 +8,13 @@ package awssecurityhub
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_securityhub as securityhub } from '@aws-cdk/cfn-property-mixins';
-//   const mapFilterProperty: securityhub.CfnAutomationRuleV2PropsMixin.MapFilterProperty = {
-//     comparison: 'comparison',
-//     key: 'key',
-//     value: 'value',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   mapFilterProperty := &MapFilterProperty{
+//   	Comparison: jsii.String("comparison"),
+//   	Key: jsii.String("key"),
+//   	Value: jsii.String("value"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-securityhub-automationrulev2-mapfilter.html
 //

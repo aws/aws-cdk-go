@@ -6,17 +6,18 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
-//   const tileStyleProperty: quicksight.CfnThemePropsMixin.TileStyleProperty = {
-//     backgroundColor: 'backgroundColor',
-//     border: {
-//       color: 'color',
-//       show: false,
-//       width: 'width',
-//     },
-//     borderRadius: 'borderRadius',
-//     padding: 'padding',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   tileStyleProperty := &TileStyleProperty{
+//   	BackgroundColor: jsii.String("backgroundColor"),
+//   	Border: &BorderStyleProperty{
+//   		Color: jsii.String("color"),
+//   		Show: jsii.Boolean(false),
+//   		Width: jsii.String("width"),
+//   	},
+//   	BorderRadius: jsii.String("borderRadius"),
+//   	Padding: jsii.String("padding"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-theme-tilestyle.html
 //

@@ -6,46 +6,49 @@ package awssam
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sam as sam } from '@aws-cdk/cfn-property-mixins';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
-//   declare const definition: any;
-//   const cfnStateMachineMixinProps: sam.CfnStateMachineMixinProps = {
-//     definition: definition,
-//     definitionSubstitutions: {
-//       definitionSubstitutionsKey: 'definitionSubstitutions',
-//     },
-//     definitionUri: 'definitionUri',
-//     events: {
-//       eventsKey: {
-//         properties: {
-//           method: 'method',
-//           path: 'path',
-//           restApiId: 'restApiId',
-//         },
-//         type: 'type',
-//       },
-//     },
-//     logging: {
-//       destinations: [{
-//         cloudWatchLogsLogGroup: {
-//           logGroupArn: 'logGroupArn',
-//         },
-//       }],
-//       includeExecutionData: false,
-//       level: 'level',
-//     },
-//     name: 'name',
-//     permissionsBoundaries: 'permissionsBoundaries',
-//     policies: 'policies',
-//     role: 'role',
-//     tags: {
-//       tagsKey: 'tags',
-//     },
-//     tracing: {
-//       enabled: false,
-//     },
-//     type: 'type',
-//   };
+//   var definition interface{}
+//
+//   cfnStateMachineMixinProps := &CfnStateMachineMixinProps{
+//   	Definition: definition,
+//   	DefinitionSubstitutions: map[string]*string{
+//   		"definitionSubstitutionsKey": jsii.String("definitionSubstitutions"),
+//   	},
+//   	DefinitionUri: jsii.String("definitionUri"),
+//   	Events: map[string]interface{}{
+//   		"eventsKey": &EventSourceProperty{
+//   			Properties: &ApiEventProperty{
+//   				Method: jsii.String("method"),
+//   				Path: jsii.String("path"),
+//   				RestApiId: jsii.String("restApiId"),
+//   			},
+//   			Type: jsii.String("type"),
+//   		},
+//   	},
+//   	Logging: &LoggingConfigurationProperty{
+//   		Destinations: &[]interface{}{
+//   			&LogDestinationProperty{
+//   				CloudWatchLogsLogGroup: &CloudWatchLogsLogGroupProperty{
+//   					LogGroupArn: jsii.String("logGroupArn"),
+//   				},
+//   			},
+//   		},
+//   		IncludeExecutionData: jsii.Boolean(false),
+//   		Level: jsii.String("level"),
+//   	},
+//   	Name: jsii.String("name"),
+//   	PermissionsBoundaries: jsii.String("permissionsBoundaries"),
+//   	Policies: jsii.String("policies"),
+//   	Role: jsii.String("role"),
+//   	Tags: map[string]*string{
+//   		"tagsKey": jsii.String("tags"),
+//   	},
+//   	Tracing: &TracingConfigurationProperty{
+//   		Enabled: jsii.Boolean(false),
+//   	},
+//   	Type: jsii.String("type"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-serverless-statemachine.html
 //

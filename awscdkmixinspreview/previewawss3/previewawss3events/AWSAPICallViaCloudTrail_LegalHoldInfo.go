@@ -6,11 +6,16 @@ package previewawss3events
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as s3_events } from '@aws-cdk/mixins-preview/aws-s3';
-//   const legalHoldInfo: s3_events.AWSAPICallViaCloudTrail.LegalHoldInfo = {
-//     isUnderLegalHold: ['isUnderLegalHold'],
-//     lastModifiedTime: ['lastModifiedTime'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   legalHoldInfo := &LegalHoldInfo{
+//   	IsUnderLegalHold: &[]*string{
+//   		jsii.String("isUnderLegalHold"),
+//   	},
+//   	LastModifiedTime: &[]*string{
+//   		jsii.String("lastModifiedTime"),
+//   	},
+//   }
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_LegalHoldInfo struct {

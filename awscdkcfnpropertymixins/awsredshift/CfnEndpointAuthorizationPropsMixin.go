@@ -15,18 +15,21 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_redshift as redshift } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnEndpointAuthorizationPropsMixin = new redshift.CfnEndpointAuthorizationPropsMixin({
-//     account: 'account',
-//     clusterIdentifier: 'clusterIdentifier',
-//     force: false,
-//     vpcIds: ['vpcIds'],
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnEndpointAuthorizationPropsMixin := awscdkcfnpropertymixins.Aws_redshift.NewCfnEndpointAuthorizationPropsMixin(&CfnEndpointAuthorizationMixinProps{
+//   	Account: jsii.String("account"),
+//   	ClusterIdentifier: jsii.String("clusterIdentifier"),
+//   	Force: jsii.Boolean(false),
+//   	VpcIds: &[]interface{}{
+//   		jsii.String("vpcIds"),
+//   	},
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-redshift-endpointauthorization.html
 //

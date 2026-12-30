@@ -8,45 +8,46 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
-//   const processingInputsObjectProperty: sagemaker.CfnProcessingJobPropsMixin.ProcessingInputsObjectProperty = {
-//     appManaged: false,
-//     datasetDefinition: {
-//       athenaDatasetDefinition: {
-//         catalog: 'catalog',
-//         database: 'database',
-//         kmsKeyId: 'kmsKeyId',
-//         outputCompression: 'outputCompression',
-//         outputFormat: 'outputFormat',
-//         outputS3Uri: 'outputS3Uri',
-//         queryString: 'queryString',
-//         workGroup: 'workGroup',
-//       },
-//       dataDistributionType: 'dataDistributionType',
-//       inputMode: 'inputMode',
-//       localPath: 'localPath',
-//       redshiftDatasetDefinition: {
-//         clusterId: 'clusterId',
-//         clusterRoleArn: 'clusterRoleArn',
-//         database: 'database',
-//         dbUser: 'dbUser',
-//         kmsKeyId: 'kmsKeyId',
-//         outputCompression: 'outputCompression',
-//         outputFormat: 'outputFormat',
-//         outputS3Uri: 'outputS3Uri',
-//         queryString: 'queryString',
-//       },
-//     },
-//     inputName: 'inputName',
-//     s3Input: {
-//       localPath: 'localPath',
-//       s3CompressionType: 's3CompressionType',
-//       s3DataDistributionType: 's3DataDistributionType',
-//       s3DataType: 's3DataType',
-//       s3InputMode: 's3InputMode',
-//       s3Uri: 's3Uri',
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   processingInputsObjectProperty := &ProcessingInputsObjectProperty{
+//   	AppManaged: jsii.Boolean(false),
+//   	DatasetDefinition: &DatasetDefinitionProperty{
+//   		AthenaDatasetDefinition: &AthenaDatasetDefinitionProperty{
+//   			Catalog: jsii.String("catalog"),
+//   			Database: jsii.String("database"),
+//   			KmsKeyId: jsii.String("kmsKeyId"),
+//   			OutputCompression: jsii.String("outputCompression"),
+//   			OutputFormat: jsii.String("outputFormat"),
+//   			OutputS3Uri: jsii.String("outputS3Uri"),
+//   			QueryString: jsii.String("queryString"),
+//   			WorkGroup: jsii.String("workGroup"),
+//   		},
+//   		DataDistributionType: jsii.String("dataDistributionType"),
+//   		InputMode: jsii.String("inputMode"),
+//   		LocalPath: jsii.String("localPath"),
+//   		RedshiftDatasetDefinition: &RedshiftDatasetDefinitionProperty{
+//   			ClusterId: jsii.String("clusterId"),
+//   			ClusterRoleArn: jsii.String("clusterRoleArn"),
+//   			Database: jsii.String("database"),
+//   			DbUser: jsii.String("dbUser"),
+//   			KmsKeyId: jsii.String("kmsKeyId"),
+//   			OutputCompression: jsii.String("outputCompression"),
+//   			OutputFormat: jsii.String("outputFormat"),
+//   			OutputS3Uri: jsii.String("outputS3Uri"),
+//   			QueryString: jsii.String("queryString"),
+//   		},
+//   	},
+//   	InputName: jsii.String("inputName"),
+//   	S3Input: &S3InputProperty{
+//   		LocalPath: jsii.String("localPath"),
+//   		S3CompressionType: jsii.String("s3CompressionType"),
+//   		S3DataDistributionType: jsii.String("s3DataDistributionType"),
+//   		S3DataType: jsii.String("s3DataType"),
+//   		S3InputMode: jsii.String("s3InputMode"),
+//   		S3Uri: jsii.String("s3Uri"),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-processingjob-processinginputsobject.html
 //

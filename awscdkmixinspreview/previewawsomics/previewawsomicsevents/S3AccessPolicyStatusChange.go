@@ -12,8 +12,9 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as omics_events } from '@aws-cdk/mixins-preview/aws-omics';
-//   const s3AccessPolicyStatusChange = new omics_events.S3AccessPolicyStatusChange();
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   s3AccessPolicyStatusChange := awscdkmixinspreview.Events.NewS3AccessPolicyStatusChange()
 //
 // Experimental.
 type S3AccessPolicyStatusChange interface {

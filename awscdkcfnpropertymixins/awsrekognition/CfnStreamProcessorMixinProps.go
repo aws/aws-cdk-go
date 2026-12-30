@@ -9,49 +9,56 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_rekognition as rekognition } from '@aws-cdk/cfn-property-mixins';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
-//   declare const polygonRegionsOfInterest: any;
-//   const cfnStreamProcessorMixinProps: rekognition.CfnStreamProcessorMixinProps = {
-//     boundingBoxRegionsOfInterest: [{
-//       height: 123,
-//       left: 123,
-//       top: 123,
-//       width: 123,
-//     }],
-//     connectedHomeSettings: {
-//       labels: ['labels'],
-//       minConfidence: 123,
-//     },
-//     dataSharingPreference: {
-//       optIn: false,
-//     },
-//     faceSearchSettings: {
-//       collectionId: 'collectionId',
-//       faceMatchThreshold: 123,
-//     },
-//     kinesisDataStream: {
-//       arn: 'arn',
-//     },
-//     kinesisVideoStream: {
-//       arn: 'arn',
-//     },
-//     kmsKeyId: 'kmsKeyId',
-//     name: 'name',
-//     notificationChannel: {
-//       arn: 'arn',
-//     },
-//     polygonRegionsOfInterest: polygonRegionsOfInterest,
-//     roleArn: 'roleArn',
-//     s3Destination: {
-//       bucketName: 'bucketName',
-//       objectKeyPrefix: 'objectKeyPrefix',
-//     },
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   };
+//   var polygonRegionsOfInterest interface{}
+//
+//   cfnStreamProcessorMixinProps := &CfnStreamProcessorMixinProps{
+//   	BoundingBoxRegionsOfInterest: &[]interface{}{
+//   		&BoundingBoxProperty{
+//   			Height: jsii.Number(123),
+//   			Left: jsii.Number(123),
+//   			Top: jsii.Number(123),
+//   			Width: jsii.Number(123),
+//   		},
+//   	},
+//   	ConnectedHomeSettings: &ConnectedHomeSettingsProperty{
+//   		Labels: &[]*string{
+//   			jsii.String("labels"),
+//   		},
+//   		MinConfidence: jsii.Number(123),
+//   	},
+//   	DataSharingPreference: &DataSharingPreferenceProperty{
+//   		OptIn: jsii.Boolean(false),
+//   	},
+//   	FaceSearchSettings: &FaceSearchSettingsProperty{
+//   		CollectionId: jsii.String("collectionId"),
+//   		FaceMatchThreshold: jsii.Number(123),
+//   	},
+//   	KinesisDataStream: &KinesisDataStreamProperty{
+//   		Arn: jsii.String("arn"),
+//   	},
+//   	KinesisVideoStream: &KinesisVideoStreamProperty{
+//   		Arn: jsii.String("arn"),
+//   	},
+//   	KmsKeyId: jsii.String("kmsKeyId"),
+//   	Name: jsii.String("name"),
+//   	NotificationChannel: &NotificationChannelProperty{
+//   		Arn: jsii.String("arn"),
+//   	},
+//   	PolygonRegionsOfInterest: polygonRegionsOfInterest,
+//   	RoleArn: jsii.String("roleArn"),
+//   	S3Destination: &S3DestinationProperty{
+//   		BucketName: jsii.String("bucketName"),
+//   		ObjectKeyPrefix: jsii.String("objectKeyPrefix"),
+//   	},
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-rekognition-streamprocessor.html
 //

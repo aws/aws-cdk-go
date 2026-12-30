@@ -9,22 +9,43 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as sagemaker_events } from '@aws-cdk/mixins-preview/aws-sagemaker';
-//   const sageMakerAlgorithmStateChangeProps: sagemaker_events.SageMakerAlgorithmStateChange.SageMakerAlgorithmStateChangeProps = {
-//     algorithmArn: ['algorithmArn'],
-//     algorithmDescription: ['algorithmDescription'],
-//     algorithmName: ['algorithmName'],
-//     certifyForMarketplace: ['certifyForMarketplace'],
-//     eventMetadata: {
-//       region: ['region'],
-//       resources: ['resources'],
-//       version: ['version'],
-//     },
-//     tags: [{
-//       key: ['key'],
-//       value: ['value'],
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   sageMakerAlgorithmStateChangeProps := &SageMakerAlgorithmStateChangeProps{
+//   	AlgorithmArn: &[]*string{
+//   		jsii.String("algorithmArn"),
+//   	},
+//   	AlgorithmDescription: &[]*string{
+//   		jsii.String("algorithmDescription"),
+//   	},
+//   	AlgorithmName: &[]*string{
+//   		jsii.String("algorithmName"),
+//   	},
+//   	CertifyForMarketplace: &[]*string{
+//   		jsii.String("certifyForMarketplace"),
+//   	},
+//   	EventMetadata: &AWSEventMetadataProps{
+//   		Region: &[]*string{
+//   			jsii.String("region"),
+//   		},
+//   		Resources: &[]*string{
+//   			jsii.String("resources"),
+//   		},
+//   		Version: &[]*string{
+//   			jsii.String("version"),
+//   		},
+//   	},
+//   	Tags: &[]Tags{
+//   		&Tags{
+//   			Key: &[]*string{
+//   				jsii.String("key"),
+//   			},
+//   			Value: &[]*string{
+//   				jsii.String("value"),
+//   			},
+//   		},
+//   	},
+//   }
 //
 // Experimental.
 type SageMakerAlgorithmStateChange_SageMakerAlgorithmStateChangeProps struct {

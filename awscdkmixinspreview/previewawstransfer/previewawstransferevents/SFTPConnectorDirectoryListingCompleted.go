@@ -12,8 +12,9 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as transfer_events } from '@aws-cdk/mixins-preview/aws-transfer';
-//   const sFTPConnectorDirectoryListingCompleted = new transfer_events.SFTPConnectorDirectoryListingCompleted();
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   sFTPConnectorDirectoryListingCompleted := awscdkmixinspreview.Events.NewSFTPConnectorDirectoryListingCompleted()
 //
 // Experimental.
 type SFTPConnectorDirectoryListingCompleted interface {

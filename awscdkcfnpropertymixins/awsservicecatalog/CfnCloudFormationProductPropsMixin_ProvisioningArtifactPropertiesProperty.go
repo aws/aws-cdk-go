@@ -6,16 +6,17 @@ package awsservicecatalog
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_servicecatalog as servicecatalog } from '@aws-cdk/cfn-property-mixins';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
-//   declare const info: any;
-//   const provisioningArtifactPropertiesProperty: servicecatalog.CfnCloudFormationProductPropsMixin.ProvisioningArtifactPropertiesProperty = {
-//     description: 'description',
-//     disableTemplateValidation: false,
-//     info: info,
-//     name: 'name',
-//     type: 'type',
-//   };
+//   var info interface{}
+//
+//   provisioningArtifactPropertiesProperty := &ProvisioningArtifactPropertiesProperty{
+//   	Description: jsii.String("description"),
+//   	DisableTemplateValidation: jsii.Boolean(false),
+//   	Info: info,
+//   	Name: jsii.String("name"),
+//   	Type: jsii.String("type"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-servicecatalog-cloudformationproduct-provisioningartifactproperties.html
 //

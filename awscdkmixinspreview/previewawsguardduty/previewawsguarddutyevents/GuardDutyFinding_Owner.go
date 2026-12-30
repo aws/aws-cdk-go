@@ -6,10 +6,13 @@ package previewawsguarddutyevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as guardduty_events } from '@aws-cdk/mixins-preview/aws-guardduty';
-//   const owner: guardduty_events.GuardDutyFinding.Owner = {
-//     id: ['id'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   owner := &Owner{
+//   	Id: &[]*string{
+//   		jsii.String("id"),
+//   	},
+//   }
 //
 // Experimental.
 type GuardDutyFinding_Owner struct {

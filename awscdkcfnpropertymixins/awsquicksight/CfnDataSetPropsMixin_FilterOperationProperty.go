@@ -6,63 +6,66 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
-//   const filterOperationProperty: quicksight.CfnDataSetPropsMixin.FilterOperationProperty = {
-//     conditionExpression: 'conditionExpression',
-//     dateFilterCondition: {
-//       columnName: 'columnName',
-//       comparisonFilterCondition: {
-//         operator: 'operator',
-//         value: {
-//           staticValue: 'staticValue',
-//         },
-//       },
-//       rangeFilterCondition: {
-//         includeMaximum: false,
-//         includeMinimum: false,
-//         rangeMaximum: {
-//           staticValue: 'staticValue',
-//         },
-//         rangeMinimum: {
-//           staticValue: 'staticValue',
-//         },
-//       },
-//     },
-//     numericFilterCondition: {
-//       columnName: 'columnName',
-//       comparisonFilterCondition: {
-//         operator: 'operator',
-//         value: {
-//           staticValue: 123,
-//         },
-//       },
-//       rangeFilterCondition: {
-//         includeMaximum: false,
-//         includeMinimum: false,
-//         rangeMaximum: {
-//           staticValue: 123,
-//         },
-//         rangeMinimum: {
-//           staticValue: 123,
-//         },
-//       },
-//     },
-//     stringFilterCondition: {
-//       columnName: 'columnName',
-//       comparisonFilterCondition: {
-//         operator: 'operator',
-//         value: {
-//           staticValue: 'staticValue',
-//         },
-//       },
-//       listFilterCondition: {
-//         operator: 'operator',
-//         values: {
-//           staticValues: ['staticValues'],
-//         },
-//       },
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   filterOperationProperty := &FilterOperationProperty{
+//   	ConditionExpression: jsii.String("conditionExpression"),
+//   	DateFilterCondition: &DataSetDateFilterConditionProperty{
+//   		ColumnName: jsii.String("columnName"),
+//   		ComparisonFilterCondition: &DataSetDateComparisonFilterConditionProperty{
+//   			Operator: jsii.String("operator"),
+//   			Value: &DataSetDateFilterValueProperty{
+//   				StaticValue: jsii.String("staticValue"),
+//   			},
+//   		},
+//   		RangeFilterCondition: &DataSetDateRangeFilterConditionProperty{
+//   			IncludeMaximum: jsii.Boolean(false),
+//   			IncludeMinimum: jsii.Boolean(false),
+//   			RangeMaximum: &DataSetDateFilterValueProperty{
+//   				StaticValue: jsii.String("staticValue"),
+//   			},
+//   			RangeMinimum: &DataSetDateFilterValueProperty{
+//   				StaticValue: jsii.String("staticValue"),
+//   			},
+//   		},
+//   	},
+//   	NumericFilterCondition: &DataSetNumericFilterConditionProperty{
+//   		ColumnName: jsii.String("columnName"),
+//   		ComparisonFilterCondition: &DataSetNumericComparisonFilterConditionProperty{
+//   			Operator: jsii.String("operator"),
+//   			Value: &DataSetNumericFilterValueProperty{
+//   				StaticValue: jsii.Number(123),
+//   			},
+//   		},
+//   		RangeFilterCondition: &DataSetNumericRangeFilterConditionProperty{
+//   			IncludeMaximum: jsii.Boolean(false),
+//   			IncludeMinimum: jsii.Boolean(false),
+//   			RangeMaximum: &DataSetNumericFilterValueProperty{
+//   				StaticValue: jsii.Number(123),
+//   			},
+//   			RangeMinimum: &DataSetNumericFilterValueProperty{
+//   				StaticValue: jsii.Number(123),
+//   			},
+//   		},
+//   	},
+//   	StringFilterCondition: &DataSetStringFilterConditionProperty{
+//   		ColumnName: jsii.String("columnName"),
+//   		ComparisonFilterCondition: &DataSetStringComparisonFilterConditionProperty{
+//   			Operator: jsii.String("operator"),
+//   			Value: &DataSetStringFilterValueProperty{
+//   				StaticValue: jsii.String("staticValue"),
+//   			},
+//   		},
+//   		ListFilterCondition: &DataSetStringListFilterConditionProperty{
+//   			Operator: jsii.String("operator"),
+//   			Values: &DataSetStringListFilterValueProperty{
+//   				StaticValues: &[]*string{
+//   					jsii.String("staticValues"),
+//   				},
+//   			},
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-dataset-filteroperation.html
 //

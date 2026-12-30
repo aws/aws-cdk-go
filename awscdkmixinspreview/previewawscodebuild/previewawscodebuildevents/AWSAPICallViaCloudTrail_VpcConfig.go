@@ -6,12 +6,19 @@ package previewawscodebuildevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as codebuild_events } from '@aws-cdk/mixins-preview/aws-codebuild';
-//   const vpcConfig: codebuild_events.AWSAPICallViaCloudTrail.VpcConfig = {
-//     securityGroupIds: ['securityGroupIds'],
-//     subnets: ['subnets'],
-//     vpcId: ['vpcId'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   vpcConfig := &VpcConfig{
+//   	SecurityGroupIds: &[]*string{
+//   		jsii.String("securityGroupIds"),
+//   	},
+//   	Subnets: &[]*string{
+//   		jsii.String("subnets"),
+//   	},
+//   	VpcId: &[]*string{
+//   		jsii.String("vpcId"),
+//   	},
+//   }
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_VpcConfig struct {

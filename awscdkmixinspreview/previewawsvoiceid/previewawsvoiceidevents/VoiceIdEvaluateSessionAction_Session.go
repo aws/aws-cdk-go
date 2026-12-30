@@ -6,43 +6,84 @@ package previewawsvoiceidevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as voiceid_events } from '@aws-cdk/mixins-preview/aws-voiceid';
-//   const session: voiceid_events.VoiceIdEvaluateSessionAction.Session = {
-//     authenticationResult: {
-//       audioAggregationEndedAt: ['audioAggregationEndedAt'],
-//       audioAggregationStartedAt: ['audioAggregationStartedAt'],
-//       authenticationResultId: ['authenticationResultId'],
-//       configuration: {
-//         acceptanceThreshold: ['acceptanceThreshold'],
-//       },
-//       decision: ['decision'],
-//       score: ['score'],
-//     },
-//     fraudDetectionResult: {
-//       audioAggregationEndedAt: ['audioAggregationEndedAt'],
-//       audioAggregationStartedAt: ['audioAggregationStartedAt'],
-//       configuration: {
-//         riskThreshold: ['riskThreshold'],
-//         watchlistId: ['watchlistId'],
-//       },
-//       decision: ['decision'],
-//       fraudDetectionResultId: ['fraudDetectionResultId'],
-//       reasons: ['reasons'],
-//       riskDetails: {
-//         knownFraudsterRisk: {
-//           generatedFraudsterId: ['generatedFraudsterId'],
-//           riskScore: ['riskScore'],
-//         },
-//         voiceSpoofingRisk: {
-//           riskScore: ['riskScore'],
-//         },
-//       },
-//     },
-//     generatedSpeakerId: ['generatedSpeakerId'],
-//     sessionId: ['sessionId'],
-//     sessionName: ['sessionName'],
-//     streamingStatus: ['streamingStatus'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   session := &Session{
+//   	AuthenticationResult: &AuthenticationResult{
+//   		AudioAggregationEndedAt: &[]*string{
+//   			jsii.String("audioAggregationEndedAt"),
+//   		},
+//   		AudioAggregationStartedAt: &[]*string{
+//   			jsii.String("audioAggregationStartedAt"),
+//   		},
+//   		AuthenticationResultId: &[]*string{
+//   			jsii.String("authenticationResultId"),
+//   		},
+//   		Configuration: &ConfigurationAuthentication{
+//   			AcceptanceThreshold: &[]*string{
+//   				jsii.String("acceptanceThreshold"),
+//   			},
+//   		},
+//   		Decision: &[]*string{
+//   			jsii.String("decision"),
+//   		},
+//   		Score: &[]*string{
+//   			jsii.String("score"),
+//   		},
+//   	},
+//   	FraudDetectionResult: &FraudDetectionResult{
+//   		AudioAggregationEndedAt: &[]*string{
+//   			jsii.String("audioAggregationEndedAt"),
+//   		},
+//   		AudioAggregationStartedAt: &[]*string{
+//   			jsii.String("audioAggregationStartedAt"),
+//   		},
+//   		Configuration: &ConfigurationFraud{
+//   			RiskThreshold: &[]*string{
+//   				jsii.String("riskThreshold"),
+//   			},
+//   			WatchlistId: &[]*string{
+//   				jsii.String("watchlistId"),
+//   			},
+//   		},
+//   		Decision: &[]*string{
+//   			jsii.String("decision"),
+//   		},
+//   		FraudDetectionResultId: &[]*string{
+//   			jsii.String("fraudDetectionResultId"),
+//   		},
+//   		Reasons: &[]*string{
+//   			jsii.String("reasons"),
+//   		},
+//   		RiskDetails: &RiskDetails{
+//   			KnownFraudsterRisk: &KnownFraudsterRisk{
+//   				GeneratedFraudsterId: &[]*string{
+//   					jsii.String("generatedFraudsterId"),
+//   				},
+//   				RiskScore: &[]*string{
+//   					jsii.String("riskScore"),
+//   				},
+//   			},
+//   			VoiceSpoofingRisk: &VoiceSpoofingRisk{
+//   				RiskScore: &[]*string{
+//   					jsii.String("riskScore"),
+//   				},
+//   			},
+//   		},
+//   	},
+//   	GeneratedSpeakerId: &[]*string{
+//   		jsii.String("generatedSpeakerId"),
+//   	},
+//   	SessionId: &[]*string{
+//   		jsii.String("sessionId"),
+//   	},
+//   	SessionName: &[]*string{
+//   		jsii.String("sessionName"),
+//   	},
+//   	StreamingStatus: &[]*string{
+//   		jsii.String("streamingStatus"),
+//   	},
+//   }
 //
 // Experimental.
 type VoiceIdEvaluateSessionAction_Session struct {

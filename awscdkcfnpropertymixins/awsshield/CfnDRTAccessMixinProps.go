@@ -6,11 +6,14 @@ package awsshield
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_shield as shield } from '@aws-cdk/cfn-property-mixins';
-//   const cfnDRTAccessMixinProps: shield.CfnDRTAccessMixinProps = {
-//     logBucketList: ['logBucketList'],
-//     roleArn: 'roleArn',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnDRTAccessMixinProps := &CfnDRTAccessMixinProps{
+//   	LogBucketList: &[]*string{
+//   		jsii.String("logBucketList"),
+//   	},
+//   	RoleArn: jsii.String("roleArn"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-shield-drtaccess.html
 //

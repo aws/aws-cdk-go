@@ -9,22 +9,25 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_ses as ses } from '@aws-cdk/cfn-property-mixins';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
-//   declare const noAuthentication: any;
-//   const cfnMailManagerRelayMixinProps: ses.CfnMailManagerRelayMixinProps = {
-//     authentication: {
-//       noAuthentication: noAuthentication,
-//       secretArn: 'secretArn',
-//     },
-//     relayName: 'relayName',
-//     serverName: 'serverName',
-//     serverPort: 123,
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   };
+//   var noAuthentication interface{}
+//
+//   cfnMailManagerRelayMixinProps := &CfnMailManagerRelayMixinProps{
+//   	Authentication: &RelayAuthenticationProperty{
+//   		NoAuthentication: noAuthentication,
+//   		SecretArn: jsii.String("secretArn"),
+//   	},
+//   	RelayName: jsii.String("relayName"),
+//   	ServerName: jsii.String("serverName"),
+//   	ServerPort: jsii.Number(123),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ses-mailmanagerrelay.html
 //

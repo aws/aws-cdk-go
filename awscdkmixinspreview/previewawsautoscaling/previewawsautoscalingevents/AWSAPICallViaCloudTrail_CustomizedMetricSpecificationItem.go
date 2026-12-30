@@ -6,11 +6,16 @@ package previewawsautoscalingevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as autoscaling_events } from '@aws-cdk/mixins-preview/aws-autoscaling';
-//   const customizedMetricSpecificationItem: autoscaling_events.AWSAPICallViaCloudTrail.CustomizedMetricSpecificationItem = {
-//     name: ['name'],
-//     value: ['value'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   customizedMetricSpecificationItem := &CustomizedMetricSpecificationItem{
+//   	Name: &[]*string{
+//   		jsii.String("name"),
+//   	},
+//   	Value: &[]*string{
+//   		jsii.String("value"),
+//   	},
+//   }
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_CustomizedMetricSpecificationItem struct {

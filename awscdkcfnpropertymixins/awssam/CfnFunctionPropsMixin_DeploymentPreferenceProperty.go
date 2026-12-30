@@ -4,17 +4,20 @@ package awssam
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sam as sam } from '@aws-cdk/cfn-property-mixins';
-//   const deploymentPreferenceProperty: sam.CfnFunctionPropsMixin.DeploymentPreferenceProperty = {
-//     alarms: ['alarms'],
-//     enabled: false,
-//     hooks: {
-//       postTraffic: 'postTraffic',
-//       preTraffic: 'preTraffic',
-//     },
-//     role: 'role',
-//     type: 'type',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   deploymentPreferenceProperty := &DeploymentPreferenceProperty{
+//   	Alarms: &[]*string{
+//   		jsii.String("alarms"),
+//   	},
+//   	Enabled: jsii.Boolean(false),
+//   	Hooks: &HooksProperty{
+//   		PostTraffic: jsii.String("postTraffic"),
+//   		PreTraffic: jsii.String("preTraffic"),
+//   	},
+//   	Role: jsii.String("role"),
+//   	Type: jsii.String("type"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-serverless-function-deploymentpreference.html
 //

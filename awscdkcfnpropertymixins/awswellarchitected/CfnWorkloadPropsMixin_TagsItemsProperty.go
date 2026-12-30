@@ -4,11 +4,12 @@ package awswellarchitected
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_wellarchitected as wellarchitected } from '@aws-cdk/cfn-property-mixins';
-//   const tagsItemsProperty: wellarchitected.CfnWorkloadPropsMixin.TagsItemsProperty = {
-//     key: 'key',
-//     value: 'value',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   tagsItemsProperty := &TagsItemsProperty{
+//   	Key: jsii.String("key"),
+//   	Value: jsii.String("value"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-wellarchitected-workload-tagsitems.html
 //

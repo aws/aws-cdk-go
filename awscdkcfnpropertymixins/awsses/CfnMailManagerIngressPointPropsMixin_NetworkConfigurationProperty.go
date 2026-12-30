@@ -6,15 +6,16 @@ package awsses
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_ses as ses } from '@aws-cdk/cfn-property-mixins';
-//   const networkConfigurationProperty: ses.CfnMailManagerIngressPointPropsMixin.NetworkConfigurationProperty = {
-//     privateNetworkConfiguration: {
-//       vpcEndpointId: 'vpcEndpointId',
-//     },
-//     publicNetworkConfiguration: {
-//       ipType: 'ipType',
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   networkConfigurationProperty := &NetworkConfigurationProperty{
+//   	PrivateNetworkConfiguration: &PrivateNetworkConfigurationProperty{
+//   		VpcEndpointId: jsii.String("vpcEndpointId"),
+//   	},
+//   	PublicNetworkConfiguration: &PublicNetworkConfigurationProperty{
+//   		IpType: jsii.String("ipType"),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ses-mailmanageringresspoint-networkconfiguration.html
 //

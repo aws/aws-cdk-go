@@ -6,18 +6,19 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
-//   const cfnLimitsProfileMixinProps: quicksight.CfnLimitsProfileMixinProps = {
-//     accountId: 'accountId',
-//     description: 'description',
-//     profileName: 'profileName',
-//     resourceLimits: {
-//       resourceLimitsKey: {
-//         maxValue: 123,
-//         unit: 'unit',
-//       },
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnLimitsProfileMixinProps := &CfnLimitsProfileMixinProps{
+//   	AccountId: jsii.String("accountId"),
+//   	Description: jsii.String("description"),
+//   	ProfileName: jsii.String("profileName"),
+//   	ResourceLimits: map[string]interface{}{
+//   		"resourceLimitsKey": &ProfileLimitValueProperty{
+//   			MaxValue: jsii.Number(123),
+//   			Unit: jsii.String("unit"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-quicksight-limitsprofile.html
 //

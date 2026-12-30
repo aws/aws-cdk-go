@@ -6,23 +6,24 @@ package awsroute53globalresolver
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_route53globalresolver as route53globalresolver } from '@aws-cdk/cfn-property-mixins';
-//   const cfnFirewallRuleMixinProps: route53globalresolver.CfnFirewallRuleMixinProps = {
-//     action: 'action',
-//     blockOverrideDnsType: 'blockOverrideDnsType',
-//     blockOverrideDomain: 'blockOverrideDomain',
-//     blockOverrideTtl: 123,
-//     blockResponse: 'blockResponse',
-//     clientToken: 'clientToken',
-//     confidenceThreshold: 'confidenceThreshold',
-//     description: 'description',
-//     dnsAdvancedProtection: 'dnsAdvancedProtection',
-//     dnsViewId: 'dnsViewId',
-//     firewallDomainListId: 'firewallDomainListId',
-//     name: 'name',
-//     priority: 123,
-//     qType: 'qType',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnFirewallRuleMixinProps := &CfnFirewallRuleMixinProps{
+//   	Action: jsii.String("action"),
+//   	BlockOverrideDnsType: jsii.String("blockOverrideDnsType"),
+//   	BlockOverrideDomain: jsii.String("blockOverrideDomain"),
+//   	BlockOverrideTtl: jsii.Number(123),
+//   	BlockResponse: jsii.String("blockResponse"),
+//   	ClientToken: jsii.String("clientToken"),
+//   	ConfidenceThreshold: jsii.String("confidenceThreshold"),
+//   	Description: jsii.String("description"),
+//   	DnsAdvancedProtection: jsii.String("dnsAdvancedProtection"),
+//   	DnsViewId: jsii.String("dnsViewId"),
+//   	FirewallDomainListId: jsii.String("firewallDomainListId"),
+//   	Name: jsii.String("name"),
+//   	Priority: jsii.Number(123),
+//   	QType: jsii.String("qType"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-route53globalresolver-firewallrule.html
 //

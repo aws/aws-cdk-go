@@ -6,11 +6,16 @@ package previewawsbatchevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as batch_events } from '@aws-cdk/mixins-preview/aws-batch';
-//   const resourceRequirement: batch_events.BatchJobStateChange.ResourceRequirement = {
-//     type: ['type'],
-//     value: ['value'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   resourceRequirement := &ResourceRequirement{
+//   	Type: &[]*string{
+//   		jsii.String("type"),
+//   	},
+//   	Value: &[]*string{
+//   		jsii.String("value"),
+//   	},
+//   }
 //
 // Experimental.
 type BatchJobStateChange_ResourceRequirement struct {

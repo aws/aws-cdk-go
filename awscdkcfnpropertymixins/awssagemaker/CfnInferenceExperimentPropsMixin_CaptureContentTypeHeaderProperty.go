@@ -8,11 +8,16 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
-//   const captureContentTypeHeaderProperty: sagemaker.CfnInferenceExperimentPropsMixin.CaptureContentTypeHeaderProperty = {
-//     csvContentTypes: ['csvContentTypes'],
-//     jsonContentTypes: ['jsonContentTypes'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   captureContentTypeHeaderProperty := &CaptureContentTypeHeaderProperty{
+//   	CsvContentTypes: &[]*string{
+//   		jsii.String("csvContentTypes"),
+//   	},
+//   	JsonContentTypes: &[]*string{
+//   		jsii.String("jsonContentTypes"),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-inferenceexperiment-capturecontenttypeheader.html
 //

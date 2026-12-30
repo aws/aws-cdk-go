@@ -4,12 +4,13 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
-//   const actionSourceProperty: sagemaker.CfnActionPropsMixin.ActionSourceProperty = {
-//     sourceId: 'sourceId',
-//     sourceType: 'sourceType',
-//     sourceUri: 'sourceUri',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   actionSourceProperty := &ActionSourceProperty{
+//   	SourceId: jsii.String("sourceId"),
+//   	SourceType: jsii.String("sourceType"),
+//   	SourceUri: jsii.String("sourceUri"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-action-actionsource.html
 //

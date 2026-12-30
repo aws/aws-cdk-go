@@ -12,8 +12,9 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as managedblockchain_events } from '@aws-cdk/mixins-preview/aws-managedblockchain';
-//   const managedBlockchainProposalStatusChange = new managedblockchain_events.ManagedBlockchainProposalStatusChange();
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   managedBlockchainProposalStatusChange := awscdkmixinspreview.Events.NewManagedBlockchainProposalStatusChange()
 //
 // Experimental.
 type ManagedBlockchainProposalStatusChange interface {

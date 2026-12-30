@@ -6,14 +6,15 @@ package awss3express
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_s3express as s3express } from '@aws-cdk/cfn-property-mixins';
-//   const serverSideEncryptionRuleProperty: s3express.CfnDirectoryBucketPropsMixin.ServerSideEncryptionRuleProperty = {
-//     bucketKeyEnabled: false,
-//     serverSideEncryptionByDefault: {
-//       kmsMasterKeyId: 'kmsMasterKeyId',
-//       sseAlgorithm: 'sseAlgorithm',
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   serverSideEncryptionRuleProperty := &ServerSideEncryptionRuleProperty{
+//   	BucketKeyEnabled: jsii.Boolean(false),
+//   	ServerSideEncryptionByDefault: &ServerSideEncryptionByDefaultProperty{
+//   		KmsMasterKeyId: jsii.String("kmsMasterKeyId"),
+//   		SseAlgorithm: jsii.String("sseAlgorithm"),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-s3express-directorybucket-serversideencryptionrule.html
 //

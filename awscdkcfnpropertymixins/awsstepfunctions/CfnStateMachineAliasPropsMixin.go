@@ -17,28 +17,33 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_stepfunctions as stepfunctions } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnStateMachineAliasPropsMixin = new stepfunctions.CfnStateMachineAliasPropsMixin({
-//     deploymentPreference: {
-//       alarms: ['alarms'],
-//       interval: 123,
-//       percentage: 123,
-//       stateMachineVersionArn: 'stateMachineVersionArn',
-//       type: 'type',
-//     },
-//     description: 'description',
-//     name: 'name',
-//     routingConfiguration: [{
-//       stateMachineVersionArn: 'stateMachineVersionArn',
-//       weight: 123,
-//     }],
-//     stateMachineArn: 'stateMachineArn',
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnStateMachineAliasPropsMixin := awscdkcfnpropertymixins.Aws_stepfunctions.NewCfnStateMachineAliasPropsMixin(&CfnStateMachineAliasMixinProps{
+//   	DeploymentPreference: &DeploymentPreferenceProperty{
+//   		Alarms: &[]*string{
+//   			jsii.String("alarms"),
+//   		},
+//   		Interval: jsii.Number(123),
+//   		Percentage: jsii.Number(123),
+//   		StateMachineVersionArn: jsii.String("stateMachineVersionArn"),
+//   		Type: jsii.String("type"),
+//   	},
+//   	Description: jsii.String("description"),
+//   	Name: jsii.String("name"),
+//   	RoutingConfiguration: &[]interface{}{
+//   		&RoutingConfigurationVersionProperty{
+//   			StateMachineVersionArn: jsii.String("stateMachineVersionArn"),
+//   			Weight: jsii.Number(123),
+//   		},
+//   	},
+//   	StateMachineArn: jsii.String("stateMachineArn"),
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-stepfunctions-statemachinealias.html
 //

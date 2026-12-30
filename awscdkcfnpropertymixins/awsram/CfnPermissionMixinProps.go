@@ -9,24 +9,29 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_ram as ram } from '@aws-cdk/cfn-property-mixins';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
-//   declare const policyTemplate: any;
-//   const cfnPermissionMixinProps: ram.CfnPermissionMixinProps = {
-//     name: 'name',
-//     permissionTemplateParameters: [{
-//       description: 'description',
-//       name: 'name',
-//       type: 'type',
-//     }],
-//     policyTemplate: policyTemplate,
-//     resourceType: 'resourceType',
-//     status: 'status',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   };
+//   var policyTemplate interface{}
+//
+//   cfnPermissionMixinProps := &CfnPermissionMixinProps{
+//   	Name: jsii.String("name"),
+//   	PermissionTemplateParameters: &[]interface{}{
+//   		&PermissionTemplateParameterDeclarationProperty{
+//   			Description: jsii.String("description"),
+//   			Name: jsii.String("name"),
+//   			Type: jsii.String("type"),
+//   		},
+//   	},
+//   	PolicyTemplate: policyTemplate,
+//   	ResourceType: jsii.String("resourceType"),
+//   	Status: jsii.String("status"),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ram-permission.html
 //

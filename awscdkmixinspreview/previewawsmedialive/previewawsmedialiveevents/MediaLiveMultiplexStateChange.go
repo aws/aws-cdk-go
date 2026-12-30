@@ -12,8 +12,9 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as medialive_events } from '@aws-cdk/mixins-preview/aws-medialive';
-//   const mediaLiveMultiplexStateChange = new medialive_events.MediaLiveMultiplexStateChange();
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   mediaLiveMultiplexStateChange := awscdkmixinspreview.Events.NewMediaLiveMultiplexStateChange()
 //
 // Experimental.
 type MediaLiveMultiplexStateChange interface {

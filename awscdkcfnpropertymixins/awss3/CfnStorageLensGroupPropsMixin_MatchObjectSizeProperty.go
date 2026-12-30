@@ -6,11 +6,12 @@ package awss3
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_s3 as s3 } from '@aws-cdk/cfn-property-mixins';
-//   const matchObjectSizeProperty: s3.CfnStorageLensGroupPropsMixin.MatchObjectSizeProperty = {
-//     bytesGreaterThan: 123,
-//     bytesLessThan: 123,
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   matchObjectSizeProperty := &MatchObjectSizeProperty{
+//   	BytesGreaterThan: jsii.Number(123),
+//   	BytesLessThan: jsii.Number(123),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-s3-storagelensgroup-matchobjectsize.html
 //

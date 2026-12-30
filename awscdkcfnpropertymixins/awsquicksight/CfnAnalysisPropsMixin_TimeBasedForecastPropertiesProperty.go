@@ -6,15 +6,16 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
-//   const timeBasedForecastPropertiesProperty: quicksight.CfnAnalysisPropsMixin.TimeBasedForecastPropertiesProperty = {
-//     lowerBoundary: 123,
-//     periodsBackward: 123,
-//     periodsForward: 123,
-//     predictionInterval: 123,
-//     seasonality: 123,
-//     upperBoundary: 123,
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   timeBasedForecastPropertiesProperty := &TimeBasedForecastPropertiesProperty{
+//   	LowerBoundary: jsii.Number(123),
+//   	PeriodsBackward: jsii.Number(123),
+//   	PeriodsForward: jsii.Number(123),
+//   	PredictionInterval: jsii.Number(123),
+//   	Seasonality: jsii.Number(123),
+//   	UpperBoundary: jsii.Number(123),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-analysis-timebasedforecastproperties.html
 //

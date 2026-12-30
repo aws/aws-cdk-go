@@ -8,27 +8,32 @@ package awswafv2
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_wafv2 as wafv2 } from '@aws-cdk/cfn-property-mixins';
-//   const defaultActionProperty: wafv2.CfnWebACLPropsMixin.DefaultActionProperty = {
-//     allow: {
-//       customRequestHandling: {
-//         insertHeaders: [{
-//           name: 'name',
-//           value: 'value',
-//         }],
-//       },
-//     },
-//     block: {
-//       customResponse: {
-//         customResponseBodyKey: 'customResponseBodyKey',
-//         responseCode: 123,
-//         responseHeaders: [{
-//           name: 'name',
-//           value: 'value',
-//         }],
-//       },
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   defaultActionProperty := &DefaultActionProperty{
+//   	Allow: &AllowActionProperty{
+//   		CustomRequestHandling: &CustomRequestHandlingProperty{
+//   			InsertHeaders: &[]interface{}{
+//   				&CustomHTTPHeaderProperty{
+//   					Name: jsii.String("name"),
+//   					Value: jsii.String("value"),
+//   				},
+//   			},
+//   		},
+//   	},
+//   	Block: &BlockActionProperty{
+//   		CustomResponse: &CustomResponseProperty{
+//   			CustomResponseBodyKey: jsii.String("customResponseBodyKey"),
+//   			ResponseCode: jsii.Number(123),
+//   			ResponseHeaders: &[]interface{}{
+//   				&CustomHTTPHeaderProperty{
+//   					Name: jsii.String("name"),
+//   					Value: jsii.String("value"),
+//   				},
+//   			},
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-wafv2-webacl-defaultaction.html
 //

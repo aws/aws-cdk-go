@@ -6,26 +6,33 @@ package awsrtbfabric
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_rtbfabric as rtbfabric } from '@aws-cdk/cfn-property-mixins';
-//   const openRtbAttributeModuleParametersProperty: rtbfabric.CfnLinkPropsMixin.OpenRtbAttributeModuleParametersProperty = {
-//     action: {
-//       headerTag: {
-//         name: 'name',
-//         value: 'value',
-//       },
-//       noBid: {
-//         noBidReasonCode: 123,
-//       },
-//     },
-//     filterConfiguration: [{
-//       criteria: [{
-//         path: 'path',
-//         values: ['values'],
-//       }],
-//     }],
-//     filterType: 'filterType',
-//     holdbackPercentage: 123,
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   openRtbAttributeModuleParametersProperty := &OpenRtbAttributeModuleParametersProperty{
+//   	Action: &ActionProperty{
+//   		HeaderTag: &HeaderTagActionProperty{
+//   			Name: jsii.String("name"),
+//   			Value: jsii.String("value"),
+//   		},
+//   		NoBid: &NoBidActionProperty{
+//   			NoBidReasonCode: jsii.Number(123),
+//   		},
+//   	},
+//   	FilterConfiguration: &[]interface{}{
+//   		&FilterProperty{
+//   			Criteria: &[]interface{}{
+//   				&FilterCriterionProperty{
+//   					Path: jsii.String("path"),
+//   					Values: &[]*string{
+//   						jsii.String("values"),
+//   					},
+//   				},
+//   			},
+//   		},
+//   	},
+//   	FilterType: jsii.String("filterType"),
+//   	HoldbackPercentage: jsii.Number(123),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-rtbfabric-link-openrtbattributemoduleparameters.html
 //

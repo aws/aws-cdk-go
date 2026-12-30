@@ -6,14 +6,15 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
-//   declare const onDemand: any;
-//   declare const spot: any;
-//   const clusterCapacityRequirementsProperty: sagemaker.CfnClusterPropsMixin.ClusterCapacityRequirementsProperty = {
-//     onDemand: onDemand,
-//     spot: spot,
-//   };
+//   var onDemand interface{}
+//   var spot interface{}
+//
+//   clusterCapacityRequirementsProperty := &ClusterCapacityRequirementsProperty{
+//   	OnDemand: onDemand,
+//   	Spot: spot,
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-cluster-clustercapacityrequirements.html
 //

@@ -17,43 +17,46 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_ses as ses } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnMailManagerIngressPointPropsMixin = new ses.CfnMailManagerIngressPointPropsMixin({
-//     ingressPointConfiguration: {
-//       secretArn: 'secretArn',
-//       smtpPassword: 'smtpPassword',
-//       tlsAuthConfiguration: {
-//         trustStore: {
-//           caContent: 'caContent',
-//           crlContent: 'crlContent',
-//           kmsKeyArn: 'kmsKeyArn',
-//         },
-//       },
-//     },
-//     ingressPointName: 'ingressPointName',
-//     networkConfiguration: {
-//       privateNetworkConfiguration: {
-//         vpcEndpointId: 'vpcEndpointId',
-//       },
-//       publicNetworkConfiguration: {
-//         ipType: 'ipType',
-//       },
-//     },
-//     ruleSetId: 'ruleSetId',
-//     statusToUpdate: 'statusToUpdate',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//     tlsPolicy: 'tlsPolicy',
-//     trafficPolicyId: 'trafficPolicyId',
-//     type: 'type',
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnMailManagerIngressPointPropsMixin := awscdkcfnpropertymixins.Aws_ses.NewCfnMailManagerIngressPointPropsMixin(&CfnMailManagerIngressPointMixinProps{
+//   	IngressPointConfiguration: &IngressPointConfigurationProperty{
+//   		SecretArn: jsii.String("secretArn"),
+//   		SmtpPassword: jsii.String("smtpPassword"),
+//   		TlsAuthConfiguration: &TlsAuthConfigurationProperty{
+//   			TrustStore: &TrustStoreProperty{
+//   				CaContent: jsii.String("caContent"),
+//   				CrlContent: jsii.String("crlContent"),
+//   				KmsKeyArn: jsii.String("kmsKeyArn"),
+//   			},
+//   		},
+//   	},
+//   	IngressPointName: jsii.String("ingressPointName"),
+//   	NetworkConfiguration: &NetworkConfigurationProperty{
+//   		PrivateNetworkConfiguration: &PrivateNetworkConfigurationProperty{
+//   			VpcEndpointId: jsii.String("vpcEndpointId"),
+//   		},
+//   		PublicNetworkConfiguration: &PublicNetworkConfigurationProperty{
+//   			IpType: jsii.String("ipType"),
+//   		},
+//   	},
+//   	RuleSetId: jsii.String("ruleSetId"),
+//   	StatusToUpdate: jsii.String("statusToUpdate"),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	TlsPolicy: jsii.String("tlsPolicy"),
+//   	TrafficPolicyId: jsii.String("trafficPolicyId"),
+//   	Type: jsii.String("type"),
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ses-mailmanageringresspoint.html
 //

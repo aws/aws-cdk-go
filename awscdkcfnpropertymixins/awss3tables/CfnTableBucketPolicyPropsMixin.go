@@ -23,17 +23,18 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_s3tables as s3tables } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   declare const resourcePolicy: any;
-//   const cfnTableBucketPolicyPropsMixin = new s3tables.CfnTableBucketPolicyPropsMixin({
-//     resourcePolicy: resourcePolicy,
-//     tableBucketArn: 'tableBucketArn',
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//   var resourcePolicy interface{}
+//
+//   cfnTableBucketPolicyPropsMixin := awscdkcfnpropertymixins.Aws_s3tables.NewCfnTableBucketPolicyPropsMixin(&CfnTableBucketPolicyMixinProps{
+//   	ResourcePolicy: resourcePolicy,
+//   	TableBucketArn: jsii.String("tableBucketArn"),
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-s3tables-tablebucketpolicy.html
 //

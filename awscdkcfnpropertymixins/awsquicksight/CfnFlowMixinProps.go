@@ -6,23 +6,30 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
-//   declare const flowDefinition: any;
-//   const cfnFlowMixinProps: quicksight.CfnFlowMixinProps = {
-//     awsAccountId: 'awsAccountId',
-//     description: 'description',
-//     flowDefinition: flowDefinition,
-//     name: 'name',
-//     permissions: [{
-//       actions: ['actions'],
-//       principal: 'principal',
-//     }],
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   };
+//   var flowDefinition interface{}
+//
+//   cfnFlowMixinProps := &CfnFlowMixinProps{
+//   	AwsAccountId: jsii.String("awsAccountId"),
+//   	Description: jsii.String("description"),
+//   	FlowDefinition: flowDefinition,
+//   	Name: jsii.String("name"),
+//   	Permissions: &[]interface{}{
+//   		&PermissionProperty{
+//   			Actions: &[]*string{
+//   				jsii.String("actions"),
+//   			},
+//   			Principal: jsii.String("principal"),
+//   		},
+//   	},
+//   	Tags: &[]FlowTagProperty{
+//   		&FlowTagProperty{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-quicksight-flow.html
 //

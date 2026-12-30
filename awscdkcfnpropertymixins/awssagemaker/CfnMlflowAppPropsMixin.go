@@ -15,23 +15,26 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnMlflowAppPropsMixin = new sagemaker.CfnMlflowAppPropsMixin({
-//     artifactStoreUri: 'artifactStoreUri',
-//     modelRegistrationMode: 'modelRegistrationMode',
-//     name: 'name',
-//     roleArn: 'roleArn',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//     weeklyMaintenanceWindowStart: 'weeklyMaintenanceWindowStart',
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnMlflowAppPropsMixin := awscdkcfnpropertymixins.Aws_sagemaker.NewCfnMlflowAppPropsMixin(&CfnMlflowAppMixinProps{
+//   	ArtifactStoreUri: jsii.String("artifactStoreUri"),
+//   	ModelRegistrationMode: jsii.String("modelRegistrationMode"),
+//   	Name: jsii.String("name"),
+//   	RoleArn: jsii.String("roleArn"),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	WeeklyMaintenanceWindowStart: jsii.String("weeklyMaintenanceWindowStart"),
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-sagemaker-mlflowapp.html
 //

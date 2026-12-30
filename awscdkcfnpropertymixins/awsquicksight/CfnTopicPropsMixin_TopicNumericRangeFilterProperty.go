@@ -8,18 +8,19 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
-//   const topicNumericRangeFilterProperty: quicksight.CfnTopicPropsMixin.TopicNumericRangeFilterProperty = {
-//     aggregation: 'aggregation',
-//     constant: {
-//       constantType: 'constantType',
-//       rangeConstant: {
-//         maximum: 'maximum',
-//         minimum: 'minimum',
-//       },
-//     },
-//     inclusive: false,
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   topicNumericRangeFilterProperty := &TopicNumericRangeFilterProperty{
+//   	Aggregation: jsii.String("aggregation"),
+//   	Constant: &TopicRangeFilterConstantProperty{
+//   		ConstantType: jsii.String("constantType"),
+//   		RangeConstant: &RangeConstantProperty{
+//   			Maximum: jsii.String("maximum"),
+//   			Minimum: jsii.String("minimum"),
+//   		},
+//   	},
+//   	Inclusive: jsii.Boolean(false),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-topic-topicnumericrangefilter.html
 //

@@ -6,11 +6,16 @@ package previewawsec2events
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as ec2_events } from '@aws-cdk/mixins-preview/aws-ec2';
-//   const privateIpAddressesSet1Item: ec2_events.AWSAPICallViaCloudTrail.PrivateIpAddressesSet1Item = {
-//     primary: ['primary'],
-//     privateIpAddress: ['privateIpAddress'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   privateIpAddressesSet1Item := &PrivateIpAddressesSet1Item{
+//   	Primary: &[]*string{
+//   		jsii.String("primary"),
+//   	},
+//   	PrivateIpAddress: &[]*string{
+//   		jsii.String("privateIpAddress"),
+//   	},
+//   }
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_PrivateIpAddressesSet1Item struct {

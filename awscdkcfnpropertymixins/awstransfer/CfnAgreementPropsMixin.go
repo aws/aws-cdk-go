@@ -21,34 +21,37 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_transfer as transfer } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnAgreementPropsMixin = new transfer.CfnAgreementPropsMixin({
-//     accessRole: 'accessRole',
-//     baseDirectory: 'baseDirectory',
-//     customDirectories: {
-//       failedFilesDirectory: 'failedFilesDirectory',
-//       mdnFilesDirectory: 'mdnFilesDirectory',
-//       payloadFilesDirectory: 'payloadFilesDirectory',
-//       statusFilesDirectory: 'statusFilesDirectory',
-//       temporaryFilesDirectory: 'temporaryFilesDirectory',
-//     },
-//     description: 'description',
-//     enforceMessageSigning: 'enforceMessageSigning',
-//     localProfileId: 'localProfileId',
-//     partnerProfileId: 'partnerProfileId',
-//     preserveFilename: 'preserveFilename',
-//     serverId: 'serverId',
-//     status: 'status',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnAgreementPropsMixin := awscdkcfnpropertymixins.Aws_transfer.NewCfnAgreementPropsMixin(&CfnAgreementMixinProps{
+//   	AccessRole: jsii.String("accessRole"),
+//   	BaseDirectory: jsii.String("baseDirectory"),
+//   	CustomDirectories: &CustomDirectoriesProperty{
+//   		FailedFilesDirectory: jsii.String("failedFilesDirectory"),
+//   		MdnFilesDirectory: jsii.String("mdnFilesDirectory"),
+//   		PayloadFilesDirectory: jsii.String("payloadFilesDirectory"),
+//   		StatusFilesDirectory: jsii.String("statusFilesDirectory"),
+//   		TemporaryFilesDirectory: jsii.String("temporaryFilesDirectory"),
+//   	},
+//   	Description: jsii.String("description"),
+//   	EnforceMessageSigning: jsii.String("enforceMessageSigning"),
+//   	LocalProfileId: jsii.String("localProfileId"),
+//   	PartnerProfileId: jsii.String("partnerProfileId"),
+//   	PreserveFilename: jsii.String("preserveFilename"),
+//   	ServerId: jsii.String("serverId"),
+//   	Status: jsii.String("status"),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-transfer-agreement.html
 //

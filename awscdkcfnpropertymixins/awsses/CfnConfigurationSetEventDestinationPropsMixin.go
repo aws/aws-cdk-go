@@ -19,37 +19,42 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_ses as ses } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnConfigurationSetEventDestinationPropsMixin = new ses.CfnConfigurationSetEventDestinationPropsMixin({
-//     configurationSetName: 'configurationSetName',
-//     eventDestination: {
-//       cloudWatchDestination: {
-//         dimensionConfigurations: [{
-//           defaultDimensionValue: 'defaultDimensionValue',
-//           dimensionName: 'dimensionName',
-//           dimensionValueSource: 'dimensionValueSource',
-//         }],
-//       },
-//       enabled: false,
-//       eventBridgeDestination: {
-//         eventBusArn: 'eventBusArn',
-//       },
-//       kinesisFirehoseDestination: {
-//         deliveryStreamArn: 'deliveryStreamArn',
-//         iamRoleArn: 'iamRoleArn',
-//       },
-//       matchingEventTypes: ['matchingEventTypes'],
-//       name: 'name',
-//       snsDestination: {
-//         topicArn: 'topicArn',
-//       },
-//     },
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnConfigurationSetEventDestinationPropsMixin := awscdkcfnpropertymixins.Aws_ses.NewCfnConfigurationSetEventDestinationPropsMixin(&CfnConfigurationSetEventDestinationMixinProps{
+//   	ConfigurationSetName: jsii.String("configurationSetName"),
+//   	EventDestination: &EventDestinationProperty{
+//   		CloudWatchDestination: &CloudWatchDestinationProperty{
+//   			DimensionConfigurations: &[]interface{}{
+//   				&DimensionConfigurationProperty{
+//   					DefaultDimensionValue: jsii.String("defaultDimensionValue"),
+//   					DimensionName: jsii.String("dimensionName"),
+//   					DimensionValueSource: jsii.String("dimensionValueSource"),
+//   				},
+//   			},
+//   		},
+//   		Enabled: jsii.Boolean(false),
+//   		EventBridgeDestination: &EventBridgeDestinationProperty{
+//   			EventBusArn: jsii.String("eventBusArn"),
+//   		},
+//   		KinesisFirehoseDestination: &KinesisFirehoseDestinationProperty{
+//   			DeliveryStreamArn: jsii.String("deliveryStreamArn"),
+//   			IamRoleArn: jsii.String("iamRoleArn"),
+//   		},
+//   		MatchingEventTypes: &[]*string{
+//   			jsii.String("matchingEventTypes"),
+//   		},
+//   		Name: jsii.String("name"),
+//   		SnsDestination: &SnsDestinationProperty{
+//   			TopicArn: jsii.String("topicArn"),
+//   		},
+//   	},
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ses-configurationseteventdestination.html
 //

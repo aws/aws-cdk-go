@@ -13,15 +13,20 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_logs as logs } from '@aws-cdk/mixins-preview';
-//   import { aws_logs as interfaces_logs } from 'aws-cdk-lib/interfaces';
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//   import "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const logGroupRef: interfaces_logs.ILogGroupRef;
-//   const logGroupLogsDelivery = new logs.LogGroupLogsDelivery(logGroupRef, /* all optional props */ {
-//     mandatoryFields: ['mandatoryFields'],
-//     outputFormat: 'outputFormat',
-//     providedFields: ['providedFields'],
-//   });
+//   var logGroupRef ILogGroupRef
+//
+//   logGroupLogsDelivery := awscdkmixinspreview.Aws_logs.NewLogGroupLogsDelivery(logGroupRef, &DeliveryProps{
+//   	MandatoryFields: &[]*string{
+//   		jsii.String("mandatoryFields"),
+//   	},
+//   	OutputFormat: jsii.String("outputFormat"),
+//   	ProvidedFields: &[]*string{
+//   		jsii.String("providedFields"),
+//   	},
+//   })
 //
 // Experimental.
 type LogGroupLogsDelivery interface {

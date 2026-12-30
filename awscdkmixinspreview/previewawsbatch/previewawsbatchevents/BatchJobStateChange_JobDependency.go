@@ -6,11 +6,16 @@ package previewawsbatchevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as batch_events } from '@aws-cdk/mixins-preview/aws-batch';
-//   const jobDependency: batch_events.BatchJobStateChange.JobDependency = {
-//     jobId: ['jobId'],
-//     type: ['type'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   jobDependency := &JobDependency{
+//   	JobId: &[]*string{
+//   		jsii.String("jobId"),
+//   	},
+//   	Type: &[]*string{
+//   		jsii.String("type"),
+//   	},
+//   }
 //
 // Experimental.
 type BatchJobStateChange_JobDependency struct {

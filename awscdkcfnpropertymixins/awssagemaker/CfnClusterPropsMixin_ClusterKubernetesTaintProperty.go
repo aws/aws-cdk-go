@@ -6,12 +6,13 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
-//   const clusterKubernetesTaintProperty: sagemaker.CfnClusterPropsMixin.ClusterKubernetesTaintProperty = {
-//     effect: 'effect',
-//     key: 'key',
-//     value: 'value',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   clusterKubernetesTaintProperty := &ClusterKubernetesTaintProperty{
+//   	Effect: jsii.String("effect"),
+//   	Key: jsii.String("key"),
+//   	Value: jsii.String("value"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-cluster-clusterkubernetestaint.html
 //

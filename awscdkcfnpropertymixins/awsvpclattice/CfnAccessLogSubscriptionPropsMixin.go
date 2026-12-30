@@ -17,21 +17,24 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_vpclattice as vpclattice } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnAccessLogSubscriptionPropsMixin = new vpclattice.CfnAccessLogSubscriptionPropsMixin({
-//     destinationArn: 'destinationArn',
-//     resourceIdentifier: 'resourceIdentifier',
-//     serviceNetworkLogType: 'serviceNetworkLogType',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnAccessLogSubscriptionPropsMixin := awscdkcfnpropertymixins.Aws_vpclattice.NewCfnAccessLogSubscriptionPropsMixin(&CfnAccessLogSubscriptionMixinProps{
+//   	DestinationArn: jsii.String("destinationArn"),
+//   	ResourceIdentifier: jsii.String("resourceIdentifier"),
+//   	ServiceNetworkLogType: jsii.String("serviceNetworkLogType"),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-vpclattice-accesslogsubscription.html
 //

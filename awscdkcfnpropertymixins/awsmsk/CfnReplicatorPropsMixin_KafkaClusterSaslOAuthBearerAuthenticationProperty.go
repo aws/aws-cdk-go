@@ -6,26 +6,27 @@ package awsmsk
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_msk as msk } from '@aws-cdk/cfn-property-mixins';
-//   const kafkaClusterSaslOAuthBearerAuthenticationProperty: msk.CfnReplicatorPropsMixin.KafkaClusterSaslOAuthBearerAuthenticationProperty = {
-//     clientCredentials: {
-//       tokenRequestSecretArn: 'tokenRequestSecretArn',
-//     },
-//     clientCredentialsAssertion: {
-//       audience: 'audience',
-//       signingAlgorithm: 'signingAlgorithm',
-//       tokenRequestSecretArn: 'tokenRequestSecretArn',
-//     },
-//     iamJwtBearer: {
-//       audience: 'audience',
-//       signingAlgorithm: 'signingAlgorithm',
-//       tokenRequestSecretArn: 'tokenRequestSecretArn',
-//     },
-//     scope: 'scope',
-//     tokenEndpointAuthenticationMethod: 'tokenEndpointAuthenticationMethod',
-//     tokenEndpointTlsCertificateArn: 'tokenEndpointTlsCertificateArn',
-//     tokenEndpointUrl: 'tokenEndpointUrl',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   kafkaClusterSaslOAuthBearerAuthenticationProperty := &KafkaClusterSaslOAuthBearerAuthenticationProperty{
+//   	ClientCredentials: &KafkaClusterOAuthClientCredentialsProperty{
+//   		TokenRequestSecretArn: jsii.String("tokenRequestSecretArn"),
+//   	},
+//   	ClientCredentialsAssertion: &KafkaClusterOAuthClientCredentialsAssertionProperty{
+//   		Audience: jsii.String("audience"),
+//   		SigningAlgorithm: jsii.String("signingAlgorithm"),
+//   		TokenRequestSecretArn: jsii.String("tokenRequestSecretArn"),
+//   	},
+//   	IamJwtBearer: &KafkaClusterOAuthIamJwtBearerProperty{
+//   		Audience: jsii.String("audience"),
+//   		SigningAlgorithm: jsii.String("signingAlgorithm"),
+//   		TokenRequestSecretArn: jsii.String("tokenRequestSecretArn"),
+//   	},
+//   	Scope: jsii.String("scope"),
+//   	TokenEndpointAuthenticationMethod: jsii.String("tokenEndpointAuthenticationMethod"),
+//   	TokenEndpointTlsCertificateArn: jsii.String("tokenEndpointTlsCertificateArn"),
+//   	TokenEndpointUrl: jsii.String("tokenEndpointUrl"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-msk-replicator-kafkaclustersasloauthbearerauthentication.html
 //

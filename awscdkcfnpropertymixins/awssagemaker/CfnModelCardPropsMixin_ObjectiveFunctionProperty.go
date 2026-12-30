@@ -6,15 +6,16 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
-//   const objectiveFunctionProperty: sagemaker.CfnModelCardPropsMixin.ObjectiveFunctionProperty = {
-//     function: {
-//       condition: 'condition',
-//       facet: 'facet',
-//       function: 'function',
-//     },
-//     notes: 'notes',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   objectiveFunctionProperty := &ObjectiveFunctionProperty{
+//   	Function: &FunctionProperty{
+//   		Condition: jsii.String("condition"),
+//   		Facet: jsii.String("facet"),
+//   		Function: jsii.String("function"),
+//   	},
+//   	Notes: jsii.String("notes"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-modelcard-objectivefunction.html
 //

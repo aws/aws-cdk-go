@@ -6,41 +6,42 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
-//   const referenceLineDataConfigurationProperty: quicksight.CfnTemplatePropsMixin.ReferenceLineDataConfigurationProperty = {
-//     axisBinding: 'axisBinding',
-//     dynamicConfiguration: {
-//       calculation: {
-//         percentileAggregation: {
-//           percentileValue: 123,
-//         },
-//         simpleNumericalAggregation: 'simpleNumericalAggregation',
-//       },
-//       column: {
-//         columnName: 'columnName',
-//         dataSetIdentifier: 'dataSetIdentifier',
-//         topicIdentifier: 'topicIdentifier',
-//       },
-//       measureAggregationFunction: {
-//         attributeAggregationFunction: {
-//           simpleAttributeAggregation: 'simpleAttributeAggregation',
-//           valueForMultipleValues: 'valueForMultipleValues',
-//         },
-//         categoricalAggregationFunction: 'categoricalAggregationFunction',
-//         dateAggregationFunction: 'dateAggregationFunction',
-//         numericalAggregationFunction: {
-//           percentileAggregation: {
-//             percentileValue: 123,
-//           },
-//           simpleNumericalAggregation: 'simpleNumericalAggregation',
-//         },
-//       },
-//     },
-//     seriesType: 'seriesType',
-//     staticConfiguration: {
-//       value: 123,
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   referenceLineDataConfigurationProperty := &ReferenceLineDataConfigurationProperty{
+//   	AxisBinding: jsii.String("axisBinding"),
+//   	DynamicConfiguration: &ReferenceLineDynamicDataConfigurationProperty{
+//   		Calculation: &NumericalAggregationFunctionProperty{
+//   			PercentileAggregation: &PercentileAggregationProperty{
+//   				PercentileValue: jsii.Number(123),
+//   			},
+//   			SimpleNumericalAggregation: jsii.String("simpleNumericalAggregation"),
+//   		},
+//   		Column: &ColumnIdentifierProperty{
+//   			ColumnName: jsii.String("columnName"),
+//   			DataSetIdentifier: jsii.String("dataSetIdentifier"),
+//   			TopicIdentifier: jsii.String("topicIdentifier"),
+//   		},
+//   		MeasureAggregationFunction: &AggregationFunctionProperty{
+//   			AttributeAggregationFunction: &AttributeAggregationFunctionProperty{
+//   				SimpleAttributeAggregation: jsii.String("simpleAttributeAggregation"),
+//   				ValueForMultipleValues: jsii.String("valueForMultipleValues"),
+//   			},
+//   			CategoricalAggregationFunction: jsii.String("categoricalAggregationFunction"),
+//   			DateAggregationFunction: jsii.String("dateAggregationFunction"),
+//   			NumericalAggregationFunction: &NumericalAggregationFunctionProperty{
+//   				PercentileAggregation: &PercentileAggregationProperty{
+//   					PercentileValue: jsii.Number(123),
+//   				},
+//   				SimpleNumericalAggregation: jsii.String("simpleNumericalAggregation"),
+//   			},
+//   		},
+//   	},
+//   	SeriesType: jsii.String("seriesType"),
+//   	StaticConfiguration: &ReferenceLineStaticDataConfigurationProperty{
+//   		Value: jsii.Number(123),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-template-referencelinedataconfiguration.html
 //

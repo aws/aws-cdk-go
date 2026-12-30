@@ -9,29 +9,66 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as ecs_events } from '@aws-cdk/mixins-preview/aws-ecs';
-//   const eCSServiceActionProps: ecs_events.ECSServiceAction.ECSServiceActionProps = {
-//     capacityProviderArns: ['capacityProviderArns'],
-//     clusterArn: ['clusterArn'],
-//     containerInstanceArns: ['containerInstanceArns'],
-//     containerPort: ['containerPort'],
-//     createdAt: ['createdAt'],
-//     desiredCount: ['desiredCount'],
-//     ec2InstanceIds: ['ec2InstanceIds'],
-//     eventMetadata: {
-//       region: ['region'],
-//       resources: ['resources'],
-//       version: ['version'],
-//     },
-//     eventName: ['eventName'],
-//     eventType: ['eventType'],
-//     reason: ['reason'],
-//     serviceRegistryArns: ['serviceRegistryArns'],
-//     targetGroupArns: ['targetGroupArns'],
-//     targets: ['targets'],
-//     taskArns: ['taskArns'],
-//     taskSetArns: ['taskSetArns'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   eCSServiceActionProps := &ECSServiceActionProps{
+//   	CapacityProviderArns: &[]*string{
+//   		jsii.String("capacityProviderArns"),
+//   	},
+//   	ClusterArn: &[]*string{
+//   		jsii.String("clusterArn"),
+//   	},
+//   	ContainerInstanceArns: &[]*string{
+//   		jsii.String("containerInstanceArns"),
+//   	},
+//   	ContainerPort: &[]*string{
+//   		jsii.String("containerPort"),
+//   	},
+//   	CreatedAt: &[]*string{
+//   		jsii.String("createdAt"),
+//   	},
+//   	DesiredCount: &[]*string{
+//   		jsii.String("desiredCount"),
+//   	},
+//   	Ec2InstanceIds: &[]*string{
+//   		jsii.String("ec2InstanceIds"),
+//   	},
+//   	EventMetadata: &AWSEventMetadataProps{
+//   		Region: &[]*string{
+//   			jsii.String("region"),
+//   		},
+//   		Resources: &[]*string{
+//   			jsii.String("resources"),
+//   		},
+//   		Version: &[]*string{
+//   			jsii.String("version"),
+//   		},
+//   	},
+//   	EventName: &[]*string{
+//   		jsii.String("eventName"),
+//   	},
+//   	EventType: &[]*string{
+//   		jsii.String("eventType"),
+//   	},
+//   	Reason: &[]*string{
+//   		jsii.String("reason"),
+//   	},
+//   	ServiceRegistryArns: &[]*string{
+//   		jsii.String("serviceRegistryArns"),
+//   	},
+//   	TargetGroupArns: &[]*string{
+//   		jsii.String("targetGroupArns"),
+//   	},
+//   	Targets: &[]*string{
+//   		jsii.String("targets"),
+//   	},
+//   	TaskArns: &[]*string{
+//   		jsii.String("taskArns"),
+//   	},
+//   	TaskSetArns: &[]*string{
+//   		jsii.String("taskSetArns"),
+//   	},
+//   }
 //
 // Experimental.
 type ECSServiceAction_ECSServiceActionProps struct {

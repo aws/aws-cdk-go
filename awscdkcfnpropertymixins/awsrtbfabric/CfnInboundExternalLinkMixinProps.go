@@ -9,31 +9,38 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_rtbfabric as rtbfabric } from '@aws-cdk/cfn-property-mixins';
-//   const cfnInboundExternalLinkMixinProps: rtbfabric.CfnInboundExternalLinkMixinProps = {
-//     gatewayId: 'gatewayId',
-//     linkAttributes: {
-//       customerProvidedId: 'customerProvidedId',
-//       responderErrorMasking: [{
-//         action: 'action',
-//         httpCode: 'httpCode',
-//         loggingTypes: ['loggingTypes'],
-//         responseLoggingPercentage: 123,
-//       }],
-//     },
-//     linkLogSettings: {
-//       applicationLogs: {
-//         linkApplicationLogSampling: {
-//           errorLog: 123,
-//           filterLog: 123,
-//         },
-//       },
-//     },
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnInboundExternalLinkMixinProps := &CfnInboundExternalLinkMixinProps{
+//   	GatewayId: jsii.String("gatewayId"),
+//   	LinkAttributes: &LinkAttributesProperty{
+//   		CustomerProvidedId: jsii.String("customerProvidedId"),
+//   		ResponderErrorMasking: &[]interface{}{
+//   			&ResponderErrorMaskingForHttpCodeProperty{
+//   				Action: jsii.String("action"),
+//   				HttpCode: jsii.String("httpCode"),
+//   				LoggingTypes: &[]*string{
+//   					jsii.String("loggingTypes"),
+//   				},
+//   				ResponseLoggingPercentage: jsii.Number(123),
+//   			},
+//   		},
+//   	},
+//   	LinkLogSettings: &LinkLogSettingsProperty{
+//   		ApplicationLogs: &ApplicationLogsProperty{
+//   			LinkApplicationLogSampling: &LinkApplicationLogSamplingProperty{
+//   				ErrorLog: jsii.Number(123),
+//   				FilterLog: jsii.Number(123),
+//   			},
+//   		},
+//   	},
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-rtbfabric-inboundexternallink.html
 //

@@ -10,15 +10,20 @@ package awssynthetics
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_synthetics as synthetics } from '@aws-cdk/cfn-property-mixins';
-//   const visualReferenceProperty: synthetics.CfnCanaryPropsMixin.VisualReferenceProperty = {
-//     baseCanaryRunId: 'baseCanaryRunId',
-//     baseScreenshots: [{
-//       ignoreCoordinates: ['ignoreCoordinates'],
-//       screenshotName: 'screenshotName',
-//     }],
-//     browserType: 'browserType',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   visualReferenceProperty := &VisualReferenceProperty{
+//   	BaseCanaryRunId: jsii.String("baseCanaryRunId"),
+//   	BaseScreenshots: &[]interface{}{
+//   		&BaseScreenshotProperty{
+//   			IgnoreCoordinates: &[]*string{
+//   				jsii.String("ignoreCoordinates"),
+//   			},
+//   			ScreenshotName: jsii.String("screenshotName"),
+//   		},
+//   	},
+//   	BrowserType: jsii.String("browserType"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-synthetics-canary-visualreference.html
 //

@@ -6,17 +6,26 @@ package previewawsautoscalingevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as autoscaling_events } from '@aws-cdk/mixins-preview/aws-autoscaling';
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
-//   declare const alarms: any;
-//   declare const failedScheduledActions: any;
-//   declare const failedScheduledUpdateGroupActions: any;
-//   const responseElements: autoscaling_events.AWSAPICallViaCloudTrail.ResponseElements = {
-//     alarms: [alarms],
-//     failedScheduledActions: [failedScheduledActions],
-//     failedScheduledUpdateGroupActions: [failedScheduledUpdateGroupActions],
-//     policyArn: ['policyArn'],
-//   };
+//   var alarms interface{}
+//   var failedScheduledActions interface{}
+//   var failedScheduledUpdateGroupActions interface{}
+//
+//   responseElements := &ResponseElements{
+//   	Alarms: &[]interface{}{
+//   		alarms,
+//   	},
+//   	FailedScheduledActions: &[]interface{}{
+//   		failedScheduledActions,
+//   	},
+//   	FailedScheduledUpdateGroupActions: &[]interface{}{
+//   		failedScheduledUpdateGroupActions,
+//   	},
+//   	PolicyArn: &[]*string{
+//   		jsii.String("policyArn"),
+//   	},
+//   }
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_ResponseElements struct {

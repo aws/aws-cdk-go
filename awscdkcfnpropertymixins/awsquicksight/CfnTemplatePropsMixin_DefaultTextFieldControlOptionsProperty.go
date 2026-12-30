@@ -6,35 +6,36 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
-//   const defaultTextFieldControlOptionsProperty: quicksight.CfnTemplatePropsMixin.DefaultTextFieldControlOptionsProperty = {
-//     displayOptions: {
-//       infoIconLabelOptions: {
-//         infoIconText: 'infoIconText',
-//         visibility: 'visibility',
-//       },
-//       placeholderOptions: {
-//         visibility: 'visibility',
-//       },
-//       titleOptions: {
-//         customLabel: 'customLabel',
-//         fontConfiguration: {
-//           fontColor: 'fontColor',
-//           fontDecoration: 'fontDecoration',
-//           fontFamily: 'fontFamily',
-//           fontSize: {
-//             absolute: 'absolute',
-//             relative: 'relative',
-//           },
-//           fontStyle: 'fontStyle',
-//           fontWeight: {
-//             name: 'name',
-//           },
-//         },
-//         visibility: 'visibility',
-//       },
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   defaultTextFieldControlOptionsProperty := &DefaultTextFieldControlOptionsProperty{
+//   	DisplayOptions: &TextFieldControlDisplayOptionsProperty{
+//   		InfoIconLabelOptions: &SheetControlInfoIconLabelOptionsProperty{
+//   			InfoIconText: jsii.String("infoIconText"),
+//   			Visibility: jsii.String("visibility"),
+//   		},
+//   		PlaceholderOptions: &TextControlPlaceholderOptionsProperty{
+//   			Visibility: jsii.String("visibility"),
+//   		},
+//   		TitleOptions: &LabelOptionsProperty{
+//   			CustomLabel: jsii.String("customLabel"),
+//   			FontConfiguration: &FontConfigurationProperty{
+//   				FontColor: jsii.String("fontColor"),
+//   				FontDecoration: jsii.String("fontDecoration"),
+//   				FontFamily: jsii.String("fontFamily"),
+//   				FontSize: &FontSizeProperty{
+//   					Absolute: jsii.String("absolute"),
+//   					Relative: jsii.String("relative"),
+//   				},
+//   				FontStyle: jsii.String("fontStyle"),
+//   				FontWeight: &FontWeightProperty{
+//   					Name: jsii.String("name"),
+//   				},
+//   			},
+//   			Visibility: jsii.String("visibility"),
+//   		},
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-template-defaulttextfieldcontroloptions.html
 //

@@ -15,33 +15,44 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_rolesanywhere as rolesanywhere } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnProfilePropsMixin = new rolesanywhere.CfnProfilePropsMixin({
-//     acceptRoleSessionName: false,
-//     aliasName: 'aliasName',
-//     attributeMappings: [{
-//       certificateField: 'certificateField',
-//       mappingRules: [{
-//         specifier: 'specifier',
-//       }],
-//     }],
-//     durationSeconds: 123,
-//     enabled: false,
-//     managedPolicyArns: ['managedPolicyArns'],
-//     name: 'name',
-//     requireInstanceProperties: false,
-//     roleArns: ['roleArns'],
-//     sessionPolicy: 'sessionPolicy',
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnProfilePropsMixin := awscdkcfnpropertymixins.Aws_rolesanywhere.NewCfnProfilePropsMixin(&CfnProfileMixinProps{
+//   	AcceptRoleSessionName: jsii.Boolean(false),
+//   	AliasName: jsii.String("aliasName"),
+//   	AttributeMappings: &[]interface{}{
+//   		&AttributeMappingProperty{
+//   			CertificateField: jsii.String("certificateField"),
+//   			MappingRules: &[]interface{}{
+//   				&MappingRuleProperty{
+//   					Specifier: jsii.String("specifier"),
+//   				},
+//   			},
+//   		},
+//   	},
+//   	DurationSeconds: jsii.Number(123),
+//   	Enabled: jsii.Boolean(false),
+//   	ManagedPolicyArns: &[]*string{
+//   		jsii.String("managedPolicyArns"),
+//   	},
+//   	Name: jsii.String("name"),
+//   	RequireInstanceProperties: jsii.Boolean(false),
+//   	RoleArns: &[]interface{}{
+//   		jsii.String("roleArns"),
+//   	},
+//   	SessionPolicy: jsii.String("sessionPolicy"),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-rolesanywhere-profile.html
 //

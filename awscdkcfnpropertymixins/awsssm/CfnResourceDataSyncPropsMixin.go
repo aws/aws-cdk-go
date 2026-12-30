@@ -29,37 +29,42 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_ssm as ssm } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnResourceDataSyncPropsMixin = new ssm.CfnResourceDataSyncPropsMixin({
-//     bucketName: 'bucketName',
-//     bucketPrefix: 'bucketPrefix',
-//     bucketRegion: 'bucketRegion',
-//     kmsKeyArn: 'kmsKeyArn',
-//     s3Destination: {
-//       bucketName: 'bucketName',
-//       bucketPrefix: 'bucketPrefix',
-//       bucketRegion: 'bucketRegion',
-//       kmsKeyArn: 'kmsKeyArn',
-//       syncFormat: 'syncFormat',
-//     },
-//     syncFormat: 'syncFormat',
-//     syncName: 'syncName',
-//     syncSource: {
-//       awsOrganizationsSource: {
-//         organizationalUnits: ['organizationalUnits'],
-//         organizationSourceType: 'organizationSourceType',
-//       },
-//       includeFutureRegions: false,
-//       sourceRegions: ['sourceRegions'],
-//       sourceType: 'sourceType',
-//     },
-//     syncType: 'syncType',
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnResourceDataSyncPropsMixin := awscdkcfnpropertymixins.Aws_ssm.NewCfnResourceDataSyncPropsMixin(&CfnResourceDataSyncMixinProps{
+//   	BucketName: jsii.String("bucketName"),
+//   	BucketPrefix: jsii.String("bucketPrefix"),
+//   	BucketRegion: jsii.String("bucketRegion"),
+//   	KmsKeyArn: jsii.String("kmsKeyArn"),
+//   	S3Destination: &S3DestinationProperty{
+//   		BucketName: jsii.String("bucketName"),
+//   		BucketPrefix: jsii.String("bucketPrefix"),
+//   		BucketRegion: jsii.String("bucketRegion"),
+//   		KmsKeyArn: jsii.String("kmsKeyArn"),
+//   		SyncFormat: jsii.String("syncFormat"),
+//   	},
+//   	SyncFormat: jsii.String("syncFormat"),
+//   	SyncName: jsii.String("syncName"),
+//   	SyncSource: &SyncSourceProperty{
+//   		AwsOrganizationsSource: &AwsOrganizationsSourceProperty{
+//   			OrganizationalUnits: &[]*string{
+//   				jsii.String("organizationalUnits"),
+//   			},
+//   			OrganizationSourceType: jsii.String("organizationSourceType"),
+//   		},
+//   		IncludeFutureRegions: jsii.Boolean(false),
+//   		SourceRegions: &[]*string{
+//   			jsii.String("sourceRegions"),
+//   		},
+//   		SourceType: jsii.String("sourceType"),
+//   	},
+//   	SyncType: jsii.String("syncType"),
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ssm-resourcedatasync.html
 //

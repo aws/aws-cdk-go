@@ -6,20 +6,23 @@ package awsserverlessrepo
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_serverlessrepo as serverlessrepo } from '@aws-cdk/cfn-property-mixins';
-//   const cfnApplicationMixinProps: serverlessrepo.CfnApplicationMixinProps = {
-//     author: 'author',
-//     description: 'description',
-//     homePageUrl: 'homePageUrl',
-//     labels: ['labels'],
-//     licenseBody: 'licenseBody',
-//     name: 'name',
-//     readmeBody: 'readmeBody',
-//     semanticVersion: 'semanticVersion',
-//     sourceCodeUrl: 'sourceCodeUrl',
-//     spdxLicenseId: 'spdxLicenseId',
-//     templateBody: 'templateBody',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnApplicationMixinProps := &CfnApplicationMixinProps{
+//   	Author: jsii.String("author"),
+//   	Description: jsii.String("description"),
+//   	HomePageUrl: jsii.String("homePageUrl"),
+//   	Labels: &[]*string{
+//   		jsii.String("labels"),
+//   	},
+//   	LicenseBody: jsii.String("licenseBody"),
+//   	Name: jsii.String("name"),
+//   	ReadmeBody: jsii.String("readmeBody"),
+//   	SemanticVersion: jsii.String("semanticVersion"),
+//   	SourceCodeUrl: jsii.String("sourceCodeUrl"),
+//   	SpdxLicenseId: jsii.String("spdxLicenseId"),
+//   	TemplateBody: jsii.String("templateBody"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-serverlessrepo-application.html
 //

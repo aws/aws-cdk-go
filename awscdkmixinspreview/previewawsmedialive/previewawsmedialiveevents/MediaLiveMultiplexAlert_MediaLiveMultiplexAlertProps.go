@@ -9,18 +9,33 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as medialive_events } from '@aws-cdk/mixins-preview/aws-medialive';
-//   const mediaLiveMultiplexAlertProps: medialive_events.MediaLiveMultiplexAlert.MediaLiveMultiplexAlertProps = {
-//     alarmState: ['alarmState'],
-//     alertType: ['alertType'],
-//     eventMetadata: {
-//       region: ['region'],
-//       resources: ['resources'],
-//       version: ['version'],
-//     },
-//     message: ['message'],
-//     pipeline: ['pipeline'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   mediaLiveMultiplexAlertProps := &MediaLiveMultiplexAlertProps{
+//   	AlarmState: &[]*string{
+//   		jsii.String("alarmState"),
+//   	},
+//   	AlertType: &[]*string{
+//   		jsii.String("alertType"),
+//   	},
+//   	EventMetadata: &AWSEventMetadataProps{
+//   		Region: &[]*string{
+//   			jsii.String("region"),
+//   		},
+//   		Resources: &[]*string{
+//   			jsii.String("resources"),
+//   		},
+//   		Version: &[]*string{
+//   			jsii.String("version"),
+//   		},
+//   	},
+//   	Message: &[]*string{
+//   		jsii.String("message"),
+//   	},
+//   	Pipeline: &[]*string{
+//   		jsii.String("pipeline"),
+//   	},
+//   }
 //
 // Experimental.
 type MediaLiveMultiplexAlert_MediaLiveMultiplexAlertProps struct {

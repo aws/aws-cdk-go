@@ -8,31 +8,36 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
-//   const codeEditorAppSettingsProperty: sagemaker.CfnDomainPropsMixin.CodeEditorAppSettingsProperty = {
-//     appLifecycleManagement: {
-//       idleSettings: {
-//         idleTimeoutInMinutes: 123,
-//         lifecycleManagement: 'lifecycleManagement',
-//         maxIdleTimeoutInMinutes: 123,
-//         minIdleTimeoutInMinutes: 123,
-//       },
-//     },
-//     builtInLifecycleConfigArn: 'builtInLifecycleConfigArn',
-//     customImages: [{
-//       appImageConfigName: 'appImageConfigName',
-//       imageName: 'imageName',
-//       imageVersionNumber: 123,
-//     }],
-//     defaultResourceSpec: {
-//       instanceType: 'instanceType',
-//       lifecycleConfigArn: 'lifecycleConfigArn',
-//       sageMakerImageArn: 'sageMakerImageArn',
-//       sageMakerImageVersionArn: 'sageMakerImageVersionArn',
-//       trainingPlanArn: 'trainingPlanArn',
-//     },
-//     lifecycleConfigArns: ['lifecycleConfigArns'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   codeEditorAppSettingsProperty := &CodeEditorAppSettingsProperty{
+//   	AppLifecycleManagement: &AppLifecycleManagementProperty{
+//   		IdleSettings: &IdleSettingsProperty{
+//   			IdleTimeoutInMinutes: jsii.Number(123),
+//   			LifecycleManagement: jsii.String("lifecycleManagement"),
+//   			MaxIdleTimeoutInMinutes: jsii.Number(123),
+//   			MinIdleTimeoutInMinutes: jsii.Number(123),
+//   		},
+//   	},
+//   	BuiltInLifecycleConfigArn: jsii.String("builtInLifecycleConfigArn"),
+//   	CustomImages: &[]interface{}{
+//   		&CustomImageProperty{
+//   			AppImageConfigName: jsii.String("appImageConfigName"),
+//   			ImageName: jsii.String("imageName"),
+//   			ImageVersionNumber: jsii.Number(123),
+//   		},
+//   	},
+//   	DefaultResourceSpec: &ResourceSpecProperty{
+//   		InstanceType: jsii.String("instanceType"),
+//   		LifecycleConfigArn: jsii.String("lifecycleConfigArn"),
+//   		SageMakerImageArn: jsii.String("sageMakerImageArn"),
+//   		SageMakerImageVersionArn: jsii.String("sageMakerImageVersionArn"),
+//   		TrainingPlanArn: jsii.String("trainingPlanArn"),
+//   	},
+//   	LifecycleConfigArns: &[]*string{
+//   		jsii.String("lifecycleConfigArns"),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-domain-codeeditorappsettings.html
 //

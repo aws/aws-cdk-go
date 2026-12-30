@@ -12,8 +12,9 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as emr_events } from '@aws-cdk/mixins-preview/aws-emr';
-//   const eMRConfigurationError = new emr_events.EMRConfigurationError();
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   eMRConfigurationError := awscdkmixinspreview.Events.NewEMRConfigurationError()
 //
 // Experimental.
 type EMRConfigurationError interface {

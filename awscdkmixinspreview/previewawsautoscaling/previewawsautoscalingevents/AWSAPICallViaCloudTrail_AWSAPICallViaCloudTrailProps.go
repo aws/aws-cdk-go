@@ -9,133 +9,314 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as autoscaling_events } from '@aws-cdk/mixins-preview/aws-autoscaling';
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
 //
-//   declare const alarms: any;
-//   declare const failedScheduledActions: any;
-//   declare const failedScheduledUpdateGroupActions: any;
-//   declare const lifecycleHookSpecificationList: any;
-//   declare const overrides: any;
-//   declare const scheduledUpdateGroupActions: any;
-//   const aWSAPICallViaCloudTrailProps: autoscaling_events.AWSAPICallViaCloudTrail.AWSAPICallViaCloudTrailProps = {
-//     awsRegion: ['awsRegion'],
-//     errorCode: ['errorCode'],
-//     errorMessage: ['errorMessage'],
-//     eventId: ['eventId'],
-//     eventMetadata: {
-//       region: ['region'],
-//       resources: ['resources'],
-//       version: ['version'],
-//     },
-//     eventName: ['eventName'],
-//     eventSource: ['eventSource'],
-//     eventTime: ['eventTime'],
-//     eventType: ['eventType'],
-//     eventVersion: ['eventVersion'],
-//     requestId: ['requestId'],
-//     requestParameters: {
-//       adjustmentType: ['adjustmentType'],
-//       autoScalingGroupName: ['autoScalingGroupName'],
-//       availabilityZones: ['availabilityZones'],
-//       breachThreshold: ['breachThreshold'],
-//       defaultCooldown: ['defaultCooldown'],
-//       desiredCapacity: ['desiredCapacity'],
-//       forceDelete: ['forceDelete'],
-//       granularity: ['granularity'],
-//       healthCheckGracePeriod: ['healthCheckGracePeriod'],
-//       healthCheckType: ['healthCheckType'],
-//       honorCooldown: ['honorCooldown'],
-//       imageId: ['imageId'],
-//       instanceIds: ['instanceIds'],
-//       instanceType: ['instanceType'],
-//       launchConfigurationName: ['launchConfigurationName'],
-//       launchTemplate: {
-//         launchTemplateName: ['launchTemplateName'],
-//       },
-//       lifecycleHookSpecificationList: [lifecycleHookSpecificationList],
-//       loadBalancerNames: ['loadBalancerNames'],
-//       maxSize: ['maxSize'],
-//       metrics: ['metrics'],
-//       metricValue: ['metricValue'],
-//       minSize: ['minSize'],
-//       mixedInstancesPolicy: {
-//         instancesDistribution: {
-//           onDemandAllocationStrategy: ['onDemandAllocationStrategy'],
-//           onDemandBaseCapacity: ['onDemandBaseCapacity'],
-//           onDemandPercentageAboveBaseCapacity: ['onDemandPercentageAboveBaseCapacity'],
-//           spotAllocationStrategy: ['spotAllocationStrategy'],
-//           spotInstancePools: ['spotInstancePools'],
-//         },
-//         launchTemplate: {
-//           launchTemplateSpecification: {
-//             launchTemplateName: ['launchTemplateName'],
-//             version: ['version'],
-//           },
-//           overrides: [overrides],
-//         },
-//       },
-//       newInstancesProtectedFromScaleIn: ['newInstancesProtectedFromScaleIn'],
-//       notificationTypes: ['notificationTypes'],
-//       policyName: ['policyName'],
-//       policyType: ['policyType'],
-//       protectedFromScaleIn: ['protectedFromScaleIn'],
-//       scalingAdjustment: ['scalingAdjustment'],
-//       scheduledActionName: ['scheduledActionName'],
-//       scheduledActionNames: ['scheduledActionNames'],
-//       scheduledUpdateGroupActions: [scheduledUpdateGroupActions],
-//       securityGroups: ['securityGroups'],
-//       serviceLinkedRoleArn: ['serviceLinkedRoleArn'],
-//       spotPrice: ['spotPrice'],
-//       startTime: ['startTime'],
-//       stepAdjustments: [{
-//         metricIntervalLowerBound: ['metricIntervalLowerBound'],
-//         scalingAdjustment: ['scalingAdjustment'],
-//       }],
-//       tags: [{
-//         key: ['key'],
-//         propagateAtLaunch: ['propagateAtLaunch'],
-//         resourceId: ['resourceId'],
-//         resourceType: ['resourceType'],
-//         value: ['value'],
-//       }],
-//       targetGroupArns: ['targetGroupArns'],
-//       targetTrackingConfiguration: {
-//         customizedMetricSpecification: {
-//           dimensions: [{
-//             name: ['name'],
-//             value: ['value'],
-//           }],
-//           metricName: ['metricName'],
-//           namespace: ['namespace'],
-//           statistic: ['statistic'],
-//           unit: ['unit'],
-//         },
-//         predefinedMetricSpecification: {
-//           predefinedMetricType: ['predefinedMetricType'],
-//         },
-//         targetValue: ['targetValue'],
-//       },
-//       time: ['time'],
-//       topicArn: ['topicArn'],
-//       userData: ['userData'],
-//       vPcZoneIdentifier: ['vPcZoneIdentifier'],
-//     },
-//     responseElements: {
-//       alarms: [alarms],
-//       failedScheduledActions: [failedScheduledActions],
-//       failedScheduledUpdateGroupActions: [failedScheduledUpdateGroupActions],
-//       policyArn: ['policyArn'],
-//     },
-//     sourceIpAddress: ['sourceIpAddress'],
-//     userAgent: ['userAgent'],
-//     userIdentity: {
-//       accessKeyId: ['accessKeyId'],
-//       accountId: ['accountId'],
-//       arn: ['arn'],
-//       principalId: ['principalId'],
-//       type: ['type'],
-//     },
-//   };
+//   var alarms interface{}
+//   var failedScheduledActions interface{}
+//   var failedScheduledUpdateGroupActions interface{}
+//   var lifecycleHookSpecificationList interface{}
+//   var overrides interface{}
+//   var scheduledUpdateGroupActions interface{}
+//
+//   aWSAPICallViaCloudTrailProps := &AWSAPICallViaCloudTrailProps{
+//   	AwsRegion: &[]*string{
+//   		jsii.String("awsRegion"),
+//   	},
+//   	ErrorCode: &[]*string{
+//   		jsii.String("errorCode"),
+//   	},
+//   	ErrorMessage: &[]*string{
+//   		jsii.String("errorMessage"),
+//   	},
+//   	EventId: &[]*string{
+//   		jsii.String("eventId"),
+//   	},
+//   	EventMetadata: &AWSEventMetadataProps{
+//   		Region: &[]*string{
+//   			jsii.String("region"),
+//   		},
+//   		Resources: &[]*string{
+//   			jsii.String("resources"),
+//   		},
+//   		Version: &[]*string{
+//   			jsii.String("version"),
+//   		},
+//   	},
+//   	EventName: &[]*string{
+//   		jsii.String("eventName"),
+//   	},
+//   	EventSource: &[]*string{
+//   		jsii.String("eventSource"),
+//   	},
+//   	EventTime: &[]*string{
+//   		jsii.String("eventTime"),
+//   	},
+//   	EventType: &[]*string{
+//   		jsii.String("eventType"),
+//   	},
+//   	EventVersion: &[]*string{
+//   		jsii.String("eventVersion"),
+//   	},
+//   	RequestId: &[]*string{
+//   		jsii.String("requestId"),
+//   	},
+//   	RequestParameters: &RequestParameters{
+//   		AdjustmentType: &[]*string{
+//   			jsii.String("adjustmentType"),
+//   		},
+//   		AutoScalingGroupName: &[]*string{
+//   			jsii.String("autoScalingGroupName"),
+//   		},
+//   		AvailabilityZones: &[]*string{
+//   			jsii.String("availabilityZones"),
+//   		},
+//   		BreachThreshold: &[]*string{
+//   			jsii.String("breachThreshold"),
+//   		},
+//   		DefaultCooldown: &[]*string{
+//   			jsii.String("defaultCooldown"),
+//   		},
+//   		DesiredCapacity: &[]*string{
+//   			jsii.String("desiredCapacity"),
+//   		},
+//   		ForceDelete: &[]*string{
+//   			jsii.String("forceDelete"),
+//   		},
+//   		Granularity: &[]*string{
+//   			jsii.String("granularity"),
+//   		},
+//   		HealthCheckGracePeriod: &[]*string{
+//   			jsii.String("healthCheckGracePeriod"),
+//   		},
+//   		HealthCheckType: &[]*string{
+//   			jsii.String("healthCheckType"),
+//   		},
+//   		HonorCooldown: &[]*string{
+//   			jsii.String("honorCooldown"),
+//   		},
+//   		ImageId: &[]*string{
+//   			jsii.String("imageId"),
+//   		},
+//   		InstanceIds: &[]*string{
+//   			jsii.String("instanceIds"),
+//   		},
+//   		InstanceType: &[]*string{
+//   			jsii.String("instanceType"),
+//   		},
+//   		LaunchConfigurationName: &[]*string{
+//   			jsii.String("launchConfigurationName"),
+//   		},
+//   		LaunchTemplate: &LaunchTemplate{
+//   			LaunchTemplateName: &[]*string{
+//   				jsii.String("launchTemplateName"),
+//   			},
+//   		},
+//   		LifecycleHookSpecificationList: &[]interface{}{
+//   			lifecycleHookSpecificationList,
+//   		},
+//   		LoadBalancerNames: &[]*string{
+//   			jsii.String("loadBalancerNames"),
+//   		},
+//   		MaxSize: &[]*string{
+//   			jsii.String("maxSize"),
+//   		},
+//   		Metrics: &[]*string{
+//   			jsii.String("metrics"),
+//   		},
+//   		MetricValue: &[]*string{
+//   			jsii.String("metricValue"),
+//   		},
+//   		MinSize: &[]*string{
+//   			jsii.String("minSize"),
+//   		},
+//   		MixedInstancesPolicy: &MixedInstancesPolicy{
+//   			InstancesDistribution: &InstancesDistribution{
+//   				OnDemandAllocationStrategy: &[]*string{
+//   					jsii.String("onDemandAllocationStrategy"),
+//   				},
+//   				OnDemandBaseCapacity: &[]*string{
+//   					jsii.String("onDemandBaseCapacity"),
+//   				},
+//   				OnDemandPercentageAboveBaseCapacity: &[]*string{
+//   					jsii.String("onDemandPercentageAboveBaseCapacity"),
+//   				},
+//   				SpotAllocationStrategy: &[]*string{
+//   					jsii.String("spotAllocationStrategy"),
+//   				},
+//   				SpotInstancePools: &[]*string{
+//   					jsii.String("spotInstancePools"),
+//   				},
+//   			},
+//   			LaunchTemplate: &LaunchTemplate1{
+//   				LaunchTemplateSpecification: &LaunchTemplateSpecification{
+//   					LaunchTemplateName: &[]*string{
+//   						jsii.String("launchTemplateName"),
+//   					},
+//   					Version: &[]*string{
+//   						jsii.String("version"),
+//   					},
+//   				},
+//   				Overrides: &[]interface{}{
+//   					overrides,
+//   				},
+//   			},
+//   		},
+//   		NewInstancesProtectedFromScaleIn: &[]*string{
+//   			jsii.String("newInstancesProtectedFromScaleIn"),
+//   		},
+//   		NotificationTypes: &[]*string{
+//   			jsii.String("notificationTypes"),
+//   		},
+//   		PolicyName: &[]*string{
+//   			jsii.String("policyName"),
+//   		},
+//   		PolicyType: &[]*string{
+//   			jsii.String("policyType"),
+//   		},
+//   		ProtectedFromScaleIn: &[]*string{
+//   			jsii.String("protectedFromScaleIn"),
+//   		},
+//   		ScalingAdjustment: &[]*string{
+//   			jsii.String("scalingAdjustment"),
+//   		},
+//   		ScheduledActionName: &[]*string{
+//   			jsii.String("scheduledActionName"),
+//   		},
+//   		ScheduledActionNames: &[]*string{
+//   			jsii.String("scheduledActionNames"),
+//   		},
+//   		ScheduledUpdateGroupActions: &[]interface{}{
+//   			scheduledUpdateGroupActions,
+//   		},
+//   		SecurityGroups: &[]*string{
+//   			jsii.String("securityGroups"),
+//   		},
+//   		ServiceLinkedRoleArn: &[]*string{
+//   			jsii.String("serviceLinkedRoleArn"),
+//   		},
+//   		SpotPrice: &[]*string{
+//   			jsii.String("spotPrice"),
+//   		},
+//   		StartTime: &[]*string{
+//   			jsii.String("startTime"),
+//   		},
+//   		StepAdjustments: &[]RequestParametersItem1{
+//   			&RequestParametersItem1{
+//   				MetricIntervalLowerBound: &[]*string{
+//   					jsii.String("metricIntervalLowerBound"),
+//   				},
+//   				ScalingAdjustment: &[]*string{
+//   					jsii.String("scalingAdjustment"),
+//   				},
+//   			},
+//   		},
+//   		Tags: &[]RequestParametersItem{
+//   			&RequestParametersItem{
+//   				Key: &[]*string{
+//   					jsii.String("key"),
+//   				},
+//   				PropagateAtLaunch: &[]*string{
+//   					jsii.String("propagateAtLaunch"),
+//   				},
+//   				ResourceId: &[]*string{
+//   					jsii.String("resourceId"),
+//   				},
+//   				ResourceType: &[]*string{
+//   					jsii.String("resourceType"),
+//   				},
+//   				Value: &[]*string{
+//   					jsii.String("value"),
+//   				},
+//   			},
+//   		},
+//   		TargetGroupArns: &[]*string{
+//   			jsii.String("targetGroupArns"),
+//   		},
+//   		TargetTrackingConfiguration: &TargetTrackingConfiguration{
+//   			CustomizedMetricSpecification: &CustomizedMetricSpecification{
+//   				Dimensions: &[]CustomizedMetricSpecificationItem{
+//   					&CustomizedMetricSpecificationItem{
+//   						Name: &[]*string{
+//   							jsii.String("name"),
+//   						},
+//   						Value: &[]*string{
+//   							jsii.String("value"),
+//   						},
+//   					},
+//   				},
+//   				MetricName: &[]*string{
+//   					jsii.String("metricName"),
+//   				},
+//   				Namespace: &[]*string{
+//   					jsii.String("namespace"),
+//   				},
+//   				Statistic: &[]*string{
+//   					jsii.String("statistic"),
+//   				},
+//   				Unit: &[]*string{
+//   					jsii.String("unit"),
+//   				},
+//   			},
+//   			PredefinedMetricSpecification: &PredefinedMetricSpecification{
+//   				PredefinedMetricType: &[]*string{
+//   					jsii.String("predefinedMetricType"),
+//   				},
+//   			},
+//   			TargetValue: &[]*string{
+//   				jsii.String("targetValue"),
+//   			},
+//   		},
+//   		Time: &[]*string{
+//   			jsii.String("time"),
+//   		},
+//   		TopicArn: &[]*string{
+//   			jsii.String("topicArn"),
+//   		},
+//   		UserData: &[]*string{
+//   			jsii.String("userData"),
+//   		},
+//   		VPcZoneIdentifier: &[]*string{
+//   			jsii.String("vPcZoneIdentifier"),
+//   		},
+//   	},
+//   	ResponseElements: &ResponseElements{
+//   		Alarms: &[]interface{}{
+//   			alarms,
+//   		},
+//   		FailedScheduledActions: &[]interface{}{
+//   			failedScheduledActions,
+//   		},
+//   		FailedScheduledUpdateGroupActions: &[]interface{}{
+//   			failedScheduledUpdateGroupActions,
+//   		},
+//   		PolicyArn: &[]*string{
+//   			jsii.String("policyArn"),
+//   		},
+//   	},
+//   	SourceIpAddress: &[]*string{
+//   		jsii.String("sourceIpAddress"),
+//   	},
+//   	UserAgent: &[]*string{
+//   		jsii.String("userAgent"),
+//   	},
+//   	UserIdentity: &UserIdentity{
+//   		AccessKeyId: &[]*string{
+//   			jsii.String("accessKeyId"),
+//   		},
+//   		AccountId: &[]*string{
+//   			jsii.String("accountId"),
+//   		},
+//   		Arn: &[]*string{
+//   			jsii.String("arn"),
+//   		},
+//   		PrincipalId: &[]*string{
+//   			jsii.String("principalId"),
+//   		},
+//   		Type: &[]*string{
+//   			jsii.String("type"),
+//   		},
+//   	},
+//   }
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_AWSAPICallViaCloudTrailProps struct {

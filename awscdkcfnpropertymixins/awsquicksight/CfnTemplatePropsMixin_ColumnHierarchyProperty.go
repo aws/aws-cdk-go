@@ -6,112 +6,129 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
-//   const columnHierarchyProperty: quicksight.CfnTemplatePropsMixin.ColumnHierarchyProperty = {
-//     dateTimeHierarchy: {
-//       drillDownFilters: [{
-//         categoryFilter: {
-//           categoryValues: ['categoryValues'],
-//           column: {
-//             columnName: 'columnName',
-//             dataSetIdentifier: 'dataSetIdentifier',
-//             topicIdentifier: 'topicIdentifier',
-//           },
-//         },
-//         numericEqualityFilter: {
-//           column: {
-//             columnName: 'columnName',
-//             dataSetIdentifier: 'dataSetIdentifier',
-//             topicIdentifier: 'topicIdentifier',
-//           },
-//           value: 123,
-//         },
-//         timeRangeFilter: {
-//           column: {
-//             columnName: 'columnName',
-//             dataSetIdentifier: 'dataSetIdentifier',
-//             topicIdentifier: 'topicIdentifier',
-//           },
-//           rangeMaximum: 'rangeMaximum',
-//           rangeMinimum: 'rangeMinimum',
-//           timeGranularity: 'timeGranularity',
-//         },
-//       }],
-//       hierarchyId: 'hierarchyId',
-//     },
-//     explicitHierarchy: {
-//       columns: [{
-//         columnName: 'columnName',
-//         dataSetIdentifier: 'dataSetIdentifier',
-//         topicIdentifier: 'topicIdentifier',
-//       }],
-//       drillDownFilters: [{
-//         categoryFilter: {
-//           categoryValues: ['categoryValues'],
-//           column: {
-//             columnName: 'columnName',
-//             dataSetIdentifier: 'dataSetIdentifier',
-//             topicIdentifier: 'topicIdentifier',
-//           },
-//         },
-//         numericEqualityFilter: {
-//           column: {
-//             columnName: 'columnName',
-//             dataSetIdentifier: 'dataSetIdentifier',
-//             topicIdentifier: 'topicIdentifier',
-//           },
-//           value: 123,
-//         },
-//         timeRangeFilter: {
-//           column: {
-//             columnName: 'columnName',
-//             dataSetIdentifier: 'dataSetIdentifier',
-//             topicIdentifier: 'topicIdentifier',
-//           },
-//           rangeMaximum: 'rangeMaximum',
-//           rangeMinimum: 'rangeMinimum',
-//           timeGranularity: 'timeGranularity',
-//         },
-//       }],
-//       hierarchyId: 'hierarchyId',
-//     },
-//     predefinedHierarchy: {
-//       columns: [{
-//         columnName: 'columnName',
-//         dataSetIdentifier: 'dataSetIdentifier',
-//         topicIdentifier: 'topicIdentifier',
-//       }],
-//       drillDownFilters: [{
-//         categoryFilter: {
-//           categoryValues: ['categoryValues'],
-//           column: {
-//             columnName: 'columnName',
-//             dataSetIdentifier: 'dataSetIdentifier',
-//             topicIdentifier: 'topicIdentifier',
-//           },
-//         },
-//         numericEqualityFilter: {
-//           column: {
-//             columnName: 'columnName',
-//             dataSetIdentifier: 'dataSetIdentifier',
-//             topicIdentifier: 'topicIdentifier',
-//           },
-//           value: 123,
-//         },
-//         timeRangeFilter: {
-//           column: {
-//             columnName: 'columnName',
-//             dataSetIdentifier: 'dataSetIdentifier',
-//             topicIdentifier: 'topicIdentifier',
-//           },
-//           rangeMaximum: 'rangeMaximum',
-//           rangeMinimum: 'rangeMinimum',
-//           timeGranularity: 'timeGranularity',
-//         },
-//       }],
-//       hierarchyId: 'hierarchyId',
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   columnHierarchyProperty := &ColumnHierarchyProperty{
+//   	DateTimeHierarchy: &DateTimeHierarchyProperty{
+//   		DrillDownFilters: &[]interface{}{
+//   			&DrillDownFilterProperty{
+//   				CategoryFilter: &CategoryDrillDownFilterProperty{
+//   					CategoryValues: &[]*string{
+//   						jsii.String("categoryValues"),
+//   					},
+//   					Column: &ColumnIdentifierProperty{
+//   						ColumnName: jsii.String("columnName"),
+//   						DataSetIdentifier: jsii.String("dataSetIdentifier"),
+//   						TopicIdentifier: jsii.String("topicIdentifier"),
+//   					},
+//   				},
+//   				NumericEqualityFilter: &NumericEqualityDrillDownFilterProperty{
+//   					Column: &ColumnIdentifierProperty{
+//   						ColumnName: jsii.String("columnName"),
+//   						DataSetIdentifier: jsii.String("dataSetIdentifier"),
+//   						TopicIdentifier: jsii.String("topicIdentifier"),
+//   					},
+//   					Value: jsii.Number(123),
+//   				},
+//   				TimeRangeFilter: &TimeRangeDrillDownFilterProperty{
+//   					Column: &ColumnIdentifierProperty{
+//   						ColumnName: jsii.String("columnName"),
+//   						DataSetIdentifier: jsii.String("dataSetIdentifier"),
+//   						TopicIdentifier: jsii.String("topicIdentifier"),
+//   					},
+//   					RangeMaximum: jsii.String("rangeMaximum"),
+//   					RangeMinimum: jsii.String("rangeMinimum"),
+//   					TimeGranularity: jsii.String("timeGranularity"),
+//   				},
+//   			},
+//   		},
+//   		HierarchyId: jsii.String("hierarchyId"),
+//   	},
+//   	ExplicitHierarchy: &ExplicitHierarchyProperty{
+//   		Columns: &[]interface{}{
+//   			&ColumnIdentifierProperty{
+//   				ColumnName: jsii.String("columnName"),
+//   				DataSetIdentifier: jsii.String("dataSetIdentifier"),
+//   				TopicIdentifier: jsii.String("topicIdentifier"),
+//   			},
+//   		},
+//   		DrillDownFilters: &[]interface{}{
+//   			&DrillDownFilterProperty{
+//   				CategoryFilter: &CategoryDrillDownFilterProperty{
+//   					CategoryValues: &[]*string{
+//   						jsii.String("categoryValues"),
+//   					},
+//   					Column: &ColumnIdentifierProperty{
+//   						ColumnName: jsii.String("columnName"),
+//   						DataSetIdentifier: jsii.String("dataSetIdentifier"),
+//   						TopicIdentifier: jsii.String("topicIdentifier"),
+//   					},
+//   				},
+//   				NumericEqualityFilter: &NumericEqualityDrillDownFilterProperty{
+//   					Column: &ColumnIdentifierProperty{
+//   						ColumnName: jsii.String("columnName"),
+//   						DataSetIdentifier: jsii.String("dataSetIdentifier"),
+//   						TopicIdentifier: jsii.String("topicIdentifier"),
+//   					},
+//   					Value: jsii.Number(123),
+//   				},
+//   				TimeRangeFilter: &TimeRangeDrillDownFilterProperty{
+//   					Column: &ColumnIdentifierProperty{
+//   						ColumnName: jsii.String("columnName"),
+//   						DataSetIdentifier: jsii.String("dataSetIdentifier"),
+//   						TopicIdentifier: jsii.String("topicIdentifier"),
+//   					},
+//   					RangeMaximum: jsii.String("rangeMaximum"),
+//   					RangeMinimum: jsii.String("rangeMinimum"),
+//   					TimeGranularity: jsii.String("timeGranularity"),
+//   				},
+//   			},
+//   		},
+//   		HierarchyId: jsii.String("hierarchyId"),
+//   	},
+//   	PredefinedHierarchy: &PredefinedHierarchyProperty{
+//   		Columns: &[]interface{}{
+//   			&ColumnIdentifierProperty{
+//   				ColumnName: jsii.String("columnName"),
+//   				DataSetIdentifier: jsii.String("dataSetIdentifier"),
+//   				TopicIdentifier: jsii.String("topicIdentifier"),
+//   			},
+//   		},
+//   		DrillDownFilters: &[]interface{}{
+//   			&DrillDownFilterProperty{
+//   				CategoryFilter: &CategoryDrillDownFilterProperty{
+//   					CategoryValues: &[]*string{
+//   						jsii.String("categoryValues"),
+//   					},
+//   					Column: &ColumnIdentifierProperty{
+//   						ColumnName: jsii.String("columnName"),
+//   						DataSetIdentifier: jsii.String("dataSetIdentifier"),
+//   						TopicIdentifier: jsii.String("topicIdentifier"),
+//   					},
+//   				},
+//   				NumericEqualityFilter: &NumericEqualityDrillDownFilterProperty{
+//   					Column: &ColumnIdentifierProperty{
+//   						ColumnName: jsii.String("columnName"),
+//   						DataSetIdentifier: jsii.String("dataSetIdentifier"),
+//   						TopicIdentifier: jsii.String("topicIdentifier"),
+//   					},
+//   					Value: jsii.Number(123),
+//   				},
+//   				TimeRangeFilter: &TimeRangeDrillDownFilterProperty{
+//   					Column: &ColumnIdentifierProperty{
+//   						ColumnName: jsii.String("columnName"),
+//   						DataSetIdentifier: jsii.String("dataSetIdentifier"),
+//   						TopicIdentifier: jsii.String("topicIdentifier"),
+//   					},
+//   					RangeMaximum: jsii.String("rangeMaximum"),
+//   					RangeMinimum: jsii.String("rangeMinimum"),
+//   					TimeGranularity: jsii.String("timeGranularity"),
+//   				},
+//   			},
+//   		},
+//   		HierarchyId: jsii.String("hierarchyId"),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-template-columnhierarchy.html
 //

@@ -15,29 +15,30 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sam as sam } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnSimpleTablePropsMixin = new sam.CfnSimpleTablePropsMixin({
-//     primaryKey: {
-//       name: 'name',
-//       type: 'type',
-//     },
-//     provisionedThroughput: {
-//       readCapacityUnits: 123,
-//       writeCapacityUnits: 123,
-//     },
-//     sseSpecification: {
-//       sseEnabled: false,
-//     },
-//     tableName: 'tableName',
-//     tags: {
-//       tagsKey: 'tags',
-//     },
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnSimpleTablePropsMixin := awscdkcfnpropertymixins.Aws_sam.NewCfnSimpleTablePropsMixin(&CfnSimpleTableMixinProps{
+//   	PrimaryKey: &PrimaryKeyProperty{
+//   		Name: jsii.String("name"),
+//   		Type: jsii.String("type"),
+//   	},
+//   	ProvisionedThroughput: &ProvisionedThroughputProperty{
+//   		ReadCapacityUnits: jsii.Number(123),
+//   		WriteCapacityUnits: jsii.Number(123),
+//   	},
+//   	SseSpecification: &SSESpecificationProperty{
+//   		SseEnabled: jsii.Boolean(false),
+//   	},
+//   	TableName: jsii.String("tableName"),
+//   	Tags: map[string]*string{
+//   		"tagsKey": jsii.String("tags"),
+//   	},
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-serverless-simpletable.html
 //

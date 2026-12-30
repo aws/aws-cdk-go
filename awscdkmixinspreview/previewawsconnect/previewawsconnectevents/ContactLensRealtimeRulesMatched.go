@@ -12,8 +12,9 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as connect_events } from '@aws-cdk/mixins-preview/aws-connect';
-//   const contactLensRealtimeRulesMatched = new connect_events.ContactLensRealtimeRulesMatched();
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   contactLensRealtimeRulesMatched := awscdkmixinspreview.Events.NewContactLensRealtimeRulesMatched()
 //
 // Experimental.
 type ContactLensRealtimeRulesMatched interface {

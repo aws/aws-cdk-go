@@ -8,15 +8,20 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
-//   const dataStorageConfigProperty: sagemaker.CfnInferenceExperimentPropsMixin.DataStorageConfigProperty = {
-//     contentType: {
-//       csvContentTypes: ['csvContentTypes'],
-//       jsonContentTypes: ['jsonContentTypes'],
-//     },
-//     destination: 'destination',
-//     kmsKey: 'kmsKey',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   dataStorageConfigProperty := &DataStorageConfigProperty{
+//   	ContentType: &CaptureContentTypeHeaderProperty{
+//   		CsvContentTypes: &[]*string{
+//   			jsii.String("csvContentTypes"),
+//   		},
+//   		JsonContentTypes: &[]*string{
+//   			jsii.String("jsonContentTypes"),
+//   		},
+//   	},
+//   	Destination: jsii.String("destination"),
+//   	KmsKey: jsii.String("kmsKey"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-sagemaker-inferenceexperiment-datastorageconfig.html
 //

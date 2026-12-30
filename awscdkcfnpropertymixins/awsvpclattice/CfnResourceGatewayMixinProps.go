@@ -9,20 +9,27 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_vpclattice as vpclattice } from '@aws-cdk/cfn-property-mixins';
-//   const cfnResourceGatewayMixinProps: vpclattice.CfnResourceGatewayMixinProps = {
-//     ipAddressType: 'ipAddressType',
-//     ipv4AddressesPerEni: 123,
-//     name: 'name',
-//     resourceConfigDnsResolution: 'resourceConfigDnsResolution',
-//     securityGroupIds: ['securityGroupIds'],
-//     subnetIds: ['subnetIds'],
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//     vpcIdentifier: 'vpcIdentifier',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnResourceGatewayMixinProps := &CfnResourceGatewayMixinProps{
+//   	IpAddressType: jsii.String("ipAddressType"),
+//   	Ipv4AddressesPerEni: jsii.Number(123),
+//   	Name: jsii.String("name"),
+//   	ResourceConfigDnsResolution: jsii.String("resourceConfigDnsResolution"),
+//   	SecurityGroupIds: &[]interface{}{
+//   		jsii.String("securityGroupIds"),
+//   	},
+//   	SubnetIds: &[]interface{}{
+//   		jsii.String("subnetIds"),
+//   	},
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	VpcIdentifier: jsii.String("vpcIdentifier"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-vpclattice-resourcegateway.html
 //

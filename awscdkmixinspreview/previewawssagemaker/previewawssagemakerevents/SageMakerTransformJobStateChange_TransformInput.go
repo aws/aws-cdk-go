@@ -6,18 +6,29 @@ package previewawssagemakerevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as sagemaker_events } from '@aws-cdk/mixins-preview/aws-sagemaker';
-//   const transformInput: sagemaker_events.SageMakerTransformJobStateChange.TransformInput = {
-//     compressionType: ['compressionType'],
-//     contentType: ['contentType'],
-//     dataSource: {
-//       s3DataSource: {
-//         s3DataType: ['s3DataType'],
-//         s3Uri: ['s3Uri'],
-//       },
-//     },
-//     splitType: ['splitType'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   transformInput := &TransformInput{
+//   	CompressionType: &[]*string{
+//   		jsii.String("compressionType"),
+//   	},
+//   	ContentType: &[]*string{
+//   		jsii.String("contentType"),
+//   	},
+//   	DataSource: &DataSource{
+//   		S3DataSource: &S3DataSource{
+//   			S3DataType: &[]*string{
+//   				jsii.String("s3DataType"),
+//   			},
+//   			S3Uri: &[]*string{
+//   				jsii.String("s3Uri"),
+//   			},
+//   		},
+//   	},
+//   	SplitType: &[]*string{
+//   		jsii.String("splitType"),
+//   	},
+//   }
 //
 // Experimental.
 type SageMakerTransformJobStateChange_TransformInput struct {

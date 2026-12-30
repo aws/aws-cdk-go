@@ -6,65 +6,66 @@ package awssam
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sam as sam } from '@aws-cdk/cfn-property-mixins';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
-//   declare const authorizers: any;
-//   declare const definitionBody: any;
-//   const cfnHttpApiMixinProps: sam.CfnHttpApiMixinProps = {
-//     accessLogSetting: {
-//       destinationArn: 'destinationArn',
-//       format: 'format',
-//     },
-//     auth: {
-//       authorizers: authorizers,
-//       defaultAuthorizer: 'defaultAuthorizer',
-//     },
-//     corsConfiguration: false,
-//     defaultRouteSettings: {
-//       dataTraceEnabled: false,
-//       detailedMetricsEnabled: false,
-//       loggingLevel: 'loggingLevel',
-//       throttlingBurstLimit: 123,
-//       throttlingRateLimit: 123,
-//     },
-//     definitionBody: definitionBody,
-//     definitionUri: 'definitionUri',
-//     description: 'description',
-//     disableExecuteApiEndpoint: false,
-//     domain: {
-//       basePath: 'basePath',
-//       certificateArn: 'certificateArn',
-//       domainName: 'domainName',
-//       endpointConfiguration: 'endpointConfiguration',
-//       mutualTlsAuthentication: {
-//         truststoreUri: 'truststoreUri',
-//         truststoreVersion: false,
-//       },
-//       route53: {
-//         distributedDomainName: 'distributedDomainName',
-//         evaluateTargetHealth: false,
-//         hostedZoneId: 'hostedZoneId',
-//         hostedZoneName: 'hostedZoneName',
-//         ipV6: false,
-//       },
-//       securityPolicy: 'securityPolicy',
-//     },
-//     failOnWarnings: false,
-//     routeSettings: {
-//       dataTraceEnabled: false,
-//       detailedMetricsEnabled: false,
-//       loggingLevel: 'loggingLevel',
-//       throttlingBurstLimit: 123,
-//       throttlingRateLimit: 123,
-//     },
-//     stageName: 'stageName',
-//     stageVariables: {
-//       stageVariablesKey: 'stageVariables',
-//     },
-//     tags: {
-//       tagsKey: 'tags',
-//     },
-//   };
+//   var authorizers interface{}
+//   var definitionBody interface{}
+//
+//   cfnHttpApiMixinProps := &CfnHttpApiMixinProps{
+//   	AccessLogSetting: &AccessLogSettingProperty{
+//   		DestinationArn: jsii.String("destinationArn"),
+//   		Format: jsii.String("format"),
+//   	},
+//   	Auth: &HttpApiAuthProperty{
+//   		Authorizers: authorizers,
+//   		DefaultAuthorizer: jsii.String("defaultAuthorizer"),
+//   	},
+//   	CorsConfiguration: jsii.Boolean(false),
+//   	DefaultRouteSettings: &RouteSettingsProperty{
+//   		DataTraceEnabled: jsii.Boolean(false),
+//   		DetailedMetricsEnabled: jsii.Boolean(false),
+//   		LoggingLevel: jsii.String("loggingLevel"),
+//   		ThrottlingBurstLimit: jsii.Number(123),
+//   		ThrottlingRateLimit: jsii.Number(123),
+//   	},
+//   	DefinitionBody: definitionBody,
+//   	DefinitionUri: jsii.String("definitionUri"),
+//   	Description: jsii.String("description"),
+//   	DisableExecuteApiEndpoint: jsii.Boolean(false),
+//   	Domain: &HttpApiDomainConfigurationProperty{
+//   		BasePath: jsii.String("basePath"),
+//   		CertificateArn: jsii.String("certificateArn"),
+//   		DomainName: jsii.String("domainName"),
+//   		EndpointConfiguration: jsii.String("endpointConfiguration"),
+//   		MutualTlsAuthentication: &MutualTlsAuthenticationProperty{
+//   			TruststoreUri: jsii.String("truststoreUri"),
+//   			TruststoreVersion: jsii.Boolean(false),
+//   		},
+//   		Route53: &Route53ConfigurationProperty{
+//   			DistributedDomainName: jsii.String("distributedDomainName"),
+//   			EvaluateTargetHealth: jsii.Boolean(false),
+//   			HostedZoneId: jsii.String("hostedZoneId"),
+//   			HostedZoneName: jsii.String("hostedZoneName"),
+//   			IpV6: jsii.Boolean(false),
+//   		},
+//   		SecurityPolicy: jsii.String("securityPolicy"),
+//   	},
+//   	FailOnWarnings: jsii.Boolean(false),
+//   	RouteSettings: &RouteSettingsProperty{
+//   		DataTraceEnabled: jsii.Boolean(false),
+//   		DetailedMetricsEnabled: jsii.Boolean(false),
+//   		LoggingLevel: jsii.String("loggingLevel"),
+//   		ThrottlingBurstLimit: jsii.Number(123),
+//   		ThrottlingRateLimit: jsii.Number(123),
+//   	},
+//   	StageName: jsii.String("stageName"),
+//   	StageVariables: map[string]*string{
+//   		"stageVariablesKey": jsii.String("stageVariables"),
+//   	},
+//   	Tags: map[string]*string{
+//   		"tagsKey": jsii.String("tags"),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-serverless-httpapi.html
 //

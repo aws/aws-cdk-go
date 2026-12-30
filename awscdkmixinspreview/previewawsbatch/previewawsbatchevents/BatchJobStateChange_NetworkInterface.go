@@ -6,12 +6,19 @@ package previewawsbatchevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as batch_events } from '@aws-cdk/mixins-preview/aws-batch';
-//   const networkInterface: batch_events.BatchJobStateChange.NetworkInterface = {
-//     attachmentId: ['attachmentId'],
-//     ipv6Address: ['ipv6Address'],
-//     privateIpv4Address: ['privateIpv4Address'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   networkInterface := &NetworkInterface{
+//   	AttachmentId: &[]*string{
+//   		jsii.String("attachmentId"),
+//   	},
+//   	Ipv6Address: &[]*string{
+//   		jsii.String("ipv6Address"),
+//   	},
+//   	PrivateIpv4Address: &[]*string{
+//   		jsii.String("privateIpv4Address"),
+//   	},
+//   }
 //
 // Experimental.
 type BatchJobStateChange_NetworkInterface struct {

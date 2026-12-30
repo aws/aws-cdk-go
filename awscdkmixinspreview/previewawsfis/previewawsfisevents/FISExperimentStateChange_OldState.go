@@ -6,11 +6,16 @@ package previewawsfisevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as fis_events } from '@aws-cdk/mixins-preview/aws-fis';
-//   const oldState: fis_events.FISExperimentStateChange.OldState = {
-//     reason: ['reason'],
-//     status: ['status'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   oldState := &OldState{
+//   	Reason: &[]*string{
+//   		jsii.String("reason"),
+//   	},
+//   	Status: &[]*string{
+//   		jsii.String("status"),
+//   	},
+//   }
 //
 // Experimental.
 type FISExperimentStateChange_OldState struct {

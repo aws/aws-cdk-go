@@ -6,30 +6,31 @@ package awss3tables
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_s3tables as s3tables } from '@aws-cdk/cfn-property-mixins';
-//   const dataExportProperty: s3tables.CfnStorageLensPropsMixin.DataExportProperty = {
-//     cloudWatchMetrics: {
-//       isEnabled: false,
-//     },
-//     s3BucketDestination: {
-//       accountId: 'accountId',
-//       arn: 'arn',
-//       encryption: {
-//         kmsKeyArn: 'kmsKeyArn',
-//         sseAlgorithm: 'sseAlgorithm',
-//       },
-//       format: 'format',
-//       outputSchemaVersion: 'outputSchemaVersion',
-//       prefix: 'prefix',
-//     },
-//     storageLensTableDestination: {
-//       encryption: {
-//         kmsKeyArn: 'kmsKeyArn',
-//         sseAlgorithm: 'sseAlgorithm',
-//       },
-//       isEnabled: false,
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   dataExportProperty := &DataExportProperty{
+//   	CloudWatchMetrics: &CloudWatchMetricsProperty{
+//   		IsEnabled: jsii.Boolean(false),
+//   	},
+//   	S3BucketDestination: &S3BucketDestinationProperty{
+//   		AccountId: jsii.String("accountId"),
+//   		Arn: jsii.String("arn"),
+//   		Encryption: &EncryptionConfigurationProperty{
+//   			KmsKeyArn: jsii.String("kmsKeyArn"),
+//   			SseAlgorithm: jsii.String("sseAlgorithm"),
+//   		},
+//   		Format: jsii.String("format"),
+//   		OutputSchemaVersion: jsii.String("outputSchemaVersion"),
+//   		Prefix: jsii.String("prefix"),
+//   	},
+//   	StorageLensTableDestination: &StorageLensTableDestinationProperty{
+//   		Encryption: &EncryptionConfigurationProperty{
+//   			KmsKeyArn: jsii.String("kmsKeyArn"),
+//   			SseAlgorithm: jsii.String("sseAlgorithm"),
+//   		},
+//   		IsEnabled: jsii.Boolean(false),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-s3tables-storagelens-dataexport.html
 //

@@ -7,15 +7,18 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { mixins as mediapackagev2_mixins } from '@aws-cdk/mixins-preview/aws-mediapackagev2';
-//   import { aws_kms as interfaces_kms } from 'aws-cdk-lib/interfaces';
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//   import "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const keyRef: interfaces_kms.IKeyRef;
-//   const cfnChannelGroupEgressAccessLogsS3Props: mediapackagev2_mixins.CfnChannelGroupEgressAccessLogsS3Props = {
-//     encryptionKey: keyRef,
-//     outputFormat: mediapackagev2_mixins.CfnChannelGroupEgressAccessLogsOutputFormat.S3.PLAIN,
-//     recordFields: [mediapackagev2_mixins.CfnChannelGroupEgressAccessLogsRecordFields.TIMESTAMP],
-//   };
+//   var keyRef IKeyRef
+//
+//   cfnChannelGroupEgressAccessLogsS3Props := &CfnChannelGroupEgressAccessLogsS3Props{
+//   	EncryptionKey: keyRef,
+//   	OutputFormat: awscdkmixinspreview.Mixins.CfnChannelGroupEgressAccessLogsOutputFormat.S3_PLAIN,
+//   	RecordFields: &[]CfnChannelGroupEgressAccessLogsRecordFields{
+//   		awscdkmixinspreview.*Mixins.CfnChannelGroupEgressAccessLogsRecordFields_TIMESTAMP,
+//   	},
+//   }
 //
 // Experimental.
 type CfnChannelGroupEgressAccessLogsS3Props struct {

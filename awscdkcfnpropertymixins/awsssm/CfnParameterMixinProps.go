@@ -6,20 +6,21 @@ package awsssm
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_ssm as ssm } from '@aws-cdk/cfn-property-mixins';
-//   const cfnParameterMixinProps: ssm.CfnParameterMixinProps = {
-//     allowedPattern: 'allowedPattern',
-//     dataType: 'dataType',
-//     description: 'description',
-//     name: 'name',
-//     policies: 'policies',
-//     tags: {
-//       tagsKey: 'tags',
-//     },
-//     tier: 'tier',
-//     type: 'type',
-//     value: 'value',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnParameterMixinProps := &CfnParameterMixinProps{
+//   	AllowedPattern: jsii.String("allowedPattern"),
+//   	DataType: jsii.String("dataType"),
+//   	Description: jsii.String("description"),
+//   	Name: jsii.String("name"),
+//   	Policies: jsii.String("policies"),
+//   	Tags: map[string]*string{
+//   		"tagsKey": jsii.String("tags"),
+//   	},
+//   	Tier: jsii.String("tier"),
+//   	Type: jsii.String("type"),
+//   	Value: jsii.String("value"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-ssm-parameter.html
 //

@@ -4,11 +4,12 @@ package awssam
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sam as sam } from '@aws-cdk/cfn-property-mixins';
-//   const tableStreamSAMPTProperty: sam.CfnFunctionPropsMixin.TableStreamSAMPTProperty = {
-//     streamName: 'streamName',
-//     tableName: 'tableName',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   tableStreamSAMPTProperty := &TableStreamSAMPTProperty{
+//   	StreamName: jsii.String("streamName"),
+//   	TableName: jsii.String("tableName"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-serverless-function-tablestreamsampt.html
 //

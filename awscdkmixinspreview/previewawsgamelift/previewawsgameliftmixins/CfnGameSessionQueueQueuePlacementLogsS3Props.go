@@ -7,15 +7,18 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { mixins as gamelift_mixins } from '@aws-cdk/mixins-preview/aws-gamelift';
-//   import { aws_kms as interfaces_kms } from 'aws-cdk-lib/interfaces';
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//   import "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const keyRef: interfaces_kms.IKeyRef;
-//   const cfnGameSessionQueueQueuePlacementLogsS3Props: gamelift_mixins.CfnGameSessionQueueQueuePlacementLogsS3Props = {
-//     encryptionKey: keyRef,
-//     outputFormat: gamelift_mixins.CfnGameSessionQueueQueuePlacementLogsOutputFormat.S3.PLAIN,
-//     recordFields: [gamelift_mixins.CfnGameSessionQueueQueuePlacementLogsRecordFields.TIMESTAMP],
-//   };
+//   var keyRef IKeyRef
+//
+//   cfnGameSessionQueueQueuePlacementLogsS3Props := &CfnGameSessionQueueQueuePlacementLogsS3Props{
+//   	EncryptionKey: keyRef,
+//   	OutputFormat: awscdkmixinspreview.Mixins.CfnGameSessionQueueQueuePlacementLogsOutputFormat.S3_PLAIN,
+//   	RecordFields: &[]CfnGameSessionQueueQueuePlacementLogsRecordFields{
+//   		awscdkmixinspreview.*Mixins.CfnGameSessionQueueQueuePlacementLogsRecordFields_TIMESTAMP,
+//   	},
+//   }
 //
 // Experimental.
 type CfnGameSessionQueueQueuePlacementLogsS3Props struct {

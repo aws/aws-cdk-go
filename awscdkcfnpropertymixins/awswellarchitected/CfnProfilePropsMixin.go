@@ -15,24 +15,31 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_wellarchitected as wellarchitected } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnProfilePropsMixin = new wellarchitected.CfnProfilePropsMixin({
-//     profileDescription: 'profileDescription',
-//     profileName: 'profileName',
-//     profileQuestions: [{
-//       questionId: 'questionId',
-//       selectedChoiceIds: ['selectedChoiceIds'],
-//     }],
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnProfilePropsMixin := awscdkcfnpropertymixins.Aws_wellarchitected.NewCfnProfilePropsMixin(&CfnProfileMixinProps{
+//   	ProfileDescription: jsii.String("profileDescription"),
+//   	ProfileName: jsii.String("profileName"),
+//   	ProfileQuestions: &[]interface{}{
+//   		&ProfileQuestionUpdateProperty{
+//   			QuestionId: jsii.String("questionId"),
+//   			SelectedChoiceIds: &[]*string{
+//   				jsii.String("selectedChoiceIds"),
+//   			},
+//   		},
+//   	},
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-wellarchitected-profile.html
 //

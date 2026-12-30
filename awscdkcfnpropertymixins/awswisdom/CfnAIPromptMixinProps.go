@@ -6,30 +6,31 @@ package awswisdom
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_wisdom as wisdom } from '@aws-cdk/cfn-property-mixins';
-//   const cfnAIPromptMixinProps: wisdom.CfnAIPromptMixinProps = {
-//     apiFormat: 'apiFormat',
-//     assistantId: 'assistantId',
-//     description: 'description',
-//     inferenceConfiguration: {
-//       maxTokensToSample: 123,
-//       temperature: 123,
-//       topK: 123,
-//       topP: 123,
-//     },
-//     modelId: 'modelId',
-//     name: 'name',
-//     tags: {
-//       tagsKey: 'tags',
-//     },
-//     templateConfiguration: {
-//       textFullAiPromptEditTemplateConfiguration: {
-//         text: 'text',
-//       },
-//     },
-//     templateType: 'templateType',
-//     type: 'type',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnAIPromptMixinProps := &CfnAIPromptMixinProps{
+//   	ApiFormat: jsii.String("apiFormat"),
+//   	AssistantId: jsii.String("assistantId"),
+//   	Description: jsii.String("description"),
+//   	InferenceConfiguration: &AIPromptInferenceConfigurationProperty{
+//   		MaxTokensToSample: jsii.Number(123),
+//   		Temperature: jsii.Number(123),
+//   		TopK: jsii.Number(123),
+//   		TopP: jsii.Number(123),
+//   	},
+//   	ModelId: jsii.String("modelId"),
+//   	Name: jsii.String("name"),
+//   	Tags: map[string]*string{
+//   		"tagsKey": jsii.String("tags"),
+//   	},
+//   	TemplateConfiguration: &AIPromptTemplateConfigurationProperty{
+//   		TextFullAiPromptEditTemplateConfiguration: &TextFullAIPromptEditTemplateConfigurationProperty{
+//   			Text: jsii.String("text"),
+//   		},
+//   	},
+//   	TemplateType: jsii.String("templateType"),
+//   	Type: jsii.String("type"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-wisdom-aiprompt.html
 //

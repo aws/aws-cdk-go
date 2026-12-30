@@ -6,12 +6,19 @@ package previewawssagemakerevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as sagemaker_events } from '@aws-cdk/mixins-preview/aws-sagemaker';
-//   const hyperParameters: sagemaker_events.AWSAPICallViaCloudTrail.HyperParameters = {
-//     evalMetric: ['evalMetric'],
-//     numRound: ['numRound'],
-//     objective: ['objective'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   hyperParameters := &HyperParameters{
+//   	EvalMetric: &[]*string{
+//   		jsii.String("evalMetric"),
+//   	},
+//   	NumRound: &[]*string{
+//   		jsii.String("numRound"),
+//   	},
+//   	Objective: &[]*string{
+//   		jsii.String("objective"),
+//   	},
+//   }
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_HyperParameters struct {

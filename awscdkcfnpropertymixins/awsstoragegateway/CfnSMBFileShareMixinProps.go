@@ -9,40 +9,49 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_storagegateway as storagegateway } from '@aws-cdk/cfn-property-mixins';
-//   const cfnSMBFileShareMixinProps: storagegateway.CfnSMBFileShareMixinProps = {
-//     accessBasedEnumeration: false,
-//     adminUserList: ['adminUserList'],
-//     auditDestinationArn: 'auditDestinationArn',
-//     authentication: 'authentication',
-//     bucketRegion: 'bucketRegion',
-//     cacheAttributes: {
-//       cacheStaleTimeoutInSeconds: 123,
-//     },
-//     caseSensitivity: 'caseSensitivity',
-//     defaultStorageClass: 'defaultStorageClass',
-//     encryptionType: 'encryptionType',
-//     fileShareName: 'fileShareName',
-//     gatewayArn: 'gatewayArn',
-//     guessMimeTypeEnabled: false,
-//     invalidUserList: ['invalidUserList'],
-//     kmsEncrypted: false,
-//     kmsKey: 'kmsKey',
-//     locationArn: 'locationArn',
-//     notificationPolicy: 'notificationPolicy',
-//     objectAcl: 'objectAcl',
-//     oplocksEnabled: false,
-//     readOnly: false,
-//     requesterPays: false,
-//     role: 'role',
-//     smbaclEnabled: false,
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//     validUserList: ['validUserList'],
-//     vpcEndpointDnsName: 'vpcEndpointDnsName',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnSMBFileShareMixinProps := &CfnSMBFileShareMixinProps{
+//   	AccessBasedEnumeration: jsii.Boolean(false),
+//   	AdminUserList: &[]*string{
+//   		jsii.String("adminUserList"),
+//   	},
+//   	AuditDestinationArn: jsii.String("auditDestinationArn"),
+//   	Authentication: jsii.String("authentication"),
+//   	BucketRegion: jsii.String("bucketRegion"),
+//   	CacheAttributes: &CacheAttributesProperty{
+//   		CacheStaleTimeoutInSeconds: jsii.Number(123),
+//   	},
+//   	CaseSensitivity: jsii.String("caseSensitivity"),
+//   	DefaultStorageClass: jsii.String("defaultStorageClass"),
+//   	EncryptionType: jsii.String("encryptionType"),
+//   	FileShareName: jsii.String("fileShareName"),
+//   	GatewayArn: jsii.String("gatewayArn"),
+//   	GuessMimeTypeEnabled: jsii.Boolean(false),
+//   	InvalidUserList: &[]*string{
+//   		jsii.String("invalidUserList"),
+//   	},
+//   	KmsEncrypted: jsii.Boolean(false),
+//   	KmsKey: jsii.String("kmsKey"),
+//   	LocationArn: jsii.String("locationArn"),
+//   	NotificationPolicy: jsii.String("notificationPolicy"),
+//   	ObjectAcl: jsii.String("objectAcl"),
+//   	OplocksEnabled: jsii.Boolean(false),
+//   	ReadOnly: jsii.Boolean(false),
+//   	RequesterPays: jsii.Boolean(false),
+//   	Role: jsii.String("role"),
+//   	SmbaclEnabled: jsii.Boolean(false),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   	ValidUserList: &[]*string{
+//   		jsii.String("validUserList"),
+//   	},
+//   	VpcEndpointDnsName: jsii.String("vpcEndpointDnsName"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-storagegateway-smbfileshare.html
 //

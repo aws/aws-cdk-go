@@ -6,41 +6,52 @@ package awsscheduler
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_scheduler as scheduler } from '@aws-cdk/cfn-property-mixins';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
 //
-//   declare const tags: any;
-//   const ecsParametersProperty: scheduler.CfnSchedulePropsMixin.EcsParametersProperty = {
-//     capacityProviderStrategy: [{
-//       base: 123,
-//       capacityProvider: 'capacityProvider',
-//       weight: 123,
-//     }],
-//     enableEcsManagedTags: false,
-//     enableExecuteCommand: false,
-//     group: 'group',
-//     launchType: 'launchType',
-//     networkConfiguration: {
-//       awsvpcConfiguration: {
-//         assignPublicIp: 'assignPublicIp',
-//         securityGroups: ['securityGroups'],
-//         subnets: ['subnets'],
-//       },
-//     },
-//     placementConstraints: [{
-//       expression: 'expression',
-//       type: 'type',
-//     }],
-//     placementStrategy: [{
-//       field: 'field',
-//       type: 'type',
-//     }],
-//     platformVersion: 'platformVersion',
-//     propagateTags: 'propagateTags',
-//     referenceId: 'referenceId',
-//     tags: tags,
-//     taskCount: 123,
-//     taskDefinitionArn: 'taskDefinitionArn',
-//   };
+//   var tags interface{}
+//
+//   ecsParametersProperty := &EcsParametersProperty{
+//   	CapacityProviderStrategy: &[]interface{}{
+//   		&CapacityProviderStrategyItemProperty{
+//   			Base: jsii.Number(123),
+//   			CapacityProvider: jsii.String("capacityProvider"),
+//   			Weight: jsii.Number(123),
+//   		},
+//   	},
+//   	EnableEcsManagedTags: jsii.Boolean(false),
+//   	EnableExecuteCommand: jsii.Boolean(false),
+//   	Group: jsii.String("group"),
+//   	LaunchType: jsii.String("launchType"),
+//   	NetworkConfiguration: &NetworkConfigurationProperty{
+//   		AwsvpcConfiguration: &AwsVpcConfigurationProperty{
+//   			AssignPublicIp: jsii.String("assignPublicIp"),
+//   			SecurityGroups: &[]*string{
+//   				jsii.String("securityGroups"),
+//   			},
+//   			Subnets: &[]*string{
+//   				jsii.String("subnets"),
+//   			},
+//   		},
+//   	},
+//   	PlacementConstraints: &[]interface{}{
+//   		&PlacementConstraintProperty{
+//   			Expression: jsii.String("expression"),
+//   			Type: jsii.String("type"),
+//   		},
+//   	},
+//   	PlacementStrategy: &[]interface{}{
+//   		&PlacementStrategyProperty{
+//   			Field: jsii.String("field"),
+//   			Type: jsii.String("type"),
+//   		},
+//   	},
+//   	PlatformVersion: jsii.String("platformVersion"),
+//   	PropagateTags: jsii.String("propagateTags"),
+//   	ReferenceId: jsii.String("referenceId"),
+//   	Tags: tags,
+//   	TaskCount: jsii.Number(123),
+//   	TaskDefinitionArn: jsii.String("taskDefinitionArn"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-scheduler-schedule-ecsparameters.html
 //

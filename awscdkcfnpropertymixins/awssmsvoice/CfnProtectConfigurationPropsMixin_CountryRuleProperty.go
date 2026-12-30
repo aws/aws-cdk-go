@@ -10,11 +10,12 @@ package awssmsvoice
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_smsvoice as smsvoice } from '@aws-cdk/cfn-property-mixins';
-//   const countryRuleProperty: smsvoice.CfnProtectConfigurationPropsMixin.CountryRuleProperty = {
-//     countryCode: 'countryCode',
-//     protectStatus: 'protectStatus',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   countryRuleProperty := &CountryRuleProperty{
+//   	CountryCode: jsii.String("countryCode"),
+//   	ProtectStatus: jsii.String("protectStatus"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-smsvoice-protectconfiguration-countryrule.html
 //

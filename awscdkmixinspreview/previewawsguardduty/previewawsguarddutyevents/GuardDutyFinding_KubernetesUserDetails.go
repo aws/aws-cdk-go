@@ -6,12 +6,19 @@ package previewawsguarddutyevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as guardduty_events } from '@aws-cdk/mixins-preview/aws-guardduty';
-//   const kubernetesUserDetails: guardduty_events.GuardDutyFinding.KubernetesUserDetails = {
-//     groups: ['groups'],
-//     uid: ['uid'],
-//     username: ['username'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   kubernetesUserDetails := &KubernetesUserDetails{
+//   	Groups: &[]*string{
+//   		jsii.String("groups"),
+//   	},
+//   	Uid: &[]*string{
+//   		jsii.String("uid"),
+//   	},
+//   	Username: &[]*string{
+//   		jsii.String("username"),
+//   	},
+//   }
 //
 // Experimental.
 type GuardDutyFinding_KubernetesUserDetails struct {

@@ -6,20 +6,23 @@ package awssagemaker
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_sagemaker as sagemaker } from '@aws-cdk/cfn-property-mixins';
-//   const cfnImageVersionMixinProps: sagemaker.CfnImageVersionMixinProps = {
-//     alias: 'alias',
-//     aliases: ['aliases'],
-//     baseImage: 'baseImage',
-//     horovod: false,
-//     imageName: 'imageName',
-//     jobType: 'jobType',
-//     mlFramework: 'mlFramework',
-//     processor: 'processor',
-//     programmingLang: 'programmingLang',
-//     releaseNotes: 'releaseNotes',
-//     vendorGuidance: 'vendorGuidance',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   cfnImageVersionMixinProps := &CfnImageVersionMixinProps{
+//   	Alias: jsii.String("alias"),
+//   	Aliases: &[]*string{
+//   		jsii.String("aliases"),
+//   	},
+//   	BaseImage: jsii.String("baseImage"),
+//   	Horovod: jsii.Boolean(false),
+//   	ImageName: jsii.String("imageName"),
+//   	JobType: jsii.String("jobType"),
+//   	MlFramework: jsii.String("mlFramework"),
+//   	Processor: jsii.String("processor"),
+//   	ProgrammingLang: jsii.String("programmingLang"),
+//   	ReleaseNotes: jsii.String("releaseNotes"),
+//   	VendorGuidance: jsii.String("vendorGuidance"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-sagemaker-imageversion.html
 //

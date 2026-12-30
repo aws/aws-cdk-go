@@ -6,15 +6,16 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
-//   const numericSeparatorConfigurationProperty: quicksight.CfnTemplatePropsMixin.NumericSeparatorConfigurationProperty = {
-//     decimalSeparator: 'decimalSeparator',
-//     thousandsSeparator: {
-//       groupingStyle: 'groupingStyle',
-//       symbol: 'symbol',
-//       visibility: 'visibility',
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   numericSeparatorConfigurationProperty := &NumericSeparatorConfigurationProperty{
+//   	DecimalSeparator: jsii.String("decimalSeparator"),
+//   	ThousandsSeparator: &ThousandSeparatorOptionsProperty{
+//   		GroupingStyle: jsii.String("groupingStyle"),
+//   		Symbol: jsii.String("symbol"),
+//   		Visibility: jsii.String("visibility"),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-template-numericseparatorconfiguration.html
 //

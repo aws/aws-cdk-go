@@ -6,13 +6,22 @@ package previewawscodecommitevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as codecommit_events } from '@aws-cdk/mixins-preview/aws-codecommit';
-//   const mergeMetadata: codecommit_events.AWSAPICallViaCloudTrail.MergeMetadata = {
-//     isMerged: ['isMerged'],
-//     mergeCommitId: ['mergeCommitId'],
-//     mergedBy: ['mergedBy'],
-//     mergeOption: ['mergeOption'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   mergeMetadata := &MergeMetadata{
+//   	IsMerged: &[]*string{
+//   		jsii.String("isMerged"),
+//   	},
+//   	MergeCommitId: &[]*string{
+//   		jsii.String("mergeCommitId"),
+//   	},
+//   	MergedBy: &[]*string{
+//   		jsii.String("mergedBy"),
+//   	},
+//   	MergeOption: &[]*string{
+//   		jsii.String("mergeOption"),
+//   	},
+//   }
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_MergeMetadata struct {

@@ -9,23 +9,42 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as rds_events } from '@aws-cdk/mixins-preview/aws-rds';
-//   const rDSDBClusterSnapshotEventProps: rds_events.RDSDBClusterSnapshotEvent.RDSDBClusterSnapshotEventProps = {
-//     date: ['date'],
-//     eventCategories: ['eventCategories'],
-//     eventMetadata: {
-//       region: ['region'],
-//       resources: ['resources'],
-//       version: ['version'],
-//     },
-//     message: ['message'],
-//     sourceArn: ['sourceArn'],
-//     sourceIdentifier: ['sourceIdentifier'],
-//     sourceType: ['sourceType'],
-//     tags: {
-//       tagsKey: 'tags',
-//     },
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   rDSDBClusterSnapshotEventProps := &RDSDBClusterSnapshotEventProps{
+//   	Date: &[]*string{
+//   		jsii.String("date"),
+//   	},
+//   	EventCategories: &[]*string{
+//   		jsii.String("eventCategories"),
+//   	},
+//   	EventMetadata: &AWSEventMetadataProps{
+//   		Region: &[]*string{
+//   			jsii.String("region"),
+//   		},
+//   		Resources: &[]*string{
+//   			jsii.String("resources"),
+//   		},
+//   		Version: &[]*string{
+//   			jsii.String("version"),
+//   		},
+//   	},
+//   	Message: &[]*string{
+//   		jsii.String("message"),
+//   	},
+//   	SourceArn: &[]*string{
+//   		jsii.String("sourceArn"),
+//   	},
+//   	SourceIdentifier: &[]*string{
+//   		jsii.String("sourceIdentifier"),
+//   	},
+//   	SourceType: &[]*string{
+//   		jsii.String("sourceType"),
+//   	},
+//   	Tags: map[string]*string{
+//   		"tagsKey": jsii.String("tags"),
+//   	},
+//   }
 //
 // Experimental.
 type RDSDBClusterSnapshotEvent_RDSDBClusterSnapshotEventProps struct {

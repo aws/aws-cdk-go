@@ -6,11 +6,12 @@ package awsquicksight
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_quicksight as quicksight } from '@aws-cdk/cfn-property-mixins';
-//   const numericRangeFilterValueProperty: quicksight.CfnTemplatePropsMixin.NumericRangeFilterValueProperty = {
-//     parameter: 'parameter',
-//     staticValue: 123,
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   numericRangeFilterValueProperty := &NumericRangeFilterValueProperty{
+//   	Parameter: jsii.String("parameter"),
+//   	StaticValue: jsii.Number(123),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-quicksight-template-numericrangefiltervalue.html
 //

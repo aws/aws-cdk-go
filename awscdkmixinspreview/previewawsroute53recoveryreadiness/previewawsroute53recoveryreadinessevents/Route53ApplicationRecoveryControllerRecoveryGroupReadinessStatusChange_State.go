@@ -6,10 +6,13 @@ package previewawsroute53recoveryreadinessevents
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as route53recoveryreadiness_events } from '@aws-cdk/mixins-preview/aws-route53recoveryreadiness';
-//   const state: route53recoveryreadiness_events.Route53ApplicationRecoveryControllerRecoveryGroupReadinessStatusChange.State = {
-//     readinessStatus: ['readinessStatus'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   state := &State{
+//   	ReadinessStatus: &[]*string{
+//   		jsii.String("readinessStatus"),
+//   	},
+//   }
 //
 // Experimental.
 type Route53ApplicationRecoveryControllerRecoveryGroupReadinessStatusChange_State struct {

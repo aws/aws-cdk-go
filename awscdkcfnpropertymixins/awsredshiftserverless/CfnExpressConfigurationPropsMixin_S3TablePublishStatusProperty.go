@@ -6,15 +6,18 @@ package awsredshiftserverless
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_redshiftserverless as redshiftserverless } from '@aws-cdk/cfn-property-mixins';
-//   const s3TablePublishStatusProperty: redshiftserverless.CfnExpressConfigurationPropsMixin.S3TablePublishStatusProperty = {
-//     enabledAll: false,
-//     lastIngestionTimes: {
-//       lastIngestionTimesKey: 'lastIngestionTimes',
-//     },
-//     s3TableNamespace: 's3TableNamespace',
-//     s3Tables: ['s3Tables'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   s3TablePublishStatusProperty := &S3TablePublishStatusProperty{
+//   	EnabledAll: jsii.Boolean(false),
+//   	LastIngestionTimes: map[string]*string{
+//   		"lastIngestionTimesKey": jsii.String("lastIngestionTimes"),
+//   	},
+//   	S3TableNamespace: jsii.String("s3TableNamespace"),
+//   	S3Tables: &[]*string{
+//   		jsii.String("s3Tables"),
+//   	},
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-redshiftserverless-expressconfiguration-s3tablepublishstatus.html
 //

@@ -6,14 +6,25 @@ package previewawsec2events
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { events as ec2_events } from '@aws-cdk/mixins-preview/aws-ec2';
-//   const createFleetResponse: ec2_events.AWSAPICallViaCloudTrail.CreateFleetResponse = {
-//     errorSet: ['errorSet'],
-//     fleetId: ['fleetId'],
-//     fleetInstanceSet: ['fleetInstanceSet'],
-//     requestId: ['requestId'],
-//     xmlns: ['xmlns'],
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkmixinspreview"
+//
+//   createFleetResponse := &CreateFleetResponse{
+//   	ErrorSet: &[]*string{
+//   		jsii.String("errorSet"),
+//   	},
+//   	FleetId: &[]*string{
+//   		jsii.String("fleetId"),
+//   	},
+//   	FleetInstanceSet: &[]*string{
+//   		jsii.String("fleetInstanceSet"),
+//   	},
+//   	RequestId: &[]*string{
+//   		jsii.String("requestId"),
+//   	},
+//   	Xmlns: &[]*string{
+//   		jsii.String("xmlns"),
+//   	},
+//   }
 //
 // Experimental.
 type AWSAPICallViaCloudTrail_CreateFleetResponse struct {

@@ -6,13 +6,14 @@ package awss3tables
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_s3tables as s3tables } from '@aws-cdk/cfn-property-mixins';
-//   const icebergPartitionFieldProperty: s3tables.CfnTablePropsMixin.IcebergPartitionFieldProperty = {
-//     fieldId: 123,
-//     name: 'name',
-//     sourceId: 123,
-//     transform: 'transform',
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   icebergPartitionFieldProperty := &IcebergPartitionFieldProperty{
+//   	FieldId: jsii.Number(123),
+//   	Name: jsii.String("name"),
+//   	SourceId: jsii.Number(123),
+//   	Transform: jsii.String("transform"),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-s3tables-table-icebergpartitionfield.html
 //

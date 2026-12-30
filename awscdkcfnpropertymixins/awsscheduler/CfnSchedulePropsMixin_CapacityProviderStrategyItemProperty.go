@@ -6,12 +6,13 @@ package awsscheduler
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_scheduler as scheduler } from '@aws-cdk/cfn-property-mixins';
-//   const capacityProviderStrategyItemProperty: scheduler.CfnSchedulePropsMixin.CapacityProviderStrategyItemProperty = {
-//     base: 123,
-//     capacityProvider: 'capacityProvider',
-//     weight: 123,
-//   };
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//
+//   capacityProviderStrategyItemProperty := &CapacityProviderStrategyItemProperty{
+//   	Base: jsii.Number(123),
+//   	CapacityProvider: jsii.String("capacityProvider"),
+//   	Weight: jsii.Number(123),
+//   }
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-scheduler-schedule-capacityproviderstrategyitem.html
 //

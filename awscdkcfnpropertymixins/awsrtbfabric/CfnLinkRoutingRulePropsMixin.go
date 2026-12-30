@@ -17,32 +17,35 @@ import (
 // Example:
 //   // The code below shows an example of how to instantiate this type.
 //   // The values are placeholders you should change.
-//   import { aws_rtbfabric as rtbfabric } from '@aws-cdk/cfn-property-mixins';
-//   import * as cdk from 'aws-cdk-lib';
+//   import "github.com/aws/aws-cdk-go/awscdkcfnpropertymixins"
+//   import cdk "github.com/aws/aws-cdk-go/awscdk"
 //
-//   declare const mergeStrategy: cdk.IMergeStrategy;
-//   const cfnLinkRoutingRulePropsMixin = new rtbfabric.CfnLinkRoutingRulePropsMixin({
-//     conditions: {
-//       hostHeader: 'hostHeader',
-//       hostHeaderWildcard: 'hostHeaderWildcard',
-//       pathExact: 'pathExact',
-//       pathPrefix: 'pathPrefix',
-//       queryStringEquals: {
-//         key: 'key',
-//         value: 'value',
-//       },
-//       queryStringExists: 'queryStringExists',
-//     },
-//     gatewayId: 'gatewayId',
-//     linkId: 'linkId',
-//     priority: 123,
-//     tags: [{
-//       key: 'key',
-//       value: 'value',
-//     }],
-//   }, /* all optional props */ {
-//     strategy: mergeStrategy,
-//   });
+//   var mergeStrategy IMergeStrategy
+//
+//   cfnLinkRoutingRulePropsMixin := awscdkcfnpropertymixins.Aws_rtbfabric.NewCfnLinkRoutingRulePropsMixin(&CfnLinkRoutingRuleMixinProps{
+//   	Conditions: &RuleConditionProperty{
+//   		HostHeader: jsii.String("hostHeader"),
+//   		HostHeaderWildcard: jsii.String("hostHeaderWildcard"),
+//   		PathExact: jsii.String("pathExact"),
+//   		PathPrefix: jsii.String("pathPrefix"),
+//   		QueryStringEquals: &QueryStringKeyValuePairProperty{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   		QueryStringExists: jsii.String("queryStringExists"),
+//   	},
+//   	GatewayId: jsii.String("gatewayId"),
+//   	LinkId: jsii.String("linkId"),
+//   	Priority: jsii.Number(123),
+//   	Tags: &[]CfnTag{
+//   		&CfnTag{
+//   			Key: jsii.String("key"),
+//   			Value: jsii.String("value"),
+//   		},
+//   	},
+//   }, &CfnPropertyMixinOptions{
+//   	Strategy: mergeStrategy,
+//   })
 //
 // See: http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-rtbfabric-linkroutingrule.html
 //
